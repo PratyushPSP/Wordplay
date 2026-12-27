@@ -1,0 +1,97 @@
+{
+  "id": "ep20",
+  "number": 20,
+  "slug": "ep20_The-Picnic",
+  "titleFr": "Le Pique-nique",
+  "titleEn": "The Picnic",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E20.jpg",
+  "pageCount": 6,
+  "bubbleCount": 4,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E20P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/en_Pepper-and-Carrot_by-David-Revoy_E20P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E20P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/en_Pepper-and-Carrot_by-David-Revoy_E20P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E20P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/en_Pepper-and-Carrot_by-David-Revoy_E20P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E20P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/en_Pepper-and-Carrot_by-David-Revoy_E20P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E20P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/en_Pepper-and-Carrot_by-David-Revoy_E20P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E20P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep20_The-Picnic/low-res/en_Pepper-and-Carrot_by-David-Revoy_E20P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep20-p06-b01",
+          "x": 45.97,
+          "y": 91.12,
+          "w": 7.83,
+          "h": 3.13,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        },
+        {
+          "id": "ep20-p06-b02",
+          "x": 3.44,
+          "y": 94.91,
+          "w": 93.27,
+          "h": 1.5,
+          "fr": "Basé sur l'univers d'Hereva créé par David Revoy avec les contributions de Craig Maloney. Corrections de Willem Sonke, Moini, Hali, CGand et Alex Gryson.",
+          "en": "Based on the universe of Hereva created by David Revoy with contributions by Craig Maloney. Corrections by Willem Sonke, Moini, Hali, CGand and Alex Gryson."
+        },
+        {
+          "id": "ep20-p06-b03",
+          "x": 20.74,
+          "y": 95.99,
+          "w": 58.52,
+          "h": 1.5,
+          "fr": "Licence : Creative Commons Attribution 4.0, Logiciels: Krita 3.1, Inkscape 0.91 sur Manjaro XFCE",
+          "en": "License: Creative Commons Attribution 4.0, Software: Krita 3.1, Inkscape 0.91 on Manjaro XFCE"
+        },
+        {
+          "id": "ep20-p06-b04",
+          "x": 23.92,
+          "y": 93.63,
+          "w": 52.12,
+          "h": 1.5,
+          "fr": "12/2016 - www.peppercarrot.com - Dessin & Scénario : David Revoy",
+          "en": "12/2016 - www.peppercarrot.com - Art & Scenario: David Revoy"
+        }
+      ]
+    }
+  ]
+}

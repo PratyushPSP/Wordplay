@@ -1,0 +1,633 @@
+{
+  "id": "ep13",
+  "number": 13,
+  "slug": "ep13_The-Pyjama-Party",
+  "titleFr": "La Soirée Pyjama",
+  "titleEn": "The Pyjama Party",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E13.jpg",
+  "pageCount": 6,
+  "bubbleCount": 63,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E13P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E13P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep13-p01-b01",
+          "x": 15.65,
+          "y": 20.29,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "C'est les meilleures...",
+          "en": "Best ..."
+        },
+        {
+          "id": "ep13-p01-b02",
+          "x": 14.77,
+          "y": 30.79,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "... vacances...",
+          "en": "... holidays ..."
+        },
+        {
+          "id": "ep13-p01-b03",
+          "x": 17.82,
+          "y": 40.42,
+          "w": 14.54,
+          "h": 1.77,
+          "fr": "... du monde !",
+          "en": "... ever!"
+        },
+        {
+          "id": "ep13-p01-b04",
+          "x": 83.42,
+          "y": 86.83,
+          "w": 10.97,
+          "h": 3.28,
+          "fr": "C'est juste trop bien !",
+          "en": "It's just so nice here!"
+        },
+        {
+          "id": "ep13-p01-b05",
+          "x": 77.23,
+          "y": 92.0,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Merci de nous accueillir chez toi, Coriandre !",
+          "en": "Thanks for inviting us Coriander!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E13P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E13P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep13-p02-b01",
+          "x": 6.98,
+          "y": 10.75,
+          "w": 28.09,
+          "h": 14.26,
+          "fr": "Dzzziii ! ! !",
+          "en": "Dzzziii ! ! !"
+        },
+        {
+          "id": "ep13-p02-b02",
+          "x": 7.82,
+          "y": 4.33,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Merci !",
+          "en": "Thanks!"
+        },
+        {
+          "id": "ep13-p02-b03",
+          "x": 12.4,
+          "y": 5.83,
+          "w": 26.93,
+          "h": 4.88,
+          "fr": "J'espère que vous n'êtes pas trop impressionnées par mon personnel.",
+          "en": "I hope you're not too intimidated by my staff."
+        },
+        {
+          "id": "ep13-p02-b04",
+          "x": 80.81,
+          "y": 13.27,
+          "w": 19.19,
+          "h": 9.0,
+          "fr": "Shkak ! ! !",
+          "en": "Shkak ! ! !"
+        },
+        {
+          "id": "ep13-p02-b05",
+          "x": 57.35,
+          "y": 35.35,
+          "w": 12.8,
+          "h": 5.03,
+          "fr": "chwwwwwwiiing !",
+          "en": "shwwwwwwiiing!"
+        },
+        {
+          "id": "ep13-p02-b06",
+          "x": 65.42,
+          "y": 33.63,
+          "w": 5.38,
+          "h": 3.71,
+          "fr": "Klukf !",
+          "en": "Klukf!"
+        },
+        {
+          "id": "ep13-p02-b07",
+          "x": 74.25,
+          "y": 30.57,
+          "w": 4.29,
+          "h": 4.53,
+          "fr": "Klaf !",
+          "en": "Klaf!"
+        },
+        {
+          "id": "ep13-p02-b08",
+          "x": 24.37,
+          "y": 43.18,
+          "w": 30.49,
+          "h": 12.23,
+          "fr": "WoooOoh ! ! !",
+          "en": "WoooOoh ! ! !"
+        },
+        {
+          "id": "ep13-p02-b09",
+          "x": 74.7,
+          "y": 41.77,
+          "w": 25.3,
+          "h": 14.49,
+          "fr": "WoOoh ! ! !",
+          "en": "WoOoh ! ! !"
+        },
+        {
+          "id": "ep13-p02-b10",
+          "x": 5.25,
+          "y": 53.04,
+          "w": 34.79,
+          "h": 14.01,
+          "fr": "WoooOoh ! ! !",
+          "en": "WoooOoh ! ! !"
+        },
+        {
+          "id": "ep13-p02-b11",
+          "x": 69.34,
+          "y": 66.38,
+          "w": 27.93,
+          "h": 6.49,
+          "fr": "Non, t'inquiète pas; ils sont super accueillants, on se sent tout de suite à l'aise.",
+          "en": "No, don't worry, they're very welcoming, we feel right at home."
+        },
+        {
+          "id": "ep13-p02-b12",
+          "x": 4.48,
+          "y": 77.05,
+          "w": 24.94,
+          "h": 3.28,
+          "fr": "Moi je suis impressionnée par la déco...",
+          "en": "I'm really impressed with the interior decoration..."
+        },
+        {
+          "id": "ep13-p02-b13",
+          "x": 21.71,
+          "y": 79.42,
+          "w": 22.94,
+          "h": 3.28,
+          "fr": "...si raffinée et chaleureuse à la fois !",
+          "en": "... so refined and cosy at the same time!"
+        },
+        {
+          "id": "ep13-p02-b14",
+          "x": 65.61,
+          "y": 80.15,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "Bien vrai, ça !",
+          "en": "That's true!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E13P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E13P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep13-p03-b01",
+          "x": 26.65,
+          "y": 4.55,
+          "w": 10.97,
+          "h": 4.88,
+          "fr": "C'est sympa de me le rappeler.",
+          "en": "It's nice to remind me ..."
+        },
+        {
+          "id": "ep13-p03-b02",
+          "x": 38.12,
+          "y": 7.51,
+          "w": 10.97,
+          "h": 4.88,
+          "fr": "Parfois je trouve tout ça si ...",
+          "en": "... sometimes I find it all so ..."
+        },
+        {
+          "id": "ep13-p03-b03",
+          "x": 44.31,
+          "y": 13.23,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "... \"banal\" ...",
+          "en": "... \"banal\" ?..."
+        },
+        {
+          "id": "ep13-p03-b04",
+          "x": 62.11,
+          "y": 36.3,
+          "w": 3.73,
+          "h": 4.2,
+          "fr": "bim !",
+          "en": "bam!"
+        },
+        {
+          "id": "ep13-p03-b05",
+          "x": 20.0,
+          "y": 48.28,
+          "w": 14.96,
+          "h": 4.88,
+          "fr": "Moi j'aimerais bien vivre dans ce confort,",
+          "en": "I'd love to live in this kind of comfort,"
+        },
+        {
+          "id": "ep13-p03-b06",
+          "x": 69.66,
+          "y": 48.46,
+          "w": 11.5,
+          "h": 2.02,
+          "fr": "Ha ha !...",
+          "en": "Ha ha!..."
+        },
+        {
+          "id": "ep13-p03-b07",
+          "x": 26.0,
+          "y": 54.27,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "mais...",
+          "en": "but ..."
+        },
+        {
+          "id": "ep13-p03-b08",
+          "x": 63.88,
+          "y": 52.01,
+          "w": 25.94,
+          "h": 1.67,
+          "fr": "Le poids des traditions...",
+          "en": "The weight of tradition..."
+        },
+        {
+          "id": "ep13-p03-b09",
+          "x": 66.77,
+          "y": 55.23,
+          "w": 12.97,
+          "h": 4.88,
+          "fr": "On dirait une phrase de mes marraines !",
+          "en": "It's like something my godmothers would say!"
+        },
+        {
+          "id": "ep13-p03-b10",
+          "x": 25.78,
+          "y": 68.64,
+          "w": 29.26,
+          "h": 7.81,
+          "fr": "Shiingz ! ! !",
+          "en": "Shiingz ! ! !"
+        },
+        {
+          "id": "ep13-p03-b11",
+          "x": 79.89,
+          "y": 74.13,
+          "w": 11.97,
+          "h": 1.67,
+          "fr": "C'est vrai ?",
+          "en": "Really?"
+        },
+        {
+          "id": "ep13-p03-b12",
+          "x": 41.84,
+          "y": 88.62,
+          "w": 16.96,
+          "h": 6.49,
+          "fr": "...\"Une-vraie sorcière-de-Ah-ne doit-pas-vivre-de cette-façon-là\".",
+          "en": "...\"A-true-witch-of-Ah-must-not-live-in-that-fashion\"."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E13P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E13P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep13-p04-b01",
+          "x": 35.22,
+          "y": 30.64,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Hi hi hi !",
+          "en": "Tee-hee-hee!"
+        },
+        {
+          "id": "ep13-p04-b02",
+          "x": 75.6,
+          "y": 32.5,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Allez les filles on se reconcentre, on arrive au but !",
+          "en": "Come on girls, let's concentrate, we're almost at the end!"
+        },
+        {
+          "id": "ep13-p04-b03",
+          "x": 6.26,
+          "y": 42.62,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Oh, c'est bon...!",
+          "en": "Oh, it's alright...!"
+        },
+        {
+          "id": "ep13-p04-b04",
+          "x": 4.11,
+          "y": 45.77,
+          "w": 82.92,
+          "h": 32.24,
+          "fr": "WRoooOwwoww ! ! !",
+          "en": "PHRoooOwwoww ! ! !"
+        },
+        {
+          "id": "ep13-p04-b05",
+          "x": 10.11,
+          "y": 47.22,
+          "w": 15.96,
+          "h": 4.88,
+          "fr": "Cette quête est quand même super fastoche...",
+          "en": "You have to admit, this quest is super easy..."
+        },
+        {
+          "id": "ep13-p04-b06",
+          "x": 77.74,
+          "y": 54.03,
+          "w": 16.96,
+          "h": 3.28,
+          "fr": "...et on n'a même pas commencé à...",
+          "en": "... and we haven't even started to..."
+        },
+        {
+          "id": "ep13-p04-b07",
+          "x": 26.08,
+          "y": 82.39,
+          "w": 12.87,
+          "h": 2.35,
+          "fr": "PEPPER !!!",
+          "en": "PEPPER!!!"
+        },
+        {
+          "id": "ep13-p04-b08",
+          "x": 14.9,
+          "y": 85.53,
+          "w": 4.38,
+          "h": 2.67,
+          "fr": "?!!",
+          "en": "?!!"
+        },
+        {
+          "id": "ep13-p04-b09",
+          "x": 5.74,
+          "y": 92.13,
+          "w": 6.26,
+          "h": 4.23,
+          "fr": "Shhshh",
+          "en": "Shhshh"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E13P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E13P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep13-p05-b01",
+          "x": 4.25,
+          "y": 4.23,
+          "w": 16.96,
+          "h": 6.49,
+          "fr": "...Oh non ! C'est trop tard ! Elle... elle est ...",
+          "en": "...Oh no! It's too late! she... she's..."
+        },
+        {
+          "id": "ep13-p05-b02",
+          "x": 36.94,
+          "y": 4.2,
+          "w": 4.32,
+          "h": 8.24,
+          "fr": "MUAH HAHA HAHA !!!",
+          "en": "MUAH HAHA HAHA !!!"
+        },
+        {
+          "id": "ep13-p05-b03",
+          "x": 68.92,
+          "y": 5.98,
+          "w": 9.35,
+          "h": 2.83,
+          "fr": "GRR !!!",
+          "en": "GRR!!!"
+        },
+        {
+          "id": "ep13-p05-b04",
+          "x": 65.04,
+          "y": 22.68,
+          "w": 34.96,
+          "h": 32.5,
+          "fr": "CRACK ! !",
+          "en": "CRACK ! !"
+        },
+        {
+          "id": "ep13-p05-b05",
+          "x": 15.69,
+          "y": 34.03,
+          "w": 16.53,
+          "h": 2.83,
+          "fr": "Nooooon !!!",
+          "en": "Noooooo!!!"
+        },
+        {
+          "id": "ep13-p05-b06",
+          "x": 74.87,
+          "y": 29.04,
+          "w": 25.13,
+          "h": 24.62,
+          "fr": "KLING ! !",
+          "en": "KLING ! !"
+        },
+        {
+          "id": "ep13-p05-b07",
+          "x": 75.77,
+          "y": 31.56,
+          "w": 20.34,
+          "h": 2.38,
+          "fr": "TU VAS PAYER !...",
+          "en": "YOU WILL PAY FOR THAT! ..."
+        },
+        {
+          "id": "ep13-p05-b08",
+          "x": 66.76,
+          "y": 75.73,
+          "w": 21.65,
+          "h": 24.27,
+          "fr": "PAF !!",
+          "en": "PAF!!"
+        },
+        {
+          "id": "ep13-p05-b09",
+          "x": 5.53,
+          "y": 79.76,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Oh NON !",
+          "en": "Oh NO!"
+        },
+        {
+          "id": "ep13-p05-b10",
+          "x": 84.1,
+          "y": 79.63,
+          "w": 15.9,
+          "h": 20.37,
+          "fr": "PLONK !!",
+          "en": "PLONK!!"
+        },
+        {
+          "id": "ep13-p05-b11",
+          "x": 8.56,
+          "y": 84.35,
+          "w": 11.97,
+          "h": 1.67,
+          "fr": "Pas encore !",
+          "en": "Not again!"
+        },
+        {
+          "id": "ep13-p05-b12",
+          "x": 19.2,
+          "y": 87.61,
+          "w": 15.69,
+          "h": 3.5,
+          "fr": "Lâche-ça ! Tout de suite !",
+          "en": "Drop that! Right now!"
+        },
+        {
+          "id": "ep13-p05-b13",
+          "x": 22.71,
+          "y": 85.62,
+          "w": 9.4,
+          "h": 2.06,
+          "fr": "CARROT !",
+          "en": "CARROT!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E13P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep13_The-Pyjama-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E13P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep13-p06-b01",
+          "x": 41.53,
+          "y": 18.08,
+          "w": 2.0,
+          "h": 1.72,
+          "fr": "Pam",
+          "en": "Pam"
+        },
+        {
+          "id": "ep13-p06-b02",
+          "x": 42.47,
+          "y": 34.35,
+          "w": 13.63,
+          "h": 1.5,
+          "fr": "Princesse Coriandre",
+          "en": "Princess Coriander"
+        },
+        {
+          "id": "ep13-p06-b03",
+          "x": 67.84,
+          "y": 37.39,
+          "w": 10.82,
+          "h": 2.96,
+          "fr": "Allez, grogne pas !",
+          "en": "Come now, Don't pout!"
+        },
+        {
+          "id": "ep13-p06-b04",
+          "x": 70.82,
+          "y": 41.21,
+          "w": 13.53,
+          "h": 4.41,
+          "fr": "Je sais que tu fais ça pour me défendre...",
+          "en": "I know you're only trying to defend me..."
+        },
+        {
+          "id": "ep13-p06-b05",
+          "x": 71.34,
+          "y": 46.69,
+          "w": 15.33,
+          "h": 4.41,
+          "fr": "... mais quand on joue ça sert à rien !",
+          "en": "... but there's no need, we're only playing!"
+        },
+        {
+          "id": "ep13-p06-b06",
+          "x": 50.33,
+          "y": 72.13,
+          "w": 6.33,
+          "h": 2.21,
+          "fr": "Citadelles & Phénix",
+          "en": "Citadels & Phoenixes"
+        },
+        {
+          "id": "ep13-p06-b07",
+          "x": 36.57,
+          "y": 88.74,
+          "w": 13.96,
+          "h": 1.5,
+          "fr": "Citadelles & Phénix",
+          "en": "Citadels & Phoenixes"
+        },
+        {
+          "id": "ep13-p06-b08",
+          "x": 84.22,
+          "y": 84.14,
+          "w": 4.62,
+          "h": 2.17,
+          "fr": "Grrrr",
+          "en": "Grrrr"
+        },
+        {
+          "id": "ep13-p06-b09",
+          "x": 17.2,
+          "y": 95.61,
+          "w": 51.73,
+          "h": 1.5,
+          "fr": "11/2015 - Dessin & Scénario : David Revoy, corrections : Jo, Frémo",
+          "en": "11/2015 - Art & Scenario: David Revoy Translation: Alex Gryson"
+        },
+        {
+          "id": "ep13-p06-b10",
+          "x": 46.07,
+          "y": 96.9,
+          "w": 7.83,
+          "h": 3.1,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

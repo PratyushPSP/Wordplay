@@ -1,0 +1,372 @@
+{
+  "id": "ep11",
+  "number": 11,
+  "slug": "ep11_The-Witches-of-Chaosah",
+  "titleFr": "Les sorcières de Chaosah",
+  "titleEn": "The Witches of Chaosah",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E11.jpg",
+  "pageCount": 6,
+  "bubbleCount": 34,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E11P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/en_Pepper-and-Carrot_by-David-Revoy_E11P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep11-p01-b01",
+          "x": 5.89,
+          "y": 48.43,
+          "w": 15.01,
+          "h": 6.66,
+          "fr": "Pepper, tu fais honte à Chaosah.",
+          "en": "Pepper, you bring shame to Chaosah."
+        },
+        {
+          "id": "ep11-p01-b02",
+          "x": 39.81,
+          "y": 48.44,
+          "w": 21.65,
+          "h": 8.51,
+          "fr": "Cayenne a raison ; une sorcière de Chaosah digne de ce nom doit inspirer la peur, l'obéissance et le respect.",
+          "en": "Cayenne is right, a witch of Chaosah worth the title must command fear, obedience and respect."
+        },
+        {
+          "id": "ep11-p01-b03",
+          "x": 73.69,
+          "y": 48.17,
+          "w": 21.88,
+          "h": 7.28,
+          "fr": "... et toi, tu offres des cupcakes et du thé même à nos démons...",
+          "en": "... while you, you offer tea and cupcakes, even to our demons*..."
+        },
+        {
+          "id": "ep11-p01-b04",
+          "x": 61.52,
+          "y": 82.68,
+          "w": 6.24,
+          "h": 1.59,
+          "fr": "Mais...",
+          "en": "But..."
+        },
+        {
+          "id": "ep11-p01-b05",
+          "x": 62.76,
+          "y": 85.37,
+          "w": 14.0,
+          "h": 1.81,
+          "fr": "... marraines...",
+          "en": "...godmothers..."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E11P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/en_Pepper-and-Carrot_by-David-Revoy_E11P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep11-p02-b01",
+          "x": 6.08,
+          "y": 4.11,
+          "w": 18.87,
+          "h": 7.9,
+          "fr": "Pepper, tu es certes douée, mais tu es aussi la seule à nous succéder.",
+          "en": "Pepper, you are certainly talented, but you are also our only successor."
+        },
+        {
+          "id": "ep11-p02-b02",
+          "x": 14.39,
+          "y": 11.55,
+          "w": 18.11,
+          "h": 7.52,
+          "fr": "C'est notre devoir de faire de toi une vraie méchante sorcière de Chaosah.",
+          "en": "It is our duty to make you a true, mean witch of Chaosah."
+        },
+        {
+          "id": "ep11-p02-b03",
+          "x": 66.12,
+          "y": 22.6,
+          "w": 22.93,
+          "h": 5.54,
+          "fr": "Mais... je ne veux pas être méchante ! C'est ...c'est contraire à ma....",
+          "en": "But... I don't want to be mean! It's ...it's contrary to everyth..."
+        },
+        {
+          "id": "ep11-p02-b04",
+          "x": 66.68,
+          "y": 31.75,
+          "w": 32.31,
+          "h": 5.3,
+          "fr": "TAIS-TOI !",
+          "en": "SILENCE!"
+        },
+        {
+          "id": "ep11-p02-b05",
+          "x": 2.73,
+          "y": 44.08,
+          "w": 22.93,
+          "h": 5.54,
+          "fr": "... ou nous reprendrons tous tes pouvoirs !",
+          "en": "... or we'll revoke all of your powers!"
+        },
+        {
+          "id": "ep11-p02-b06",
+          "x": 8.69,
+          "y": 50.24,
+          "w": 19.34,
+          "h": 6.77,
+          "fr": "Et tu redeviendras la petite idiote orpheline de Bout-un-Cureuil.",
+          "en": "And you'll once more become the little idiot orphan of Squirrel's End."
+        },
+        {
+          "id": "ep11-p02-b07",
+          "x": 5.84,
+          "y": 78.07,
+          "w": 21.45,
+          "h": 7.62,
+          "fr": "Cumin va t'accompagner partout à présent pour te former et nous assurer que tu réussis.",
+          "en": "Cumin will shadow you from now on to help train you and update us with your progress."
+        },
+        {
+          "id": "ep11-p02-b08",
+          "x": 55.33,
+          "y": 90.81,
+          "w": 14.11,
+          "h": 3.03,
+          "fr": "Tadaaa !",
+          "en": "Ta-daaa!"
+        },
+        {
+          "id": "ep11-p02-b09",
+          "x": 80.87,
+          "y": 84.17,
+          "w": 15.94,
+          "h": 8.77,
+          "fr": "Pouf !",
+          "en": "Poof!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E11P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/en_Pepper-and-Carrot_by-David-Revoy_E11P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep11-p03-b01",
+          "x": 5.46,
+          "y": 4.31,
+          "w": 20.06,
+          "h": 10.23,
+          "fr": "Le nouveau Roi d'Acren est trop doux et bon avec ses sujets. Le peuple doit avoir peur de son roi.",
+          "en": "The new King of Acren is too kind and gentle with his subjects. The people must fear their King."
+        },
+        {
+          "id": "ep11-p03-b02",
+          "x": 15.6,
+          "y": 46.77,
+          "w": 20.06,
+          "h": 10.23,
+          "fr": "Ta première mission est d'aller intimider ce monarque pour le manipuler.",
+          "en": "Your first mission is to find and intimidate the monarch to better manipulate him."
+        },
+        {
+          "id": "ep11-p03-b03",
+          "x": 20.26,
+          "y": 90.91,
+          "w": 20.06,
+          "h": 9.09,
+          "fr": "Une vraie sorcière de Chaosah a de l'influence sur les puissants !",
+          "en": "A true witch of Chaosah has influence over the powerful!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E11P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/en_Pepper-and-Carrot_by-David-Revoy_E11P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep11-p04-b01",
+          "x": 35.21,
+          "y": 56.03,
+          "w": 20.06,
+          "h": 3.03,
+          "fr": "Le roi ?...",
+          "en": "The King?..."
+        },
+        {
+          "id": "ep11-p04-b02",
+          "x": 39.91,
+          "y": 59.1,
+          "w": 20.06,
+          "h": 3.03,
+          "fr": "...si jeune ?!",
+          "en": "...so young?!"
+        },
+        {
+          "id": "ep11-p04-b03",
+          "x": 78.34,
+          "y": 75.35,
+          "w": 20.06,
+          "h": 5.38,
+          "fr": "On doit avoir le même âge...",
+          "en": "We must be the same age..."
+        },
+        {
+          "id": "ep11-p04-b04",
+          "x": 22.22,
+          "y": 92.0,
+          "w": 23.14,
+          "h": 8.0,
+          "fr": "Mais qu'est-ce que tu attends ! Vas-y ! Réveille-le, sermonne-le, fais-lui peur !",
+          "en": "What are you waiting for?! Go on! Wake him, intimidate him, scare him!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E11P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/en_Pepper-and-Carrot_by-David-Revoy_E11P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep11-p05-b01",
+          "x": 37.23,
+          "y": 0.0,
+          "w": 9.94,
+          "h": 7.05,
+          "fr": "Dzzz",
+          "en": "Dzzz"
+        },
+        {
+          "id": "ep11-p05-b02",
+          "x": 45.35,
+          "y": 31.07,
+          "w": 19.9,
+          "h": 5.38,
+          "fr": "Toi et moi, on est à peu près pareil...",
+          "en": "You and I, we are a little alike..."
+        },
+        {
+          "id": "ep11-p05-b03",
+          "x": 26.1,
+          "y": 65.02,
+          "w": 19.9,
+          "h": 3.03,
+          "fr": "jeunes...",
+          "en": "young..."
+        },
+        {
+          "id": "ep11-p05-b04",
+          "x": 32.11,
+          "y": 67.86,
+          "w": 19.9,
+          "h": 3.03,
+          "fr": "seuls...",
+          "en": "alone..."
+        },
+        {
+          "id": "ep11-p05-b05",
+          "x": 57.61,
+          "y": 70.05,
+          "w": 19.9,
+          "h": 5.38,
+          "fr": "... prisonniers de notre destin.",
+          "en": "...prisoners of our destinies."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E11P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep11_The-Witches-of-Chaosah/low-res/en_Pepper-and-Carrot_by-David-Revoy_E11P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep11-p06-b01",
+          "x": 20.65,
+          "y": 26.58,
+          "w": 18.17,
+          "h": 9.78,
+          "fr": "Pouf !",
+          "en": "Poof!"
+        },
+        {
+          "id": "ep11-p06-b02",
+          "x": 58.51,
+          "y": 23.92,
+          "w": 41.49,
+          "h": 6.58,
+          "fr": "?!",
+          "en": "?!"
+        },
+        {
+          "id": "ep11-p06-b03",
+          "x": 54.58,
+          "y": 40.4,
+          "w": 9.23,
+          "h": 2.77,
+          "fr": "Fleuf !",
+          "en": "Floof!"
+        },
+        {
+          "id": "ep11-p06-b04",
+          "x": 31.11,
+          "y": 71.64,
+          "w": 14.92,
+          "h": 3.03,
+          "fr": "Premier test :",
+          "en": "First test:"
+        },
+        {
+          "id": "ep11-p06-b05",
+          "x": 31.21,
+          "y": 73.44,
+          "w": 14.62,
+          "h": 1.5,
+          "fr": "ÉCHEC TOTAL !",
+          "en": "TOTAL FAILURE!"
+        },
+        {
+          "id": "ep11-p06-b06",
+          "x": 34.28,
+          "y": 77.37,
+          "w": 16.53,
+          "h": 5.66,
+          "fr": "On a beaucoup de travail avec toi Pepper...",
+          "en": "We've got a lot of work ahead of us Pepper..."
+        },
+        {
+          "id": "ep11-p06-b07",
+          "x": 7.85,
+          "y": 95.61,
+          "w": 84.28,
+          "h": 1.5,
+          "fr": "09/2015 - Dessin & Scénario : David Revoy",
+          "en": "09/2015 - Art & Scenario: David Revoy - Translation: Alex Gryson"
+        },
+        {
+          "id": "ep11-p06-b08",
+          "x": 33.09,
+          "y": 97.14,
+          "w": 31.08,
+          "h": 2.86,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "id": "ep14",
+  "number": 14,
+  "slug": "ep14_The-Dragon-s-Tooth",
+  "titleFr": "La Dent de Dragon",
+  "titleEn": "The Dragon's Tooth",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E14.jpg",
+  "pageCount": 6,
+  "bubbleCount": 47,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E14P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/en_Pepper-and-Carrot_by-David-Revoy_E14P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep14-p01-b01",
+          "x": 25.99,
+          "y": 21.46,
+          "w": 4.26,
+          "h": 1.5,
+          "fr": "SORCIÈRE",
+          "en": "WITCH"
+        },
+        {
+          "id": "ep14-p01-b02",
+          "x": 26.69,
+          "y": 20.68,
+          "w": 2.57,
+          "h": 1.5,
+          "fr": "DANGER",
+          "en": "WARNING"
+        },
+        {
+          "id": "ep14-p01-b03",
+          "x": 28.35,
+          "y": 22.42,
+          "w": 2.9,
+          "h": 1.5,
+          "fr": "PROPRIÉTÉ PRIVÉE",
+          "en": "PROPERTY"
+        },
+        {
+          "id": "ep14-p01-b04",
+          "x": 13.44,
+          "y": 34.49,
+          "w": 18.95,
+          "h": 3.28,
+          "fr": "Bon, bon, bon ! Fini les vacances !",
+          "en": "Well well well! Holidays are over!"
+        },
+        {
+          "id": "ep14-p01-b05",
+          "x": 22.9,
+          "y": 29.42,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "33",
+          "en": "33"
+        },
+        {
+          "id": "ep14-p01-b06",
+          "x": 26.35,
+          "y": 53.73,
+          "w": 30.93,
+          "h": 4.88,
+          "fr": "Commençons par un cours sur les potions antiques et leurs ingrédients primaires.",
+          "en": "Let's start with a course on ancient potions and their primary ingredients."
+        },
+        {
+          "id": "ep14-p01-b07",
+          "x": 7.65,
+          "y": 61.71,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "Mmm...Zut ! Plus de poudre de dent de dragon...",
+          "en": "Hmm... Shoot! No more powdered Dragon's Tooth."
+        },
+        {
+          "id": "ep14-p01-b08",
+          "x": 19.25,
+          "y": 66.51,
+          "w": 14.96,
+          "h": 6.49,
+          "fr": "Inutile de commencer ce cours sans cet ingrédient...",
+          "en": "No point starting the course without it..."
+        },
+        {
+          "id": "ep14-p01-b09",
+          "x": 69.52,
+          "y": 82.96,
+          "w": 8.74,
+          "h": 5.46,
+          "fr": "Dent de Dragon",
+          "en": "Dragon's Tooth"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E14P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/en_Pepper-and-Carrot_by-David-Revoy_E14P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep14-p02-b01",
+          "x": 5.49,
+          "y": 3.54,
+          "w": 35.91,
+          "h": 3.28,
+          "fr": "Cayenne ! Thym ! Vous pourriez aller me chercher de la dent de dragon ?",
+          "en": "Cayenne! Thyme! Can one of you go find me some Dragon's Tooth?"
+        },
+        {
+          "id": "ep14-p02-b02",
+          "x": 31.91,
+          "y": 9.06,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "Par ce froid ?! Non merci !",
+          "en": "In this cold?! No thanks!"
+        },
+        {
+          "id": "ep14-p02-b03",
+          "x": 56.27,
+          "y": 9.1,
+          "w": 8.98,
+          "h": 3.28,
+          "fr": "Mouais... Pareil...",
+          "en": "Yeah... Ditto..."
+        },
+        {
+          "id": "ep14-p02-b04",
+          "x": 7.42,
+          "y": 36.1,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Pas de soucis je m'en charge !",
+          "en": "No problem, I'll take care of it!"
+        },
+        {
+          "id": "ep14-p02-b05",
+          "x": 22.8,
+          "y": 40.84,
+          "w": 12.13,
+          "h": 4.42,
+          "fr": "Pepper, attends !",
+          "en": "Pepper, wait!"
+        },
+        {
+          "id": "ep14-p02-b06",
+          "x": 36.76,
+          "y": 39.75,
+          "w": 16.41,
+          "h": 1.5,
+          "fr": "Je reviens bientôt !",
+          "en": "Back in a jiffy!"
+        },
+        {
+          "id": "ep14-p02-b07",
+          "x": 3.71,
+          "y": 61.07,
+          "w": 22.94,
+          "h": 1.67,
+          "fr": "\"Le froid\", \"le froid\"!",
+          "en": "\"The cold\", \"the cold\"!"
+        },
+        {
+          "id": "ep14-p02-b08",
+          "x": 14.79,
+          "y": 64.48,
+          "w": 14.96,
+          "h": 4.88,
+          "fr": "Non mais quelle bande de poules mouillées !",
+          "en": "What a bunch of sissies!"
+        },
+        {
+          "id": "ep14-p02-b09",
+          "x": 67.74,
+          "y": 89.89,
+          "w": 26.93,
+          "h": 4.88,
+          "fr": "Une bonne tenaille, quelques protections et à nous les dents de dragons !",
+          "en": "A good set of pliers, a little body armor, and we'll have those Dragon's Teeth!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E14P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/en_Pepper-and-Carrot_by-David-Revoy_E14P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep14-p03-b01",
+          "x": 45.87,
+          "y": 6.37,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Ha ha !",
+          "en": "Ha ha!"
+        },
+        {
+          "id": "ep14-p03-b02",
+          "x": 46.58,
+          "y": 9.73,
+          "w": 21.95,
+          "h": 6.49,
+          "fr": "Zut ! Ça va être un poil plus compliqué que ce que j'avais imaginé !",
+          "en": "Whoo! I think it'll be a teeny tiny bit more complicated than I thought!"
+        },
+        {
+          "id": "ep14-p03-b03",
+          "x": 26.96,
+          "y": 65.83,
+          "w": 20.95,
+          "h": 6.49,
+          "fr": "...et moi qui croyais que ce serait plus facile avec un dragon de l'air !",
+          "en": "... and I thought it'd be easier with an Air Dragon!"
+        },
+        {
+          "id": "ep14-p03-b04",
+          "x": 30.49,
+          "y": 61.51,
+          "w": 7.27,
+          "h": 2.03,
+          "fr": "Pfff !",
+          "en": "Pfff!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E14P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/en_Pepper-and-Carrot_by-David-Revoy_E14P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep14-p04-b01",
+          "x": 52.3,
+          "y": 5.65,
+          "w": 16.56,
+          "h": 2.52,
+          "fr": "Carrot !...",
+          "en": "Carrot! ..."
+        },
+        {
+          "id": "ep14-p04-b02",
+          "x": 60.03,
+          "y": 10.43,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Reviens ...",
+          "en": "Come back ..."
+        },
+        {
+          "id": "ep14-p04-b03",
+          "x": 52.6,
+          "y": 13.89,
+          "w": 18.95,
+          "h": 6.49,
+          "fr": "... Le dragon des marais est pourtant réputé pour être docile.",
+          "en": "... Swamp dragons are famous for their docile nature!"
+        },
+        {
+          "id": "ep14-p04-b04",
+          "x": 60.46,
+          "y": 24.63,
+          "w": 8.67,
+          "h": 2.59,
+          "fr": "Je l'ai pas inventé...",
+          "en": "at least I thought so..."
+        },
+        {
+          "id": "ep14-p04-b05",
+          "x": 10.05,
+          "y": 53.62,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Mmm... Pour le dragon-foudre...",
+          "en": "Hmm... For the Lightning Dragon..."
+        },
+        {
+          "id": "ep14-p04-b06",
+          "x": 15.73,
+          "y": 60.04,
+          "w": 14.96,
+          "h": 4.88,
+          "fr": "... Pas sûre que cette pince soit adaptée.",
+          "en": "... I'm not so sure that this is the right tool..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E14P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/en_Pepper-and-Carrot_by-David-Revoy_E14P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep14-p05-b01",
+          "x": 16.98,
+          "y": 5.74,
+          "w": 4.22,
+          "h": 2.35,
+          "fr": "Ok.",
+          "en": "Ok."
+        },
+        {
+          "id": "ep14-p05-b02",
+          "x": 25.19,
+          "y": 8.85,
+          "w": 11.97,
+          "h": 3.28,
+          "fr": "C'est trop difficile...",
+          "en": "It's too hard..."
+        },
+        {
+          "id": "ep14-p05-b03",
+          "x": 40.39,
+          "y": 11.14,
+          "w": 15.96,
+          "h": 1.67,
+          "fr": "... j'abandonne.",
+          "en": "... I give up."
+        },
+        {
+          "id": "ep14-p05-b04",
+          "x": 22.36,
+          "y": 33.39,
+          "w": 17.96,
+          "h": 3.28,
+          "fr": "Pepper n'abandonne jamais !",
+          "en": "Pepper never gives up!"
+        },
+        {
+          "id": "ep14-p05-b05",
+          "x": 27.87,
+          "y": 31.57,
+          "w": 6.15,
+          "h": 2.06,
+          "fr": "Non !",
+          "en": "No!"
+        },
+        {
+          "id": "ep14-p05-b06",
+          "x": 39.97,
+          "y": 46.77,
+          "w": 60.03,
+          "h": 11.52,
+          "fr": "COCORICOOoooo ! ! !",
+          "en": "COCk-a-doodle-doooooo ! ! !"
+        },
+        {
+          "id": "ep14-p05-b07",
+          "x": 6.61,
+          "y": 52.57,
+          "w": 12.97,
+          "h": 1.67,
+          "fr": "Le lendemain.",
+          "en": "The next day..."
+        },
+        {
+          "id": "ep14-p05-b08",
+          "x": 9.79,
+          "y": 73.91,
+          "w": 6.4,
+          "h": 8.09,
+          "fr": "!!",
+          "en": "!!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E14P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep14_The-Dragon-s-Tooth/low-res/en_Pepper-and-Carrot_by-David-Revoy_E14P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep14-p06-b01",
+          "x": 17.58,
+          "y": 4.03,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "Alors, impressionnée, non ?",
+          "en": "Well? Impressed, aren't you?"
+        },
+        {
+          "id": "ep14-p06-b02",
+          "x": 30.14,
+          "y": 9.26,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "J'ai au moins une bonne centaine de dents de dragon !",
+          "en": "I have at least a hundred Dragon's Teeth!"
+        },
+        {
+          "id": "ep14-p06-b03",
+          "x": 58.54,
+          "y": 21.11,
+          "w": 3.36,
+          "h": 3.13,
+          "fr": "pop !",
+          "en": "pop!"
+        },
+        {
+          "id": "ep14-p06-b04",
+          "x": 11.24,
+          "y": 49.32,
+          "w": 12.68,
+          "h": 3.94,
+          "fr": "Dragons",
+          "en": "Dragon"
+        },
+        {
+          "id": "ep14-p06-b05",
+          "x": 11.47,
+          "y": 44.11,
+          "w": 15.4,
+          "h": 4.73,
+          "fr": "Dentiste",
+          "en": "Dentist"
+        },
+        {
+          "id": "ep14-p06-b06",
+          "x": 15.6,
+          "y": 47.74,
+          "w": 4.77,
+          "h": 2.5,
+          "fr": "pour",
+          "en": "-"
+        },
+        {
+          "id": "ep14-p06-b07",
+          "x": 12.84,
+          "y": 52.27,
+          "w": 14.41,
+          "h": 6.09,
+          "fr": "Gratuit !",
+          "en": "Free!"
+        },
+        {
+          "id": "ep14-p06-b08",
+          "x": 28.51,
+          "y": 73.82,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "... Mais Pepper, la dent de dragon...",
+          "en": "... but Pepper, Dragon's Tooth..."
+        },
+        {
+          "id": "ep14-p06-b09",
+          "x": 40.74,
+          "y": 78.6,
+          "w": 11.97,
+          "h": 3.28,
+          "fr": "... c'est une plante !",
+          "en": "... It's a plant!"
+        },
+        {
+          "id": "ep14-p06-b10",
+          "x": 33.29,
+          "y": 95.84,
+          "w": 33.39,
+          "h": 1.5,
+          "fr": "01/2016 - Dessin & Scénario : David Revoy",
+          "en": "01/2016 - Art & Scenario: David Revoy Translation: Alex Gryson"
+        },
+        {
+          "id": "ep14-p06-b11",
+          "x": 45.97,
+          "y": 93.24,
+          "w": 7.83,
+          "h": 3.13,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

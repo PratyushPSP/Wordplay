@@ -1,0 +1,1145 @@
+{
+  "id": "ep39",
+  "number": 39,
+  "slug": "ep39_The-Tavern",
+  "titleFr": "La Taverne",
+  "titleEn": "The Tavern",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39.jpg",
+  "pageCount": 11,
+  "bubbleCount": 115,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p01-b01",
+          "x": 4.22,
+          "y": 25.55,
+          "w": 16.58,
+          "h": 6.77,
+          "fr": "On pourrait faire une pause ?",
+          "en": "Can we take a break?"
+        },
+        {
+          "id": "ep39-p01-b02",
+          "x": 49.21,
+          "y": 26.57,
+          "w": 15.83,
+          "h": 5.16,
+          "fr": "Faisons une halte pour la nuit là-bas.",
+          "en": "Let's halt for the night down there."
+        },
+        {
+          "id": "ep39-p01-b03",
+          "x": 15.61,
+          "y": 29.39,
+          "w": 14.64,
+          "h": 6.57,
+          "fr": "Voler sur ce truc est tellement... inconfortable.",
+          "en": "Flying on this thing is so... uncomfortable."
+        },
+        {
+          "id": "ep39-p01-b04",
+          "x": 83.76,
+          "y": 34.64,
+          "w": 12.03,
+          "h": 13.03,
+          "fr": "Peut-être te trouvera-t-on un véritable balai et de nouveaux vêtements.",
+          "en": "Maybe we'll find you a proper broom and some new clothes too."
+        },
+        {
+          "id": "ep39-p01-b05",
+          "x": 59.28,
+          "y": 74.84,
+          "w": 11.26,
+          "h": 2.09,
+          "fr": "L'ÉCHO",
+          "en": "THE ECHO"
+        },
+        {
+          "id": "ep39-p01-b06",
+          "x": 61.01,
+          "y": 76.05,
+          "w": 7.9,
+          "h": 3.74,
+          "fr": "AUBERGE & TAVERNE",
+          "en": "INN & TAVERN"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p03-b01",
+          "x": 25.38,
+          "y": 3.68,
+          "w": 34.49,
+          "h": 9.09,
+          "fr": "...ET T'VOIS, QUAND T'AS CRIÉ \"AHHHHHH !!!!\", BAH C'EST LÀ QUE J'AI BALANCÉ MA HACHE !",
+          "en": "... AND YOU SEE, WHEN YOU SCREAMED \"AHHHHHH!!!!\", WELL, THAT'S WHEN I THREW MY AXE!"
+        },
+        {
+          "id": "ep39-p03-b02",
+          "x": 25.68,
+          "y": 0.0,
+          "w": 2.65,
+          "h": 1.5,
+          "fr": "GLING-GLING !",
+          "en": "TING-A-LING!"
+        },
+        {
+          "id": "ep39-p03-b03",
+          "x": 72.13,
+          "y": 6.98,
+          "w": 19.16,
+          "h": 6.81,
+          "fr": "BWAHAHA, J'AI FAILLI M'LA PRENDRE !",
+          "en": "HAHAHA, IT BRUSHED RIGHT PAST ME!"
+        },
+        {
+          "id": "ep39-p03-b04",
+          "x": 16.62,
+          "y": 14.56,
+          "w": 34.49,
+          "h": 3.71,
+          "fr": "SÉRIEUX ?!",
+          "en": "REALLY?!"
+        },
+        {
+          "id": "ep39-p03-b05",
+          "x": 20.0,
+          "y": 42.23,
+          "w": 16.28,
+          "h": 3.71,
+          "fr": "TAVERNIER !",
+          "en": "BARKEEP!"
+        },
+        {
+          "id": "ep39-p03-b06",
+          "x": 36.45,
+          "y": 41.64,
+          "w": 19.62,
+          "h": 6.36,
+          "fr": "TA PLUS GRANDE BIÈRE !!",
+          "en": "THE LARGEST BEER YOU HAVE!"
+        },
+        {
+          "id": "ep39-p03-b07",
+          "x": 59.0,
+          "y": 41.99,
+          "w": 13.78,
+          "h": 4.79,
+          "fr": "OUAIS !",
+          "en": "OH YES!"
+        },
+        {
+          "id": "ep39-p03-b08",
+          "x": 73.67,
+          "y": 41.74,
+          "w": 15.93,
+          "h": 3.71,
+          "fr": "TROIS !",
+          "en": "THREE!"
+        },
+        {
+          "id": "ep39-p03-b09",
+          "x": 78.92,
+          "y": 43.93,
+          "w": 15.24,
+          "h": 5.68,
+          "fr": "ET QU'ÇA SAUTE !",
+          "en": "AND MAKE IT QUICK!"
+        },
+        {
+          "id": "ep39-p03-b10",
+          "x": 57.75,
+          "y": 47.31,
+          "w": 4.72,
+          "h": 3.61,
+          "fr": "Bam !",
+          "en": "Bam!"
+        },
+        {
+          "id": "ep39-p03-b11",
+          "x": 60.29,
+          "y": 47.98,
+          "w": 4.72,
+          "h": 3.61,
+          "fr": "Bam !",
+          "en": "Bam!"
+        },
+        {
+          "id": "ep39-p03-b12",
+          "x": 60.36,
+          "y": 44.25,
+          "w": 15.77,
+          "h": 5.49,
+          "fr": "DEUX !",
+          "en": "TWO!"
+        },
+        {
+          "id": "ep39-p03-b13",
+          "x": 54.39,
+          "y": 56.56,
+          "w": 5.31,
+          "h": 3.74,
+          "fr": "Bang !",
+          "en": "Bang!"
+        },
+        {
+          "id": "ep39-p03-b14",
+          "x": 65.54,
+          "y": 55.68,
+          "w": 5.31,
+          "h": 3.74,
+          "fr": "Bang !",
+          "en": "Bang!"
+        },
+        {
+          "id": "ep39-p03-b15",
+          "x": 44.16,
+          "y": 72.13,
+          "w": 13.78,
+          "h": 4.79,
+          "fr": "SANTÉ !",
+          "en": "CHEERS!"
+        },
+        {
+          "id": "ep39-p03-b16",
+          "x": 44.57,
+          "y": 68.55,
+          "w": 13.78,
+          "h": 4.79,
+          "fr": "SANTÉ !",
+          "en": "CHEERS!"
+        },
+        {
+          "id": "ep39-p03-b17",
+          "x": 54.03,
+          "y": 70.37,
+          "w": 13.78,
+          "h": 4.79,
+          "fr": "SANTÉ !",
+          "en": "CHEERS!"
+        },
+        {
+          "id": "ep39-p03-b18",
+          "x": 69.81,
+          "y": 68.88,
+          "w": 22.71,
+          "h": 6.29,
+          "fr": "ET APRÈS, VOUS SAVEZ C'QUI S'EST PASSÉ ?!",
+          "en": "AND YOU KNOW WHAT HAPPENED AFTER THAT?!"
+        },
+        {
+          "id": "ep39-p03-b19",
+          "x": 77.71,
+          "y": 76.89,
+          "w": 17.07,
+          "h": 7.24,
+          "fr": "NON MAIS JE SENS QU'TU VAS NOUS LE DIRE !",
+          "en": "NO, BUT I HAVE A FEELING YOU'RE GOING TO TELL US!"
+        },
+        {
+          "id": "ep39-p03-b20",
+          "x": 29.63,
+          "y": 89.4,
+          "w": 23.63,
+          "h": 4.17,
+          "fr": "BAH OUAIS !",
+          "en": "TRUE THAT!"
+        },
+        {
+          "id": "ep39-p03-b21",
+          "x": 30.92,
+          "y": 87.49,
+          "w": 21.05,
+          "h": 4.38,
+          "fr": "MOUHAHAHA !",
+          "en": "MUHAHAHA!!!"
+        },
+        {
+          "id": "ep39-p03-b22",
+          "x": 49.85,
+          "y": 85.21,
+          "w": 19.91,
+          "h": 11.73,
+          "fr": "MA HACHE A R'BONDI ET L'BRUIT A SURPRIS CES MAUDITES CRÉATURES !",
+          "en": "THE AXE RICOCHETED, AND THE NOISE DISTRACTED THOSE CURSED CREATURES!"
+        },
+        {
+          "id": "ep39-p03-b23",
+          "x": 76.92,
+          "y": 85.88,
+          "w": 17.16,
+          "h": 10.79,
+          "fr": "AH OUAIS, C'EST LÀ QUE J'AI PU ATTAQUER, CHEF !",
+          "en": "HA YES, THAT'S WHEN I WAS ABLE TO ATTACK, CHIEF!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p04-b01",
+          "x": 53.41,
+          "y": 3.11,
+          "w": 7.25,
+          "h": 4.33,
+          "fr": "?!!",
+          "en": "?!!"
+        },
+        {
+          "id": "ep39-p04-b02",
+          "x": 5.97,
+          "y": 4.47,
+          "w": 13.54,
+          "h": 6.87,
+          "fr": "Sérieusement, ils peuvent pas baisser d'un ton ?",
+          "en": "Seriously, can't they keep it down?"
+        },
+        {
+          "id": "ep39-p04-b03",
+          "x": 16.83,
+          "y": 7.47,
+          "w": 13.24,
+          "h": 8.27,
+          "fr": "Y'en a qui aimeraient profiter du calme, ici.",
+          "en": "Some of us would like some peace and quiet here."
+        },
+        {
+          "id": "ep39-p04-b04",
+          "x": 34.09,
+          "y": 4.3,
+          "w": 12.39,
+          "h": 8.27,
+          "fr": "Et pourquoi tu ne vas pas leur dire en face ?",
+          "en": "So why don't you take a stand and tell them directly?"
+        },
+        {
+          "id": "ep39-p04-b05",
+          "x": 56.2,
+          "y": 9.62,
+          "w": 16.56,
+          "h": 9.54,
+          "fr": "Ils sont trois, et ont l'air d'être de vraies brutes !",
+          "en": "There are three of them, and they look like real bullies!"
+        },
+        {
+          "id": "ep39-p04-b06",
+          "x": 58.6,
+          "y": 5.24,
+          "w": 12.95,
+          "h": 8.66,
+          "fr": "Attends, tu plaisantes, là ?",
+          "en": "Are you kidding me?"
+        },
+        {
+          "id": "ep39-p04-b07",
+          "x": 76.86,
+          "y": 8.24,
+          "w": 16.9,
+          "h": 9.52,
+          "fr": "Mets-les dehors, comme le ferait une vraie sorcière de Chaosah.",
+          "en": "Just kick them out, like a real witch of Chaosah would."
+        },
+        {
+          "id": "ep39-p04-b08",
+          "x": 77.32,
+          "y": 4.3,
+          "w": 16.79,
+          "h": 9.5,
+          "fr": "Et alors ? Je ne vois pas le problème.",
+          "en": "And? I don't see the problem."
+        },
+        {
+          "id": "ep39-p04-b09",
+          "x": 29.4,
+          "y": 35.58,
+          "w": 12.41,
+          "h": 5.38,
+          "fr": "Et c'est reparti !",
+          "en": "And here we go again!"
+        },
+        {
+          "id": "ep39-p04-b10",
+          "x": 69.81,
+          "y": 34.09,
+          "w": 24.59,
+          "h": 8.81,
+          "fr": "Tu pourrais, pour une fois, chais pas moi, trouver une solution pacifique ?!",
+          "en": "Could you, for once, I don't know, come up with a peaceful solution?!"
+        },
+        {
+          "id": "ep39-p04-b11",
+          "x": 39.57,
+          "y": 37.82,
+          "w": 15.02,
+          "h": 5.7,
+          "fr": "La violence comme réponse à tout, hein ?!",
+          "en": "Violence solves everything, huh?!"
+        },
+        {
+          "id": "ep39-p04-b12",
+          "x": 25.53,
+          "y": 82.94,
+          "w": 20.84,
+          "h": 7.72,
+          "fr": "OK, je vais lui montrer comment résoudre ça DE MANIÈRE CRÉATIVE.",
+          "en": "OK, let's show her how we can solve this CREATIVELY."
+        },
+        {
+          "id": "ep39-p04-b13",
+          "x": 14.53,
+          "y": 90.17,
+          "w": 10.17,
+          "h": 9.83,
+          "fr": "Mais elle m'écoute même pas en fait...",
+          "en": "It's like she didn't even hear me..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p05-b01",
+          "x": 67.81,
+          "y": 32.87,
+          "w": 20.33,
+          "h": 8.72,
+          "fr": "Rassemblez-vous, braves aventuriers, et venez écouter le conte merveilleux...",
+          "en": "Gather round, brave adventurers and warriors, come hear my tale..."
+        },
+        {
+          "id": "ep39-p05-b02",
+          "x": 77.51,
+          "y": 43.29,
+          "w": 15.04,
+          "h": 8.88,
+          "fr": "...d'une HACHE DE LÉGENDE forgée par des vents tumultueux.",
+          "en": "...of an AXE OF LEGEND forged by gale."
+        },
+        {
+          "id": "ep39-p05-b03",
+          "x": 39.02,
+          "y": 84.85,
+          "w": 20.99,
+          "h": 6.54,
+          "fr": "LA HACHE DE LÉGENDE ?",
+          "en": "THE AXE OF LEGEND...?"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p06-b01",
+          "x": 36.6,
+          "y": 5.87,
+          "w": 24.69,
+          "h": 7.72,
+          "fr": "Au nord de cette taverne, où la tempête souffle sans cesse,",
+          "en": "North of this tavern, where the wind never rests,"
+        },
+        {
+          "id": "ep39-p06-b02",
+          "x": 38.91,
+          "y": 10.05,
+          "w": 26.4,
+          "h": 7.72,
+          "fr": "sur la plus haute des crêtes, un temple abandonné se dresse.",
+          "en": "sits an abandoned temple on the highest of crests."
+        },
+        {
+          "id": "ep39-p06-b03",
+          "x": 59.46,
+          "y": 26.62,
+          "w": 25.91,
+          "h": 5.38,
+          "fr": "Rassemblez votre courage et partez sans détour,",
+          "en": "Gather thy courage and hasten thy flight,"
+        },
+        {
+          "id": "ep39-p06-b04",
+          "x": 63.38,
+          "y": 30.94,
+          "w": 23.09,
+          "h": 5.38,
+          "fr": "car l'entrée se refermera à minuit, ce jour !",
+          "en": "for the entrance will close on this day at midnight!"
+        },
+        {
+          "id": "ep39-p06-b05",
+          "x": 13.7,
+          "y": 44.31,
+          "w": 26.3,
+          "h": 5.38,
+          "fr": "La HACHE DE LÉGENDE offre un pouvoir divin,",
+          "en": "The AXE OF LEGEND bestows powers so grand,"
+        },
+        {
+          "id": "ep39-p06-b06",
+          "x": 17.69,
+          "y": 48.26,
+          "w": 21.01,
+          "h": 5.38,
+          "fr": "destin et fortune au creux de votre main !",
+          "en": "fate and destiny in the palm of thine hand!"
+        },
+        {
+          "id": "ep39-p06-b07",
+          "x": 28.05,
+          "y": 64.86,
+          "w": 22.13,
+          "h": 5.38,
+          "fr": "L'heure est venue d'achever cette histoire !",
+          "en": "The time has come for ye to end this story!"
+        },
+        {
+          "id": "ep39-p06-b08",
+          "x": 40.27,
+          "y": 68.5,
+          "w": 23.44,
+          "h": 5.38,
+          "fr": "En route, ô guerriers, et à vous la gloire !",
+          "en": "Go forth now, warriors, and seize thy glory!"
+        },
+        {
+          "id": "ep39-p06-b09",
+          "x": 99.0,
+          "y": 78.69,
+          "w": 2.0,
+          "h": 3.74,
+          "fr": "CLAP !",
+          "en": "CLAP!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p07-b01",
+          "x": 22.46,
+          "y": 3.81,
+          "w": 23.83,
+          "h": 5.97,
+          "fr": "AAAAH, CES VIELLES LÉGENDES...",
+          "en": "I LOVE ALL THESE OLD LEGENDS."
+        },
+        {
+          "id": "ep39-p07-b02",
+          "x": 29.98,
+          "y": 8.27,
+          "w": 16.03,
+          "h": 10.29,
+          "fr": "DOMMAGE QU'CE SOIT JAMAIS VRAI !",
+          "en": "BUT IT'S A SHAME THEY'RE NEVER TRUE."
+        },
+        {
+          "id": "ep39-p07-b03",
+          "x": 49.49,
+          "y": 4.96,
+          "w": 12.36,
+          "h": 5.38,
+          "fr": "HÉ, MAIS ATTENDS,",
+          "en": "WAIT A MINUTE,"
+        },
+        {
+          "id": "ep39-p07-b04",
+          "x": 51.15,
+          "y": 8.9,
+          "w": 11.69,
+          "h": 5.38,
+          "fr": "ET SI CELLE-CI L'ÉTAIT ?",
+          "en": "WHAT IF THIS ONE IS TRUE?"
+        },
+        {
+          "id": "ep39-p07-b05",
+          "x": 68.69,
+          "y": 10.91,
+          "w": 14.99,
+          "h": 7.57,
+          "fr": "SOIS PAS BÊTE, C'EST QU'UNE HISTOIRE.",
+          "en": "DON'T BE RIDICULOUS, IT'S JUST A STORY."
+        },
+        {
+          "id": "ep39-p07-b06",
+          "x": 19.31,
+          "y": 19.17,
+          "w": 5.18,
+          "h": 3.8,
+          "fr": "CLAP !",
+          "en": "CLAP!"
+        },
+        {
+          "id": "ep39-p07-b07",
+          "x": 20.26,
+          "y": 16.71,
+          "w": 5.18,
+          "h": 3.89,
+          "fr": "CLAP !",
+          "en": "CLAP!"
+        },
+        {
+          "id": "ep39-p07-b08",
+          "x": 74.11,
+          "y": 20.25,
+          "w": 21.95,
+          "h": 8.42,
+          "fr": "OUAIS, RÊVE PAS. UNE HACHE MAGIQUE ET GRATOS ? ÇA EXISTE PAS !",
+          "en": "YEAH, THERE'S NO SUCH THING AS A FREE MAGICAL AXE, BELIEVE ME."
+        },
+        {
+          "id": "ep39-p07-b09",
+          "x": 7.04,
+          "y": 28.9,
+          "w": 12.74,
+          "h": 5.38,
+          "fr": "Grrr... Ça n'a pas marché.",
+          "en": "Agh... It didn't work on them."
+        },
+        {
+          "id": "ep39-p07-b10",
+          "x": 46.16,
+          "y": 29.88,
+          "w": 20.09,
+          "h": 10.16,
+          "fr": "C'est impressionnant l'énergie que tu déploies pour cacher le fait que tu n'aies plus de Réa.",
+          "en": "It's impressive how hard you're willing to work to hide the fact that you're out of Rea."
+        },
+        {
+          "id": "ep39-p07-b11",
+          "x": 64.34,
+          "y": 52.82,
+          "w": 15.41,
+          "h": 9.43,
+          "fr": "Je l'ai compris dès que tu as voulu faire une pause dans ce village...",
+          "en": "I figured it out when you wanted to take a break in this village..."
+        },
+        {
+          "id": "ep39-p07-b12",
+          "x": 65.14,
+          "y": 59.95,
+          "w": 12.91,
+          "h": 11.12,
+          "fr": "Épuisée après une seule journée de vol, et plus assez de Réa pour un sort de base...",
+          "en": "Exhausted after a day of flying, and not even enough Rea left for a basic spell."
+        },
+        {
+          "id": "ep39-p07-b13",
+          "x": 41.29,
+          "y": 60.42,
+          "w": 11.88,
+          "h": 5.29,
+          "fr": "Une sorcière sans Réa...",
+          "en": "A witch without Rea..."
+        },
+        {
+          "id": "ep39-p07-b14",
+          "x": 44.32,
+          "y": 64.66,
+          "w": 11.88,
+          "h": 3.03,
+          "fr": "Pathétique.",
+          "en": "How pitiful."
+        },
+        {
+          "id": "ep39-p07-b15",
+          "x": 49.87,
+          "y": 67.17,
+          "w": 10.55,
+          "h": 11.6,
+          "fr": "Et ne parlons même pas de ton petit spectacle.",
+          "en": "Even more pitiful than your little show."
+        },
+        {
+          "id": "ep39-p07-b16",
+          "x": 63.76,
+          "y": 71.06,
+          "w": 16.84,
+          "h": 10.6,
+          "fr": "Tu as négligé ton entraînement ces derniers mois, et maintenant, tu as touché le fond !",
+          "en": "You've really neglected your training for months, and have now hit rock bottom!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p08-b01",
+          "x": 6.7,
+          "y": 4.05,
+          "w": 20.76,
+          "h": 3.03,
+          "fr": "Écoute − va leur dire.",
+          "en": "Listen − go tell them."
+        },
+        {
+          "id": "ep39-p08-b02",
+          "x": 11.16,
+          "y": 6.13,
+          "w": 24.76,
+          "h": 9.45,
+          "fr": "Si tu as besoin de tes pouvoirs pour te sentir courageuse, alors tu ne l'es pas tant que ça.",
+          "en": "If you only feel brave when you have your powers and spells, then you're not actually brave."
+        },
+        {
+          "id": "ep39-p08-b03",
+          "x": 17.92,
+          "y": 13.17,
+          "w": 15.97,
+          "h": 5.38,
+          "fr": "Tu te caches derrière ta magie.",
+          "en": "You're hiding behind your magic."
+        },
+        {
+          "id": "ep39-p08-b04",
+          "x": 9.51,
+          "y": 21.73,
+          "w": 16.3,
+          "h": 3.03,
+          "fr": "Mais...",
+          "en": "But..."
+        },
+        {
+          "id": "ep39-p08-b05",
+          "x": 15.86,
+          "y": 24.24,
+          "w": 17.29,
+          "h": 12.07,
+          "fr": "Si je leur dis quoi que ce soit, ils vont m'envoyer balader...",
+          "en": "If I say anything to them, they'll just blow me off..."
+        },
+        {
+          "id": "ep39-p08-b06",
+          "x": 69.46,
+          "y": 28.43,
+          "w": 12.34,
+          "h": 5.38,
+          "fr": "...ou même me frapper.",
+          "en": "...or even beat me up."
+        },
+        {
+          "id": "ep39-p08-b07",
+          "x": 5.34,
+          "y": 40.42,
+          "w": 12.34,
+          "h": 3.03,
+          "fr": "Tsss !",
+          "en": "Tsssk!"
+        },
+        {
+          "id": "ep39-p08-b08",
+          "x": 5.85,
+          "y": 43.92,
+          "w": 12.34,
+          "h": 5.38,
+          "fr": "Tu n'en sais rien.",
+          "en": "You don't know that."
+        },
+        {
+          "id": "ep39-p08-b09",
+          "x": 6.4,
+          "y": 37.15,
+          "w": 12.34,
+          "h": 3.03,
+          "fr": "Te frapper ?",
+          "en": "Beat you up?"
+        },
+        {
+          "id": "ep39-p08-b10",
+          "x": 6.6,
+          "y": 49.0,
+          "w": 12.34,
+          "h": 5.38,
+          "fr": "C'est ta peur qui parle.",
+          "en": "That's your fear talking."
+        },
+        {
+          "id": "ep39-p08-b11",
+          "x": 57.05,
+          "y": 50.63,
+          "w": 15.54,
+          "h": 3.03,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep39-p08-b12",
+          "x": 6.19,
+          "y": 54.38,
+          "w": 17.45,
+          "h": 11.9,
+          "fr": "La réalité est bien plus chaotique que tu ne peux l'imaginer.",
+          "en": "Reality is far more chaotic than your imagination."
+        },
+        {
+          "id": "ep39-p08-b13",
+          "x": 7.75,
+          "y": 64.97,
+          "w": 18.26,
+          "h": 9.93,
+          "fr": "C'EST CENSÉ ÊTRE DE LA BIÈRE, ÇA ?",
+          "en": "I'M TELLIN' YE, THIS AIN'T BEER!"
+        },
+        {
+          "id": "ep39-p08-b14",
+          "x": 24.82,
+          "y": 67.27,
+          "w": 28.53,
+          "h": 10.64,
+          "fr": "Z'ONT JUSTE PRIS UN FUT, DES HERBES, MIS DE LA FLOTTE ET MERCI BONSOIR, QUOI !",
+          "en": "IT'S LIKE SOMEONE POURED WATER INTO A BUCKET OF HERBS AND CALLED IT A DAY!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P09.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P09.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p09-b01",
+          "x": 50.09,
+          "y": 3.67,
+          "w": 18.68,
+          "h": 11.15,
+          "fr": "ET COMMENT ON FAIT LA BIÈRE, À TON AVIS ?!!",
+          "en": "AND HOW DO YOU THINK THEY MAKE BEER?!!"
+        },
+        {
+          "id": "ep39-p09-b02",
+          "x": 37.68,
+          "y": 11.36,
+          "w": 18.14,
+          "h": 9.89,
+          "fr": "AUCUNE IDÉE, J'AI UNE TÊTE DE TAVERNIER, MOI ?!",
+          "en": "I HAVE NO IDEA, AND IT'S NOT MY JOB, OK?!"
+        },
+        {
+          "id": "ep39-p09-b03",
+          "x": 57.96,
+          "y": 18.05,
+          "w": 13.1,
+          "h": 5.97,
+          "fr": "J'DIS JUSTE QUE—",
+          "en": "ALL I'M SAYIN' IS—"
+        },
+        {
+          "id": "ep39-p09-b04",
+          "x": 49.36,
+          "y": 28.1,
+          "w": 14.21,
+          "h": 3.03,
+          "fr": "Messieurs !",
+          "en": "Gentlemen!"
+        },
+        {
+          "id": "ep39-p09-b05",
+          "x": 12.43,
+          "y": 40.95,
+          "w": 14.21,
+          "h": 11.36,
+          "fr": "Pourriez-vous baisser d'un ton, s'il vous plaît ?",
+          "en": "Could you please keep it down?"
+        },
+        {
+          "id": "ep39-p09-b06",
+          "x": 73.72,
+          "y": 43.81,
+          "w": 17.44,
+          "h": 5.73,
+          "fr": "Courage, Pepper, courage !",
+          "en": "Be brave, Pepper, be brave!"
+        },
+        {
+          "id": "ep39-p09-b07",
+          "x": 9.04,
+          "y": 65.51,
+          "w": 19.34,
+          "h": 11.4,
+          "fr": "Certains d'entre nous essayent de profiter d'une soirée au calme !",
+          "en": "Some of us are trying to enjoy a quiet and relaxing evening here!"
+        },
+        {
+          "id": "ep39-p09-b08",
+          "x": 29.49,
+          "y": 65.38,
+          "w": 36.65,
+          "h": 6.01,
+          "fr": "QUOI ?!!",
+          "en": "WHAT?!!"
+        },
+        {
+          "id": "ep39-p09-b09",
+          "x": 13.4,
+          "y": 80.79,
+          "w": 11.08,
+          "h": 1.86,
+          "fr": "J'ai dit :",
+          "en": "I said:"
+        },
+        {
+          "id": "ep39-p09-b10",
+          "x": 16.74,
+          "y": 83.61,
+          "w": 15.69,
+          "h": 11.3,
+          "fr": "Messieurs, pourriez-vous baisser d'un ton, s'il vous plaît ?",
+          "en": "Gentlemen, could you please keep it down?"
+        },
+        {
+          "id": "ep39-p09-b11",
+          "x": 71.45,
+          "y": 85.18,
+          "w": 19.69,
+          "h": 11.49,
+          "fr": "Certains d'entre nous essayent de profiter d'une soirée au calme !",
+          "en": "Some of us are trying to enjoy a quiet and relaxing evening here!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P10.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P10.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p10-b01",
+          "x": 3.5,
+          "y": 3.14,
+          "w": 23.83,
+          "h": 3.71,
+          "fr": "BON SANG !",
+          "en": "OH DEAR!"
+        },
+        {
+          "id": "ep39-p10-b02",
+          "x": 8.38,
+          "y": 5.39,
+          "w": 13.64,
+          "h": 5.38,
+          "fr": "On fait trop de bruit ?",
+          "en": "Are we being too loud?"
+        },
+        {
+          "id": "ep39-p10-b03",
+          "x": 24.31,
+          "y": 5.88,
+          "w": 13.64,
+          "h": 3.03,
+          "fr": "Vraiment ?",
+          "en": "Gosh darn it!"
+        },
+        {
+          "id": "ep39-p10-b04",
+          "x": 24.48,
+          "y": 8.05,
+          "w": 13.64,
+          "h": 7.72,
+          "fr": "Bah merci de nous l'avoir dit.",
+          "en": "Thanks for letting us know."
+        },
+        {
+          "id": "ep39-p10-b05",
+          "x": 42.28,
+          "y": 21.88,
+          "w": 13.64,
+          "h": 3.03,
+          "fr": "Oui, merci.",
+          "en": "Yes, thank you."
+        },
+        {
+          "id": "ep39-p10-b06",
+          "x": 49.76,
+          "y": 24.64,
+          "w": 33.28,
+          "h": 7.5,
+          "fr": "Après le combat acharné qu'on a eu avec ces banshees cet après-midi, on a dû temporairement perdre un peu l'ouïe.",
+          "en": "After the fierce battle we had with those banshees this afternoon, we must have temporarily lost some of our hearing."
+        },
+        {
+          "id": "ep39-p10-b07",
+          "x": 84.7,
+          "y": 25.52,
+          "w": 9.75,
+          "h": 7.72,
+          "fr": "Désolé pour le bruit.",
+          "en": "Sorry about the noise."
+        },
+        {
+          "id": "ep39-p10-b08",
+          "x": 19.14,
+          "y": 46.56,
+          "w": 16.19,
+          "h": 5.97,
+          "fr": "Allez, les gars !",
+          "en": "Come on, guys!"
+        },
+        {
+          "id": "ep39-p10-b09",
+          "x": 21.8,
+          "y": 49.81,
+          "w": 17.53,
+          "h": 5.97,
+          "fr": "Prenons une table en terrasse.",
+          "en": "Let's grab a table on the terrace."
+        },
+        {
+          "id": "ep39-p10-b10",
+          "x": 73.4,
+          "y": 58.66,
+          "w": 16.19,
+          "h": 3.37,
+          "fr": "Merci !",
+          "en": "Thank you!"
+        },
+        {
+          "id": "ep39-p10-b11",
+          "x": 20.51,
+          "y": 79.8,
+          "w": 16.19,
+          "h": 3.37,
+          "fr": "Bravo !",
+          "en": "Well done!"
+        },
+        {
+          "id": "ep39-p10-b12",
+          "x": 99.0,
+          "y": 78.9,
+          "w": 2.0,
+          "h": 3.85,
+          "fr": "CLAP !",
+          "en": "CLAP!"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E39P11.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep39_The-Tavern/low-res/en_Pepper-and-Carrot_by-David-Revoy_E39P11.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep39-p11-b01",
+          "x": 31.87,
+          "y": 7.68,
+          "w": 11.75,
+          "h": 3.03,
+          "fr": "Tu vois ?",
+          "en": "See?"
+        },
+        {
+          "id": "ep39-p11-b02",
+          "x": 36.15,
+          "y": 9.99,
+          "w": 11.98,
+          "h": 6.21,
+          "fr": "Ce n'était pas si difficile.",
+          "en": "It wasn't so hard."
+        },
+        {
+          "id": "ep39-p11-b03",
+          "x": 84.33,
+          "y": 17.95,
+          "w": 11.75,
+          "h": 3.03,
+          "fr": "C'est vrai.",
+          "en": "True."
+        },
+        {
+          "id": "ep39-p11-b04",
+          "x": 31.45,
+          "y": 26.45,
+          "w": 11.75,
+          "h": 5.38,
+          "fr": "C'est quoi, cette tête ?",
+          "en": "What's with the frown?"
+        },
+        {
+          "id": "ep39-p11-b05",
+          "x": 31.65,
+          "y": 30.76,
+          "w": 14.56,
+          "h": 18.23,
+          "fr": "Ah, je vois. J'ai entendu qu'il t'ont parlé de banshees, et maintenant tu veux les rejoindre pour discuter de leurs aventures, n'est-ce pas ?",
+          "en": "Ha, I see. I heard they told you about banshees, and now you want to join them to talk about their adventures, right?"
+        },
+        {
+          "id": "ep39-p11-b06",
+          "x": 61.9,
+          "y": 41.52,
+          "w": 11.52,
+          "h": 6.59,
+          "fr": "Merci, Maître Cayenne !",
+          "en": "Thank you, Master Cayenne!"
+        },
+        {
+          "id": "ep39-p11-b07",
+          "x": 36.1,
+          "y": 46.34,
+          "w": 15.07,
+          "h": 7.72,
+          "fr": "Alors vas-y avant qu'ils s'en aillent !",
+          "en": "Then go before they leave!"
+        },
+        {
+          "id": "ep39-p11-b08",
+          "x": 44.03,
+          "y": 94.5,
+          "w": 11.95,
+          "h": 2.8,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

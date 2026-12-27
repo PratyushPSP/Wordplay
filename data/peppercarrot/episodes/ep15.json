@@ -1,0 +1,95 @@
+{
+  "id": "ep15",
+  "number": 15,
+  "slug": "ep15_The-Crystal-Ball",
+  "titleFr": "La Boule de Cristal",
+  "titleEn": "The Crystal Ball",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E15.jpg",
+  "pageCount": 8,
+  "bubbleCount": 2,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E15P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/en_Pepper-and-Carrot_by-David-Revoy_E15P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E15P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/en_Pepper-and-Carrot_by-David-Revoy_E15P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E15P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/en_Pepper-and-Carrot_by-David-Revoy_E15P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E15P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/en_Pepper-and-Carrot_by-David-Revoy_E15P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E15P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/en_Pepper-and-Carrot_by-David-Revoy_E15P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E15P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/en_Pepper-and-Carrot_by-David-Revoy_E15P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E15P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/en_Pepper-and-Carrot_by-David-Revoy_E15P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E15P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep15_The-Crystal-Ball/low-res/en_Pepper-and-Carrot_by-David-Revoy_E15P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep15-p08-b01",
+          "x": 33.29,
+          "y": 95.84,
+          "w": 33.39,
+          "h": 1.5,
+          "fr": "03/2016 - Dessin & Scénario : David Revoy",
+          "en": "03/2016 - Art & Scenario: David Revoy"
+        },
+        {
+          "id": "ep15-p08-b02",
+          "x": 45.97,
+          "y": 93.24,
+          "w": 7.83,
+          "h": 3.13,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

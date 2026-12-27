@@ -1,16 +1,21 @@
 # Wordplay
 
-A small French-learning site with three parts:
+A beginner-first French learning site built around short visual stories.
 
-- **Manga reader** (`index.html`) — read *Bonjour Black Jack* (*Give My Regards to Black Jack*, Chapter 1 Part 1) in French. Tap a speech bubble for the English translation, a word-by-word breakdown, pronunciation, and saved vocabulary.
+- **Home** (`index.html`) — Start Small hub with a 5-minute first episode, a three-level story library, and quick practice.
+- **Reader** (`reader.html`) — one reader for *L'Éveil du Guérisseur* (`?series=healer`), *Pepper&Carrot* (`?series=peppercarrot&ep=ep01`), and *Bonjour Black Jack* (`?series=blackjack`). Tap a bubble for English, word-by-word help, audio, and saved vocabulary.
+- **Games** (`games.html`) — Picture Word Match and Bubble Builder, each in 5-question rounds.
 - **Word Player** (`word-player.html`) — hands-free French vocabulary player with AirPods controls, writing pad, and sentences mode.
 - **Book Lessons** (`lessons.html`) — chapter-by-chapter companion for *Complete French All-in-One*.
 
 Live site: https://pratyushpsp.github.io/Wordplay/
 
-## Manga chapter data
+## Story data
 
-- Pages: `assets/blackjack-ch1/p01.webp` … `p23.webp`
-- Chapter JSON: `data/blackjack-ch1.json`
+- Original manhwa pages: `assets/original-manhwa/p01.webp` … `p08.webp`
+- Original manhwa JSON: `data/original-manhwa-ch1.json`
+- Pepper&Carrot index, vocabulary, and episodes: `data/peppercarrot/`
+- Black Jack pages: `assets/blackjack-ch1/p01.webp` … `p23.webp`
+- Black Jack JSON: `data/blackjack-ch1.json`
 
-*Give My Regards to Black Jack* (『ブラックジャックによろしく』) by Shuho Sato is officially released free for secondary use via Densho Bato.
+*Pepper&Carrot* by David Revoy is licensed CC BY 4.0. *Give My Regards to Black Jack* (『ブラックジャックによろしく』) by Shuho Sato is officially released free for secondary use via Densho Bato.

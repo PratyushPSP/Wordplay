@@ -1,0 +1,894 @@
+{
+  "id": "ep37",
+  "number": 37,
+  "slug": "ep37_The-Tears-of-the-Phoenix",
+  "titleFr": "Les Larmes du Phénix",
+  "titleEn": "The Tears of the Phoenix",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E37.jpg",
+  "pageCount": 8,
+  "bubbleCount": 90,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E37P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/en_Pepper-and-Carrot_by-David-Revoy_E37P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep37-p01-b01",
+          "x": 29.74,
+          "y": 64.3,
+          "w": 11.05,
+          "h": 4.92,
+          "fr": "Ça fait du bien d'être arrivée !",
+          "en": "It's good to be here!"
+        },
+        {
+          "id": "ep37-p01-b02",
+          "x": 32.73,
+          "y": 62.04,
+          "w": 5.02,
+          "h": 1.68,
+          "fr": "Ah...",
+          "en": "Phew..."
+        },
+        {
+          "id": "ep37-p01-b03",
+          "x": 78.46,
+          "y": 61.59,
+          "w": 15.07,
+          "h": 3.3,
+          "fr": "Tiens, c'est le jour du marché.",
+          "en": "Oh, it's market day."
+        },
+        {
+          "id": "ep37-p01-b04",
+          "x": 76.17,
+          "y": 71.66,
+          "w": 20.1,
+          "h": 6.54,
+          "fr": "On devrait sans doute manger un bout avant l'ascension du volcan, non ?",
+          "en": "Let's grab a bite to eat before we climb the volcano."
+        },
+        {
+          "id": "ep37-p01-b05",
+          "x": 80.57,
+          "y": 91.54,
+          "w": 17.08,
+          "h": 4.92,
+          "fr": "J'étais sûre que l'idée allait te plaire !",
+          "en": "I knew you'd like that idea!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E37P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/en_Pepper-and-Carrot_by-David-Revoy_E37P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep37-p02-b01",
+          "x": 30.6,
+          "y": 75.8,
+          "w": 5.0,
+          "h": 2.04,
+          "fr": "Torreya",
+          "en": "Torreya"
+        },
+        {
+          "id": "ep37-p02-b02",
+          "x": 38.72,
+          "y": 73.54,
+          "w": 10.39,
+          "h": 2.63,
+          "fr": "AVIS DE RECHERCHE",
+          "en": "WANTED"
+        },
+        {
+          "id": "ep37-p02-b03",
+          "x": 40.9,
+          "y": 76.81,
+          "w": 4.91,
+          "h": 1.83,
+          "fr": "Shichimi",
+          "en": "Shichimi"
+        },
+        {
+          "id": "ep37-p02-b04",
+          "x": 51.53,
+          "y": 77.3,
+          "w": 3.52,
+          "h": 1.74,
+          "fr": "Pepper",
+          "en": "Pepper"
+        },
+        {
+          "id": "ep37-p02-b05",
+          "x": 30.89,
+          "y": 84.66,
+          "w": 4.55,
+          "h": 1.5,
+          "fr": "100 000Ko",
+          "en": "100 000Ko"
+        },
+        {
+          "id": "ep37-p02-b06",
+          "x": 41.09,
+          "y": 84.89,
+          "w": 4.73,
+          "h": 1.5,
+          "fr": "250 000Ko",
+          "en": "250 000Ko"
+        },
+        {
+          "id": "ep37-p02-b07",
+          "x": 50.75,
+          "y": 84.89,
+          "w": 5.06,
+          "h": 1.5,
+          "fr": "1 000 000Ko",
+          "en": "1 000 000Ko"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E37P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/en_Pepper-and-Carrot_by-David-Revoy_E37P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep37-p03-b01",
+          "x": 5.52,
+          "y": 4.71,
+          "w": 10.05,
+          "h": 6.54,
+          "fr": "Ils ont vraiment mis ça partout...",
+          "en": "They've really posted this everywhere."
+        },
+        {
+          "id": "ep37-p03-b02",
+          "x": 47.43,
+          "y": 4.4,
+          "w": 24.12,
+          "h": 3.3,
+          "fr": "Allez, filons avant d'éveiller des soupçons.",
+          "en": "Come on, let's get out of here before we're recognized."
+        },
+        {
+          "id": "ep37-p03-b03",
+          "x": 51.63,
+          "y": 8.39,
+          "w": 19.09,
+          "h": 6.54,
+          "fr": "On a des problèmes bien plus importants pour le moment...",
+          "en": "We have bigger problems right now..."
+        },
+        {
+          "id": "ep37-p03-b04",
+          "x": 5.41,
+          "y": 22.61,
+          "w": 13.06,
+          "h": 4.92,
+          "fr": "Même dans les coins les plus reculés.",
+          "en": "Even in the remotest corners."
+        },
+        {
+          "id": "ep37-p03-b05",
+          "x": 6.4,
+          "y": 77.13,
+          "w": 10.05,
+          "h": 3.3,
+          "fr": "Cette lumière...",
+          "en": "That light..."
+        },
+        {
+          "id": "ep37-p03-b06",
+          "x": 35.96,
+          "y": 89.82,
+          "w": 12.06,
+          "h": 4.92,
+          "fr": "On doit être proches de son nid.",
+          "en": "We must be close to its nest."
+        },
+        {
+          "id": "ep37-p03-b07",
+          "x": 56.32,
+          "y": 93.7,
+          "w": 7.53,
+          "h": 1.8,
+          "fr": "Bingo !",
+          "en": "Bingo!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E37P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/en_Pepper-and-Carrot_by-David-Revoy_E37P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep37-p04-b01",
+          "x": 5.76,
+          "y": 42.38,
+          "w": 21.41,
+          "h": 3.52,
+          "fr": "Pourquoi viens-tu me déranger, humaine ?",
+          "en": "Why are you bothering me, human?"
+        },
+        {
+          "id": "ep37-p04-b02",
+          "x": 29.17,
+          "y": 43.64,
+          "w": 13.05,
+          "h": 5.32,
+          "fr": "Salutations, Ô grand Phénix !",
+          "en": "Greetings, O great Phoenix!"
+        },
+        {
+          "id": "ep37-p04-b03",
+          "x": 42.44,
+          "y": 45.56,
+          "w": 23.11,
+          "h": 4.92,
+          "fr": "Je m'appelle Pepper, et je suis une sorcière de Chaosah.",
+          "en": "My name is Pepper, and I am a witch of Chaosah."
+        },
+        {
+          "id": "ep37-p04-b04",
+          "x": 62.78,
+          "y": 46.99,
+          "w": 35.17,
+          "h": 8.15,
+          "fr": "J'ai récemment reçu une énorme dose de Réa de dragon, et depuis, j'ai cette chose qui est apparue et qui progresse de jour en jour...",
+          "en": "I've recently received a huge dose of Dragon's Rea and since then, this has shown up and keeps growing every day..."
+        },
+        {
+          "id": "ep37-p04-b05",
+          "x": 73.21,
+          "y": 90.59,
+          "w": 22.11,
+          "h": 4.92,
+          "fr": "Ça neutralise tous mes pouvoirs et risque à terme de me tuer.",
+          "en": "It neutralizes all my powers and may eventually kill me."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E37P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/en_Pepper-and-Carrot_by-David-Revoy_E37P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep37-p05-b01",
+          "x": 11.21,
+          "y": 7.58,
+          "w": 6.03,
+          "h": 1.68,
+          "fr": "Hmm...",
+          "en": "Hmm..."
+        },
+        {
+          "id": "ep37-p05-b02",
+          "x": 11.71,
+          "y": 10.39,
+          "w": 10.05,
+          "h": 1.68,
+          "fr": "Je vois...",
+          "en": "I see..."
+        },
+        {
+          "id": "ep37-p05-b03",
+          "x": 66.67,
+          "y": 7.5,
+          "w": 29.14,
+          "h": 6.54,
+          "fr": "...et te voici à présent devant moi, car tu veux des larmes de Phénix pour pouvoir guérir, pas vrai ?",
+          "en": "...and now you're here because you want a Phoenix's tears to heal, right?"
+        },
+        {
+          "id": "ep37-p05-b04",
+          "x": 9.23,
+          "y": 22.7,
+          "w": 13.06,
+          "h": 3.3,
+          "fr": "Oui, c'est ma seule option.",
+          "en": "Yes, it's my only option."
+        },
+        {
+          "id": "ep37-p05-b05",
+          "x": 34.37,
+          "y": 26.19,
+          "w": 8.04,
+          "h": 1.68,
+          "fr": "*soupir*",
+          "en": "*sigh*"
+        },
+        {
+          "id": "ep37-p05-b06",
+          "x": 55.65,
+          "y": 22.39,
+          "w": 15.07,
+          "h": 3.3,
+          "fr": "... eh bien, qu'attends-tu ?",
+          "en": "...well, what are you waiting for?"
+        },
+        {
+          "id": "ep37-p05-b07",
+          "x": 58.51,
+          "y": 27.15,
+          "w": 11.05,
+          "h": 4.92,
+          "fr": "Essaie donc de me faire pleurer.",
+          "en": "Try to make me cry."
+        },
+        {
+          "id": "ep37-p05-b08",
+          "x": 56.53,
+          "y": 45.55,
+          "w": 12.06,
+          "h": 3.3,
+          "fr": "Je te donne une minute !",
+          "en": "I'll give you a minute!"
+        },
+        {
+          "id": "ep37-p05-b09",
+          "x": 8.23,
+          "y": 52.41,
+          "w": 8.68,
+          "h": 2.08,
+          "fr": "Quoi ?!",
+          "en": "What?!"
+        },
+        {
+          "id": "ep37-p05-b10",
+          "x": 13.59,
+          "y": 54.96,
+          "w": 10.91,
+          "h": 3.58,
+          "fr": "Vous faire pleurer ?!",
+          "en": "Make you cry?!"
+        },
+        {
+          "id": "ep37-p05-b11",
+          "x": 21.61,
+          "y": 59.76,
+          "w": 10.05,
+          "h": 4.92,
+          "fr": "Mais je ne savais pas que...",
+          "en": "But I didn't know that..."
+        },
+        {
+          "id": "ep37-p05-b12",
+          "x": 37.93,
+          "y": 56.95,
+          "w": 10.78,
+          "h": 1.5,
+          "fr": "Voyons voir.",
+          "en": "Let's see."
+        },
+        {
+          "id": "ep37-p05-b13",
+          "x": 38.16,
+          "y": 53.19,
+          "w": 6.4,
+          "h": 1.79,
+          "fr": "Heu...",
+          "en": "Uh..."
+        },
+        {
+          "id": "ep37-p05-b14",
+          "x": 47.17,
+          "y": 57.83,
+          "w": 22.11,
+          "h": 3.3,
+          "fr": "Hmm... Pensez à la faim dans le monde.",
+          "en": "Hmm... Think about world hunger."
+        },
+        {
+          "id": "ep37-p05-b15",
+          "x": 47.21,
+          "y": 54.0,
+          "w": 4.61,
+          "h": 1.93,
+          "fr": "OK !",
+          "en": "OK!"
+        },
+        {
+          "id": "ep37-p05-b16",
+          "x": 22.44,
+          "y": 65.59,
+          "w": 10.77,
+          "h": 5.42,
+          "fr": "En une minute, en plus ?!",
+          "en": "I mean... Only one minute?!"
+        },
+        {
+          "id": "ep37-p05-b17",
+          "x": 35.96,
+          "y": 61.8,
+          "w": 17.08,
+          "h": 1.68,
+          "fr": "Heu non non non !",
+          "en": "Er, waitwaitwait!"
+        },
+        {
+          "id": "ep37-p05-b18",
+          "x": 38.53,
+          "y": 63.64,
+          "w": 12.06,
+          "h": 1.68,
+          "fr": "J'ai mieux :",
+          "en": "I've got something better:"
+        },
+        {
+          "id": "ep37-p05-b19",
+          "x": 46.5,
+          "y": 65.82,
+          "w": 15.07,
+          "h": 3.3,
+          "fr": "Vos êtres chers disparus.",
+          "en": "Those you've lost."
+        },
+        {
+          "id": "ep37-p05-b20",
+          "x": 40.71,
+          "y": 86.71,
+          "w": 14.07,
+          "h": 1.68,
+          "fr": "Toujours pas ?",
+          "en": "Still nothing?"
+        },
+        {
+          "id": "ep37-p05-b21",
+          "x": 43.7,
+          "y": 89.33,
+          "w": 14.07,
+          "h": 3.3,
+          "fr": "Et les animaux abandonnés ?!",
+          "en": "Abandoned pets?!"
+        },
+        {
+          "id": "ep37-p05-b22",
+          "x": 90.49,
+          "y": 89.93,
+          "w": 3.01,
+          "h": 1.68,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep37-p05-b23",
+          "x": 46.83,
+          "y": 93.19,
+          "w": 12.86,
+          "h": 3.31,
+          "fr": "Ça, c'est trop triste, les animaux abandonnés...",
+          "en": "Pet abandonment is so sad..."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E37P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/en_Pepper-and-Carrot_by-David-Revoy_E37P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep37-p06-b01",
+          "x": 48.63,
+          "y": 3.68,
+          "w": 15.21,
+          "h": 5.73,
+          "fr": "NON MAIS T'ES SÉRIEUSE LÀ ?!!",
+          "en": "ARE YOU SERIOUS?!"
+        },
+        {
+          "id": "ep37-p06-b02",
+          "x": 5.58,
+          "y": 4.84,
+          "w": 7.03,
+          "h": 1.68,
+          "fr": "Alors ?",
+          "en": "So, how about it?"
+        },
+        {
+          "id": "ep37-p06-b03",
+          "x": 34.14,
+          "y": 4.91,
+          "w": 10.05,
+          "h": 4.92,
+          "fr": "Ça ne vous fait pas pleurer ?",
+          "en": "Doesn't it make you cry?"
+        },
+        {
+          "id": "ep37-p06-b04",
+          "x": 82.32,
+          "y": 16.12,
+          "w": 12.03,
+          "h": 5.89,
+          "fr": "C'EST TOUT CE QUE TU AS ?!!",
+          "en": "IS THAT ALL YOU HAVE?!"
+        },
+        {
+          "id": "ep37-p06-b05",
+          "x": 53.6,
+          "y": 25.67,
+          "w": 19.91,
+          "h": 3.63,
+          "fr": "Eux, au moins, ont essayé la poésie !",
+          "en": "They at least tried poetry!"
+        },
+        {
+          "id": "ep37-p06-b06",
+          "x": 63.15,
+          "y": 29.77,
+          "w": 14.38,
+          "h": 3.63,
+          "fr": "L'écriture de tragédies !",
+          "en": "Writing tragedies!"
+        },
+        {
+          "id": "ep37-p06-b07",
+          "x": 65.45,
+          "y": 34.8,
+          "w": 15.51,
+          "h": 2.6,
+          "fr": "DE L'ART !",
+          "en": "ART!"
+        },
+        {
+          "id": "ep37-p06-b08",
+          "x": 66.92,
+          "y": 37.79,
+          "w": 23.76,
+          "h": 2.65,
+          "fr": "DU DRAMATIQUE !",
+          "en": "DRAMA!"
+        },
+        {
+          "id": "ep37-p06-b09",
+          "x": 13.19,
+          "y": 59.79,
+          "w": 12.62,
+          "h": 2.35,
+          "fr": "ET TOI ?!",
+          "en": "BUT YOU?!"
+        },
+        {
+          "id": "ep37-p06-b10",
+          "x": 74.8,
+          "y": 66.66,
+          "w": 18.23,
+          "h": 4.6,
+          "fr": "TU VIENS SANS PRÉPARATION !",
+          "en": "YOU COME UNPREPARED!"
+        },
+        {
+          "id": "ep37-p06-b11",
+          "x": 67.93,
+          "y": 77.95,
+          "w": 13.59,
+          "h": 3.72,
+          "fr": "OUI, C'EST ÇA ; OUSTE !",
+          "en": "YES, THAT'S IT; SHOO!"
+        },
+        {
+          "id": "ep37-p06-b12",
+          "x": 73.6,
+          "y": 82.53,
+          "w": 16.86,
+          "h": 6.85,
+          "fr": "RENTRE CHEZ TOI, ET REVIENS QUAND TU AURAS TROUVÉ MIEUX !",
+          "en": "GO HOME AND COME BACK WHEN YOU'RE READY!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E37P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/en_Pepper-and-Carrot_by-David-Revoy_E37P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep37-p07-b01",
+          "x": 3.36,
+          "y": 24.84,
+          "w": 19.09,
+          "h": 4.92,
+          "fr": "Grrr ! Allez, Pepper ! Trouve une histoire triste.",
+          "en": "Grr! Come on, Pepper! Find a sad story."
+        },
+        {
+          "id": "ep37-p07-b02",
+          "x": 44.12,
+          "y": 24.96,
+          "w": 9.04,
+          "h": 3.3,
+          "fr": "Tu peux y arriver.",
+          "en": "You can do it."
+        },
+        {
+          "id": "ep37-p07-b03",
+          "x": 64.69,
+          "y": 24.52,
+          "w": 10.51,
+          "h": 3.84,
+          "fr": "Tu peux y arriver.",
+          "en": "You can do it."
+        },
+        {
+          "id": "ep37-p07-b04",
+          "x": 77.66,
+          "y": 24.87,
+          "w": 6.03,
+          "h": 1.68,
+          "fr": "Non...",
+          "en": "No..."
+        },
+        {
+          "id": "ep37-p07-b05",
+          "x": 80.79,
+          "y": 26.7,
+          "w": 11.66,
+          "h": 1.5,
+          "fr": "Tu ne peux pas.",
+          "en": "You can't."
+        },
+        {
+          "id": "ep37-p07-b06",
+          "x": 6.37,
+          "y": 40.18,
+          "w": 11.51,
+          "h": 4.09,
+          "fr": "Hé ! Oh ! Va-t'en !",
+          "en": "Hey! Oh! Get away!"
+        },
+        {
+          "id": "ep37-p07-b07",
+          "x": 22.73,
+          "y": 40.35,
+          "w": 27.99,
+          "h": 5.67,
+          "fr": "T'avise pas d'toucher à ma marchandise si t'as rien pour payer, hein !",
+          "en": "Keep your paws off my stuff if you can't pay!"
+        },
+        {
+          "id": "ep37-p07-b08",
+          "x": 55.27,
+          "y": 40.32,
+          "w": 9.04,
+          "h": 1.68,
+          "fr": "Oh non...",
+          "en": "Oh no, you don't..."
+        },
+        {
+          "id": "ep37-p07-b09",
+          "x": 64.82,
+          "y": 41.32,
+          "w": 9.95,
+          "h": 2.3,
+          "fr": "CARROT !",
+          "en": "CARROT!"
+        },
+        {
+          "id": "ep37-p07-b10",
+          "x": 60.69,
+          "y": 45.17,
+          "w": 19.09,
+          "h": 4.92,
+          "fr": "Tu pourrais m'aider au lieu de penser à ton ventre !",
+          "en": "You could help me instead of thinking about your stomach!"
+        },
+        {
+          "id": "ep37-p07-b11",
+          "x": 4.87,
+          "y": 59.93,
+          "w": 4.35,
+          "h": 5.14,
+          "fr": "!!",
+          "en": "!!"
+        },
+        {
+          "id": "ep37-p07-b12",
+          "x": 6.46,
+          "y": 73.3,
+          "w": 6.41,
+          "h": 2.3,
+          "fr": "Oh ?!",
+          "en": "Oh?!"
+        },
+        {
+          "id": "ep37-p07-b13",
+          "x": 39.63,
+          "y": 72.59,
+          "w": 13.62,
+          "h": 2.07,
+          "fr": "Mais oui...",
+          "en": "Oh, yeah..."
+        },
+        {
+          "id": "ep37-p07-b14",
+          "x": 42.9,
+          "y": 75.48,
+          "w": 10.05,
+          "h": 3.3,
+          "fr": "Ça devrait marcher.",
+          "en": "This could work."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E37P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep37_The-Tears-of-the-Phoenix/low-res/en_Pepper-and-Carrot_by-David-Revoy_E37P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep37-p08-b01",
+          "x": 54.93,
+          "y": 3.86,
+          "w": 11.05,
+          "h": 3.3,
+          "fr": "Une arme en métal ?!",
+          "en": "A metal weapon?!"
+        },
+        {
+          "id": "ep37-p08-b02",
+          "x": 5.34,
+          "y": 4.03,
+          "w": 11.05,
+          "h": 3.3,
+          "fr": "Ah ! Te revoilà.",
+          "en": "Ah! You're back."
+        },
+        {
+          "id": "ep37-p08-b03",
+          "x": 9.13,
+          "y": 9.63,
+          "w": 6.84,
+          "h": 2.49,
+          "fr": "C'était rapide...",
+          "en": "So soon..."
+        },
+        {
+          "id": "ep37-p08-b04",
+          "x": 59.18,
+          "y": 8.1,
+          "w": 15.07,
+          "h": 1.68,
+          "fr": "Sérieusement ?!",
+          "en": "Seriously?!"
+        },
+        {
+          "id": "ep37-p08-b05",
+          "x": 61.9,
+          "y": 11.1,
+          "w": 17.08,
+          "h": 6.54,
+          "fr": "Ne sais-tu donc pas que je peux faire fondre tous les métaux et...",
+          "en": "Don't you know that I can melt any metal and..."
+        },
+        {
+          "id": "ep37-p08-b06",
+          "x": 81.16,
+          "y": 27.13,
+          "w": 6.64,
+          "h": 4.39,
+          "fr": "Plop",
+          "en": "Plop"
+        },
+        {
+          "id": "ep37-p08-b07",
+          "x": 83.09,
+          "y": 29.41,
+          "w": 5.47,
+          "h": 3.93,
+          "fr": "Plop",
+          "en": "Plop"
+        },
+        {
+          "id": "ep37-p08-b08",
+          "x": 84.7,
+          "y": 31.72,
+          "w": 4.59,
+          "h": 3.55,
+          "fr": "Plop",
+          "en": "Plop"
+        },
+        {
+          "id": "ep37-p08-b09",
+          "x": 11.86,
+          "y": 42.2,
+          "w": 11.49,
+          "h": 2.4,
+          "fr": "AH NON !",
+          "en": "OH NO!"
+        },
+        {
+          "id": "ep37-p08-b10",
+          "x": 18.29,
+          "y": 45.32,
+          "w": 11.49,
+          "h": 2.4,
+          "fr": "PAS ÇA !",
+          "en": "NOT THAT!"
+        },
+        {
+          "id": "ep37-p08-b11",
+          "x": 75.37,
+          "y": 44.32,
+          "w": 13.66,
+          "h": 4.98,
+          "fr": "C'EST PAS DU JEU !",
+          "en": "THAT'S NOT FAIR!"
+        },
+        {
+          "id": "ep37-p08-b12",
+          "x": 10.98,
+          "y": 61.43,
+          "w": 16.39,
+          "h": 2.11,
+          "fr": "Vite Carrot !",
+          "en": "Quick Carrot!"
+        },
+        {
+          "id": "ep37-p08-b13",
+          "x": 14.96,
+          "y": 65.62,
+          "w": 16.84,
+          "h": 3.69,
+          "fr": "Attrape un max de larmes !",
+          "en": "Catch as many tears as you can!"
+        },
+        {
+          "id": "ep37-p08-b14",
+          "x": 44.03,
+          "y": 82.2,
+          "w": 7.23,
+          "h": 4.1,
+          "fr": "Coupe !",
+          "en": "Chop!"
+        },
+        {
+          "id": "ep37-p08-b15",
+          "x": 44.13,
+          "y": 79.9,
+          "w": 7.23,
+          "h": 4.1,
+          "fr": "Coupe !",
+          "en": "Chop!"
+        },
+        {
+          "id": "ep37-p08-b16",
+          "x": 43.72,
+          "y": 84.61,
+          "w": 7.23,
+          "h": 4.1,
+          "fr": "Coupe !",
+          "en": "Chop!"
+        },
+        {
+          "id": "ep37-p08-b17",
+          "x": 45.19,
+          "y": 96.97,
+          "w": 9.62,
+          "h": 2.8,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

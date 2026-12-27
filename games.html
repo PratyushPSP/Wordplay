@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games · Wordplay</title>
+<meta name="description" content="Two short beginner French games: Picture Word Match and Bubble Builder, with audio and saved vocabulary.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+<script src="js/theme-boot.js"></script>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/games.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#game">Skip to the game</a>
+<nav class="siteNav" aria-label="Wordplay">
+<a class="brand" href="index.html"><i aria-hidden="true"></i>Wordplay</a>
+<div class="navLinks">
+<a href="index.html">Home</a>
+<a href="reader.html">Reader</a>
+<a href="games.html" aria-current="page">Games</a>
+<a href="word-player.html">Word Player</a>
+<a href="lessons.html">Book Lessons</a>
+</div>
+<div class="navTools">
+<button class="vocabPill" id="vocabBtn" type="button">My Vocab · <span id="vocabCount">0</span></button>
+<button class="themeBtn" id="themeBtn" type="button" aria-label="Toggle dark mode"></button>
+</div>
+</nav>
+
+<header class="band">
+<div class="wrap">
+<p class="kicker">Start small · 5-question rounds</p>
+<h1>Two beginner French games.</h1>
+<p class="lead">Hear the French, tap an answer, and stop after five questions. Short rounds keep practice light.</p>
+<div class="gameTabs">
+<a href="#match" id="tabMatch">Picture Word Match</a>
+<a href="#builder" id="tabBuilder">Bubble Builder</a>
+</div>
+</div>
+</header>
+
+<main class="band" id="game" style="padding-top:0">
+<div class="wrap">
+<section class="board" id="board"><p class="lead">Loading a short round…</p></section>
+</div>
+</main>
+
+<footer class="attr">
+<div class="wrap">
+<p>Picture words come from L'Éveil du Guérisseur, an original Wordplay story. Bubble Builder also uses short lines from Pepper&amp;Carrot by David Revoy (www.peppercarrot.com), CC BY 4.0.</p>
+</div>
+</footer>
+
+<script src="js/core.js"></script>
+<script src="js/site.js"></script>
+<script src="js/games.js"></script>
+</body>
+</html>

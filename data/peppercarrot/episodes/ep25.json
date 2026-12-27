@@ -1,0 +1,212 @@
+{
+  "id": "ep25",
+  "number": 25,
+  "slug": "ep25_There-are-no-Shortcuts",
+  "titleFr": "Il n'y a pas de raccourci",
+  "titleEn": "There Are No Shortcuts",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25.jpg",
+  "pageCount": 9,
+  "bubbleCount": 14,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/en_Pepper-and-Carrot_by-David-Revoy_E25P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/en_Pepper-and-Carrot_by-David-Revoy_E25P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/en_Pepper-and-Carrot_by-David-Revoy_E25P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/en_Pepper-and-Carrot_by-David-Revoy_E25P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep25-p04-b01",
+          "x": 68.52,
+          "y": 20.23,
+          "w": 3.2,
+          "h": 1.5,
+          "fr": "CROQUETTES",
+          "en": "CAT FOOD"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/en_Pepper-and-Carrot_by-David-Revoy_E25P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/en_Pepper-and-Carrot_by-David-Revoy_E25P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/en_Pepper-and-Carrot_by-David-Revoy_E25P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/en_Pepper-and-Carrot_by-David-Revoy_E25P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 9,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E25P09.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep25_There-are-no-Shortcuts/low-res/en_Pepper-and-Carrot_by-David-Revoy_E25P09.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep25-p09-b01",
+          "x": 11.18,
+          "y": 7.22,
+          "w": 3.17,
+          "h": 2.15,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b02",
+          "x": 14.82,
+          "y": 4.39,
+          "w": 3.95,
+          "h": 2.62,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b03",
+          "x": 15.45,
+          "y": 9.34,
+          "w": 4.14,
+          "h": 2.91,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b04",
+          "x": 18.92,
+          "y": 6.35,
+          "w": 4.73,
+          "h": 3.19,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b05",
+          "x": 76.48,
+          "y": 7.32,
+          "w": 3.56,
+          "h": 2.24,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b06",
+          "x": 80.88,
+          "y": 11.09,
+          "w": 3.95,
+          "h": 2.62,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b07",
+          "x": 81.88,
+          "y": 4.23,
+          "w": 3.95,
+          "h": 2.62,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b08",
+          "x": 85.48,
+          "y": 7.37,
+          "w": 5.12,
+          "h": 3.29,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b09",
+          "x": 65.49,
+          "y": 24.74,
+          "w": 3.95,
+          "h": 2.62,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b10",
+          "x": 69.62,
+          "y": 27.22,
+          "w": 5.12,
+          "h": 3.29,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b11",
+          "x": 60.69,
+          "y": 28.14,
+          "w": 3.95,
+          "h": 2.62,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b12",
+          "x": 65.02,
+          "y": 30.75,
+          "w": 2.78,
+          "h": 1.85,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep25-p09-b13",
+          "x": 43.76,
+          "y": 97.09,
+          "w": 11.95,
+          "h": 2.8,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

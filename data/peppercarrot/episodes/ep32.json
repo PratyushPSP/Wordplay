@@ -1,0 +1,497 @@
+{
+  "id": "ep32",
+  "number": 32,
+  "slug": "ep32_The-Battlefield",
+  "titleFr": "Le champ de bataille",
+  "titleEn": "The Battlefield",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E32.jpg",
+  "pageCount": 7,
+  "bubbleCount": 47,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E32P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/en_Pepper-and-Carrot_by-David-Revoy_E32P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E32P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/en_Pepper-and-Carrot_by-David-Revoy_E32P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep32-p02-b01",
+          "x": 3.87,
+          "y": 3.93,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Officier !",
+          "en": "Officer!"
+        },
+        {
+          "id": "ep32-p02-b02",
+          "x": 4.85,
+          "y": 5.42,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "Avez-vous engagé une sorcière, comme je l'ai demandé ?",
+          "en": "Did you recruit a witch like I asked?"
+        },
+        {
+          "id": "ep32-p02-b03",
+          "x": 70.79,
+          "y": 4.5,
+          "w": 6.53,
+          "h": 2.24,
+          "fr": "... ?",
+          "en": "...?"
+        },
+        {
+          "id": "ep32-p02-b04",
+          "x": 31.12,
+          "y": 13.33,
+          "w": 8.98,
+          "h": 3.28,
+          "fr": "Oui, mon roi !",
+          "en": "Yes, my lord!"
+        },
+        {
+          "id": "ep32-p02-b05",
+          "x": 31.64,
+          "y": 17.93,
+          "w": 12.97,
+          "h": 4.88,
+          "fr": "Elle est juste là, à côté de vous.",
+          "en": "She is standing beside you."
+        },
+        {
+          "id": "ep32-p02-b06",
+          "x": 69.68,
+          "y": 32.38,
+          "w": 7.25,
+          "h": 4.33,
+          "fr": "?!!",
+          "en": "?!!"
+        },
+        {
+          "id": "ep32-p02-b07",
+          "x": 21.46,
+          "y": 38.41,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Salut !",
+          "en": "Hi!"
+        },
+        {
+          "id": "ep32-p02-b08",
+          "x": 23.69,
+          "y": 40.92,
+          "w": 11.97,
+          "h": 3.28,
+          "fr": "Je m'appelle Pepp...",
+          "en": "My name is Pepp..."
+        },
+        {
+          "id": "ep32-p02-b09",
+          "x": 50.56,
+          "y": 80.03,
+          "w": 24.52,
+          "h": 3.98,
+          "fr": "Pourquoi avez-vous engagé cette gamine ?!",
+          "en": "Why have you recruited this child?!"
+        },
+        {
+          "id": "ep32-p02-b10",
+          "x": 53.13,
+          "y": 76.82,
+          "w": 21.36,
+          "h": 3.2,
+          "fr": "IMBÉCILE !!!",
+          "en": "FOOL!!!"
+        },
+        {
+          "id": "ep32-p02-b11",
+          "x": 50.09,
+          "y": 84.05,
+          "w": 25.63,
+          "h": 3.98,
+          "fr": "J'ai besoin d'une vraie sorcière de combat !",
+          "en": "I need a real battlefield witch!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E32P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/en_Pepper-and-Carrot_by-David-Revoy_E32P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep32-p03-b01",
+          "x": 6.47,
+          "y": 3.88,
+          "w": 8.98,
+          "h": 3.28,
+          "fr": "Euh, pardon ?!",
+          "en": "Excuse me!"
+        },
+        {
+          "id": "ep32-p03-b02",
+          "x": 18.72,
+          "y": 3.88,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Je suis une vraie Sorcière de Chaosah.",
+          "en": "I'm a real Chaosah Witch."
+        },
+        {
+          "id": "ep32-p03-b03",
+          "x": 35.81,
+          "y": 4.96,
+          "w": 9.98,
+          "h": 4.88,
+          "fr": "J'ai même un diplôme qui...",
+          "en": "I even have a diploma that says..."
+        },
+        {
+          "id": "ep32-p03-b04",
+          "x": 54.18,
+          "y": 6.67,
+          "w": 15.79,
+          "h": 2.79,
+          "fr": "SILENCE !",
+          "en": "SILENCE!"
+        },
+        {
+          "id": "ep32-p03-b05",
+          "x": 32.25,
+          "y": 14.93,
+          "w": 15.55,
+          "h": 3.56,
+          "fr": "Diplôme",
+          "en": "Degree"
+        },
+        {
+          "id": "ep32-p03-b06",
+          "x": 32.35,
+          "y": 19.54,
+          "w": 12.59,
+          "h": 3.25,
+          "fr": "Chaosah",
+          "en": "Chaosah"
+        },
+        {
+          "id": "ep32-p03-b07",
+          "x": 37.65,
+          "y": 18.22,
+          "w": 3.77,
+          "h": 2.39,
+          "fr": "de",
+          "en": "of"
+        },
+        {
+          "id": "ep32-p03-b08",
+          "x": 29.89,
+          "y": 23.48,
+          "w": 8.71,
+          "h": 5.23,
+          "fr": "Cayenne",
+          "en": "Cayenne"
+        },
+        {
+          "id": "ep32-p03-b09",
+          "x": 36.56,
+          "y": 27.29,
+          "w": 6.23,
+          "h": 1.73,
+          "fr": "Thym",
+          "en": "Thyme"
+        },
+        {
+          "id": "ep32-p03-b10",
+          "x": 38.85,
+          "y": 23.76,
+          "w": 5.31,
+          "h": 2.29,
+          "fr": "Cumin",
+          "en": "Cumin"
+        },
+        {
+          "id": "ep32-p03-b11",
+          "x": 7.99,
+          "y": 35.04,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "Je n'ai que faire d'une gamine dans cette armée.",
+          "en": "I have no use for children in this army."
+        },
+        {
+          "id": "ep32-p03-b12",
+          "x": 27.05,
+          "y": 35.89,
+          "w": 20.95,
+          "h": 3.28,
+          "fr": "Rentre chez toi jouer avec tes poupées.",
+          "en": "Go home and play with your dolls."
+        },
+        {
+          "id": "ep32-p03-b13",
+          "x": 27.72,
+          "y": 29.59,
+          "w": 18.5,
+          "h": 2.21,
+          "fr": "~ pour Pepper ~",
+          "en": "~ for Pepper ~"
+        },
+        {
+          "id": "ep32-p03-b14",
+          "x": 30.04,
+          "y": 43.97,
+          "w": 5.75,
+          "h": 5.3,
+          "fr": "Slap !",
+          "en": "Slap!"
+        },
+        {
+          "id": "ep32-p03-b15",
+          "x": 48.84,
+          "y": 71.88,
+          "w": 8.86,
+          "h": 1.51,
+          "fr": "HAHA HA HA !",
+          "en": "HAHA HA HA!"
+        },
+        {
+          "id": "ep32-p03-b16",
+          "x": 58.68,
+          "y": 71.0,
+          "w": 8.86,
+          "h": 1.51,
+          "fr": "HAHA HA HA !",
+          "en": "HAHA HA HA!"
+        },
+        {
+          "id": "ep32-p03-b17",
+          "x": 68.24,
+          "y": 71.38,
+          "w": 8.86,
+          "h": 1.51,
+          "fr": "HAHA HA HA !",
+          "en": "HAHA HA HA!"
+        },
+        {
+          "id": "ep32-p03-b18",
+          "x": 86.41,
+          "y": 71.36,
+          "w": 8.86,
+          "h": 1.51,
+          "fr": "HA HA HAHA !",
+          "en": "HA HA HAHA!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E32P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/en_Pepper-and-Carrot_by-David-Revoy_E32P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep32-p04-b01",
+          "x": 40.33,
+          "y": 27.88,
+          "w": 23.94,
+          "h": 6.49,
+          "fr": "Toutes ces années d'études et personne ne me prend au sérieux sous prétexte que...",
+          "en": "I've studied for years, but nobody will take me seriously because..."
+        },
+        {
+          "id": "ep32-p04-b02",
+          "x": 29.07,
+          "y": 29.81,
+          "w": 8.98,
+          "h": 3.28,
+          "fr": "J'y crois pas !",
+          "en": "I don't believe this!"
+        },
+        {
+          "id": "ep32-p04-b03",
+          "x": 5.24,
+          "y": 64.79,
+          "w": 13.94,
+          "h": 4.89,
+          "fr": "...je n'ai pas assez d'expérience !",
+          "en": "...I don't look experienced enough!"
+        },
+        {
+          "id": "ep32-p04-b04",
+          "x": 73.57,
+          "y": 64.36,
+          "w": 9.83,
+          "h": 2.5,
+          "fr": "CARROT !",
+          "en": "CARROT !"
+        },
+        {
+          "id": "ep32-p04-b05",
+          "x": 86.64,
+          "y": 67.53,
+          "w": 4.3,
+          "h": 3.6,
+          "fr": "PAF !!",
+          "en": "PAF!!"
+        },
+        {
+          "id": "ep32-p04-b06",
+          "x": 60.62,
+          "y": 76.9,
+          "w": 6.48,
+          "h": 7.13,
+          "fr": "POUF !!",
+          "en": "POOF!!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E32P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/en_Pepper-and-Carrot_by-David-Revoy_E32P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep32-p05-b01",
+          "x": 49.85,
+          "y": 4.42,
+          "w": 21.95,
+          "h": 1.67,
+          "fr": "Sérieusement, Carrot ?",
+          "en": "Really, Carrot?"
+        },
+        {
+          "id": "ep32-p05-b02",
+          "x": 50.72,
+          "y": 7.25,
+          "w": 20.95,
+          "h": 3.21,
+          "fr": "J'espère que ce repas en valait la peine.",
+          "en": "I hope that meal was worth it."
+        },
+        {
+          "id": "ep32-p05-b03",
+          "x": 51.17,
+          "y": 11.37,
+          "w": 19.95,
+          "h": 1.67,
+          "fr": "T'as l'air hideux...",
+          "en": "You look hideous..."
+        },
+        {
+          "id": "ep32-p05-b04",
+          "x": 77.56,
+          "y": 7.8,
+          "w": 21.99,
+          "h": 2.47,
+          "fr": "... T'as l'air...",
+          "en": "...You look..."
+        },
+        {
+          "id": "ep32-p05-b05",
+          "x": 44.15,
+          "y": 43.74,
+          "w": 20.67,
+          "h": 2.75,
+          "fr": "Les apparences !",
+          "en": "The appearance!"
+        },
+        {
+          "id": "ep32-p05-b06",
+          "x": 48.06,
+          "y": 47.26,
+          "w": 12.38,
+          "h": 2.35,
+          "fr": "Bien sûr !",
+          "en": "Of course!"
+        },
+        {
+          "id": "ep32-p05-b07",
+          "x": 35.6,
+          "y": 85.76,
+          "w": 8.17,
+          "h": 5.27,
+          "fr": "Crac !",
+          "en": "Crack!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E32P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/en_Pepper-and-Carrot_by-David-Revoy_E32P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep32-p06-b01",
+          "x": 40.96,
+          "y": 7.93,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "J'ai entendu dire que vous cherchiez une VRAIE SORCIÈRE ?!?",
+          "en": "I heard you were looking for a REAL WITCH?!?"
+        },
+        {
+          "id": "ep32-p06-b02",
+          "x": 49.44,
+          "y": 5.45,
+          "w": 4.74,
+          "h": 1.94,
+          "fr": "HÉ !",
+          "en": "HEY!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E32P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/low-res/en_Pepper-and-Carrot_by-David-Revoy_E32P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep32-p07-b01",
+          "x": 21.9,
+          "y": 55.32,
+          "w": 18.95,
+          "h": 3.28,
+          "fr": "Tout compte fait, rappelez la gamine.",
+          "en": "On second thought, call that kid back."
+        },
+        {
+          "id": "ep32-p07-b02",
+          "x": 33.24,
+          "y": 59.72,
+          "w": 12.97,
+          "h": 4.88,
+          "fr": "Celle-ci doit coûter bien trop cher.",
+          "en": "This one probably costs too much."
+        },
+        {
+          "id": "ep32-p07-b03",
+          "x": 82.1,
+          "y": 97.36,
+          "w": 11.02,
+          "h": 1.69,
+          "fr": "À SUIVRE...",
+          "en": "TO BE CONTINUED…"
+        }
+      ]
+    }
+  ]
+}

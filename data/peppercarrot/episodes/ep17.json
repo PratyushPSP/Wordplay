@@ -1,0 +1,426 @@
+{
+  "id": "ep17",
+  "number": 17,
+  "slug": "ep17_A-Fresh-Start",
+  "titleFr": "Un Nouveau Départ",
+  "titleEn": "A Fresh Start",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E17.jpg",
+  "pageCount": 7,
+  "bubbleCount": 39,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E17P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/en_Pepper-and-Carrot_by-David-Revoy_E17P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep17-p01-b01",
+          "x": 37.97,
+          "y": 52.2,
+          "w": 11.04,
+          "h": 4.18,
+          "fr": "NON ! JE PARS !!",
+          "en": "NO! I'M LEAVING!!"
+        },
+        {
+          "id": "ep17-p01-b02",
+          "x": 21.42,
+          "y": 61.83,
+          "w": 12.97,
+          "h": 6.49,
+          "fr": "Mais Pepper... ...Reviens...",
+          "en": "But Pepper... Come back..."
+        },
+        {
+          "id": "ep17-p01-b03",
+          "x": 75.07,
+          "y": 65.82,
+          "w": 21.95,
+          "h": 6.49,
+          "fr": "Vous n'enseignez pas de vraie sorcellerie ! Je m'en vais !... chez les sorcières de Ah !",
+          "en": "You don't teach real witchcraft! I'm going - to the witches of Ah!"
+        },
+        {
+          "id": "ep17-p01-b04",
+          "x": 32.15,
+          "y": 93.05,
+          "w": 9.07,
+          "h": 3.12,
+          "fr": "Zooosh !",
+          "en": "Wooosh!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E17P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/en_Pepper-and-Carrot_by-David-Revoy_E17P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep17-p02-b01",
+          "x": 4.6,
+          "y": 33.64,
+          "w": 22.94,
+          "h": 6.49,
+          "fr": "Shichimi nous conseillera pour entrer chez les sorcières de Ah.",
+          "en": "Shichimi can tell us how to join the witches of Ah"
+        },
+        {
+          "id": "ep17-p02-b02",
+          "x": 4.83,
+          "y": 28.24,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "Bon, rejoignons le pays des Lunes couchantes.",
+          "en": "Alright then, off to the land of the setting moons"
+        },
+        {
+          "id": "ep17-p02-b03",
+          "x": 72.64,
+          "y": 42.72,
+          "w": 21.95,
+          "h": 8.09,
+          "fr": "Carrot, sors la carte et la boussole : il y a trop de nuages et je ne sais pas où je vais.",
+          "en": "Carrot, get out the map and compass: it's too cloudy to see where I'm going"
+        },
+        {
+          "id": "ep17-p02-b04",
+          "x": 66.14,
+          "y": 55.59,
+          "w": 24.67,
+          "h": 8.67,
+          "fr": "BrrOoooOoo !!",
+          "en": "BrrOoooOoo!!"
+        },
+        {
+          "id": "ep17-p02-b05",
+          "x": 18.55,
+          "y": 75.57,
+          "w": 2.08,
+          "h": 1.51,
+          "fr": "N",
+          "en": "N"
+        },
+        {
+          "id": "ep17-p02-b06",
+          "x": 38.17,
+          "y": 81.91,
+          "w": 6.32,
+          "h": 2.39,
+          "fr": "ZUT !",
+          "en": "DRATS!"
+        },
+        {
+          "id": "ep17-p02-b07",
+          "x": 67.65,
+          "y": 83.24,
+          "w": 12.83,
+          "h": 4.86,
+          "fr": "Oh non !!!",
+          "en": "Oh no!!!"
+        },
+        {
+          "id": "ep17-p02-b08",
+          "x": 38.25,
+          "y": 85.38,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "Des turbulences !",
+          "en": "Turbulence!"
+        },
+        {
+          "id": "ep17-p02-b09",
+          "x": 39.99,
+          "y": 86.88,
+          "w": 13.3,
+          "h": 1.67,
+          "fr": "ACCROCHE-TOI !",
+          "en": "HOLD ON!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E17P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/en_Pepper-and-Carrot_by-David-Revoy_E17P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep17-p03-b01",
+          "x": 79.04,
+          "y": 13.45,
+          "w": 8.43,
+          "h": 5.24,
+          "fr": "CrrAsh !!",
+          "en": "CrrAsh!!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E17P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/en_Pepper-and-Carrot_by-David-Revoy_E17P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep17-p04-b01",
+          "x": 11.4,
+          "y": 5.32,
+          "w": 12.97,
+          "h": 4.88,
+          "fr": "Ne t'inquiète surtout pas, Carrot...",
+          "en": "Above all, don't panic, Carrot..."
+        },
+        {
+          "id": "ep17-p04-b02",
+          "x": 15.38,
+          "y": 30.27,
+          "w": 28.08,
+          "h": 3.28,
+          "fr": "\"Un bon regard noir évite bien des sorts inutiles !...",
+          "en": "\"A good dark stare is worth a dozen useless curses! ..."
+        },
+        {
+          "id": "ep17-p04-b03",
+          "x": 18.68,
+          "y": 33.29,
+          "w": 26.08,
+          "h": 1.67,
+          "fr": "...Mate-les. Domine-les !\"",
+          "en": "...Stare them down."
+        },
+        {
+          "id": "ep17-p04-b04",
+          "x": 24.68,
+          "y": 60.66,
+          "w": 22.94,
+          "h": 6.49,
+          "fr": "Moi, j'aurais bien sûr préféré apprendre quelques bons sorts d'attaque ; mais bon...",
+          "en": "Personally, I would've preferred to learn a few good attack spells; but anyway..."
+        },
+        {
+          "id": "ep17-p04-b05",
+          "x": 20.04,
+          "y": 77.61,
+          "w": 3.24,
+          "h": 3.4,
+          "fr": "Kaïe !!",
+          "en": "Wah!!"
+        },
+        {
+          "id": "ep17-p04-b06",
+          "x": 21.8,
+          "y": 78.51,
+          "w": 3.49,
+          "h": 3.1,
+          "fr": "Kaïe !!",
+          "en": "Aah!!"
+        },
+        {
+          "id": "ep17-p04-b07",
+          "x": 76.47,
+          "y": 79.35,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Zut... plus de balai ni d'affaires.",
+          "en": "shoot... no more broom or equipment,"
+        },
+        {
+          "id": "ep17-p04-b08",
+          "x": 84.71,
+          "y": 84.87,
+          "w": 8.98,
+          "h": 4.88,
+          "fr": "La route va être longue...",
+          "en": "this is going to be a long trip..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E17P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/en_Pepper-and-Carrot_by-David-Revoy_E17P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep17-p05-b01",
+          "x": 64.48,
+          "y": 27.44,
+          "w": 32.92,
+          "h": 6.49,
+          "fr": "\"Connaître les plantes comestibles ? C'est connaître des potions toutes prêtes contre la faim.\"",
+          "en": "\"To know the edible plants is to know where to find ready-made potions against hunger!\""
+        },
+        {
+          "id": "ep17-p05-b02",
+          "x": 29.95,
+          "y": 49.38,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Moi aussi je suis à bout de forces...",
+          "en": "I'm totally worn out too Carrot..."
+        },
+        {
+          "id": "ep17-p05-b03",
+          "x": 21.68,
+          "y": 53.05,
+          "w": 4.07,
+          "h": 2.23,
+          "fr": "Groo",
+          "en": "Groo"
+        },
+        {
+          "id": "ep17-p05-b04",
+          "x": 30.44,
+          "y": 55.62,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Et ça fait des jours qu'on n'a rien mangé.",
+          "en": "And it's been days since we've eaten anything."
+        },
+        {
+          "id": "ep17-p05-b05",
+          "x": 20.17,
+          "y": 68.48,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "Mais de vraies potions ?...",
+          "en": "But real potions?..."
+        },
+        {
+          "id": "ep17-p05-b06",
+          "x": 28.56,
+          "y": 71.62,
+          "w": 18.95,
+          "h": 4.88,
+          "fr": "M'en a-t-elle appris ne serait-ce qu'une seule ?",
+          "en": "If only she had taught me a single one!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E17P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/en_Pepper-and-Carrot_by-David-Revoy_E17P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep17-p06-b01",
+          "x": 40.01,
+          "y": 38.87,
+          "w": 33.92,
+          "h": 4.88,
+          "fr": "\"Une vraie sorcière de Chaosah n'a besoin ni de cartes ni de boussole sous un ciel étoilé.\"",
+          "en": "\"A true witch of Chaosah needs neither compass nor map. A starry sky will suffice\""
+        },
+        {
+          "id": "ep17-p06-b02",
+          "x": 72.88,
+          "y": 45.55,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "... moi j'aurais préféré un vrai cours de divination !",
+          "en": "... I would've preferred a real course in divination!"
+        },
+        {
+          "id": "ep17-p06-b03",
+          "x": 14.57,
+          "y": 68.42,
+          "w": 8.39,
+          "h": 3.28,
+          "fr": "Courage Carrot !",
+          "en": "Cheer up Carrot !"
+        },
+        {
+          "id": "ep17-p06-b04",
+          "x": 23.65,
+          "y": 70.83,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Regarde, on y est !",
+          "en": "Look, we've arrived!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E17P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep17_A-Fresh-Start/low-res/en_Pepper-and-Carrot_by-David-Revoy_E17P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep17-p07-b01",
+          "x": 17.05,
+          "y": 4.81,
+          "w": 11.97,
+          "h": 1.67,
+          "fr": "...et voilà.",
+          "en": "...so there you are."
+        },
+        {
+          "id": "ep17-p07-b02",
+          "x": 27.85,
+          "y": 5.73,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "Tu connais à présent toute l'histoire.",
+          "en": "Now you know the whole story."
+        },
+        {
+          "id": "ep17-p07-b03",
+          "x": 41.67,
+          "y": 12.49,
+          "w": 24.94,
+          "h": 4.88,
+          "fr": "... et tu me dis que tu es ici car elles ne t'ont rien appris ?",
+          "en": "...and you tell me that you're here because they haven't taught you anything?"
+        },
+        {
+          "id": "ep17-p07-b04",
+          "x": 45.97,
+          "y": 91.12,
+          "w": 7.83,
+          "h": 3.13,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        },
+        {
+          "id": "ep17-p07-b05",
+          "x": 3.44,
+          "y": 94.91,
+          "w": 93.27,
+          "h": 1.5,
+          "fr": "Basé sur l'univers d'Hereva créé par David Revoy avec les contributions de Craig Maloney. Corrections de Willem Sonke, Moini, Hali, CGand et Alex Gryson.",
+          "en": "Based on the Hereva universe created by David Revoy with contributions by Craig Maloney. Corrections by Willem Sonke, Moini, Hali, CGand and Alex Gryson."
+        },
+        {
+          "id": "ep17-p07-b06",
+          "x": 23.18,
+          "y": 95.99,
+          "w": 53.65,
+          "h": 1.5,
+          "fr": "Licence : Creative Commons Attribution 4.0, Logiciels: Krita, G'MIC, Inkscape sur Ubuntu",
+          "en": "License: Creative Commons Attribution 4.0, Software: Krita, G'MIC, Inkscape on Ubuntu"
+        },
+        {
+          "id": "ep17-p07-b07",
+          "x": 23.92,
+          "y": 93.63,
+          "w": 52.12,
+          "h": 1.5,
+          "fr": "06/2016 - www.peppercarrot.com - Dessin & Scénario : David Revoy",
+          "en": "06/2016 - www.peppercarrot.com - Art & Scenario: David Revoy - English Translation: Alex Gryson"
+        }
+      ]
+    }
+  ]
+}

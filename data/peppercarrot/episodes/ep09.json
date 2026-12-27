@@ -1,0 +1,424 @@
+{
+  "id": "ep09",
+  "number": 9,
+  "slug": "ep09_The-Remedy",
+  "titleFr": "Le remède",
+  "titleEn": "The Remedy",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E09.jpg",
+  "pageCount": 7,
+  "bubbleCount": 39,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E09P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/en_Pepper-and-Carrot_by-David-Revoy_E09P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep09-p01-b01",
+          "x": 5.27,
+          "y": 2.21,
+          "w": 24.64,
+          "h": 3.61,
+          "fr": "Le lendemain de la fête...",
+          "en": "The day after the party..."
+        },
+        {
+          "id": "ep09-p01-b02",
+          "x": 9.07,
+          "y": 54.94,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Tiens, le signal des montagnes, de la forêt et des nuages ?",
+          "en": "Huh? The signal of the mountains, the forest, and the clouds?"
+        },
+        {
+          "id": "ep09-p01-b03",
+          "x": 16.19,
+          "y": 62.82,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "Mais pourquoi ?",
+          "en": "But why?"
+        },
+        {
+          "id": "ep09-p01-b04",
+          "x": 7.2,
+          "y": 88.21,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "Oh non !",
+          "en": "Oh no!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E09P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/en_Pepper-and-Carrot_by-David-Revoy_E09P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep09-p02-b01",
+          "x": 0.0,
+          "y": 5.97,
+          "w": 35.87,
+          "h": 3.88,
+          "fr": "Désolée...",
+          "en": "Sorry..."
+        },
+        {
+          "id": "ep09-p02-b02",
+          "x": 17.69,
+          "y": 7.77,
+          "w": 23.29,
+          "h": 8.92,
+          "fr": "J'ai complètement oublié de désactiver mon \"système de sécurité\"...",
+          "en": "I completely forgot to turn off my \"security system\""
+        },
+        {
+          "id": "ep09-p02-b03",
+          "x": 6.08,
+          "y": 40.13,
+          "w": 23.29,
+          "h": 8.92,
+          "fr": "... mais je suis si contente que vous soyez toutes venues !...",
+          "en": "... but I'm so happy that you all came!"
+        },
+        {
+          "id": "ep09-p02-b04",
+          "x": 6.84,
+          "y": 45.55,
+          "w": 23.29,
+          "h": 5.73,
+          "fr": "Et sinon, comment s'est passée la nuit ?",
+          "en": "But other than that, how was your night?"
+        },
+        {
+          "id": "ep09-p02-b05",
+          "x": 9.97,
+          "y": 49.66,
+          "w": 23.29,
+          "h": 5.73,
+          "fr": "Un peu pluvieuse, je crois, hein ?...",
+          "en": "A little light rain I believe? ..."
+        },
+        {
+          "id": "ep09-p02-b06",
+          "x": 12.4,
+          "y": 69.68,
+          "w": 23.29,
+          "h": 8.92,
+          "fr": "...Je suis si désolée, mais sans rancune, hein ?",
+          "en": "... I'm so sorry, but no harm done, right?"
+        },
+        {
+          "id": "ep09-p02-b07",
+          "x": 24.58,
+          "y": 75.65,
+          "w": 23.29,
+          "h": 8.92,
+          "fr": "J'ai préparé du thé pour qu'on reprenne toutes des forces après cette petite mésaventure.",
+          "en": "I've prepared tea so we can all get our good humour back after this little mishap!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E09P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/en_Pepper-and-Carrot_by-David-Revoy_E09P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep09-p03-b01",
+          "x": 38.03,
+          "y": 75.75,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Stupide Pepper ! Maintenant c'est trop tard, elles me détestent...",
+          "en": "Stupid Pepper! Now it's too late, they all hate me..."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E09P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/en_Pepper-and-Carrot_by-David-Revoy_E09P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E09P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/en_Pepper-and-Carrot_by-David-Revoy_E09P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep09-p05-b01",
+          "x": 5.61,
+          "y": 7.43,
+          "w": 16.39,
+          "h": 4.67,
+          "fr": "Miaaaoouu !",
+          "en": "Mee-Ow-Ow"
+        },
+        {
+          "id": "ep09-p05-b02",
+          "x": 18.26,
+          "y": 10.11,
+          "w": 6.69,
+          "h": 2.86,
+          "fr": "Glap !",
+          "en": "Woof!"
+        },
+        {
+          "id": "ep09-p05-b03",
+          "x": 7.02,
+          "y": 14.52,
+          "w": 18.43,
+          "h": 5.43,
+          "fr": "Miii",
+          "en": "MeeOh"
+        },
+        {
+          "id": "ep09-p05-b04",
+          "x": 7.57,
+          "y": 13.48,
+          "w": 10.92,
+          "h": 5.16,
+          "fr": "Glap",
+          "en": "Wooh"
+        },
+        {
+          "id": "ep09-p05-b05",
+          "x": 11.75,
+          "y": 18.85,
+          "w": 12.0,
+          "h": 7.11,
+          "fr": "Cot",
+          "en": "Cluck"
+        },
+        {
+          "id": "ep09-p05-b06",
+          "x": 13.13,
+          "y": 13.24,
+          "w": 14.29,
+          "h": 4.67,
+          "fr": "Miii",
+          "en": "MeeOh"
+        },
+        {
+          "id": "ep09-p05-b07",
+          "x": 13.56,
+          "y": 12.01,
+          "w": 7.88,
+          "h": 3.37,
+          "fr": "Glap",
+          "en": "OOf"
+        },
+        {
+          "id": "ep09-p05-b08",
+          "x": 17.46,
+          "y": 18.11,
+          "w": 8.66,
+          "h": 5.2,
+          "fr": "Cot",
+          "en": "Cluck"
+        },
+        {
+          "id": "ep09-p05-b09",
+          "x": 18.47,
+          "y": 12.58,
+          "w": 10.46,
+          "h": 3.42,
+          "fr": "Miii !",
+          "en": "MeeOh!"
+        },
+        {
+          "id": "ep09-p05-b10",
+          "x": 22.13,
+          "y": 16.93,
+          "w": 7.12,
+          "h": 4.27,
+          "fr": "Cot !",
+          "en": "Cluck!"
+        },
+        {
+          "id": "ep09-p05-b11",
+          "x": 44.11,
+          "y": 34.64,
+          "w": 10.67,
+          "h": 4.8,
+          "fr": "Glap",
+          "en": "Woo"
+        },
+        {
+          "id": "ep09-p05-b12",
+          "x": 23.86,
+          "y": 38.64,
+          "w": 15.05,
+          "h": 4.67,
+          "fr": "Miii",
+          "en": "Meeoh"
+        },
+        {
+          "id": "ep09-p05-b13",
+          "x": 27.27,
+          "y": 40.37,
+          "w": 12.67,
+          "h": 3.55,
+          "fr": "Miii",
+          "en": "Meeoh"
+        },
+        {
+          "id": "ep09-p05-b14",
+          "x": 47.95,
+          "y": 36.75,
+          "w": 8.41,
+          "h": 3.42,
+          "fr": "Glap",
+          "en": "Oof"
+        },
+        {
+          "id": "ep09-p05-b15",
+          "x": 70.13,
+          "y": 46.18,
+          "w": 14.72,
+          "h": 5.1,
+          "fr": "Miaaaoouu",
+          "en": "MeeOwow"
+        },
+        {
+          "id": "ep09-p05-b16",
+          "x": 49.54,
+          "y": 59.28,
+          "w": 10.67,
+          "h": 4.8,
+          "fr": "Cot",
+          "en": "Cluck"
+        },
+        {
+          "id": "ep09-p05-b17",
+          "x": 52.34,
+          "y": 62.43,
+          "w": 8.03,
+          "h": 2.17,
+          "fr": "Cot",
+          "en": "Cluck"
+        },
+        {
+          "id": "ep09-p05-b18",
+          "x": 22.93,
+          "y": 76.94,
+          "w": 30.1,
+          "h": 4.01,
+          "fr": "Vite !",
+          "en": "Quick!"
+        },
+        {
+          "id": "ep09-p05-b19",
+          "x": 48.76,
+          "y": 76.25,
+          "w": 32.54,
+          "h": 3.95,
+          "fr": "Au laboratoire, ça peut être mortel !",
+          "en": "To the laboratory! This can be lethal!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E09P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/en_Pepper-and-Carrot_by-David-Revoy_E09P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E09P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep09_The-Remedy/low-res/en_Pepper-and-Carrot_by-David-Revoy_E09P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep09-p07-b01",
+          "x": 33.73,
+          "y": 4.64,
+          "w": 18.89,
+          "h": 4.76,
+          "fr": "Super !",
+          "en": "Super!"
+        },
+        {
+          "id": "ep09-p07-b02",
+          "x": 36.99,
+          "y": 7.62,
+          "w": 17.63,
+          "h": 4.23,
+          "fr": "On est les meilleures !",
+          "en": "We're the best!"
+        },
+        {
+          "id": "ep09-p07-b03",
+          "x": 50.66,
+          "y": 7.9,
+          "w": 11.38,
+          "h": 3.8,
+          "fr": "Ils sont guéris !",
+          "en": "They've been cured!"
+        },
+        {
+          "id": "ep09-p07-b04",
+          "x": 54.02,
+          "y": 5.03,
+          "w": 16.52,
+          "h": 4.16,
+          "fr": "Yihaaa !",
+          "en": "Yipee!"
+        },
+        {
+          "id": "ep09-p07-b05",
+          "x": 28.7,
+          "y": 44.23,
+          "w": 26.8,
+          "h": 8.66,
+          "fr": "... C'est quand même dommage qu'on n'ait pas pu empêcher les effets secondaires de la potion.",
+          "en": "... It's still a pity that we couldn't avoid the potion's side-effects..."
+        },
+        {
+          "id": "ep09-p07-b06",
+          "x": 50.31,
+          "y": 60.24,
+          "w": 23.79,
+          "h": 7.51,
+          "fr": "T'inquiète pas ; la perte des poils et des plumes ne sera que temporaire, ça repoussera vite.",
+          "en": "Don't worry; the fur and feather loss is temporary, it'll grow back quickly"
+        },
+        {
+          "id": "ep09-p07-b07",
+          "x": 18.62,
+          "y": 97.45,
+          "w": 62.76,
+          "h": 1.5,
+          "fr": "Juillet 2015 - Dessin et Scénario : David Revoy",
+          "en": "July 2015 - Art & Scenario: David Revoy - Translation: Alex Gryson"
+        },
+        {
+          "id": "ep09-p07-b08",
+          "x": 28.3,
+          "y": 93.87,
+          "w": 39.26,
+          "h": 6.13,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

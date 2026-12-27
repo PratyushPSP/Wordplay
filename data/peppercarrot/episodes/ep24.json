@@ -1,0 +1,930 @@
+{
+  "id": "ep24",
+  "number": 24,
+  "slug": "ep24_The-Unity-Tree",
+  "titleFr": "L'Arbre de l'Unité",
+  "titleEn": "The Unity Tree",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E24.jpg",
+  "pageCount": 7,
+  "bubbleCount": 95,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E24P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/en_Pepper-and-Carrot_by-David-Revoy_E24P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep24-p01-b01",
+          "x": 23.71,
+          "y": 13.84,
+          "w": 11.97,
+          "h": 3.28,
+          "fr": "Un arbre de l'Unité ?",
+          "en": "You want a Unity Tree?"
+        },
+        {
+          "id": "ep24-p01-b02",
+          "x": 26.32,
+          "y": 17.98,
+          "w": 7.85,
+          "h": 2.05,
+          "fr": "Ici ?!",
+          "en": "Here?!?"
+        },
+        {
+          "id": "ep24-p01-b03",
+          "x": 54.77,
+          "y": 49.47,
+          "w": 8.62,
+          "h": 2.61,
+          "fr": "NON !",
+          "en": "NO!"
+        },
+        {
+          "id": "ep24-p01-b04",
+          "x": 54.04,
+          "y": 52.85,
+          "w": 18.95,
+          "h": 6.49,
+          "fr": "Nous sommes des Sorcières du Chaos. Nous ne faisons pas ces choses-là.",
+          "en": "We are Witches of Chaos; we DO NOT do this."
+        },
+        {
+          "id": "ep24-p01-b05",
+          "x": 92.1,
+          "y": 56.64,
+          "w": 4.01,
+          "h": 2.86,
+          "fr": "PAF !",
+          "en": "PAF!"
+        },
+        {
+          "id": "ep24-p01-b06",
+          "x": 46.29,
+          "y": 69.97,
+          "w": 12.97,
+          "h": 1.67,
+          "fr": "Destruction ?",
+          "en": "Destruction?"
+        },
+        {
+          "id": "ep24-p01-b07",
+          "x": 68.59,
+          "y": 68.99,
+          "w": 31.41,
+          "h": 11.3,
+          "fr": "Le prochain conseil des Trois Lunes approche, et tes examens aussi. Étudie ! Apprends ! Travaille !! ET ARRÊTE DE TE DISTRAIRE AVEC CES IDÉES STUPIDES !!!",
+          "en": "The next council of The Three Moons is approaching and so are your exams. Learn! Learn! LEARN!!! AND STOP DISTRACTING YOURSELF WITH THESE FOOLISH IDEAS!!!"
+        },
+        {
+          "id": "ep24-p01-b08",
+          "x": 3.03,
+          "y": 81.72,
+          "w": 14.96,
+          "h": 8.09,
+          "fr": "Tu ferais mieux de travailler à tes « sorts de destruction » !",
+          "en": "You'd better focus on studying your “Spells of Destruction”!"
+        },
+        {
+          "id": "ep24-p01-b09",
+          "x": 42.62,
+          "y": 91.15,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Pourquoi pas des sorts de création, pour changer ?",
+          "en": "Why not learn spells of creation instead?"
+        },
+        {
+          "id": "ep24-p01-b10",
+          "x": 45.85,
+          "y": 87.0,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "À cette période de l'année ?",
+          "en": "At this time of year?"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E24P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/en_Pepper-and-Carrot_by-David-Revoy_E24P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep24-p02-b01",
+          "x": 75.87,
+          "y": 8.21,
+          "w": 9.95,
+          "h": 6.62,
+          "fr": "Blam !",
+          "en": "Slam!"
+        },
+        {
+          "id": "ep24-p02-b02",
+          "x": 13.41,
+          "y": 15.2,
+          "w": 3.11,
+          "h": 1.5,
+          "fr": "Ffff",
+          "en": "Ffff"
+        },
+        {
+          "id": "ep24-p02-b03",
+          "x": 60.06,
+          "y": 17.16,
+          "w": 2.02,
+          "h": 1.5,
+          "fr": "tap",
+          "en": "tap"
+        },
+        {
+          "id": "ep24-p02-b04",
+          "x": 6.83,
+          "y": 27.63,
+          "w": 12.14,
+          "h": 1.67,
+          "fr": "Grrrrr… !!!",
+          "en": "Grrrrr...!!!"
+        },
+        {
+          "id": "ep24-p02-b05",
+          "x": 34.77,
+          "y": 28.3,
+          "w": 12.97,
+          "h": 4.88,
+          "fr": "Un hiver sans arbre de l'Unité ?",
+          "en": "A winter without a Unity Tree?!"
+        },
+        {
+          "id": "ep24-p02-b06",
+          "x": 37.33,
+          "y": 34.14,
+          "w": 9.73,
+          "h": 1.93,
+          "fr": "Jamais !",
+          "en": "Never!"
+        },
+        {
+          "id": "ep24-p02-b07",
+          "x": 81.06,
+          "y": 29.43,
+          "w": 14.96,
+          "h": 8.09,
+          "fr": "Et pourquoi ne pas utiliser la magie pour le fabriquer moi-même ?",
+          "en": "Why don't I make my own tree from scratch with magic?!"
+        },
+        {
+          "id": "ep24-p02-b08",
+          "x": 2.95,
+          "y": 63.2,
+          "w": 19.95,
+          "h": 8.09,
+          "fr": "Hé ! Je pourrais même combiner les magies d'Hippiah et de Chaosah, une première !",
+          "en": "Hey! I might even combine Hippiah and Chaosah magic together for the first time!"
+        },
+        {
+          "id": "ep24-p02-b09",
+          "x": 26.54,
+          "y": 67.97,
+          "w": 17.96,
+          "h": 8.09,
+          "fr": "Un grand arbre vert, tout plein d'étoiles et de mini-systèmes solaires !",
+          "en": "A big green tree, lit by stars and mini solar systems!"
+        },
+        {
+          "id": "ep24-p02-b10",
+          "x": 72.78,
+          "y": 63.88,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "Mais hors de question de pratiquer ce type de magie ici…",
+          "en": "But there's no way I can do this type of magic here..."
+        },
+        {
+          "id": "ep24-p02-b11",
+          "x": 33.41,
+          "y": 79.93,
+          "w": 8.98,
+          "h": 4.76,
+          "fr": "Mais oui, ça serait parfait !",
+          "en": "Aww! It would be perfect!"
+        },
+        {
+          "id": "ep24-p02-b12",
+          "x": 51.85,
+          "y": 91.08,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Et surtout",
+          "en": "And it would be"
+        },
+        {
+          "id": "ep24-p02-b13",
+          "x": 70.66,
+          "y": 89.64,
+          "w": 24.94,
+          "h": 6.49,
+          "fr": "… Mes marraines verraient immédiatement que je n'étudie pas mes « sorts de destruction ».",
+          "en": "...my godmothers would immediately notice if I'm not studying my “Spells of Destruction”."
+        },
+        {
+          "id": "ep24-p02-b14",
+          "x": 48.92,
+          "y": 92.19,
+          "w": 15.94,
+          "h": 2.77,
+          "fr": "créatif !",
+          "en": "creative!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E24P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/en_Pepper-and-Carrot_by-David-Revoy_E24P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep24-p03-b01",
+          "x": 28.11,
+          "y": 3.25,
+          "w": 30.93,
+          "h": 8.09,
+          "fr": "Oui ! Au chapitre sur les \"sorts de destruction\", Thym recommande de les pratiquer dans une microdimension. Et il y a des avertissements...",
+          "en": "Yes! In the chapter on “Spells of Destruction”, Thyme recommends trying them in a micro-dimension. But look at all these warnings:"
+        },
+        {
+          "id": "ep24-p03-b02",
+          "x": 4.5,
+          "y": 6.65,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "Si je me souviens bien…",
+          "en": "I think I remember..."
+        },
+        {
+          "id": "ep24-p03-b03",
+          "x": 6.43,
+          "y": 4.16,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Quoique…",
+          "en": "Unless..."
+        },
+        {
+          "id": "ep24-p03-b04",
+          "x": 62.93,
+          "y": 4.07,
+          "w": 24.46,
+          "h": 4.88,
+          "fr": "« NE PAS dépenser tout son Réa en créant la microdimension. »",
+          "en": "“DO NOT spend all your Rea in the creation of the micro-dimension.”"
+        },
+        {
+          "id": "ep24-p03-b05",
+          "x": 63.45,
+          "y": 4.09,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "Hm…",
+          "en": "Mm..."
+        },
+        {
+          "id": "ep24-p03-b06",
+          "x": 74.67,
+          "y": 10.55,
+          "w": 24.28,
+          "h": 6.49,
+          "fr": "« Pour des raisons de sécurité, NE PAS ramener les résultats avec vous. »",
+          "en": "“DO NOT bring the results back, for safety reasons.”"
+        },
+        {
+          "id": "ep24-p03-b07",
+          "x": 82.54,
+          "y": 8.05,
+          "w": 14.54,
+          "h": 1.52,
+          "fr": "Naturellement...",
+          "en": "Naturally."
+        },
+        {
+          "id": "ep24-p03-b08",
+          "x": 82.22,
+          "y": 18.05,
+          "w": 13.97,
+          "h": 1.67,
+          "fr": "Pff… Évident !",
+          "en": "Pff... Obvious!"
+        },
+        {
+          "id": "ep24-p03-b09",
+          "x": 5.49,
+          "y": 22.05,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "Shrr",
+          "en": "Shrr"
+        },
+        {
+          "id": "ep24-p03-b10",
+          "x": 70.43,
+          "y": 27.56,
+          "w": 28.62,
+          "h": 3.28,
+          "fr": "…PERSONNE ne peut voir ce que vous faites ! »",
+          "en": "...no one can see what you are doing!”"
+        },
+        {
+          "id": "ep24-p03-b11",
+          "x": 74.6,
+          "y": 23.5,
+          "w": 19.64,
+          "h": 3.28,
+          "fr": "« N'espérer AUCUNE aide extérieure…",
+          "en": "“DO NOT expect any assistance from outside of the micro-dimension..."
+        },
+        {
+          "id": "ep24-p03-b12",
+          "x": 80.57,
+          "y": 20.83,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Ah, voilà !",
+          "en": "Here it is!"
+        },
+        {
+          "id": "ep24-p03-b13",
+          "x": 10.28,
+          "y": 36.67,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Personne ?",
+          "en": "No one?"
+        },
+        {
+          "id": "ep24-p03-b14",
+          "x": 12.47,
+          "y": 38.68,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Vraiment !?",
+          "en": "Really!?"
+        },
+        {
+          "id": "ep24-p03-b15",
+          "x": 12.95,
+          "y": 40.86,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "C'est parfait !",
+          "en": "That's perfect!"
+        },
+        {
+          "id": "ep24-p03-b16",
+          "x": 57.88,
+          "y": 36.5,
+          "w": 12.59,
+          "h": 3.42,
+          "fr": "ShiiING",
+          "en": "ShiiING"
+        },
+        {
+          "id": "ep24-p03-b17",
+          "x": 16.56,
+          "y": 44.54,
+          "w": 11.97,
+          "h": 1.67,
+          "fr": "Au travail !",
+          "en": "Let's get to work!"
+        },
+        {
+          "id": "ep24-p03-b18",
+          "x": 44.32,
+          "y": 58.58,
+          "w": 15.74,
+          "h": 4.09,
+          "fr": "Schplomp !!",
+          "en": "SCHwoomp!!"
+        },
+        {
+          "id": "ep24-p03-b19",
+          "x": 26.38,
+          "y": 63.13,
+          "w": 15.96,
+          "h": 4.88,
+          "fr": "Ça ne serait pas le bruit d'une microdimension ?",
+          "en": "Did Pepper just create a micro-dimension?"
+        },
+        {
+          "id": "ep24-p03-b20",
+          "x": 63.65,
+          "y": 65.58,
+          "w": 26.93,
+          "h": 6.49,
+          "fr": "J'espère que Pepper a bien compris mes avertissements, dans le chapitre sur les « sorts de destruction »…",
+          "en": "I hope she understood all of those warnings I wrote in that chapter about “Spells of Destruction”."
+        },
+        {
+          "id": "ep24-p03-b21",
+          "x": 68.58,
+          "y": 63.1,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "Bien !",
+          "en": "Good!"
+        },
+        {
+          "id": "ep24-p03-b22",
+          "x": 47.44,
+          "y": 83.97,
+          "w": 5.99,
+          "h": 1.5,
+          "fr": "Le KOMONAN",
+          "en": "The KOMONAN"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E24P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/en_Pepper-and-Carrot_by-David-Revoy_E24P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep24-p04-b01",
+          "x": 3.24,
+          "y": 9.02,
+          "w": 27.93,
+          "h": 8.09,
+          "fr": "C'est comme un conteneur isolé du reste du monde, avec seulement la partie de la bibliothèque dont j'ai besoin.",
+          "en": "It's like a container, with only the part of the library that I need. And it's totally isolated from our own reality."
+        },
+        {
+          "id": "ep24-p04-b02",
+          "x": 9.98,
+          "y": 6.2,
+          "w": 10.8,
+          "h": 2.26,
+          "fr": "Génial !",
+          "en": "So cool!"
+        },
+        {
+          "id": "ep24-p04-b03",
+          "x": 76.62,
+          "y": 46.94,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "L'endroit idéal pour tester mes sorts !",
+          "en": "It's the perfect sandbox for testing spells."
+        },
+        {
+          "id": "ep24-p04-b04",
+          "x": 4.71,
+          "y": 58.16,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Et maintenant, mon chef-d'œuvre !",
+          "en": "Time to focus on my masterpiece!"
+        },
+        {
+          "id": "ep24-p04-b05",
+          "x": 29.8,
+          "y": 59.53,
+          "w": 14.45,
+          "h": 3.93,
+          "fr": "PLooumm !!",
+          "en": "PLOooom!!"
+        },
+        {
+          "id": "ep24-p04-b06",
+          "x": 55.36,
+          "y": 58.95,
+          "w": 13.15,
+          "h": 3.76,
+          "fr": "Blourf !!",
+          "en": "Dhoooff!!"
+        },
+        {
+          "id": "ep24-p04-b07",
+          "x": 78.33,
+          "y": 58.38,
+          "w": 13.15,
+          "h": 3.76,
+          "fr": "Chting !!",
+          "en": "Chting!!"
+        },
+        {
+          "id": "ep24-p04-b08",
+          "x": 73.46,
+          "y": 63.2,
+          "w": 22.94,
+          "h": 3.28,
+          "fr": "Oui ! Il est bien, mais un peu trop petit.",
+          "en": "Yes! It looks good, but it's too small..."
+        },
+        {
+          "id": "ep24-p04-b09",
+          "x": 91.37,
+          "y": 75.55,
+          "w": 3.06,
+          "h": 2.38,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep24-p04-b10",
+          "x": 17.6,
+          "y": 84.18,
+          "w": 9.78,
+          "h": 4.27,
+          "fr": "ShiiING",
+          "en": "ShiiING"
+        },
+        {
+          "id": "ep24-p04-b11",
+          "x": 32.13,
+          "y": 93.69,
+          "w": 13.97,
+          "h": 1.67,
+          "fr": "Hum… euh, nan.",
+          "en": "Heh. Uh, nope."
+        },
+        {
+          "id": "ep24-p04-b12",
+          "x": 58.89,
+          "y": 93.94,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Beurk !",
+          "en": "Ewww!"
+        },
+        {
+          "id": "ep24-p04-b13",
+          "x": 78.41,
+          "y": 92.71,
+          "w": 12.25,
+          "h": 3.22,
+          "fr": "CARROT ! PAS TOUCHE !",
+          "en": "CARROT! DON'T TOUCH IT!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E24P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/en_Pepper-and-Carrot_by-David-Revoy_E24P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep24-p05-b01",
+          "x": 21.4,
+          "y": 2.62,
+          "w": 13.15,
+          "h": 3.76,
+          "fr": "FFloum !!",
+          "en": "Plooom!!"
+        },
+        {
+          "id": "ep24-p05-b02",
+          "x": 36.29,
+          "y": 4.17,
+          "w": 26.93,
+          "h": 3.28,
+          "fr": "Hop ! À la bonne taille. Maintenant il est parfait !",
+          "en": "There! Re-sized it. Now it looks perfect!"
+        },
+        {
+          "id": "ep24-p05-b03",
+          "x": 39.67,
+          "y": 9.21,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Je ne vois aucun mal à ramener cet arbre dans le monde réel…",
+          "en": "I don't see any harm in bringing this tree out of this micro-dimension."
+        },
+        {
+          "id": "ep24-p05-b04",
+          "x": 69.99,
+          "y": 6.81,
+          "w": 23.94,
+          "h": 6.49,
+          "fr": "C'est juste un arbre de l'Unité, ce n'est pas comme si c'était un « sort de destruction ».",
+          "en": "It's just a Unity Tree; It's not like it's a “Spell of Destruction”."
+        },
+        {
+          "id": "ep24-p05-b05",
+          "x": 2.32,
+          "y": 67.82,
+          "w": 18.95,
+          "h": 11.3,
+          "fr": "Il est temps de déployer cette microdimension dans la réalité, qu'elles voient combien le Chaos peut être créatif !",
+          "en": "it's time to deploy this micro-dimension into reality and show them how creative The Chaos can be!"
+        },
+        {
+          "id": "ep24-p05-b06",
+          "x": 8.12,
+          "y": 65.18,
+          "w": 4.99,
+          "h": 1.67,
+          "fr": "Bon !",
+          "en": "Alright,"
+        },
+        {
+          "id": "ep24-p05-b07",
+          "x": 54.18,
+          "y": 62.52,
+          "w": 12.15,
+          "h": 3.07,
+          "fr": "Bloum !!",
+          "en": "DOooong!!"
+        },
+        {
+          "id": "ep24-p05-b08",
+          "x": 59.02,
+          "y": 67.2,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "Hum, Pepper est de retour.",
+          "en": "Mmm... Pepper is back."
+        },
+        {
+          "id": "ep24-p05-b09",
+          "x": 58.51,
+          "y": 71.71,
+          "w": 25.94,
+          "h": 4.88,
+          "fr": "Félicitations, Cayenne. Tes méthodes éducatives auront porté leurs fruits.",
+          "en": "Bravo, Cayenne. Your educational methods are finally giving us results."
+        },
+        {
+          "id": "ep24-p05-b10",
+          "x": 3.73,
+          "y": 80.89,
+          "w": 12.97,
+          "h": 4.88,
+          "fr": "J'ai hâte de voir leurs têtes !",
+          "en": "I can't wait to see the look on their faces!"
+        },
+        {
+          "id": "ep24-p05-b11",
+          "x": 45.79,
+          "y": 86.27,
+          "w": 6.4,
+          "h": 1.79,
+          "fr": "Le KOMONAN",
+          "en": "The KOMONAN"
+        },
+        {
+          "id": "ep24-p05-b12",
+          "x": 56.97,
+          "y": 88.5,
+          "w": 11.97,
+          "h": 3.28,
+          "fr": "Merci, Maître Thym.",
+          "en": "Thank you, headmistress."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E24P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/en_Pepper-and-Carrot_by-David-Revoy_E24P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep24-p06-b01",
+          "x": 30.76,
+          "y": 4.67,
+          "w": 8.89,
+          "h": 2.05,
+          "fr": "CARROT !",
+          "en": "CARROT!"
+        },
+        {
+          "id": "ep24-p06-b02",
+          "x": 36.08,
+          "y": 7.7,
+          "w": 15.96,
+          "h": 4.88,
+          "fr": "Je vais chercher Thym, Cayenne et Cumin.",
+          "en": "I'll be back in a few minutes with Thyme, Cayenne and Cumin."
+        },
+        {
+          "id": "ep24-p06-b03",
+          "x": 46.67,
+          "y": 12.87,
+          "w": 8.98,
+          "h": 4.88,
+          "fr": "Ne touche à rien, compris ?",
+          "en": "Don't do anything with that tree until I get back, OK?"
+        },
+        {
+          "id": "ep24-p06-b04",
+          "x": 42.65,
+          "y": 34.94,
+          "w": 3.82,
+          "h": 2.6,
+          "fr": "BRRrrr",
+          "en": "BRRrrr"
+        },
+        {
+          "id": "ep24-p06-b05",
+          "x": 38.42,
+          "y": 41.56,
+          "w": 3.78,
+          "h": 2.68,
+          "fr": "BRRrrr",
+          "en": "BRRrrr"
+        },
+        {
+          "id": "ep24-p06-b06",
+          "x": 55.27,
+          "y": 37.85,
+          "w": 4.68,
+          "h": 1.8,
+          "fr": "BRRrrr",
+          "en": "BRRrrr"
+        },
+        {
+          "id": "ep24-p06-b07",
+          "x": 72.25,
+          "y": 39.0,
+          "w": 20.2,
+          "h": 6.39,
+          "fr": "Frrouff !!",
+          "en": "Shroof!!"
+        },
+        {
+          "id": "ep24-p06-b08",
+          "x": 36.64,
+          "y": 45.27,
+          "w": 3.91,
+          "h": 2.09,
+          "fr": "BRRrrr",
+          "en": "BRRrrr"
+        },
+        {
+          "id": "ep24-p06-b09",
+          "x": 59.11,
+          "y": 44.44,
+          "w": 3.27,
+          "h": 1.5,
+          "fr": "BRRr",
+          "en": "BRRr"
+        },
+        {
+          "id": "ep24-p06-b10",
+          "x": 61.02,
+          "y": 47.1,
+          "w": 3.27,
+          "h": 1.5,
+          "fr": "BRrr",
+          "en": "BRrr"
+        },
+        {
+          "id": "ep24-p06-b11",
+          "x": 61.26,
+          "y": 58.33,
+          "w": 3.06,
+          "h": 2.38,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep24-p06-b12",
+          "x": 89.35,
+          "y": 58.01,
+          "w": 3.06,
+          "h": 2.38,
+          "fr": "!!",
+          "en": "!!"
+        },
+        {
+          "id": "ep24-p06-b13",
+          "x": 11.59,
+          "y": 64.54,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "Je reviens tout de suite !",
+          "en": "OK, I'll be back soon!"
+        },
+        {
+          "id": "ep24-p06-b14",
+          "x": 18.75,
+          "y": 72.71,
+          "w": 5.48,
+          "h": 2.3,
+          "fr": "CRRr",
+          "en": "BRRr"
+        },
+        {
+          "id": "ep24-p06-b15",
+          "x": 23.04,
+          "y": 72.62,
+          "w": 8.05,
+          "h": 2.8,
+          "fr": "FRRrrrr",
+          "en": "BRRrrrr"
+        },
+        {
+          "id": "ep24-p06-b16",
+          "x": 59.2,
+          "y": 73.6,
+          "w": 27.93,
+          "h": 4.88,
+          "fr": "Préparez-vous à être stupéfaites et abasourdies ! Ce sera une première.",
+          "en": "Prepare to be amazed and astounded! You've never seen anything quite like this."
+        },
+        {
+          "id": "ep24-p06-b17",
+          "x": 35.07,
+          "y": 77.85,
+          "w": 2.89,
+          "h": 1.71,
+          "fr": "!!",
+          "en": "!!"
+        },
+        {
+          "id": "ep24-p06-b18",
+          "x": 63.19,
+          "y": 79.98,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "Suivez-moi à l'étage pour admirer…",
+          "en": "Please follow me upstairs to see..."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E24P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep24_The-Unity-Tree/low-res/en_Pepper-and-Carrot_by-David-Revoy_E24P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep24-p07-b01",
+          "x": 1.52,
+          "y": 2.08,
+          "w": 44.56,
+          "h": 8.82,
+          "fr": "Chrouff !!",
+          "en": "Shroooof!!"
+        },
+        {
+          "id": "ep24-p07-b02",
+          "x": 84.82,
+          "y": 14.08,
+          "w": 7.01,
+          "h": 3.47,
+          "fr": "?!!",
+          "en": "?!!"
+        },
+        {
+          "id": "ep24-p07-b03",
+          "x": 62.94,
+          "y": 24.85,
+          "w": 15.47,
+          "h": 7.79,
+          "fr": "CRACK !!!",
+          "en": "CRASH!!!"
+        },
+        {
+          "id": "ep24-p07-b04",
+          "x": 28.67,
+          "y": 34.15,
+          "w": 17.06,
+          "h": 8.18,
+          "fr": "Piouww !!!",
+          "en": "Fooom!!!"
+        },
+        {
+          "id": "ep24-p07-b05",
+          "x": 44.74,
+          "y": 64.74,
+          "w": 24.94,
+          "h": 4.88,
+          "fr": "Il semblerait que j'aie découvert un nouveau « sort de destruction » !",
+          "en": "It seems I studied the “Spells of Destruction” after all!"
+        },
+        {
+          "id": "ep24-p07-b06",
+          "x": 43.76,
+          "y": 97.09,
+          "w": 11.95,
+          "h": 2.8,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1461 @@
+{
+  "id": "ep06",
+  "number": 6,
+  "slug": "ep06_The-Potion-Contest",
+  "titleFr": "Le concours de potion",
+  "titleEn": "The Potion Contest",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06.jpg",
+  "pageCount": 9,
+  "bubbleCount": 152,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E06P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep06-p01-b01",
+          "x": 3.17,
+          "y": 26.68,
+          "w": 22.04,
+          "h": 5.0,
+          "fr": "Oh zut, je me suis encore couchée sans fermer la fenêtre...",
+          "en": "Oh shoot, I fell asleep with the window open, again..."
+        },
+        {
+          "id": "ep06-p01-b02",
+          "x": 10.29,
+          "y": 38.4,
+          "w": 15.87,
+          "h": 1.63,
+          "fr": "... mais quel vent !",
+          "en": "...it's so windy..."
+        },
+        {
+          "id": "ep06-p01-b03",
+          "x": 11.93,
+          "y": 47.14,
+          "w": 22.04,
+          "h": 5.0,
+          "fr": "... et pourquoi je vois Komona par la fenêtre ?",
+          "en": "...and why can I see Komona through the window?"
+        },
+        {
+          "id": "ep06-p01-b04",
+          "x": 33.48,
+          "y": 61.74,
+          "w": 9.68,
+          "h": 4.45,
+          "fr": "KOMONA !",
+          "en": "KOMONA!"
+        },
+        {
+          "id": "ep06-p01-b05",
+          "x": 46.27,
+          "y": 60.73,
+          "w": 12.23,
+          "h": 4.13,
+          "fr": "Le concours de potions !",
+          "en": "The Potion Contest!"
+        },
+        {
+          "id": "ep06-p01-b06",
+          "x": 61.68,
+          "y": 61.1,
+          "w": 21.44,
+          "h": 6.99,
+          "fr": "J'ai... j'ai dû m'endormir sans le faire exprès !",
+          "en": "I must've... must've accidentally fallen asleep!"
+        },
+        {
+          "id": "ep06-p01-b07",
+          "x": 44.93,
+          "y": 81.07,
+          "w": 13.81,
+          "h": 3.0,
+          "fr": "... mais ?",
+          "en": "...but?"
+        },
+        {
+          "id": "ep06-p01-b08",
+          "x": 62.14,
+          "y": 81.12,
+          "w": 13.81,
+          "h": 4.75,
+          "fr": "Où je suis là ?!?",
+          "en": "Where am I ?!?"
+        },
+        {
+          "id": "ep06-p01-b09",
+          "x": 57.76,
+          "y": 84.93,
+          "w": 8.79,
+          "h": 3.75,
+          "fr": "coi",
+          "en": "qua"
+        },
+        {
+          "id": "ep06-p01-b10",
+          "x": 59.39,
+          "y": 84.33,
+          "w": 8.79,
+          "h": 3.75,
+          "fr": "N ?",
+          "en": "cK?"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E06P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep06-p02-b01",
+          "x": 0.0,
+          "y": 18.77,
+          "w": 55.34,
+          "h": 6.09,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep06-p02-b02",
+          "x": 27.73,
+          "y": 51.73,
+          "w": 22.31,
+          "h": 7.64,
+          "fr": "Carrot ! T'es trop mignon d'avoir pensé à m'emmener au concours !",
+          "en": "Carrot! You're so cute to have thought of bringing me to the Contest!"
+        },
+        {
+          "id": "ep06-p02-b03",
+          "x": 56.87,
+          "y": 71.07,
+          "w": 28.33,
+          "h": 3.78,
+          "fr": "Ma-gni-fi-que !",
+          "en": "Fan-tas-tic!"
+        },
+        {
+          "id": "ep06-p02-b04",
+          "x": 70.71,
+          "y": 76.92,
+          "w": 21.96,
+          "h": 9.69,
+          "fr": "Tu as même pensé à prendre une potion, mes vêtements, et mon chapeau...",
+          "en": "You even thought of bringing a potion, my clothes, and my hat..."
+        },
+        {
+          "id": "ep06-p02-b05",
+          "x": 71.84,
+          "y": 87.41,
+          "w": 21.96,
+          "h": 9.69,
+          "fr": "... Voyons voir quelle potion tu as prise...",
+          "en": "...let's see which potion you brought..."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E06P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep06-p03-b01",
+          "x": 4.98,
+          "y": 24.17,
+          "w": 56.17,
+          "h": 8.38,
+          "fr": "QUOI ?!!",
+          "en": "WHAT?!!"
+        },
+        {
+          "id": "ep06-p03-b02",
+          "x": 16.26,
+          "y": 54.61,
+          "w": 22.81,
+          "h": 8.3,
+          "fr": "Je déclare, en tant que Maire de Komona, le concours de potions ouvert !",
+          "en": "As Mayor of Komona, I declare the potion contest... Open!"
+        },
+        {
+          "id": "ep06-p03-b03",
+          "x": 10.58,
+          "y": 67.17,
+          "w": 24.9,
+          "h": 9.13,
+          "fr": "Notre ville est très honorée d'accueillir pas moins de quatre sorcières pour cette première.",
+          "en": "Our town is delighted to welcome no fewer than four witches for this first edition."
+        },
+        {
+          "id": "ep06-p03-b04",
+          "x": 48.62,
+          "y": 68.41,
+          "w": 50.09,
+          "h": 6.41,
+          "fr": "Concours de Potions de Komona",
+          "en": "Komona Potion Contest"
+        },
+        {
+          "id": "ep06-p03-b05",
+          "x": 16.56,
+          "y": 77.98,
+          "w": 29.13,
+          "h": 10.67,
+          "fr": "Merci d'applaudir bien fort nos candidates...",
+          "en": "Please give a"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E06P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep06-p04-b01",
+          "x": 4.55,
+          "y": 3.39,
+          "w": 26.8,
+          "h": 8.39,
+          "fr": "Venue du grand pays de l'Union des Technologistes, quelle joie d'avoir parmi nous la ravissante et ingénieuse :",
+          "en": "All the way from the great Technologist's Union, it's an honor to welcome the ravishing and ingenious"
+        },
+        {
+          "id": "ep06-p04-b02",
+          "x": 31.57,
+          "y": 3.46,
+          "w": 18.39,
+          "h": 13.74,
+          "fr": "... sans oublier notre fille du pays, la sorcière de Komona en personne :",
+          "en": "...not to forget our local girl, Komona's very own witch"
+        },
+        {
+          "id": "ep06-p04-b03",
+          "x": 50.53,
+          "y": 3.26,
+          "w": 19.44,
+          "h": 10.87,
+          "fr": "... notre troisième participante nous vient du pays des Lunes couchantes :",
+          "en": "...Our third participant comes to us from the lands of the setting moons,"
+        },
+        {
+          "id": "ep06-p04-b04",
+          "x": 72.41,
+          "y": 3.38,
+          "w": 22.47,
+          "h": 12.51,
+          "fr": "... enfin, notre dernière participante qui nous vient de la forêt de Bout-un-Cureuil :",
+          "en": "...and finally, our last participant, from the forest of Squirrel's End,"
+        },
+        {
+          "id": "ep06-p04-b05",
+          "x": 3.38,
+          "y": 10.46,
+          "w": 25.35,
+          "h": 4.47,
+          "fr": "Coriandre !",
+          "en": "Coriander!"
+        },
+        {
+          "id": "ep06-p04-b06",
+          "x": 28.03,
+          "y": 10.66,
+          "w": 25.35,
+          "h": 4.47,
+          "fr": "Safran !",
+          "en": "Saffron!"
+        },
+        {
+          "id": "ep06-p04-b07",
+          "x": 47.6,
+          "y": 10.48,
+          "w": 25.35,
+          "h": 4.47,
+          "fr": "Shichimi !",
+          "en": "Shichimi!"
+        },
+        {
+          "id": "ep06-p04-b08",
+          "x": 71.68,
+          "y": 10.46,
+          "w": 25.35,
+          "h": 4.47,
+          "fr": "Pepper !",
+          "en": "Pepper!"
+        },
+        {
+          "id": "ep06-p04-b09",
+          "x": 3.86,
+          "y": 46.87,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "Que le concours commence !",
+          "en": "Let the games begin!"
+        },
+        {
+          "id": "ep06-p04-b10",
+          "x": 22.6,
+          "y": 51.26,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "Le vote se fera à l'applaudimètre !",
+          "en": "The vote will be by applaud-o-meter"
+        },
+        {
+          "id": "ep06-p04-b11",
+          "x": 9.89,
+          "y": 60.81,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Et tout d'abord, place à la démonstration de Coriandre.",
+          "en": "First up, Coriander's demonstration"
+        },
+        {
+          "id": "ep06-p04-b12",
+          "x": 36.31,
+          "y": 61.67,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "... plus besoin d'avoir peur de la mort grâce à...",
+          "en": "...fear death no more, thanks to my..."
+        },
+        {
+          "id": "ep06-p04-b13",
+          "x": 60.2,
+          "y": 62.97,
+          "w": 32.31,
+          "h": 5.3,
+          "fr": "ZOMBIFICATION !",
+          "en": "ZOMBIFICATION!"
+        },
+        {
+          "id": "ep06-p04-b14",
+          "x": 64.69,
+          "y": 61.13,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": ".. ma Potion de",
+          "en": "...Potion of"
+        },
+        {
+          "id": "ep06-p04-b15",
+          "x": 19.76,
+          "y": 70.11,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "Mesdames et Messieurs...",
+          "en": "Ladies & Gentlemen..."
+        },
+        {
+          "id": "ep06-p04-b16",
+          "x": 60.07,
+          "y": 85.42,
+          "w": 10.47,
+          "h": 8.42,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b17",
+          "x": 61.6,
+          "y": 87.32,
+          "w": 12.01,
+          "h": 6.95,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b18",
+          "x": 64.75,
+          "y": 84.78,
+          "w": 10.41,
+          "h": 8.3,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b19",
+          "x": 66.02,
+          "y": 89.11,
+          "w": 10.47,
+          "h": 8.42,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b20",
+          "x": 70.49,
+          "y": 87.84,
+          "w": 10.47,
+          "h": 8.42,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b21",
+          "x": 73.53,
+          "y": 88.96,
+          "w": 12.24,
+          "h": 9.4,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b22",
+          "x": 74.8,
+          "y": 87.52,
+          "w": 8.51,
+          "h": 6.88,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b23",
+          "x": 78.63,
+          "y": 88.17,
+          "w": 8.51,
+          "h": 6.88,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b24",
+          "x": 79.33,
+          "y": 89.28,
+          "w": 10.47,
+          "h": 8.42,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b25",
+          "x": 82.6,
+          "y": 87.51,
+          "w": 8.26,
+          "h": 6.8,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b26",
+          "x": 83.78,
+          "y": 89.96,
+          "w": 8.26,
+          "h": 6.8,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b27",
+          "x": 87.38,
+          "y": 86.78,
+          "w": 12.24,
+          "h": 9.4,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b28",
+          "x": 90.27,
+          "y": 84.77,
+          "w": 9.73,
+          "h": 8.95,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p04-b29",
+          "x": 92.22,
+          "y": 87.89,
+          "w": 7.78,
+          "h": 6.8,
+          "fr": "Clap",
+          "en": "Clap"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E06P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep06-p05-b01",
+          "x": 0.0,
+          "y": 2.98,
+          "w": 27.86,
+          "h": 4.58,
+          "fr": "FANTASTIQUE !",
+          "en": "FANTASTIC!"
+        },
+        {
+          "id": "ep06-p05-b02",
+          "x": 3.81,
+          "y": 4.89,
+          "w": 10.41,
+          "h": 8.3,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b03",
+          "x": 7.47,
+          "y": 5.61,
+          "w": 10.47,
+          "h": 8.42,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b04",
+          "x": 12.36,
+          "y": 6.12,
+          "w": 12.01,
+          "h": 6.95,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b05",
+          "x": 13.49,
+          "y": 5.11,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Coriandre défie la mort elle-même avec cette potion mi-ra-cu-leu-se !",
+          "en": "Coriander defies death itself with this mi-ra-cu-lous potion!"
+        },
+        {
+          "id": "ep06-p05-b06",
+          "x": 15.63,
+          "y": 8.56,
+          "w": 10.47,
+          "h": 8.42,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b07",
+          "x": 20.91,
+          "y": 7.45,
+          "w": 10.47,
+          "h": 8.42,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b08",
+          "x": 25.11,
+          "y": 8.61,
+          "w": 8.51,
+          "h": 6.88,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b09",
+          "x": 31.36,
+          "y": 8.53,
+          "w": 8.51,
+          "h": 6.88,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b10",
+          "x": 36.47,
+          "y": 8.16,
+          "w": 10.47,
+          "h": 8.42,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b11",
+          "x": 41.25,
+          "y": 9.5,
+          "w": 8.26,
+          "h": 6.8,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b12",
+          "x": 44.63,
+          "y": 9.66,
+          "w": 8.26,
+          "h": 6.8,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b13",
+          "x": 48.92,
+          "y": 6.98,
+          "w": 12.24,
+          "h": 9.4,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b14",
+          "x": 53.99,
+          "y": 9.32,
+          "w": 8.26,
+          "h": 6.8,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b15",
+          "x": 57.71,
+          "y": 9.25,
+          "w": 9.27,
+          "h": 6.82,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b16",
+          "x": 61.67,
+          "y": 10.24,
+          "w": 7.65,
+          "h": 5.95,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b17",
+          "x": 9.07,
+          "y": 18.69,
+          "w": 20.25,
+          "h": 7.51,
+          "fr": "... mais enfin, gardez vos applaudissements, peuple de Komona !",
+          "en": "...but please, save your applause, people of Komona!"
+        },
+        {
+          "id": "ep06-p05-b18",
+          "x": 20.22,
+          "y": 24.12,
+          "w": 29.53,
+          "h": 3.14,
+          "fr": "MA",
+          "en": "MY"
+        },
+        {
+          "id": "ep06-p05-b19",
+          "x": 21.74,
+          "y": 23.98,
+          "w": 19.28,
+          "h": 3.24,
+          "fr": "car voici",
+          "en": "Because here is"
+        },
+        {
+          "id": "ep06-p05-b20",
+          "x": 21.74,
+          "y": 25.7,
+          "w": 19.28,
+          "h": 3.24,
+          "fr": "potion.",
+          "en": "Potion!"
+        },
+        {
+          "id": "ep06-p05-b21",
+          "x": 68.27,
+          "y": 27.28,
+          "w": 26.24,
+          "h": 12.86,
+          "fr": "La vraie potion que vous attendez tous : celle qui peut impressionner tous vos voisins...",
+          "en": "The real potion you've all been waiting for: the one which will amaze your neighbors..."
+        },
+        {
+          "id": "ep06-p05-b22",
+          "x": 78.31,
+          "y": 34.81,
+          "w": 19.28,
+          "h": 7.23,
+          "fr": "... les rendre jaloux !",
+          "en": "...make them jealous!"
+        },
+        {
+          "id": "ep06-p05-b23",
+          "x": 19.92,
+          "y": 41.85,
+          "w": 30.73,
+          "h": 10.66,
+          "fr": "... tout ceci est désormais possible par l'application d'une simple goutte de ma...",
+          "en": "...all this is possible with the simple application of a single drop of my..."
+        },
+        {
+          "id": "ep06-p05-b24",
+          "x": 53.38,
+          "y": 42.92,
+          "w": 41.47,
+          "h": 5.3,
+          "fr": "BOURGEOISIE !",
+          "en": "POSHNESS!"
+        },
+        {
+          "id": "ep06-p05-b25",
+          "x": 59.8,
+          "y": 41.04,
+          "w": 20.25,
+          "h": 3.24,
+          "fr": "... potion de",
+          "en": "...Potion of"
+        },
+        {
+          "id": "ep06-p05-b26",
+          "x": 55.42,
+          "y": 64.94,
+          "w": 18.02,
+          "h": 9.79,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b27",
+          "x": 56.26,
+          "y": 61.42,
+          "w": 15.72,
+          "h": 11.85,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b28",
+          "x": 61.93,
+          "y": 64.39,
+          "w": 15.62,
+          "h": 11.68,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b29",
+          "x": 64.48,
+          "y": 66.32,
+          "w": 15.72,
+          "h": 11.85,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b30",
+          "x": 71.18,
+          "y": 66.2,
+          "w": 12.77,
+          "h": 9.69,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b31",
+          "x": 76.11,
+          "y": 67.53,
+          "w": 12.77,
+          "h": 9.69,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b32",
+          "x": 84.39,
+          "y": 67.33,
+          "w": 12.39,
+          "h": 9.57,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b33",
+          "x": 90.15,
+          "y": 64.75,
+          "w": 9.85,
+          "h": 12.6,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b34",
+          "x": 90.37,
+          "y": 60.98,
+          "w": 9.63,
+          "h": 13.37,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b35",
+          "x": 60.04,
+          "y": 69.82,
+          "w": 12.44,
+          "h": 8.83,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b36",
+          "x": 70.35,
+          "y": 68.51,
+          "w": 14.54,
+          "h": 9.86,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b37",
+          "x": 79.08,
+          "y": 69.1,
+          "w": 12.44,
+          "h": 8.83,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b38",
+          "x": 84.65,
+          "y": 69.64,
+          "w": 12.39,
+          "h": 9.57,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b39",
+          "x": 87.83,
+          "y": 68.37,
+          "w": 12.17,
+          "h": 9.86,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b40",
+          "x": 91.6,
+          "y": 68.91,
+          "w": 8.4,
+          "h": 9.57,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b41",
+          "x": 3.91,
+          "y": 81.99,
+          "w": 21.67,
+          "h": 7.83,
+          "fr": "Cette potion pourrait rendre le tout-Komona riche !",
+          "en": "This potion could make all of Komona rich!"
+        },
+        {
+          "id": "ep06-p05-b42",
+          "x": 4.52,
+          "y": 79.57,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "Fantastique ! Incroyable !",
+          "en": "Fantastic! Incredible!"
+        },
+        {
+          "id": "ep06-p05-b43",
+          "x": 3.79,
+          "y": 90.08,
+          "w": 14.54,
+          "h": 9.86,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b44",
+          "x": 4.87,
+          "y": 89.94,
+          "w": 9.97,
+          "h": 7.31,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b45",
+          "x": 8.48,
+          "y": 89.31,
+          "w": 12.77,
+          "h": 9.69,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b46",
+          "x": 11.45,
+          "y": 90.88,
+          "w": 12.44,
+          "h": 8.83,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b47",
+          "x": 16.76,
+          "y": 89.11,
+          "w": 12.39,
+          "h": 9.57,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b48",
+          "x": 22.52,
+          "y": 87.22,
+          "w": 18.84,
+          "h": 12.6,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b49",
+          "x": 28.72,
+          "y": 88.84,
+          "w": 12.39,
+          "h": 9.57,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b50",
+          "x": 31.46,
+          "y": 90.04,
+          "w": 21.67,
+          "h": 7.83,
+          "fr": "Vos applaudissements ne s'y trompent pas ; Coriandre est déjà éliminée.",
+          "en": "Your applause can't be wrong. Coriander has already been eliminated."
+        },
+        {
+          "id": "ep06-p05-b51",
+          "x": 51.61,
+          "y": 88.96,
+          "w": 14.54,
+          "h": 9.86,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b52",
+          "x": 56.73,
+          "y": 89.39,
+          "w": 12.77,
+          "h": 9.69,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b53",
+          "x": 61.42,
+          "y": 89.29,
+          "w": 12.39,
+          "h": 9.57,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b54",
+          "x": 67.65,
+          "y": 90.24,
+          "w": 13.99,
+          "h": 8.36,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b55",
+          "x": 72.61,
+          "y": 89.39,
+          "w": 12.39,
+          "h": 9.57,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b56",
+          "x": 76.62,
+          "y": 87.55,
+          "w": 14.16,
+          "h": 11.85,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b57",
+          "x": 81.27,
+          "y": 89.48,
+          "w": 13.2,
+          "h": 9.45,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b58",
+          "x": 85.15,
+          "y": 87.31,
+          "w": 14.16,
+          "h": 11.85,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b59",
+          "x": 89.62,
+          "y": 89.72,
+          "w": 10.38,
+          "h": 9.57,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep06-p05-b60",
+          "x": 90.51,
+          "y": 86.55,
+          "w": 9.49,
+          "h": 11.85,
+          "fr": "Clap",
+          "en": "Clap"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E06P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep06-p06-b01",
+          "x": 10.89,
+          "y": 3.41,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Cela va être à présent difficile de rivaliser pour Shichimi !",
+          "en": "That last demonstration would now seem difficult to beat for Shichimi!"
+        },
+        {
+          "id": "ep06-p06-b02",
+          "x": 72.4,
+          "y": 3.58,
+          "w": 22.44,
+          "h": 5.27,
+          "fr": "Il semblerait, mesdames et messieurs, que Shichimi déclare forfait...",
+          "en": "It seems, Ladies & Gentlemen that Shichimi forfeits..."
+        },
+        {
+          "id": "ep06-p06-b03",
+          "x": 38.28,
+          "y": 5.62,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "... allons Shichimi, tout le monde vous attend.",
+          "en": "...come on Shichimi, everyone's waiting for you."
+        },
+        {
+          "id": "ep06-p06-b04",
+          "x": 2.78,
+          "y": 24.05,
+          "w": 18.77,
+          "h": 8.09,
+          "fr": "Je... je ne savais pas qu'il fallait faire une démonstration.",
+          "en": "I... I did not know we had to give a demonstration."
+        },
+        {
+          "id": "ep06-p06-b05",
+          "x": 32.59,
+          "y": 24.52,
+          "w": 25.38,
+          "h": 3.25,
+          "fr": "NON !",
+          "en": "NO!"
+        },
+        {
+          "id": "ep06-p06-b06",
+          "x": 40.74,
+          "y": 26.89,
+          "w": 15.59,
+          "h": 7.75,
+          "fr": "Je ne peux pas, c'est trop dangereux !",
+          "en": "I cannot, it is too dangerous"
+        },
+        {
+          "id": "ep06-p06-b07",
+          "x": 35.82,
+          "y": 31.61,
+          "w": 25.01,
+          "h": 3.95,
+          "fr": "PARDON !",
+          "en": "SORRY!"
+        },
+        {
+          "id": "ep06-p06-b08",
+          "x": 2.86,
+          "y": 40.99,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "Donne-moi ça !",
+          "en": "Give me that!"
+        },
+        {
+          "id": "ep06-p06-b09",
+          "x": 28.17,
+          "y": 39.38,
+          "w": 22.06,
+          "h": 9.51,
+          "fr": "... et puis arrête de faire ta timide et ne gâche pas le spectacle !",
+          "en": "...and stop pretending to be shy, you're spoiling the show."
+        },
+        {
+          "id": "ep06-p06-b10",
+          "x": 72.1,
+          "y": 39.13,
+          "w": 27.9,
+          "h": 4.9,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep06-p06-b11",
+          "x": 31.02,
+          "y": 55.51,
+          "w": 19.65,
+          "h": 8.8,
+          "fr": "Tout le monde sait déjà que j'ai gagné le concours alors quoi que ta potion fasse...",
+          "en": "Everyone already knows that I've won the contest no matter what your potion does..."
+        },
+        {
+          "id": "ep06-p06-b12",
+          "x": 13.83,
+          "y": 68.62,
+          "w": 26.35,
+          "h": 27.39,
+          "fr": "BZZZIIOO",
+          "en": "BZZZIIOO"
+        },
+        {
+          "id": "ep06-p06-b13",
+          "x": 63.05,
+          "y": 72.17,
+          "w": 36.95,
+          "h": 5.3,
+          "fr": "MONSTRE GÉANT !",
+          "en": "GIANT MONSTERS!"
+        },
+        {
+          "id": "ep06-p06-b14",
+          "x": 70.97,
+          "y": 68.15,
+          "w": 27.34,
+          "h": 4.61,
+          "fr": "ATTENTION !!!",
+          "en": "CAREFUL!!!"
+        },
+        {
+          "id": "ep06-p06-b15",
+          "x": 72.61,
+          "y": 70.4,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "C'est une potion de",
+          "en": "It's a potion for"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E06P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep06-p07-b01",
+          "x": 12.23,
+          "y": 0.0,
+          "w": 64.31,
+          "h": 46.27,
+          "fr": "CRiCRiCRiiiiiiiiiiiiiiiiiiiiii",
+          "en": "CAW-CAW-Caaaaaaaawwww"
+        },
+        {
+          "id": "ep06-p07-b02",
+          "x": 64.13,
+          "y": 56.95,
+          "w": 35.87,
+          "h": 13.97,
+          "fr": "BAM !",
+          "en": "BAM!"
+        },
+        {
+          "id": "ep06-p07-b03",
+          "x": 0.0,
+          "y": 80.98,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "... heu cool !",
+          "en": "...huh, cool!"
+        },
+        {
+          "id": "ep06-p07-b04",
+          "x": 80.15,
+          "y": 80.63,
+          "w": 11.28,
+          "h": 1.88,
+          "fr": "Fuis, idiote !",
+          "en": "Run, idiot!"
+        },
+        {
+          "id": "ep06-p07-b05",
+          "x": 4.85,
+          "y": 89.49,
+          "w": 21.22,
+          "h": 8.36,
+          "fr": "... Ma potion devrait au moins avoir le mérite de vous faire rire car....",
+          "en": "...my potion will at least be worth a few laughs because..."
+        },
+        {
+          "id": "ep06-p07-b06",
+          "x": 5.43,
+          "y": 84.21,
+          "w": 20.69,
+          "h": 4.89,
+          "fr": "C'est donc à mon tour maintenant ?",
+          "en": "So it's my turn now?"
+        },
+        {
+          "id": "ep06-p07-b07",
+          "x": 76.6,
+          "y": 93.11,
+          "w": 19.04,
+          "h": 5.09,
+          "fr": "Le concours est fini ! ... sauve ta peau !",
+          "en": "The competition is over! ...save yourself!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E06P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep06-p08-b01",
+          "x": 12.86,
+          "y": 12.11,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "Et voilà...",
+          "en": "There you go..."
+        },
+        {
+          "id": "ep06-p08-b02",
+          "x": 16.14,
+          "y": 16.57,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "... comme d'habitude tout le monde part au moment où c'est à nous.",
+          "en": "...as usual, everyone leaves just when it's our turn."
+        },
+        {
+          "id": "ep06-p08-b03",
+          "x": 61.73,
+          "y": 21.91,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "En tout cas j'ai une petite idée de ce que l'on va pouvoir faire avec ta « potion », Carrot.",
+          "en": "At least I have an idea of what we'll be able to do with your \"potion\", Carrot."
+        },
+        {
+          "id": "ep06-p08-b04",
+          "x": 66.76,
+          "y": 31.43,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "... Remettons de l'ordre ici et rentrons !",
+          "en": "...put everything back in order here and head home!"
+        },
+        {
+          "id": "ep06-p08-b05",
+          "x": 79.1,
+          "y": 31.06,
+          "w": 20.9,
+          "h": 19.49,
+          "fr": "CRACK !",
+          "en": "CRACK!"
+        },
+        {
+          "id": "ep06-p08-b06",
+          "x": 0.0,
+          "y": 48.2,
+          "w": 61.14,
+          "h": 6.09,
+          "fr": "HÉ !",
+          "en": "HEY!"
+        },
+        {
+          "id": "ep06-p08-b07",
+          "x": 32.98,
+          "y": 50.0,
+          "w": 31.24,
+          "h": 7.0,
+          "fr": "Piou-piou-géant-zombie-bourgeois !",
+          "en": "Oversized-posh-zombie-canary!"
+        },
+        {
+          "id": "ep06-p08-b08",
+          "x": 35.97,
+          "y": 48.33,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "Toi, le",
+          "en": "You"
+        },
+        {
+          "id": "ep06-p08-b09",
+          "x": 9.72,
+          "y": 79.64,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Ça te plairait de tester la dernière potion ?...",
+          "en": "Wanna try one last potion? ..."
+        },
+        {
+          "id": "ep06-p08-b10",
+          "x": 70.69,
+          "y": 90.49,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "... pas vraiment, hein ?",
+          "en": "...not really, huh?"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E06P09.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E06P09.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep06-p09-b01",
+          "x": 4.9,
+          "y": 4.34,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "Oui, lis bien l'étiquette...",
+          "en": "Yeah, read the label, carefully..."
+        },
+        {
+          "id": "ep06-p09-b02",
+          "x": 71.24,
+          "y": 12.86,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": ".. Je n'hésiterai pas à t'en verser dessus si tu dégages pas tout de suite de Komona !",
+          "en": "...I won't think twice before pouring it all over you if you don't get out of Komona right away!"
+        },
+        {
+          "id": "ep06-p09-b03",
+          "x": 5.74,
+          "y": 58.38,
+          "w": 21.46,
+          "h": 8.3,
+          "fr": "Parce qu'elle a sauvé notre ville d'un désastre,",
+          "en": "Because she saved our town when it was in peril"
+        },
+        {
+          "id": "ep06-p09-b04",
+          "x": 10.98,
+          "y": 63.06,
+          "w": 24.36,
+          "h": 9.86,
+          "fr": "nous remettons le premier prix à Pepper pour sa Potion de... ??!!",
+          "en": "we award first place to Pepper for her Potion of ... ??!!"
+        },
+        {
+          "id": "ep06-p09-b05",
+          "x": 54.09,
+          "y": 79.9,
+          "w": 31.23,
+          "h": 5.73,
+          "fr": "... Haha ! oui...",
+          "en": "... Haha! yep ..."
+        },
+        {
+          "id": "ep06-p09-b06",
+          "x": 68.05,
+          "y": 82.37,
+          "w": 31.23,
+          "h": 14.65,
+          "fr": "... heu... En fait, c'est pas vraiment une potion ; c'est un échantillon d'urine de mon chat pour sa visite médicale !",
+          "en": "... huh... in fact, it's not really a potion ; it's my cat's pee sample from his last trip to the vet!"
+        },
+        {
+          "id": "ep06-p09-b07",
+          "x": 29.08,
+          "y": 88.48,
+          "w": 24.49,
+          "h": 4.59,
+          "fr": "50 000 Ko",
+          "en": "50,000 Ko"
+        },
+        {
+          "id": "ep06-p09-b08",
+          "x": 18.58,
+          "y": 95.79,
+          "w": 62.76,
+          "h": 1.5,
+          "fr": "Mars 2015 - Dessin et Scénario : David Revoy, corrections : Aurélien Gâteau",
+          "en": "March 2015 - Artwork and story by David Revoy - Translation by Alex Gryson"
+        },
+        {
+          "id": "ep06-p09-b09",
+          "x": 53.74,
+          "y": 97.58,
+          "w": 41.96,
+          "h": 1.63,
+          "fr": "Épisode 6 : Le concours de potion",
+          "en": "Episode 6: The Potion Contest"
+        },
+        {
+          "id": "ep06-p09-b10",
+          "x": 75.48,
+          "y": 97.18,
+          "w": 24.52,
+          "h": 2.82,
+          "fr": "FIN",
+          "en": "FIN"
+        },
+        {
+          "id": "ep06-p09-b11",
+          "x": 77.26,
+          "y": 93.32,
+          "w": 22.74,
+          "h": 4.42,
+          "fr": "... pas de démo hein ?...",
+          "en": "... no demo then ?..."
+        }
+      ]
+    }
+  ]
+}

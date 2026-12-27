@@ -1,0 +1,858 @@
+{
+  "id": "ep31",
+  "number": 31,
+  "slug": "ep31_The-Fight",
+  "titleFr": "Le Combat",
+  "titleEn": "The Fight",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E31.jpg",
+  "pageCount": 7,
+  "bubbleCount": 87,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E31P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E31P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep31-p01-b01",
+          "x": 0.0,
+          "y": 4.43,
+          "w": 23.06,
+          "h": 2.91,
+          "fr": "Ténébrume, Colline sacrée de Chaosah.",
+          "en": "Tenebrume, sacred hill of Chaosah."
+        },
+        {
+          "id": "ep31-p01-b02",
+          "x": 73.37,
+          "y": 9.49,
+          "w": 12.46,
+          "h": 8.16,
+          "fr": "VRiooo !",
+          "en": "VRooom!"
+        },
+        {
+          "id": "ep31-p01-b03",
+          "x": 24.45,
+          "y": 46.74,
+          "w": 6.38,
+          "h": 2.12,
+          "fr": "Tss !",
+          "en": "Tsk!"
+        },
+        {
+          "id": "ep31-p01-b04",
+          "x": 42.28,
+          "y": 44.94,
+          "w": 17.38,
+          "h": 5.64,
+          "fr": "Bziooo !",
+          "en": "Brzooo!"
+        },
+        {
+          "id": "ep31-p01-b05",
+          "x": 75.56,
+          "y": 49.84,
+          "w": 6.43,
+          "h": 4.14,
+          "fr": "Schh !",
+          "en": "Schh!"
+        },
+        {
+          "id": "ep31-p01-b06",
+          "x": 14.16,
+          "y": 64.95,
+          "w": 14.47,
+          "h": 15.27,
+          "fr": "VRiooooo",
+          "en": "VRoooom"
+        },
+        {
+          "id": "ep31-p01-b07",
+          "x": 47.65,
+          "y": 73.99,
+          "w": 14.93,
+          "h": 2.27,
+          "fr": "Prends ça !",
+          "en": "Take that!"
+        },
+        {
+          "id": "ep31-p01-b08",
+          "x": 71.15,
+          "y": 75.37,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Amatrice !",
+          "en": "Amateur!"
+        },
+        {
+          "id": "ep31-p01-b09",
+          "x": 88.35,
+          "y": 70.6,
+          "w": 6.4,
+          "h": 8.09,
+          "fr": "!!",
+          "en": "!!"
+        },
+        {
+          "id": "ep31-p01-b10",
+          "x": 76.54,
+          "y": 78.64,
+          "w": 11.05,
+          "h": 16.22,
+          "fr": "VLAN !",
+          "en": "SLAM!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E31P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E31P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep31-p02-b01",
+          "x": 51.98,
+          "y": 6.74,
+          "w": 25.43,
+          "h": 14.93,
+          "fr": "Dzzzioooo !",
+          "en": "Drzzooow!"
+        },
+        {
+          "id": "ep31-p02-b02",
+          "x": 54.79,
+          "y": 20.69,
+          "w": 12.7,
+          "h": 6.9,
+          "fr": "CRACK !!!",
+          "en": "CRACK!!!"
+        },
+        {
+          "id": "ep31-p02-b03",
+          "x": 57.99,
+          "y": 36.88,
+          "w": 14.36,
+          "h": 7.32,
+          "fr": "CRAACK !!!",
+          "en": "CRAACK!!!"
+        },
+        {
+          "id": "ep31-p02-b04",
+          "x": 11.36,
+          "y": 45.96,
+          "w": 7.98,
+          "h": 3.28,
+          "fr": "Pas si vite !!!",
+          "en": "Not so fast!"
+        },
+        {
+          "id": "ep31-p02-b05",
+          "x": 76.41,
+          "y": 45.19,
+          "w": 17.26,
+          "h": 3.96,
+          "fr": "BOUCLIUS GRAVITATIONAS !",
+          "en": "GRAVITATIONAS SHIELDUS!"
+        },
+        {
+          "id": "ep31-p02-b06",
+          "x": 67.81,
+          "y": 61.63,
+          "w": 15.89,
+          "h": 6.98,
+          "fr": "DZZzioo !!",
+          "en": "Woooosh!!"
+        },
+        {
+          "id": "ep31-p02-b07",
+          "x": 24.51,
+          "y": 71.85,
+          "w": 14.31,
+          "h": 3.99,
+          "fr": "Tchkshkk !!",
+          "en": "Tchkshkk!!"
+        },
+        {
+          "id": "ep31-p02-b08",
+          "x": 61.19,
+          "y": 72.49,
+          "w": 13.46,
+          "h": 3.52,
+          "fr": "Tchkshkk !!",
+          "en": "Tchkshkk!!"
+        },
+        {
+          "id": "ep31-p02-b09",
+          "x": 65.49,
+          "y": 88.87,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "Toc !",
+          "en": "Tok!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E31P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E31P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep31-p03-b01",
+          "x": 83.12,
+          "y": 11.77,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Plan 7-B !",
+          "en": "Plan 7-B!"
+        },
+        {
+          "id": "ep31-p03-b02",
+          "x": 84.95,
+          "y": 8.78,
+          "w": 8.12,
+          "h": 1.87,
+          "fr": "CARROT !",
+          "en": "CARROT!"
+        },
+        {
+          "id": "ep31-p03-b03",
+          "x": 29.6,
+          "y": 23.17,
+          "w": 11.16,
+          "h": 3.68,
+          "fr": "JPEGUS QUALITIS !",
+          "en": "JPEGUS QUALITIS!"
+        },
+        {
+          "id": "ep31-p03-b04",
+          "x": 42.02,
+          "y": 23.25,
+          "w": 11.5,
+          "h": 9.81,
+          "fr": "Bziooo !",
+          "en": "Brzooo!"
+        },
+        {
+          "id": "ep31-p03-b05",
+          "x": 24.71,
+          "y": 31.98,
+          "w": 4.97,
+          "h": 7.98,
+          "fr": "Zouuu",
+          "en": "Zooom"
+        },
+        {
+          "id": "ep31-p03-b06",
+          "x": 72.89,
+          "y": 33.52,
+          "w": 5.8,
+          "h": 3.01,
+          "fr": "?!!",
+          "en": "?!!"
+        },
+        {
+          "id": "ep31-p03-b07",
+          "x": 4.99,
+          "y": 50.47,
+          "w": 12.52,
+          "h": 9.87,
+          "fr": "G",
+          "en": "G"
+        },
+        {
+          "id": "ep31-p03-b08",
+          "x": 24.17,
+          "y": 46.62,
+          "w": 9.51,
+          "h": 2.27,
+          "fr": "Argh !!",
+          "en": "Argh!!"
+        },
+        {
+          "id": "ep31-p03-b09",
+          "x": 48.74,
+          "y": 45.73,
+          "w": 12.28,
+          "h": 3.68,
+          "fr": "QUALITIS MINIMALIS !",
+          "en": "QUALITIS MINIMALIS!"
+        },
+        {
+          "id": "ep31-p03-b10",
+          "x": 65.83,
+          "y": 47.29,
+          "w": 6.4,
+          "h": 8.09,
+          "fr": "!!",
+          "en": "!!"
+        },
+        {
+          "id": "ep31-p03-b11",
+          "x": 10.83,
+          "y": 53.01,
+          "w": 9.52,
+          "h": 8.96,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep31-p03-b12",
+          "x": 15.36,
+          "y": 55.39,
+          "w": 7.89,
+          "h": 8.96,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep31-p03-b13",
+          "x": 32.06,
+          "y": 67.23,
+          "w": 24.98,
+          "h": 1.5,
+          "fr": "2019-12-20-E31P03_V15-final.jpg",
+          "en": "2019-12-20-E31P03_V15-final.jpg"
+        },
+        {
+          "id": "ep31-p03-b14",
+          "x": 40.34,
+          "y": 72.74,
+          "w": 8.06,
+          "h": 3.94,
+          "fr": "Erreur lors du chargement",
+          "en": "Error loading"
+        },
+        {
+          "id": "ep31-p03-b15",
+          "x": 61.1,
+          "y": 86.1,
+          "w": 15.33,
+          "h": 6.48,
+          "fr": "CRASH !!!",
+          "en": "CRASH !!!"
+        },
+        {
+          "id": "ep31-p03-b16",
+          "x": 12.86,
+          "y": 92.99,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "Grr...",
+          "en": "Grr..."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E31P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E31P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep31-p04-b01",
+          "x": 7.55,
+          "y": 1.9,
+          "w": 20.69,
+          "h": 13.63,
+          "fr": "Frrrooou !",
+          "en": "Frrzooow!"
+        },
+        {
+          "id": "ep31-p04-b02",
+          "x": 40.18,
+          "y": 4.71,
+          "w": 10.72,
+          "h": 3.45,
+          "fr": "PYRO BOMBA ATOMICUS !",
+          "en": "PYRO BOMBA ATOMICUS!"
+        },
+        {
+          "id": "ep31-p04-b03",
+          "x": 6.07,
+          "y": 24.29,
+          "w": 18.17,
+          "h": 14.72,
+          "fr": "K",
+          "en": "K"
+        },
+        {
+          "id": "ep31-p04-b04",
+          "x": 14.35,
+          "y": 29.85,
+          "w": 11.04,
+          "h": 9.36,
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "id": "ep31-p04-b05",
+          "x": 18.88,
+          "y": 31.32,
+          "w": 11.25,
+          "h": 12.38,
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "id": "ep31-p04-b06",
+          "x": 23.16,
+          "y": 36.09,
+          "w": 9.93,
+          "h": 10.2,
+          "fr": "O",
+          "en": "O"
+        },
+        {
+          "id": "ep31-p04-b07",
+          "x": 27.06,
+          "y": 38.41,
+          "w": 8.69,
+          "h": 10.2,
+          "fr": "O",
+          "en": "O"
+        },
+        {
+          "id": "ep31-p04-b08",
+          "x": 30.34,
+          "y": 41.73,
+          "w": 7.32,
+          "h": 8.91,
+          "fr": "M",
+          "en": "M"
+        },
+        {
+          "id": "ep31-p04-b09",
+          "x": 36.13,
+          "y": 42.13,
+          "w": 6.17,
+          "h": 8.84,
+          "fr": "!",
+          "en": "!"
+        },
+        {
+          "id": "ep31-p04-b10",
+          "x": 37.85,
+          "y": 41.38,
+          "w": 7.67,
+          "h": 11.8,
+          "fr": "!",
+          "en": "!"
+        },
+        {
+          "id": "ep31-p04-b11",
+          "x": 9.87,
+          "y": 66.17,
+          "w": 15.41,
+          "h": 5.2,
+          "fr": "BRRR",
+          "en": "BRRR"
+        },
+        {
+          "id": "ep31-p04-b12",
+          "x": 71.16,
+          "y": 66.43,
+          "w": 15.41,
+          "h": 5.2,
+          "fr": "BRRR",
+          "en": "BRRR"
+        },
+        {
+          "id": "ep31-p04-b13",
+          "x": 60.89,
+          "y": 83.85,
+          "w": 12.97,
+          "h": 3.37,
+          "fr": "Schhhhh...",
+          "en": "Pshhh..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E31P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E31P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep31-p05-b01",
+          "x": 0.43,
+          "y": 0.0,
+          "w": 29.57,
+          "h": 2.19,
+          "fr": "Swwwwwwiiiiiiiipppp !!!",
+          "en": "Swwwwwwiiiiiiiipppp!!!"
+        },
+        {
+          "id": "ep31-p05-b02",
+          "x": 63.2,
+          "y": 18.57,
+          "w": 15.96,
+          "h": 4.22,
+          "fr": "Fuir dans une microdimension à ton âge ?",
+          "en": "Fleeing to a microdimension at your age?"
+        },
+        {
+          "id": "ep31-p05-b03",
+          "x": 11.77,
+          "y": 26.21,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Pfff...",
+          "en": "Pfft..."
+        },
+        {
+          "id": "ep31-p05-b04",
+          "x": 69.4,
+          "y": 23.89,
+          "w": 15.07,
+          "h": 2.85,
+          "fr": "Quelle pathétique défaite...",
+          "en": "What a pathetic defeat..."
+        },
+        {
+          "id": "ep31-p05-b05",
+          "x": 13.92,
+          "y": 35.41,
+          "w": 18.44,
+          "h": 1.91,
+          "fr": "Un trou de ver !",
+          "en": "A wormhole!"
+        },
+        {
+          "id": "ep31-p05-b06",
+          "x": 15.95,
+          "y": 32.53,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Perdu !",
+          "en": "Wrong!"
+        },
+        {
+          "id": "ep31-p05-b07",
+          "x": 27.73,
+          "y": 39.59,
+          "w": 3.45,
+          "h": 2.58,
+          "fr": "Bzz !!",
+          "en": "Bzz!!"
+        },
+        {
+          "id": "ep31-p05-b08",
+          "x": 30.32,
+          "y": 48.2,
+          "w": 8.66,
+          "h": 3.44,
+          "fr": "Merci Carrot pour la sortie !",
+          "en": "Thanks for the exit, Carrot!"
+        },
+        {
+          "id": "ep31-p05-b09",
+          "x": 4.0,
+          "y": 55.77,
+          "w": 15.68,
+          "h": 3.02,
+          "fr": "Échec et mat, maître Cayenne !",
+          "en": "Checkmate, master Cayenne!"
+        },
+        {
+          "id": "ep31-p05-b10",
+          "x": 21.84,
+          "y": 59.49,
+          "w": 20.25,
+          "h": 8.83,
+          "fr": "...ATER !",
+          "en": "...ATER!"
+        },
+        {
+          "id": "ep31-p05-b11",
+          "x": 66.6,
+          "y": 57.54,
+          "w": 14.6,
+          "h": 15.53,
+          "fr": "VROOO !!!",
+          "en": "VROOM!!!"
+        },
+        {
+          "id": "ep31-p05-b12",
+          "x": 4.41,
+          "y": 77.51,
+          "w": 14.74,
+          "h": 2.61,
+          "fr": "GURGES...",
+          "en": "GURGES..."
+        },
+        {
+          "id": "ep31-p05-b13",
+          "x": 78.77,
+          "y": 89.99,
+          "w": 11.13,
+          "h": 2.34,
+          "fr": "STOP !!!",
+          "en": "STOP!!!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E31P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E31P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep31-p06-b01",
+          "x": 80.77,
+          "y": 16.93,
+          "w": 11.36,
+          "h": 1.74,
+          "fr": "Ça suffit !",
+          "en": "That's enough!"
+        },
+        {
+          "id": "ep31-p06-b02",
+          "x": 83.09,
+          "y": 12.72,
+          "w": 10.32,
+          "h": 3.4,
+          "fr": "J'ai dit : STOP !",
+          "en": "I said STOP!"
+        },
+        {
+          "id": "ep31-p06-b03",
+          "x": 55.64,
+          "y": 27.79,
+          "w": 20.04,
+          "h": 5.58,
+          "fr": "PCHAC !",
+          "en": "POOOF!"
+        },
+        {
+          "id": "ep31-p06-b04",
+          "x": 26.16,
+          "y": 28.59,
+          "w": 6.85,
+          "h": 5.67,
+          "fr": "Clack !",
+          "en": "Snap!"
+        },
+        {
+          "id": "ep31-p06-b05",
+          "x": 82.5,
+          "y": 66.2,
+          "w": 5.59,
+          "h": 2.68,
+          "fr": "TCHK !",
+          "en": "TCHK!"
+        },
+        {
+          "id": "ep31-p06-b06",
+          "x": 21.97,
+          "y": 81.51,
+          "w": 11.36,
+          "h": 1.74,
+          "fr": "Vous deux !",
+          "en": "Both of you!"
+        },
+        {
+          "id": "ep31-p06-b07",
+          "x": 21.02,
+          "y": 87.11,
+          "w": 15.49,
+          "h": 1.74,
+          "fr": "Immédiatement !",
+          "en": "Immediately!"
+        },
+        {
+          "id": "ep31-p06-b08",
+          "x": 25.98,
+          "y": 84.29,
+          "w": 5.16,
+          "h": 1.74,
+          "fr": "ICI !",
+          "en": "HERE!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E31P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep31_The-Fight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E31P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep31-p07-b01",
+          "x": 30.76,
+          "y": 17.01,
+          "w": 3.89,
+          "h": 2.38,
+          "fr": "Toc !",
+          "en": "Tok!"
+        },
+        {
+          "id": "ep31-p07-b02",
+          "x": 51.77,
+          "y": 16.77,
+          "w": 3.68,
+          "h": 2.54,
+          "fr": "Toc !",
+          "en": "Tok!"
+        },
+        {
+          "id": "ep31-p07-b03",
+          "x": 19.09,
+          "y": 23.43,
+          "w": 17.73,
+          "h": 7.19,
+          "fr": "Ça fait trois ans que tu nous fais le coup d'une « vérification de dernière minute »...",
+          "en": "It's been three years since you told us \"just a last-minute test\"..."
+        },
+        {
+          "id": "ep31-p07-b04",
+          "x": 90.44,
+          "y": 32.42,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep31-p07-b05",
+          "x": 10.51,
+          "y": 43.43,
+          "w": 13.3,
+          "h": 4.34,
+          "fr": "... On va pas y passer toute la nuit !",
+          "en": "...we're not going to spend the whole night here!"
+        },
+        {
+          "id": "ep31-p07-b06",
+          "x": 59.36,
+          "y": 46.76,
+          "w": 10.35,
+          "h": 1.73,
+          "fr": "Alors... ?",
+          "en": "So...?"
+        },
+        {
+          "id": "ep31-p07-b07",
+          "x": 31.71,
+          "y": 57.38,
+          "w": 11.53,
+          "h": 4.34,
+          "fr": "... Elle peut avoir son diplôme...",
+          "en": "...she can have her degree..."
+        },
+        {
+          "id": "ep31-p07-b08",
+          "x": 34.29,
+          "y": 54.7,
+          "w": 5.33,
+          "h": 2.04,
+          "fr": "OK...",
+          "en": "OK..."
+        },
+        {
+          "id": "ep31-p07-b09",
+          "x": 31.77,
+          "y": 62.38,
+          "w": 15.74,
+          "h": 2.46,
+          "fr": "... mais mention « passable ».",
+          "en": "...but at a \"passable\" level."
+        },
+        {
+          "id": "ep31-p07-b10",
+          "x": 59.44,
+          "y": 74.4,
+          "w": 6.97,
+          "h": 1.87,
+          "fr": "Diplôme",
+          "en": "Degree"
+        },
+        {
+          "id": "ep31-p07-b11",
+          "x": 61.63,
+          "y": 75.85,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "de",
+          "en": "of"
+        },
+        {
+          "id": "ep31-p07-b12",
+          "x": 57.64,
+          "y": 81.44,
+          "w": 7.86,
+          "h": 1.5,
+          "fr": "~ pour Pepper ~",
+          "en": "~ for Pepper ~"
+        },
+        {
+          "id": "ep31-p07-b13",
+          "x": 58.05,
+          "y": 78.78,
+          "w": 3.7,
+          "h": 2.58,
+          "fr": "Cayenne",
+          "en": "Cayenne"
+        },
+        {
+          "id": "ep31-p07-b14",
+          "x": 58.29,
+          "y": 82.51,
+          "w": 6.07,
+          "h": 2.03,
+          "fr": "Sorcière officielle",
+          "en": "Official Witch"
+        },
+        {
+          "id": "ep31-p07-b15",
+          "x": 59.41,
+          "y": 76.49,
+          "w": 5.75,
+          "h": 1.76,
+          "fr": "Chaosah",
+          "en": "Chaosah"
+        },
+        {
+          "id": "ep31-p07-b16",
+          "x": 60.84,
+          "y": 80.34,
+          "w": 2.64,
+          "h": 1.5,
+          "fr": "Thym",
+          "en": "Thyme"
+        },
+        {
+          "id": "ep31-p07-b17",
+          "x": 62.12,
+          "y": 78.92,
+          "w": 2.25,
+          "h": 1.5,
+          "fr": "Cumin",
+          "en": "Cumin"
+        },
+        {
+          "id": "ep31-p07-b18",
+          "x": 45.17,
+          "y": 94.49,
+          "w": 9.62,
+          "h": 2.8,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

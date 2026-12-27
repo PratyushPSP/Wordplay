@@ -36,11 +36,16 @@ button{cursor:pointer}
 <nav class="siteNav" aria-label="Wordplay">
 <a class="brand" href="index.html"><i aria-hidden="true"></i>Wordplay</a>
 <div class="navLinks">
-<a href="index.html">Manga</a>
+<a href="index.html">Home</a>
+<a href="reader.html">Reader</a>
+<a href="games.html">Games</a>
 <a href="word-player.html">Word Player</a>
 <a href="lessons.html" aria-current="page">Book Lessons</a>
 </div>
+<div class="navTools">
+<button class="vocabPill" id="vocabBtn" type="button">My Vocab · <span id="vocabCount">0</span></button>
 <button class="themeBtn" id="themeBtn" type="button" aria-label="Toggle dark mode"></button>
+</div>
 </nav>
 <style>
 .top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;padding-bottom:18px}
@@ -389,6 +394,7 @@ try{D=JSON.parse($('course').textContent);D.chapters.forEach(c=>BY[c.k]=c);route
 catch(e){$('tdate').textContent='Your lessons did not load.';$('view').innerHTML=`<p class="kick">Could not load the lessons (${esc(e.message||e)}). Reload the page to try again.</p>`}
 }
 </script>
+<script src="js/core.js"></script>
 <script src="js/site.js"></script>
 </body>
 </html>

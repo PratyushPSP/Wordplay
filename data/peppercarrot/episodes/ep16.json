@@ -1,0 +1,705 @@
+{
+  "id": "ep16",
+  "number": 16,
+  "slug": "ep16_The-Sage-of-the-Mountain",
+  "titleFr": "Le Sage de la Montagne",
+  "titleEn": "The Sage of the Mountain",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E16.jpg",
+  "pageCount": 6,
+  "bubbleCount": 71,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E16P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/en_Pepper-and-Carrot_by-David-Revoy_E16P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep16-p01-b01",
+          "x": 87.76,
+          "y": 47.22,
+          "w": 3.98,
+          "h": 3.77,
+          "fr": "rue Étoile",
+          "en": "Star Street"
+        },
+        {
+          "id": "ep16-p01-b02",
+          "x": 43.21,
+          "y": 59.44,
+          "w": 7.76,
+          "h": 2.37,
+          "fr": "Safran",
+          "en": "Saffron"
+        },
+        {
+          "id": "ep16-p01-b03",
+          "x": 49.4,
+          "y": 59.87,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "★★★",
+          "en": "★★★"
+        },
+        {
+          "id": "ep16-p01-b04",
+          "x": 4.28,
+          "y": 66.79,
+          "w": 5.05,
+          "h": 1.5,
+          "fr": "BOUCHER",
+          "en": "BUTCHER"
+        },
+        {
+          "id": "ep16-p01-b05",
+          "x": 48.92,
+          "y": 60.32,
+          "w": 7.66,
+          "h": 2.0,
+          "fr": "Sorcellerie",
+          "en": "Witchcraft"
+        },
+        {
+          "id": "ep16-p01-b06",
+          "x": 51.6,
+          "y": 63.86,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "13",
+          "en": "13"
+        },
+        {
+          "id": "ep16-p01-b07",
+          "x": 76.58,
+          "y": 66.0,
+          "w": 3.39,
+          "h": 1.5,
+          "fr": "Coiffeur",
+          "en": "Hairdresser"
+        },
+        {
+          "id": "ep16-p01-b08",
+          "x": 37.28,
+          "y": 70.38,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "id": "ep16-p01-b09",
+          "x": 47.0,
+          "y": 85.13,
+          "w": 3.32,
+          "h": 4.16,
+          "fr": "Glou",
+          "en": "Glug"
+        },
+        {
+          "id": "ep16-p01-b10",
+          "x": 47.69,
+          "y": 87.22,
+          "w": 2.68,
+          "h": 3.05,
+          "fr": "Glou",
+          "en": "Glug"
+        },
+        {
+          "id": "ep16-p01-b11",
+          "x": 77.38,
+          "y": 84.36,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "Non, non, non et non, Pepper.",
+          "en": "No, no, no and no, Pepper."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E16P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/en_Pepper-and-Carrot_by-David-Revoy_E16P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep16-p02-b01",
+          "x": 7.05,
+          "y": 3.54,
+          "w": 22.94,
+          "h": 4.88,
+          "fr": "C'est quelque chose que tu vas devoir gérer toute seule.",
+          "en": "This is something you need to handle on your own."
+        },
+        {
+          "id": "ep16-p02-b02",
+          "x": 19.29,
+          "y": 8.81,
+          "w": 26.93,
+          "h": 6.49,
+          "fr": "Moi, je ne joue pas les médiatrices, même pas pour une amie. Ça finit toujours mal ce genre d'histoires.",
+          "en": "Personally, I don't get involved with mediating, not even for a friend. That kind of thing always ends badly."
+        },
+        {
+          "id": "ep16-p02-b03",
+          "x": 7.5,
+          "y": 32.92,
+          "w": 10.97,
+          "h": 3.28,
+          "fr": "S'te plaît, Safran...",
+          "en": "P-please Saffron..."
+        },
+        {
+          "id": "ep16-p02-b04",
+          "x": 52.11,
+          "y": 34.17,
+          "w": 38.91,
+          "h": 6.49,
+          "fr": "J'apprends rien avec mes marraines, elles ne font que squatter chez moi, se plaindre de leurs vieux os et me crier dessus quoi que je fasse...",
+          "en": "I'm not learning anything with my godmothers, all they do is take over my home, complain about their old creaky bones and shout at me no matter what I do..."
+        },
+        {
+          "id": "ep16-p02-b05",
+          "x": 69.23,
+          "y": 41.17,
+          "w": 23.94,
+          "h": 4.88,
+          "fr": "Tu peux vraiment pas venir m'aider à leur en parler ?...",
+          "en": "You really can't come and help me talk to them about it ... ?"
+        },
+        {
+          "id": "ep16-p02-b06",
+          "x": 3.15,
+          "y": 61.73,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Écoute, t'es une sorcière, agis donc en sorcière !",
+          "en": "Listen, you're a witch, start acting like one!"
+        },
+        {
+          "id": "ep16-p02-b07",
+          "x": 6.14,
+          "y": 66.92,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Parle-leur directement !",
+          "en": "Talk to them straight!"
+        },
+        {
+          "id": "ep16-p02-b08",
+          "x": 6.06,
+          "y": 70.77,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "Comme une grande fille !",
+          "en": "Like a big girl!"
+        },
+        {
+          "id": "ep16-p02-b09",
+          "x": 34.09,
+          "y": 81.44,
+          "w": 31.92,
+          "h": 4.88,
+          "fr": "D'accord d'accord ! Je suppose que je peux venir avec toi leur en parler...",
+          "en": "Alright, alright! I suppose I can come with you and talk to them about it."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E16P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/en_Pepper-and-Carrot_by-David-Revoy_E16P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep16-p03-b01",
+          "x": 37.06,
+          "y": 7.37,
+          "w": 17.96,
+          "h": 3.28,
+          "fr": "Comment ça, tu n'apprends rien ?!",
+          "en": "What do you mean, you don't learn anything?!"
+        },
+        {
+          "id": "ep16-p03-b02",
+          "x": 10.81,
+          "y": 25.15,
+          "w": 2.72,
+          "h": 2.26,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b03",
+          "x": 11.72,
+          "y": 26.2,
+          "w": 2.49,
+          "h": 1.75,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b04",
+          "x": 18.2,
+          "y": 20.69,
+          "w": 2.72,
+          "h": 2.26,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b05",
+          "x": 18.66,
+          "y": 26.0,
+          "w": 2.72,
+          "h": 2.26,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b06",
+          "x": 19.3,
+          "y": 21.48,
+          "w": 2.49,
+          "h": 1.75,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b07",
+          "x": 19.49,
+          "y": 27.02,
+          "w": 2.48,
+          "h": 1.74,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b08",
+          "x": 26.42,
+          "y": 21.44,
+          "w": 2.72,
+          "h": 2.26,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b09",
+          "x": 27.26,
+          "y": 22.54,
+          "w": 2.49,
+          "h": 1.75,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b10",
+          "x": 7.0,
+          "y": 35.33,
+          "w": 28.93,
+          "h": 4.88,
+          "fr": "Et tu n'es même pas assez courageuse pour venir nous le dire toute seule ?!",
+          "en": "And you're not even brave enough to come tell us yourself?!"
+        },
+        {
+          "id": "ep16-p03-b11",
+          "x": 10.93,
+          "y": 29.71,
+          "w": 2.72,
+          "h": 2.26,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b12",
+          "x": 11.83,
+          "y": 30.76,
+          "w": 2.49,
+          "h": 1.75,
+          "fr": "piou",
+          "en": "peep"
+        },
+        {
+          "id": "ep16-p03-b13",
+          "x": 50.41,
+          "y": 41.25,
+          "w": 8.7,
+          "h": 6.35,
+          "fr": "PAF !",
+          "en": "BAM!"
+        },
+        {
+          "id": "ep16-p03-b14",
+          "x": 26.55,
+          "y": 52.8,
+          "w": 33.92,
+          "h": 6.49,
+          "fr": "Si mon dos allait mieux, je te donnerais une bonne leçon ! Et pas qu'une de sorcellerie si tu vois ce que je veux dire !",
+          "en": "If my back wasn't acting up, I'd give you a good lesson! And not one in witchcraft if you see what I mean!"
+        },
+        {
+          "id": "ep16-p03-b15",
+          "x": 18.17,
+          "y": 75.13,
+          "w": 6.98,
+          "h": 3.28,
+          "fr": "Thym, arrête.",
+          "en": "Thyme, calm down"
+        },
+        {
+          "id": "ep16-p03-b16",
+          "x": 31.13,
+          "y": 77.14,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "Elles ont raison.",
+          "en": "They're right..."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E16P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/en_Pepper-and-Carrot_by-David-Revoy_E16P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep16-p04-b01",
+          "x": 6.3,
+          "y": 5.03,
+          "w": 28.93,
+          "h": 4.88,
+          "fr": "Nous ne sommes plus toutes jeunes et c'est le bon moment pour une leçon.",
+          "en": "We're not as young as we used to be and now is a good time for a lesson."
+        },
+        {
+          "id": "ep16-p04-b02",
+          "x": 16.25,
+          "y": 10.49,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "Je propose une rencontre avec",
+          "en": "I suggest an audience with"
+        },
+        {
+          "id": "ep16-p04-b03",
+          "x": 10.16,
+          "y": 13.68,
+          "w": 25.77,
+          "h": 2.06,
+          "fr": "le Sage de la montagne !",
+          "en": "the Sage of the mountain"
+        },
+        {
+          "id": "ep16-p04-b04",
+          "x": 20.17,
+          "y": 16.94,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Son enseignement est essentiel.",
+          "en": "His counsel will be vital..."
+        },
+        {
+          "id": "ep16-p04-b05",
+          "x": 31.41,
+          "y": 28.75,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Hé hé !",
+          "en": "Heh heh!"
+        },
+        {
+          "id": "ep16-p04-b06",
+          "x": 38.09,
+          "y": 33.39,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Ne sont-elles pas encore trop jeunes pour comprendre ça ?",
+          "en": "Aren't they too young to understand his teachings?"
+        },
+        {
+          "id": "ep16-p04-b07",
+          "x": 38.62,
+          "y": 30.65,
+          "w": 8.98,
+          "h": 1.67,
+          "fr": "Le Sage ?",
+          "en": "The Sage?"
+        },
+        {
+          "id": "ep16-p04-b08",
+          "x": 14.11,
+          "y": 50.85,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "Trop jeune pour quoi !?",
+          "en": "Too young for what!?"
+        },
+        {
+          "id": "ep16-p04-b09",
+          "x": 17.1,
+          "y": 54.51,
+          "w": 10.88,
+          "h": 2.19,
+          "fr": "On y va !",
+          "en": "We're going!"
+        },
+        {
+          "id": "ep16-p04-b10",
+          "x": 74.66,
+          "y": 55.98,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "\"On\" ?",
+          "en": "\"We\"?"
+        },
+        {
+          "id": "ep16-p04-b11",
+          "x": 15.02,
+          "y": 65.81,
+          "w": 10.97,
+          "h": 3.28,
+          "fr": "Bon, nous y voici.",
+          "en": "Right, here we are,"
+        },
+        {
+          "id": "ep16-p04-b12",
+          "x": 17.88,
+          "y": 70.56,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Je vous laisse faire connaissance avec le Sage.",
+          "en": "I'll let you introduce yourselves to the Sage."
+        },
+        {
+          "id": "ep16-p04-b13",
+          "x": 28.71,
+          "y": 75.41,
+          "w": 15.96,
+          "h": 4.88,
+          "fr": "Il se trouve en haut de cette pente.",
+          "en": "He can be found at the top of this slope."
+        },
+        {
+          "id": "ep16-p04-b14",
+          "x": 65.26,
+          "y": 91.23,
+          "w": 15.96,
+          "h": 1.67,
+          "fr": "Prêtes à prendre",
+          "en": "Ready to learn"
+        },
+        {
+          "id": "ep16-p04-b15",
+          "x": 64.05,
+          "y": 92.56,
+          "w": 18.39,
+          "h": 2.2,
+          "fr": "une bonne leçon ?",
+          "en": "a real lesson?"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E16P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/en_Pepper-and-Carrot_by-David-Revoy_E16P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep16-p05-b01",
+          "x": 10.34,
+          "y": 8.62,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Prête !",
+          "en": "Ready!"
+        },
+        {
+          "id": "ep16-p05-b02",
+          "x": 57.91,
+          "y": 11.91,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Moi aussi !",
+          "en": "Me too!"
+        },
+        {
+          "id": "ep16-p05-b03",
+          "x": 68.05,
+          "y": 15.55,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Bien, bien ! Bonne attitude !",
+          "en": "Great! Good attitude!"
+        },
+        {
+          "id": "ep16-p05-b04",
+          "x": 21.31,
+          "y": 37.72,
+          "w": 14.9,
+          "h": 3.04,
+          "fr": "Allez-y !",
+          "en": "Go!"
+        },
+        {
+          "id": "ep16-p05-b05",
+          "x": 81.02,
+          "y": 56.08,
+          "w": 13.06,
+          "h": 3.13,
+          "fr": "Oh non !",
+          "en": "Oh no!"
+        },
+        {
+          "id": "ep16-p05-b06",
+          "x": 12.67,
+          "y": 82.86,
+          "w": 15.07,
+          "h": 4.61,
+          "fr": "Un... UN MONSTRE !",
+          "en": "A... A MONSTER!"
+        },
+        {
+          "id": "ep16-p05-b07",
+          "x": 72.64,
+          "y": 86.68,
+          "w": 15.52,
+          "h": 2.0,
+          "fr": "C'EST UN PIÈGE !",
+          "en": "IT'S A TRAP!"
+        },
+        {
+          "id": "ep16-p05-b08",
+          "x": 75.55,
+          "y": 89.41,
+          "w": 15.05,
+          "h": 1.89,
+          "fr": "JE LE SAVAIS !!!",
+          "en": "I KNEW IT!!"
+        },
+        {
+          "id": "ep16-p05-b09",
+          "x": 75.2,
+          "y": 92.07,
+          "w": 15.85,
+          "h": 2.23,
+          "fr": "ON ATTAQUE !!!",
+          "en": "ATTACK!!!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E16P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep16_The-Sage-of-the-Mountain/low-res/en_Pepper-and-Carrot_by-David-Revoy_E16P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep16-p06-b01",
+          "x": 4.2,
+          "y": 19.47,
+          "w": 21.21,
+          "h": 1.88,
+          "fr": "GRAVITAS SPIRALIS !",
+          "en": "GRAVITAS SPIRALIS!"
+        },
+        {
+          "id": "ep16-p06-b02",
+          "x": 67.03,
+          "y": 14.66,
+          "w": 20.1,
+          "h": 1.88,
+          "fr": "BRASERO INTENSIA !",
+          "en": "BRASERO INTENSIA!"
+        },
+        {
+          "id": "ep16-p06-b03",
+          "x": 83.57,
+          "y": 32.94,
+          "w": 12.28,
+          "h": 11.16,
+          "fr": "Plouf !",
+          "en": "Splash!"
+        },
+        {
+          "id": "ep16-p06-b04",
+          "x": 5.78,
+          "y": 47.8,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "Ahh, vous les jeunes, à vouloir toujours tout attaquer !",
+          "en": "Ahh, you young ones, always wanting to attack everything!"
+        },
+        {
+          "id": "ep16-p06-b05",
+          "x": 8.16,
+          "y": 53.66,
+          "w": 24.94,
+          "h": 3.28,
+          "fr": "La leçon du Sage, c'est de l'imiter !",
+          "en": "The lesson of the Sage is to imitate him!"
+        },
+        {
+          "id": "ep16-p06-b06",
+          "x": 16.07,
+          "y": 57.98,
+          "w": 27.93,
+          "h": 8.09,
+          "fr": "Quand rien ne va plus, rien de tel qu'un bon bain ! C'est bon pour nos rhumatismes et pour vos nerfs !...",
+          "en": "When nothing's going as you'd like it to, nothing beats a good bath! It's good for our rheumatism and your nerves!"
+        },
+        {
+          "id": "ep16-p06-b07",
+          "x": 81.63,
+          "y": 64.0,
+          "w": 7.98,
+          "h": 3.91,
+          "fr": "Mais c'est quoi ces leçons !",
+          "en": "What are these crazy lessons!"
+        },
+        {
+          "id": "ep16-p06-b08",
+          "x": 45.97,
+          "y": 90.35,
+          "w": 7.83,
+          "h": 3.13,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        },
+        {
+          "id": "ep16-p06-b09",
+          "x": 1.32,
+          "y": 94.59,
+          "w": 97.51,
+          "h": 1.5,
+          "fr": "Basé sur l'univers d'Hereva crée par David Revoy avec les contributions de Craig Maloney. Corrections de Willem Sonke, Moini, Hali, CGand et Alex Gryson.",
+          "en": "Based on the Hereva universe created by David Revoy with contributions from Craig Maloney. Corrections by Willem Sonke, Moini, Hali, CGand and Alex Gryson."
+        },
+        {
+          "id": "ep16-p06-b10",
+          "x": 12.93,
+          "y": 93.22,
+          "w": 74.11,
+          "h": 1.5,
+          "fr": "04/2016 - www.peppercarrot.com - Dessin & Scénario : David Revoy, corrections : Remi Rampin",
+          "en": "04/2016 - www.peppercarrot.com - Art & Scenario: David Revoy - English Translation: Alex Gryson"
+        },
+        {
+          "id": "ep16-p06-b11",
+          "x": 18.78,
+          "y": 95.75,
+          "w": 62.46,
+          "h": 1.5,
+          "fr": "Licence : Creative Commons Attribution 4.0, Logiciels : Krita, Blender, G'MIC, Inkscape sur Ubuntu",
+          "en": "License: Creative Commons Attribution 4.0, Software: Krita, Blender, G'MIC, Inkscape on Ubuntu"
+        }
+      ]
+    }
+  ]
+}

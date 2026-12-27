@@ -1,11 +1,15 @@
 (function(){
   const $ = (id) => document.getElementById(id);
-  const PROG_KEY = 'wordplay-manga-ch1';
-  const VOCAB_KEY = 'wordplay-vocab';
+  const WP = window.Wordplay;
   const PREF_KEY = 'wordplay-manga-prefs';
 
   const state = {
+    series: 'healer',
+    ep: 'ep01',
+    kind: 'overlay',
     data: null,
+    index: null,
+    vocab: {},
     bubbles: [],
     byId: {},
     current: null,
@@ -17,66 +21,75 @@
     showEn: true,
     pagesRead: new Set(),
     bubblesStudied: new Set(),
-    vocab: [],
-    hintDone: false
+    saved: []
   };
 
-  function loadJSON(key, fallback){
-    try { const v = JSON.parse(localStorage.getItem(key) || 'null'); return v == null ? fallback : v; }
-    catch(e){ return fallback; }
+  function params(){
+    const q = new URLSearchParams(location.search);
+    const series = q.get('series') || 'healer';
+    const ep = q.get('ep') || 'ep01';
+    return {
+      series: ['healer','peppercarrot','blackjack'].includes(series) ? series : 'healer',
+      ep: /^ep\d{2}$/.test(ep) ? ep : 'ep01'
+    };
   }
-  function saveJSON(key, val){
-    try { localStorage.setItem(key, JSON.stringify(val)); } catch(e){}
+  function progressKey(){
+    if (state.series === 'blackjack') return WP.BJ_KEY;
+    if (state.series === 'healer') return WP.HEALER_KEY;
+    return WP.PC_KEY;
   }
   function loadProgress(){
-    const p = loadJSON(PROG_KEY, {});
+    if (state.series === 'peppercarrot') {
+      const all = WP.loadJSON(WP.PC_KEY, {});
+      const p = all[state.ep] || {};
+      state.pagesRead = new Set(p.pages || []);
+      state.bubblesStudied = new Set(p.bubbles || []);
+      state.page = p.page || 1;
+      return;
+    }
+    const p = WP.loadJSON(progressKey(), {});
     state.pagesRead = new Set(p.pages || []);
     state.bubblesStudied = new Set(p.bubbles || []);
     if (p.page) state.page = p.page;
   }
   function saveProgress(){
-    saveJSON(PROG_KEY, {
+    const payload = {
       pages: [...state.pagesRead],
       bubbles: [...state.bubblesStudied],
       page: state.page,
       last: state.current && state.current.id
-    });
+    };
+    if (state.series === 'peppercarrot') {
+      const all = WP.loadJSON(WP.PC_KEY, {});
+      all[state.ep] = payload;
+      WP.saveJSON(WP.PC_KEY, all);
+      return;
+    }
+    WP.saveJSON(progressKey(), payload);
   }
   function loadPrefs(){
-    const p = loadJSON(PREF_KEY, {});
+    const p = WP.loadJSON(PREF_KEY, {});
     if (p.overlay) state.overlay = p.overlay;
     if (p.read) state.read = p.read;
     if (typeof p.alwaysEn === 'boolean') state.alwaysEn = p.alwaysEn;
     state.showEn = state.alwaysEn ? true : (p.showEn !== false);
   }
   function savePrefs(){
-    saveJSON(PREF_KEY, { overlay: state.overlay, read: state.read, alwaysEn: state.alwaysEn, showEn: state.showEn });
+    WP.saveJSON(PREF_KEY, { overlay: state.overlay, read: state.read, alwaysEn: state.alwaysEn, showEn: state.showEn });
   }
-  function loadVocab(){
-    const v = loadJSON(VOCAB_KEY, []);
-    state.vocab = Array.isArray(v) ? v : [];
-  }
-  function saveVocab(){ saveJSON(VOCAB_KEY, state.vocab); }
-
-  function speak(text, rate){
-    if (!text || !window.speechSynthesis) return;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'fr-FR';
-    u.rate = rate || 1;
-    const voices = speechSynthesis.getVoices();
-    const fr = voices.find(v => /^fr(-|_)/i.test(v.lang)) || voices.find(v => /french/i.test(v.name));
-    if (fr) u.voice = fr;
-    speechSynthesis.speak(u);
-  }
+  function loadSaved(){ state.saved = WP.loadVocab(); }
 
   function setOverlay(mode){
+    if (state.kind === 'lettered' && mode === 'original') mode = 'english';
+    if (state.kind !== 'lettered' && mode === 'english') mode = 'original';
     state.overlay = mode;
-    document.body.classList.remove('mode-french','mode-both','mode-original');
-    document.body.classList.add(mode === 'both' ? 'mode-both' : mode === 'original' ? 'mode-original' : 'mode-french');
+    document.body.classList.remove('mode-french','mode-both','mode-original','mode-english');
+    const cls = mode === 'both' ? 'mode-both' : mode === 'original' ? 'mode-original' : mode === 'english' ? 'mode-english' : 'mode-french';
+    document.body.classList.add(cls);
     document.querySelectorAll('[data-overlay]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.overlay === mode)));
     savePrefs();
-    layoutAll();
+    if (state.kind === 'lettered') swapLetteredImages();
+    else layoutAll();
   }
   function setRead(mode){
     state.read = mode;
@@ -85,62 +98,74 @@
     document.querySelectorAll('[data-read]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.read === mode)));
     savePrefs();
     if (mode === 'page' && state.data) showPage(state.page);
-    layoutAll();
+    if (state.kind !== 'lettered') layoutAll();
   }
 
   function updateStats(){
-    const pages = state.data ? state.data.pages.length : 23;
-    const totalB = state.bubbles.length || 118;
+    const pages = state.data ? state.data.pages.length : 0;
+    const totalB = state.bubbles.length;
     $('stPages').textContent = state.pagesRead.size + ' / ' + pages;
     $('stBubbles').textContent = state.bubblesStudied.size + ' / ' + totalB;
-    $('stVocab').textContent = String(state.vocab.length);
-    $('vocabCount').textContent = String(state.vocab.length);
+    $('stVocab').textContent = String(state.saved.length);
+    const count = document.getElementById('vocabCount');
+    if (count) count.textContent = String(state.saved.length);
     const pct = totalB ? Math.round(100 * state.bubblesStudied.size / totalB) : 0;
     $('progBar').style.width = pct + '%';
     $('progLabel').textContent = pct + '% of bubbles studied';
   }
-
   function markPage(n){
     if (!state.pagesRead.has(n)) { state.pagesRead.add(n); saveProgress(); updateStats(); }
   }
 
+  function pageImage(p){
+    if (state.kind === 'lettered') return state.overlay === 'english' ? p.enImageUrl : p.frImageUrl;
+    return p.image;
+  }
   function bubbleHTML(b, i){
-    return `<button type="button" class="bubble ${b.type}" data-id="${b.id}" style="left:${b.x}%;top:${b.y}%;width:${b.w}%;height:${b.h}%" aria-label="Study bubble: ${escapeAttr(b.fr)}">
-      <span class="fr" lang="fr">${escapeHTML(b.fr)}</span>
-      <span class="en">${escapeHTML(b.en)}</span>
+    if (state.kind === 'lettered') {
+      return `<button type="button" class="hotspot" data-id="${b.id}" style="left:${b.x}%;top:${b.y}%;width:${b.w}%;height:${b.h}%" aria-label="Study bubble: ${WP.escapeHTML(b.fr)}"></button>
+        <span class="enPill" data-id="${b.id}" style="left:${Math.min(b.x, 58)}%;top:${Math.min(b.y + b.h + 0.6, 92)}%">${WP.escapeHTML(b.en)}</span>`;
+    }
+    const type = b.type || 'speech';
+    return `<button type="button" class="bubble ${type}" data-id="${b.id}" style="left:${b.x}%;top:${b.y}%;width:${b.w}%;height:${b.h}%" aria-label="Study bubble: ${WP.escapeHTML(b.fr)}">
+      <span class="fr" lang="fr">${WP.escapeHTML(b.fr)}</span>
+      <span class="en">${WP.escapeHTML(b.en)}</span>
     </button>
     <button type="button" class="pin" data-id="${b.id}" style="left:calc(${b.x + b.w/2}% - 14px);top:calc(${b.y + b.h/2}% - 14px)" aria-label="Bubble ${i+1}">${i+1}</button>`;
   }
-
-  function escapeHTML(s){
-    return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  }
-  function escapeAttr(s){ return escapeHTML(s); }
 
   function renderPages(){
     const host = $('pages');
     host.innerHTML = state.data.pages.map(p => {
       const lazy = p.index > 2 ? 'lazy' : 'eager';
       const bubbles = p.bubbles.map((b,i) => bubbleHTML(b,i)).join('');
+      const alt = (state.data.frenchTitle || state.data.title || 'Story') + ', page ' + p.index;
       return `<article class="pageCard${p.index===1?' show':''}" data-page="${p.index}" id="page-${p.index}">
         <div class="pageMeta"><span>Page ${p.index} / ${state.data.pages.length}</span><span>${p.bubbles.length} bubble${p.bubbles.length===1?'':'s'}</span></div>
         <div class="page" data-page="${p.index}">
-          <img src="${p.image}" width="${p.width}" height="${p.height}" alt="Bonjour Black Jack, page ${p.index}" loading="${lazy}" decoding="async">
+          <img src="${pageImage(p)}" width="${p.width || 900}" height="${p.height || 1200}" alt="${WP.escapeHTML(alt)}" loading="${lazy}" decoding="async">
           ${bubbles}
         </div>
       </article>`;
     }).join('');
     host.querySelectorAll('img').forEach(img => {
-      const done = () => layoutPage(img.closest('.page'));
+      const done = () => { if (state.kind !== 'lettered') layoutPage(img.closest('.page')); };
       if (img.complete) done();
       else img.addEventListener('load', done);
     });
-    const first = host.querySelector('.bubble');
+    const first = host.querySelector(state.kind === 'lettered' ? '.hotspot' : '.bubble');
     if (first) first.classList.add('hint');
+    $('pageRange').max = String(state.data.pages.length);
+  }
+  function swapLetteredImages(){
+    state.data.pages.forEach(p => {
+      const img = document.querySelector(`.pageCard[data-page="${p.index}"] img`);
+      if (img) img.src = pageImage(p);
+    });
   }
 
   function layoutPage(pageEl){
-    if (!pageEl) return;
+    if (!pageEl || state.kind === 'lettered') return;
     const pw = pageEl.clientWidth;
     const ph = pageEl.clientHeight;
     if (!pw || !ph) return;
@@ -207,9 +232,7 @@
       }
     }
   }
-  function layoutAll(){
-    document.querySelectorAll('.page').forEach(layoutPage);
-  }
+  function layoutAll(){ document.querySelectorAll('.page').forEach(layoutPage); }
 
   function findBubble(id){ return state.byId[id]; }
   function bubbleIndex(id){ return state.bubbles.findIndex(b => b.id === id); }
@@ -223,22 +246,21 @@
     markPage(b.page);
     saveProgress();
     updateStats();
-    document.querySelectorAll('.bubble.on,.pin.on').forEach(el => el.classList.remove('on'));
+    document.querySelectorAll('.bubble.on,.pin.on,.hotspot.on').forEach(el => el.classList.remove('on'));
     document.querySelectorAll(`[data-id="${id}"]`).forEach(el => el.classList.add('on'));
-    const hint = document.querySelector('.bubble.hint');
+    const hint = document.querySelector('.bubble.hint, .hotspot.hint');
     if (hint) hint.classList.remove('hint');
     if (state.alwaysEn) state.showEn = true;
     renderStudy();
     if (window.innerWidth < 980) openSheet();
     if (!(opts && opts.silentScroll) && state.read === 'scroll') {
-      const el = document.querySelector(`.bubble[data-id="${id}"]`);
+      const el = document.querySelector(`.bubble[data-id="${id}"], .hotspot[data-id="${id}"]`);
       if (el) {
         const r = el.getBoundingClientRect();
         if (r.top < 80 || r.bottom > innerHeight - 40) el.scrollIntoView({behavior:'smooth', block:'center'});
       }
     }
   }
-
   function stepBubble(dir){
     if (!state.bubbles.length) return;
     let i = state.current ? bubbleIndex(state.current.id) : 0;
@@ -257,16 +279,17 @@
     bindStudy($('studySheetBody'));
   }
   function emptyStudy(){
-    return `<h2>Study a bubble</h2><p class="empty">Tap any French speech bubble on the page. You’ll get the English meaning, a word-by-word breakdown, and audio.</p>`;
+    return `<h2>Study a bubble</h2><p class="empty">Tap any speech bubble on the page. You’ll get the English meaning, a word-by-word breakdown, and audio.</p>`;
   }
   function studyHTML(b){
     const idx = bubbleIndex(b.id);
-    const tokens = (b.words || []).map((w,i) => `<button type="button" class="tok${state.word===i?' on':''}" data-wi="${i}" lang="fr">${escapeHTML(w.t)}</button>`).join('');
-    const w = state.word != null ? b.words[state.word] : null;
-    const saved = w && state.vocab.some(v => v.t === w.t && v.m === w.m);
+    const words = b.words || [];
+    const tokens = words.map((w,i) => `<button type="button" class="tok${state.word===i?' on':''}" data-wi="${i}" lang="fr">${WP.escapeHTML(w.t)}</button>`).join('');
+    const w = state.word != null ? words[state.word] : null;
+    const saved = w && WP.hasWord(state.saved, w.t, w.m);
     const detail = w ? `<div class="detail">
-        <p class="mean">${escapeHTML(w.m)}</p>
-        <p class="note">${escapeHTML(w.n || 'word')}</p>
+        <p class="mean">${WP.escapeHTML(w.m)}</p>
+        <p class="note">${WP.escapeHTML(w.n || 'word')}</p>
         <div class="wordActs">
           <button type="button" data-act="slow">Slow 0.75×</button>
           <button type="button" data-act="say">Hear 1.0×</button>
@@ -274,8 +297,8 @@
         </div>
       </div>` : `<p class="empty">Tap a French word to see its meaning in this sentence.</p>`;
     return `<h2>Page ${b.page} · bubble ${idx+1} of ${state.bubbles.length}</h2>
-      <p class="frLine" lang="fr">${escapeHTML(b.fr)}</p>
-      <p class="enLine"${state.showEn?'':' hidden'}>${escapeHTML(b.en)}</p>
+      <p class="frLine" lang="fr">${WP.escapeHTML(b.fr)}</p>
+      <p class="enLine"${state.showEn?'':' hidden'}>${WP.escapeHTML(b.en)}</p>
       <div class="tokens">${tokens}</div>
       ${detail}
       <div class="rowBtns">
@@ -295,20 +318,19 @@
       if (!btn) return;
       const act = btn.dataset.act;
       const b = state.current;
-      if (act === 'listen' && b) speak(b.fr, 1);
+      if (act === 'listen' && b) WP.speak(b.fr, 1);
       if (act === 'toggleEn') { state.showEn = !state.showEn; savePrefs(); renderStudy(); }
       if (act === 'alwaysEn') { state.alwaysEn = btn.checked; if (state.alwaysEn) state.showEn = true; savePrefs(); renderStudy(); }
       if (act === 'prevB') stepBubble(-1);
       if (act === 'nextB') stepBubble(1);
-      if (act === 'slow' && b && state.word != null) speak(b.words[state.word].t, 0.75);
-      if (act === 'say' && b && state.word != null) speak(b.words[state.word].t, 1);
+      if (act === 'slow' && b && state.word != null) WP.speak(b.words[state.word].t, 0.75);
+      if (act === 'say' && b && state.word != null) WP.speak(b.words[state.word].t, 1);
       if (act === 'save' && b && state.word != null) saveWord(b, b.words[state.word]);
     };
   }
   function saveWord(b, w){
-    if (state.vocab.some(v => v.t === w.t && v.m === w.m)) return;
-    state.vocab.unshift({ t: w.t, m: w.m, n: w.n || '', fr: b.fr, en: b.en, id: b.id, at: Date.now() });
-    saveVocab(); updateStats(); renderStudy(); renderVocab();
+    state.saved = WP.addWord({ t: w.t, m: w.m, n: w.n || '', fr: b.fr, en: b.en, id: b.id });
+    updateStats(); renderStudy();
   }
 
   function openSheet(){
@@ -332,46 +354,10 @@
     markPage(state.page);
     saveProgress();
     const card = document.querySelector(`.pageCard[data-page="${state.page}"]`);
-    if (card) layoutPage(card.querySelector('.page'));
+    if (card && state.kind !== 'lettered') layoutPage(card.querySelector('.page'));
     const first = state.bubbles.find(b => b.page === state.page);
     if (first && state.current && state.current.page !== state.page) openBubble(first.id, { silentScroll: true });
     window.scrollTo({top: $('reader').offsetTop - 70, behavior: 'smooth'});
-  }
-
-  function renderVocab(){
-    const body = $('vocabBody');
-    if (!state.vocab.length) {
-      body.innerHTML = `<p class="muted">No saved words yet. Open a bubble, tap a French word, then tap <b>+ Save word</b>.</p>`;
-      return;
-    }
-    const card = state.vocab[0];
-    body.innerHTML = `<div class="flash" id="flashCard">
-        <p class="fw" lang="fr">${escapeHTML(card.t)}</p>
-        <p class="fm" id="flashMean" hidden>${escapeHTML(card.m)} · ${escapeHTML(card.n || '')}</p>
-        <div class="rowBtns" style="justify-content:center;margin-top:12px">
-          <button type="button" data-v="flip">Show meaning</button>
-          <button type="button" data-v="hear">Hear</button>
-          <button type="button" data-v="next">Next card</button>
-        </div>
-      </div>` + state.vocab.map((v,i) => `<div class="vocabItem">
-        <b lang="fr">${escapeHTML(v.t)}</b>
-        <div>${escapeHTML(v.m)}</div>
-        <div class="muted">${escapeHTML(v.n || '')}</div>
-        <div class="rowBtns">
-          <button type="button" data-hear="${i}">Hear</button>
-          <button type="button" data-del="${i}">Remove</button>
-        </div>
-      </div>`).join('');
-  }
-
-  function openVocab(){
-    renderVocab();
-    $('drawerMask').classList.add('open');
-    $('vocabDrawer').classList.add('open');
-  }
-  function closeVocab(){
-    $('drawerMask').classList.remove('open');
-    $('vocabDrawer').classList.remove('open');
   }
 
   function observePages(){
@@ -383,66 +369,176 @@
     document.querySelectorAll('.page').forEach(p => io.observe(p));
   }
 
+  function normalizePages(rawPages, lettered){
+    return rawPages.map(p => ({
+      index: p.index || p.page,
+      image: p.image,
+      frImageUrl: p.frImageUrl,
+      enImageUrl: p.enImageUrl,
+      width: p.width,
+      height: p.height,
+      bubbles: (p.bubbles || []).map(b => {
+        const words = b.words && b.words.length ? b.words : (lettered ? WP.wordsFromFrench(b.fr, state.vocab) : []);
+        return Object.assign({}, b, { words, type: b.type || 'speech' });
+      })
+    }));
+  }
+
+  function paintChrome(){
+    document.querySelectorAll('[data-series]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.series === state.series)));
+    const orig = $('origBtn');
+    if (state.kind === 'lettered') {
+      orig.dataset.overlay = 'english';
+      orig.textContent = 'English';
+      $('epPick').hidden = false;
+      $('epNav').classList.add('show');
+    } else {
+      orig.dataset.overlay = 'original';
+      orig.textContent = state.series === 'healer' ? 'Art only' : 'Original';
+      $('epPick').hidden = true;
+      $('epNav').classList.remove('show');
+    }
+  }
+  function paintEpisodeNav(){
+    if (state.series !== 'peppercarrot' || !state.index) return;
+    const n = parseInt(state.ep.slice(2), 10);
+    const prev = $('prevEp'), next = $('nextEp');
+    if (n > 1) { prev.href = 'reader.html?series=peppercarrot&ep=ep' + String(n-1).padStart(2,'0'); prev.hidden = false; }
+    else { prev.hidden = true; }
+    if (n < 39) { next.href = 'reader.html?series=peppercarrot&ep=ep' + String(n+1).padStart(2,'0'); next.hidden = false; }
+    else { next.hidden = true; }
+  }
+  function renderEpisodeDrawer(){
+    if (!state.index) return;
+    $('epBody').innerHTML = '<div class="epGrid">' + state.index.episodes.map(ep =>
+      `<a class="epCard${ep.id===state.ep?' on':''}" href="reader.html?series=peppercarrot&ep=${ep.id}">
+        <img src="${WP.escapeHTML(ep.coverUrl)}" alt="" loading="lazy">
+        <b>Ep. ${ep.number} · ${WP.escapeHTML(ep.titleFr)}</b>
+        <span>${WP.escapeHTML(ep.titleEn)}</span>
+      </a>`
+    ).join('') + '</div>';
+  }
+  function openEp(){ $('epMask').classList.add('open'); $('epDrawer').classList.add('open'); }
+  function closeEp(){ $('epMask').classList.remove('open'); $('epDrawer').classList.remove('open'); }
+
+  async function loadSeries(){
+    const p = params();
+    state.series = p.series;
+    state.ep = p.ep;
+    state.kind = state.series === 'peppercarrot' ? 'lettered' : 'overlay';
+    state.current = null;
+    state.word = null;
+    state.byId = {};
+    state.bubbles = [];
+    loadProgress();
+    paintChrome();
+
+    if (state.series === 'healer') {
+      const res = await fetch('data/original-manhwa-ch1.json');
+      if (!res.ok) throw new Error('Could not load the healer story (' + res.status + ')');
+      const raw = await res.json();
+      state.data = {
+        title: raw.titleEn,
+        frenchTitle: raw.title,
+        pages: normalizePages(raw.pages, false)
+      };
+      $('seriesKicker').textContent = 'Start Here · A1 Beginner';
+      $('chapterTitle').textContent = raw.title;
+      $('chapterSub').textContent = raw.episodeTitle + ' · ' + raw.titleEn + ' · ' + raw.episodeTitleEn;
+      $('licenseNote').textContent = raw.license + ' Pepper&Carrot by David Revoy (www.peppercarrot.com), CC BY 4.0. Give My Regards to Black Jack by Shuho Sato is free for secondary use.';
+      document.title = raw.title + ' · Wordplay';
+    } else if (state.series === 'blackjack') {
+      const res = await fetch('data/blackjack-ch1.json');
+      if (!res.ok) throw new Error('Could not load Black Jack (' + res.status + ')');
+      const raw = await res.json();
+      state.data = {
+        title: raw.title,
+        frenchTitle: raw.frenchTitle,
+        pages: normalizePages(raw.pages, false)
+      };
+      $('seriesKicker').textContent = 'Intermediate–Advanced · Medical Manga';
+      $('chapterTitle').textContent = raw.frenchTitle;
+      $('chapterSub').textContent = raw.chapterTitle + ' · ' + raw.title;
+      $('licenseNote').textContent = raw.licenseNote;
+      document.title = raw.frenchTitle + ' · Wordplay';
+    } else {
+      const [idxRes, vocRes, epRes] = await Promise.all([
+        fetch('data/peppercarrot/peppercarrot-index.json'),
+        fetch('data/peppercarrot/vocab.json'),
+        fetch('data/peppercarrot/episodes/' + state.ep + '.json')
+      ]);
+      if (!idxRes.ok || !vocRes.ok || !epRes.ok) throw new Error('Could not load Pepper&Carrot');
+      state.index = await idxRes.json();
+      state.vocab = await vocRes.json();
+      const raw = await epRes.json();
+      state.data = {
+        title: raw.titleEn,
+        frenchTitle: raw.titleFr,
+        pages: normalizePages(raw.pages, true)
+      };
+      $('seriesKicker').textContent = 'Easy–Intermediate · Episode ' + raw.number + ' of 39';
+      $('chapterTitle').textContent = raw.titleFr;
+      $('chapterSub').textContent = raw.titleEn + ' · Pepper&Carrot by David Revoy';
+      $('licenseNote').textContent = state.index.attribution + '. Give My Regards to Black Jack by Shuho Sato is free for secondary use.';
+      $('epPick').textContent = 'Episode ' + raw.number + ' · ' + raw.titleFr;
+      document.title = raw.titleFr + ' · Pepper&Carrot · Wordplay';
+      renderEpisodeDrawer();
+      paintEpisodeNav();
+    }
+
+    state.data.pages.forEach(pg => pg.bubbles.forEach(b => {
+      const item = Object.assign({ page: pg.index }, b);
+      state.bubbles.push(item);
+      state.byId[item.id] = item;
+    }));
+    renderPages();
+    observePages();
+    updateStats();
+    if (state.read === 'page') showPage(state.page || 1);
+    if (state.kind !== 'lettered') layoutAll();
+  }
+
   async function boot(){
-    loadPrefs(); loadProgress(); loadVocab();
-    setOverlay(state.overlay);
+    loadPrefs(); loadSaved();
     setRead(state.read);
     updateStats();
     renderStudy();
     try {
-      const res = await fetch('data/blackjack-ch1.json');
-      if (!res.ok) throw new Error('Could not load chapter data (' + res.status + ')');
-      state.data = await res.json();
-      state.bubbles = [];
-      state.data.pages.forEach(p => p.bubbles.forEach(b => {
-        const item = Object.assign({ page: p.index }, b);
-        state.bubbles.push(item);
-        state.byId[item.id] = item;
-      }));
-      $('chapterTitle').textContent = state.data.frenchTitle;
-      $('chapterSub').textContent = state.data.chapterTitle + ' · ' + state.data.title;
-      $('licenseNote').textContent = state.data.licenseNote;
-      renderPages();
-      observePages();
-      updateStats();
-      if (state.read === 'page') showPage(state.page || 1);
-      layoutAll();
+      await loadSeries();
+      setOverlay(state.overlay);
     } catch (err) {
-      $('pages').innerHTML = `<p class="empty">The manga chapter did not load. ${escapeHTML(err.message || err)}</p>`;
+      $('pages').innerHTML = `<p class="empty">The story did not load. ${WP.escapeHTML(err.message || err)}</p>`;
     }
   }
 
   document.addEventListener('click', (e) => {
-    const bub = e.target.closest('.bubble, .pin');
+    const bub = e.target.closest('.bubble, .pin, .hotspot');
     if (bub && bub.dataset.id) { openBubble(bub.dataset.id); return; }
     const ov = e.target.closest('[data-overlay]');
     if (ov) { setOverlay(ov.dataset.overlay); return; }
     const rd = e.target.closest('[data-read]');
     if (rd) { setRead(rd.dataset.read); return; }
-    if (e.target.closest('#vocabBtn')) { openVocab(); return; }
-    if (e.target.closest('#closeVocab') || e.target === $('drawerMask')) { closeVocab(); return; }
+    const sw = e.target.closest('[data-series]');
+    if (sw) {
+      const s = sw.dataset.series;
+      location.href = s === 'peppercarrot' ? 'reader.html?series=peppercarrot&ep=' + state.ep : 'reader.html?series=' + s;
+      return;
+    }
+    if (e.target.closest('#epPick')) { openEp(); return; }
+    if (e.target.closest('#closeEp') || e.target.id === 'epMask') { closeEp(); return; }
     if (e.target === $('sheetMask') || e.target.closest('#closeSheet')) { closeSheet(); return; }
     if (e.target.closest('#prevPage')) { showPage(state.page - 1); return; }
     if (e.target.closest('#nextPage')) { showPage(state.page + 1); return; }
-    const hear = e.target.closest('[data-hear]');
-    if (hear) { speak(state.vocab[+hear.dataset.hear].t, 1); return; }
-    const del = e.target.closest('[data-del]');
-    if (del) { state.vocab.splice(+del.dataset.del, 1); saveVocab(); updateStats(); renderVocab(); return; }
-    const v = e.target.closest('[data-v]');
-    if (v) {
-      if (!state.vocab.length) return;
-      if (v.dataset.v === 'flip') { const m = $('flashMean'); if (m) m.hidden = !m.hidden; }
-      if (v.dataset.v === 'hear') speak(state.vocab[0].t, 1);
-      if (v.dataset.v === 'next') { state.vocab.push(state.vocab.shift()); saveVocab(); renderVocab(); }
-    }
   });
   $('pageRange').addEventListener('input', e => showPage(+e.target.value));
   addEventListener('resize', () => { layoutAll(); if (innerWidth >= 980) closeSheet(); });
   addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { closeSheet(); closeVocab(); }
+    if (e.key === 'Escape') { closeSheet(); closeEp(); }
+    if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
     if (e.key === 'ArrowRight') stepBubble(1);
     if (e.key === 'ArrowLeft') stepBubble(-1);
   });
+  window.addEventListener('wordplay-vocab', () => { loadSaved(); updateStats(); });
   if (speechSynthesis) speechSynthesis.onvoiceschanged = () => {};
   boot();
 })();

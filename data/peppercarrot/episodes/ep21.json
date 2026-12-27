@@ -1,0 +1,831 @@
+{
+  "id": "ep21",
+  "number": 21,
+  "slug": "ep21_The-Magic-Contest",
+  "titleFr": "Le Concours de Magie",
+  "titleEn": "The Magic Contest",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E21.jpg",
+  "pageCount": 7,
+  "bubbleCount": 84,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E21P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E21P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep21-p01-b01",
+          "x": 29.47,
+          "y": 66.12,
+          "w": 24.1,
+          "h": 11.13,
+          "fr": "À la demande générale, la ville de Komona présente le Concours de Magie",
+          "en": "By Popular Demand The City of Komona Presents its Magic Contest"
+        },
+        {
+          "id": "ep21-p01-b02",
+          "x": 33.62,
+          "y": 77.1,
+          "w": 9.87,
+          "h": 9.41,
+          "fr": "INVITATION SPÉCIALE",
+          "en": "SPECIAL INVITATION"
+        },
+        {
+          "id": "ep21-p01-b03",
+          "x": 47.97,
+          "y": 83.69,
+          "w": 20.87,
+          "h": 9.48,
+          "fr": "Grand Prix de 50 000Ko",
+          "en": "Grand Prize of 50 000Ko"
+        },
+        {
+          "id": "ep21-p01-b04",
+          "x": 47.81,
+          "y": 84.63,
+          "w": 28.99,
+          "h": 14.6,
+          "fr": "Pour la plus impressionnante démonstration magique ! Entrée : 150Ko Nouvelle arène géante et sécurisée Komona Azarday, 10 AirMoon",
+          "en": "For the most impressive magical demonstration! Entrance: 150Ko The new giant and secured arena Komona Azarday, 10 AirMoon"
+        },
+        {
+          "id": "ep21-p01-b05",
+          "x": 79.24,
+          "y": 91.26,
+          "w": 14.96,
+          "h": 4.88,
+          "fr": "Je suis prête ! Allez, Carrot. On y va !",
+          "en": "I'm ready! Come on, Carrot. Let's go!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E21P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E21P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep21-p02-b01",
+          "x": 9.38,
+          "y": 13.59,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "Toujours certaines de ne pas vouloir venir avec nous ?",
+          "en": "Still sure you don't want to come with us?"
+        },
+        {
+          "id": "ep21-p02-b02",
+          "x": 11.69,
+          "y": 23.22,
+          "w": 23.94,
+          "h": 4.88,
+          "fr": "Certaines. On fait de la sorcellerie à Chaosah, pas du spectacle !",
+          "en": "I'm certain. We do sorcery in Chaosah, not spectacles!"
+        },
+        {
+          "id": "ep21-p02-b03",
+          "x": 36.04,
+          "y": 20.02,
+          "w": 6.13,
+          "h": 2.23,
+          "fr": "TENSIONS POLITIQUES EN TERRE DE AH",
+          "en": "POLITICAL TENSIONS IN LAND OF AH"
+        },
+        {
+          "id": "ep21-p02-b04",
+          "x": 37.87,
+          "y": 27.14,
+          "w": 7.02,
+          "h": 2.49,
+          "fr": "AH OCCUPE À PRÉSENT 80% DES TERRITOIRES",
+          "en": "AH CURRENTLY OCCUPIES 80% OF TERRITORIES"
+        },
+        {
+          "id": "ep21-p02-b05",
+          "x": 50.14,
+          "y": 26.64,
+          "w": 6.02,
+          "h": 2.18,
+          "fr": "DES HABITANTS INQUIETS POUR LEURS IMPÔTS",
+          "en": "RESIDENTS WORRIED ABOUT THEIR TAXES"
+        },
+        {
+          "id": "ep21-p02-b06",
+          "x": 50.46,
+          "y": 22.57,
+          "w": 10.47,
+          "h": 3.56,
+          "fr": "INAUGURATION DE LA NOUVELLE ARÈNE AUJOURD'HUI",
+          "en": "OPENING CEREMONY OF THE NEW ARENA TODAY"
+        },
+        {
+          "id": "ep21-p02-b07",
+          "x": 50.63,
+          "y": 20.91,
+          "w": 9.62,
+          "h": 3.59,
+          "fr": "Le KOMONAN",
+          "en": "The KOMONAN"
+        },
+        {
+          "id": "ep21-p02-b08",
+          "x": 39.39,
+          "y": 29.55,
+          "w": 2.8,
+          "h": 1.5,
+          "fr": "VOUS AVEZ UNE BONNE VUE !",
+          "en": "YOU HAVE EXCELLENT VISION!"
+        },
+        {
+          "id": "ep21-p02-b09",
+          "x": 50.62,
+          "y": 28.6,
+          "w": 6.58,
+          "h": 2.44,
+          "fr": "VENTE À GUICHET FERMÉ : LE SUCCÈS AU RENDEZ-VOUS !",
+          "en": "TICKETS SOLD OUT: SUCCESS GUARANTEED!"
+        },
+        {
+          "id": "ep21-p02-b10",
+          "x": 89.0,
+          "y": 35.67,
+          "w": 6.26,
+          "h": 4.96,
+          "fr": "Vlan !",
+          "en": "blam!"
+        },
+        {
+          "id": "ep21-p02-b11",
+          "x": 36.14,
+          "y": 55.35,
+          "w": 18.95,
+          "h": 3.28,
+          "fr": "Merci de me laisser participer !",
+          "en": "Thanks for letting me participate!"
+        },
+        {
+          "id": "ep21-p02-b12",
+          "x": 44.36,
+          "y": 59.38,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Je gagnerai ! Promis !",
+          "en": "I'll win! I promise!"
+        },
+        {
+          "id": "ep21-p02-b13",
+          "x": 80.68,
+          "y": 59.36,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep21-p02-b14",
+          "x": 51.31,
+          "y": 62.62,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "À ce soir !",
+          "en": "See you this evening!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E21P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E21P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep21-p03-b01",
+          "x": 5.65,
+          "y": 4.11,
+          "w": 19.95,
+          "h": 8.09,
+          "fr": "En tant que Maire de Komona, je déclare le second Grand Concours de magie ouvert !",
+          "en": "As the Mayor of Komona, I declare the second Grand Magic Contest open!"
+        },
+        {
+          "id": "ep21-p03-b02",
+          "x": 0.0,
+          "y": 12.66,
+          "w": 6.64,
+          "h": 6.34,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep21-p03-b03",
+          "x": 3.08,
+          "y": 57.53,
+          "w": 29.93,
+          "h": 3.28,
+          "fr": "Je sais que vous attendiez cet événement avec impatience !",
+          "en": "I know that you've waited impatiently for this event!"
+        },
+        {
+          "id": "ep21-p03-b04",
+          "x": 33.79,
+          "y": 57.93,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Passons maintenant à la présentation des participantes !",
+          "en": "Let's move on to introduce our participants!"
+        },
+        {
+          "id": "ep21-p03-b05",
+          "x": 73.98,
+          "y": 56.94,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Carrot ?! Mais qu'est-ce que tu fais ?!",
+          "en": "Carrot?! What do you think you're doing?!"
+        },
+        {
+          "id": "ep21-p03-b06",
+          "x": 3.41,
+          "y": 62.61,
+          "w": 28.93,
+          "h": 8.09,
+          "fr": "Merci d'avoir fait le déplacement depuis les quatre coins d'Hereva pour découvrir notre grande arène ultra-sécurisée !",
+          "en": "Thank you for having travelled from the four corners of Hereva to discover our grand, ultra-secured arena!"
+        },
+        {
+          "id": "ep21-p03-b07",
+          "x": 81.79,
+          "y": 63.31,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "Réveille-toi ! Ça commence !",
+          "en": "Wake up! It's beginning!"
+        },
+        {
+          "id": "ep21-p03-b08",
+          "x": 84.75,
+          "y": 66.82,
+          "w": 9.98,
+          "h": 4.88,
+          "fr": "Et tout le monde nous regarde !",
+          "en": "Everyone is watching us!"
+        },
+        {
+          "id": "ep21-p03-b09",
+          "x": 61.74,
+          "y": 91.47,
+          "w": 3.63,
+          "h": 2.85,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep21-p03-b10",
+          "x": 64.49,
+          "y": 91.91,
+          "w": 2.27,
+          "h": 2.15,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep21-p03-b11",
+          "x": 87.23,
+          "y": 87.47,
+          "w": 3.6,
+          "h": 3.52,
+          "fr": "Pok !",
+          "en": "Tap!"
+        },
+        {
+          "id": "ep21-p03-b12",
+          "x": 66.27,
+          "y": 92.4,
+          "w": 4.31,
+          "h": 1.5,
+          "fr": "Z ...",
+          "en": "Z ..."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E21P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E21P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep21-p04-b01",
+          "x": 3.29,
+          "y": 4.0,
+          "w": 24.94,
+          "h": 6.49,
+          "fr": "Adepte de la magie mortellement revivifiante de \"Zombiah\", nous avons l'honneur d'accueillir...",
+          "en": "Adept of the mortally revivifying magic of \"Zombiah\", we are honored to welcome..."
+        },
+        {
+          "id": "ep21-p04-b02",
+          "x": 8.55,
+          "y": 11.23,
+          "w": 14.38,
+          "h": 2.42,
+          "fr": "CORIANDRE !",
+          "en": "CORIANDER!"
+        },
+        {
+          "id": "ep21-p04-b03",
+          "x": 70.49,
+          "y": 4.2,
+          "w": 25.94,
+          "h": 6.49,
+          "fr": "La faune et la flore n'ont aucun secret pour cette sorcière d'\"Hippiah\" ! Veuillez applaudir...",
+          "en": "The flora and fauna hide no secrets for this witch of \"Hippiah\"! Please welcome..."
+        },
+        {
+          "id": "ep21-p04-b04",
+          "x": 76.48,
+          "y": 11.52,
+          "w": 14.38,
+          "h": 2.42,
+          "fr": "CAMOMILLE !",
+          "en": "CAMOMILE!"
+        },
+        {
+          "id": "ep21-p04-b05",
+          "x": 0.0,
+          "y": 15.05,
+          "w": 6.64,
+          "h": 6.34,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep21-p04-b06",
+          "x": 4.07,
+          "y": 45.95,
+          "w": 23.94,
+          "h": 6.49,
+          "fr": "Et maintenant, grâce aux prouesses techniques de Komona, voici, en exclusivité mondiale...",
+          "en": "And now, thanks to the technical prowess of Komona, here, in a world exclusive..."
+        },
+        {
+          "id": "ep21-p04-b07",
+          "x": 32.01,
+          "y": 60.16,
+          "w": 27.93,
+          "h": 4.88,
+          "fr": "...une sorcière des fonds marins maîtrisant la redoutable magie d'\"Aquah\" !",
+          "en": "...a witch from the watery depths who masters the formidable magic of \"Aquah\"!"
+        },
+        {
+          "id": "ep21-p04-b08",
+          "x": 39.03,
+          "y": 65.72,
+          "w": 14.38,
+          "h": 2.42,
+          "fr": "SPIRULINE !",
+          "en": "SPIRULINA!"
+        },
+        {
+          "id": "ep21-p04-b09",
+          "x": 80.77,
+          "y": 60.55,
+          "w": 11.97,
+          "h": 4.88,
+          "fr": "Aquah ?! Ici ?! Incroyable !",
+          "en": "Aquah?! Here?! Incredible!"
+        },
+        {
+          "id": "ep21-p04-b10",
+          "x": 18.64,
+          "y": 85.2,
+          "w": 7.77,
+          "h": 6.35,
+          "fr": "Flop !",
+          "en": "Flop!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E21P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E21P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep21-p05-b01",
+          "x": 51.62,
+          "y": 6.65,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "C'est bientôt notre tour !",
+          "en": "It's nearly our turn!"
+        },
+        {
+          "id": "ep21-p05-b02",
+          "x": 53.28,
+          "y": 4.17,
+          "w": 9.61,
+          "h": 2.31,
+          "fr": "Carrot !",
+          "en": "Carrot!"
+        },
+        {
+          "id": "ep21-p05-b03",
+          "x": 53.58,
+          "y": 10.46,
+          "w": 9.26,
+          "h": 3.28,
+          "fr": "Un peu de sérieux !",
+          "en": "Be patient!"
+        },
+        {
+          "id": "ep21-p05-b04",
+          "x": 65.23,
+          "y": 4.29,
+          "w": 31.92,
+          "h": 4.88,
+          "fr": "Sorcière de la magie spirituelle et ascétique de \"Ah\", c'est un plaisir d'avoir parmi nous...",
+          "en": "Witch of the spiritual and ascetic magic of \"Ah\", it is a pleasure to welcome among us..."
+        },
+        {
+          "id": "ep21-p05-b05",
+          "x": 74.76,
+          "y": 9.78,
+          "w": 13.11,
+          "h": 2.42,
+          "fr": "SHICHIMI !",
+          "en": "SHICHIMI!"
+        },
+        {
+          "id": "ep21-p05-b06",
+          "x": 50.38,
+          "y": 17.94,
+          "w": 14.39,
+          "h": 3.55,
+          "fr": "Juste pour aujourd'hui !",
+          "en": "Just for today!"
+        },
+        {
+          "id": "ep21-p05-b07",
+          "x": 54.74,
+          "y": 14.1,
+          "w": 6.98,
+          "h": 3.28,
+          "fr": "Par pitié !",
+          "en": "Please!"
+        },
+        {
+          "id": "ep21-p05-b08",
+          "x": 20.07,
+          "y": 24.73,
+          "w": 12.79,
+          "h": 5.98,
+          "fr": "Groooo",
+          "en": "Groooo"
+        },
+        {
+          "id": "ep21-p05-b09",
+          "x": 0.0,
+          "y": 40.87,
+          "w": 6.64,
+          "h": 6.34,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep21-p05-b10",
+          "x": 48.04,
+          "y": 60.65,
+          "w": 9.85,
+          "h": 4.23,
+          "fr": "Carrot ! NON !!!",
+          "en": "Carrot! NO!!!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E21P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E21P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep21-p06-b01",
+          "x": 28.24,
+          "y": 3.98,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "OH ! Quelle surprise ! Oui, c'est bien elle ! Il s'agit de...",
+          "en": "OH! What a surprise! Yes, it's her! None other than..."
+        },
+        {
+          "id": "ep21-p06-b02",
+          "x": 4.08,
+          "y": 4.02,
+          "w": 23.94,
+          "h": 11.3,
+          "fr": "À présent, voici le tour de cette mystérieuse participante, qui s'est inscrite anonymement pour représenter la flamboyante magie de \"Magmah\"...",
+          "en": "And now, it is time to turn to this mysterious participant, who anonymously entered to show off the flamboyant magic of \"Magmah\"..."
+        },
+        {
+          "id": "ep21-p06-b03",
+          "x": 62.36,
+          "y": 7.91,
+          "w": 10.57,
+          "h": 2.42,
+          "fr": "SAFRAN !",
+          "en": "SAFFRON!"
+        },
+        {
+          "id": "ep21-p06-b04",
+          "x": 76.61,
+          "y": 4.11,
+          "w": 18.95,
+          "h": 6.49,
+          "fr": "Ah ! Il semblerait qu'une participante ait déjà un problème !",
+          "en": "Ah! It seems a participant already has a problem!"
+        },
+        {
+          "id": "ep21-p06-b05",
+          "x": 88.22,
+          "y": 11.91,
+          "w": 11.78,
+          "h": 8.12,
+          "fr": "Plouf !",
+          "en": "Sploosh!"
+        },
+        {
+          "id": "ep21-p06-b06",
+          "x": 69.33,
+          "y": 13.4,
+          "w": 5.23,
+          "h": 5.79,
+          "fr": "Flap !",
+          "en": "Flap!"
+        },
+        {
+          "id": "ep21-p06-b07",
+          "x": 99.0,
+          "y": 25.83,
+          "w": 2.0,
+          "h": 6.34,
+          "fr": "Ha !",
+          "en": "Ha!"
+        },
+        {
+          "id": "ep21-p06-b08",
+          "x": 27.83,
+          "y": 36.18,
+          "w": 25.94,
+          "h": 3.28,
+          "fr": "Mademoiselle !! Veuillez retourner à votre place !!",
+          "en": "Miss!! Please return to your place!!"
+        },
+        {
+          "id": "ep21-p06-b09",
+          "x": 53.22,
+          "y": 40.39,
+          "w": 10.97,
+          "h": 3.28,
+          "fr": "Caaarrott ! NON !",
+          "en": "Caaarrott! NO!"
+        },
+        {
+          "id": "ep21-p06-b10",
+          "x": 5.66,
+          "y": 90.51,
+          "w": 17.77,
+          "h": 6.01,
+          "fr": "Dzing !",
+          "en": "Dzing!"
+        },
+        {
+          "id": "ep21-p06-b11",
+          "x": 71.59,
+          "y": 90.34,
+          "w": 11.21,
+          "h": 5.82,
+          "fr": "Splash !",
+          "en": "Splash!"
+        },
+        {
+          "id": "ep21-p06-b12",
+          "x": 83.41,
+          "y": 84.77,
+          "w": 4.01,
+          "h": 2.42,
+          "fr": "?!",
+          "en": "?!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E21P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep21_The-Magic-Contest/low-res/en_Pepper-and-Carrot_by-David-Revoy_E21P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep21-p07-b01",
+          "x": 5.94,
+          "y": 4.13,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Ha-ha ! Merci, Spiruline ! Et désolée...",
+          "en": "Ha-ha! Thanks, Spirulina! And sorry..."
+        },
+        {
+          "id": "ep21-p07-b02",
+          "x": 45.46,
+          "y": 4.01,
+          "w": 27.93,
+          "h": 6.49,
+          "fr": "Hem ! Voici donc notre dernière participante, de la magie de... euh... l'inqualifiable \"Chaosah\"...",
+          "en": "Ahem! Here then is our final participant with the uh... indescribable... magic of \"Chaosah\"..."
+        },
+        {
+          "id": "ep21-p07-b03",
+          "x": 52.49,
+          "y": 10.82,
+          "w": 10.57,
+          "h": 2.42,
+          "fr": "PEPPER !",
+          "en": "PEPPER!"
+        },
+        {
+          "id": "ep21-p07-b04",
+          "x": 26.16,
+          "y": 12.77,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Où vas-tu, toi ?!",
+          "en": "Where are you going?!"
+        },
+        {
+          "id": "ep21-p07-b05",
+          "x": 27.65,
+          "y": 16.01,
+          "w": 7.27,
+          "h": 1.58,
+          "fr": "REVIENS !",
+          "en": "GET BACK HERE!"
+        },
+        {
+          "id": "ep21-p07-b06",
+          "x": 44.92,
+          "y": 15.25,
+          "w": 30.93,
+          "h": 6.49,
+          "fr": "En tant que grande gagnante du concours de potion, nous avons décidé de lui offrir une place de choix !",
+          "en": "As the main prize winner of the potion contest, we've decided to offer her a special position!"
+        },
+        {
+          "id": "ep21-p07-b07",
+          "x": 47.56,
+          "y": 26.24,
+          "w": 11.97,
+          "h": 3.28,
+          "fr": "En effet, elle fera...",
+          "en": "As such she will be..."
+        },
+        {
+          "id": "ep21-p07-b08",
+          "x": 61.76,
+          "y": 23.85,
+          "w": 4.99,
+          "h": 1.67,
+          "fr": "?!...",
+          "en": "?!..."
+        },
+        {
+          "id": "ep21-p07-b09",
+          "x": 24.87,
+          "y": 34.08,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "... partie de notre jury !",
+          "en": "... part of our jury!"
+        },
+        {
+          "id": "ep21-p07-b10",
+          "x": 76.18,
+          "y": 33.97,
+          "w": 4.23,
+          "h": 3.47,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep21-p07-b11",
+          "x": 78.6,
+          "y": 35.7,
+          "w": 3.61,
+          "h": 3.41,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep21-p07-b12",
+          "x": 80.41,
+          "y": 32.65,
+          "w": 5.25,
+          "h": 4.32,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep21-p07-b13",
+          "x": 83.37,
+          "y": 34.58,
+          "w": 4.48,
+          "h": 3.97,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep21-p07-b14",
+          "x": 88.21,
+          "y": 32.99,
+          "w": 4.48,
+          "h": 3.97,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep21-p07-b15",
+          "x": 48.65,
+          "y": 38.64,
+          "w": 2.23,
+          "h": 2.57,
+          "fr": "Bam",
+          "en": "Bam"
+        },
+        {
+          "id": "ep21-p07-b16",
+          "x": 43.11,
+          "y": 56.08,
+          "w": 13.14,
+          "h": 2.49,
+          "fr": "Concours de Magie Jury Officiel",
+          "en": "Magic Contest Official Jury"
+        },
+        {
+          "id": "ep21-p07-b17",
+          "x": 35.54,
+          "y": 69.04,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "Youpi.",
+          "en": "Yay."
+        },
+        {
+          "id": "ep21-p07-b18",
+          "x": 19.68,
+          "y": 89.78,
+          "w": 8.57,
+          "h": 1.5,
+          "fr": "Reine Aiel",
+          "en": "Queen Aiel"
+        },
+        {
+          "id": "ep21-p07-b19",
+          "x": 59.04,
+          "y": 90.05,
+          "w": 5.47,
+          "h": 1.83,
+          "fr": "Pepper",
+          "en": "Pepper"
+        },
+        {
+          "id": "ep21-p07-b20",
+          "x": 81.37,
+          "y": 90.04,
+          "w": 9.17,
+          "h": 1.5,
+          "fr": "Lord Azeirf",
+          "en": "Lord Azeirf"
+        },
+        {
+          "id": "ep21-p07-b21",
+          "x": 86.1,
+          "y": 97.41,
+          "w": 11.02,
+          "h": 1.69,
+          "fr": "À SUIVRE...",
+          "en": "TO BE CONTINUED..."
+        }
+      ]
+    }
+  ]
+}

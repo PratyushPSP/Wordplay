@@ -1,0 +1,714 @@
+{
+  "id": "ep19",
+  "number": 19,
+  "slug": "ep19_Pollution",
+  "titleFr": "Pollution",
+  "titleEn": "Pollution",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E19.jpg",
+  "pageCount": 7,
+  "bubbleCount": 71,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E19P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/en_Pepper-and-Carrot_by-David-Revoy_E19P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep19-p01-b01",
+          "x": 39.1,
+          "y": 56.81,
+          "w": 15.96,
+          "h": 4.88,
+          "fr": "Inutile de te surveiller davantage...",
+          "en": "No need to keep watching over you..."
+        },
+        {
+          "id": "ep19-p01-b02",
+          "x": 42.75,
+          "y": 54.23,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Je rentre.",
+          "en": "I'm going in."
+        },
+        {
+          "id": "ep19-p01-b03",
+          "x": 39.32,
+          "y": 62.65,
+          "w": 23.94,
+          "h": 6.49,
+          "fr": "Enterre-moi toutes ces potions ratées et rentre au plus tôt pour te reposer.",
+          "en": "Bury all these failed potions for me and get in as soon as you can to rest."
+        },
+        {
+          "id": "ep19-p01-b04",
+          "x": 75.12,
+          "y": 66.18,
+          "w": 20.95,
+          "h": 6.49,
+          "fr": "Te voir en réussir une demain dépassera peut-être le stade du rêve, qui sait !",
+          "en": "Seeing you succeed tomorrow is probably just wishful thinking, but who knows!"
+        },
+        {
+          "id": "ep19-p01-b05",
+          "x": 24.06,
+          "y": 76.07,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "C'est bon, je me dépêche !",
+          "en": "Alright, I'll hurry!"
+        },
+        {
+          "id": "ep19-p01-b06",
+          "x": 26.07,
+          "y": 79.62,
+          "w": 23.94,
+          "h": 4.88,
+          "fr": "Mais d'ailleurs, c'est quoi ce truc de vouloir toujours tout enterrer ?",
+          "en": "But, by the way, what's this thing about always burying everything?"
+        },
+        {
+          "id": "ep19-p01-b07",
+          "x": 34.89,
+          "y": 85.13,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Ça serait pas mieux si...",
+          "en": "Wouldn't it be better if we..."
+        },
+        {
+          "id": "ep19-p01-b08",
+          "x": 77.64,
+          "y": 92.45,
+          "w": 8.98,
+          "h": 1.67,
+          "fr": "si QUOI ?",
+          "en": "If WHAT?"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E19P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/en_Pepper-and-Carrot_by-David-Revoy_E19P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep19-p02-b01",
+          "x": 39.78,
+          "y": 7.46,
+          "w": 17.96,
+          "h": 3.28,
+          "fr": "Certes, je ne suis pas experte...",
+          "en": "Well, of course, I'm no expert..."
+        },
+        {
+          "id": "ep19-p02-b02",
+          "x": 44.49,
+          "y": 5.5,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Heuu...",
+          "en": "Uhm..."
+        },
+        {
+          "id": "ep19-p02-b03",
+          "x": 49.38,
+          "y": 11.31,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Mais cette année notre potager est super bizarre,",
+          "en": "But the vegetable patch this year is really weird"
+        },
+        {
+          "id": "ep19-p02-b04",
+          "x": 53.72,
+          "y": 16.4,
+          "w": 23.94,
+          "h": 4.88,
+          "fr": "et ça concerne aussi pas mal de plantes autour de la maison.",
+          "en": "and that goes for a lot of the other plants around the house too."
+        },
+        {
+          "id": "ep19-p02-b05",
+          "x": 27.64,
+          "y": 38.79,
+          "w": 4.56,
+          "h": 1.5,
+          "fr": "Tomates",
+          "en": "Tomatoes"
+        },
+        {
+          "id": "ep19-p02-b06",
+          "x": 66.63,
+          "y": 37.65,
+          "w": 6.1,
+          "h": 1.57,
+          "fr": "Aubergines",
+          "en": "Aubergines"
+        },
+        {
+          "id": "ep19-p02-b07",
+          "x": 56.43,
+          "y": 50.6,
+          "w": 18.95,
+          "h": 4.88,
+          "fr": "Quant aux fourmis, elles font vraiment des trucs étranges.",
+          "en": "Same with the ants, they're really up to some strange stuff."
+        },
+        {
+          "id": "ep19-p02-b08",
+          "x": 68.79,
+          "y": 58.25,
+          "w": 27.93,
+          "h": 8.09,
+          "fr": "Je me suis dit, on a peut-être un souci de pollution, et il faudrait sans doute nettoyer tout ça...",
+          "en": "I thought to myself that maybe we have a bit of a problem with pollution and should think about cleaning up a bit..."
+        },
+        {
+          "id": "ep19-p02-b09",
+          "x": 71.25,
+          "y": 55.79,
+          "w": 12.97,
+          "h": 1.67,
+          "fr": "Alors, bon...",
+          "en": "So, anyway..."
+        },
+        {
+          "id": "ep19-p02-b10",
+          "x": 3.93,
+          "y": 75.7,
+          "w": 26.93,
+          "h": 3.28,
+          "fr": "Écoute, mademoiselle Je-Rate-Toutes-Mes-Potions,",
+          "en": "Listen, Miss \"I-Ruin-All-My-Potions\","
+        },
+        {
+          "id": "ep19-p02-b11",
+          "x": 9.6,
+          "y": 79.04,
+          "w": 24.94,
+          "h": 4.88,
+          "fr": "ta tenue d'Hippiah doit sans doute te monter à la tête !",
+          "en": "your Hippiah costume is no doubt going to your head."
+        },
+        {
+          "id": "ep19-p02-b12",
+          "x": 68.75,
+          "y": 82.22,
+          "w": 23.94,
+          "h": 8.09,
+          "fr": "C'est la tradition depuis la nuit des temps et on se moque de ce qu'en pense DAME NATURE !",
+          "en": "It's been our tradition since the beginning of time and I don't give a hoot what MOTHER NATURE thinks about it!"
+        },
+        {
+          "id": "ep19-p02-b13",
+          "x": 69.48,
+          "y": 76.43,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "À Chaosah, on enterre nos échecs !",
+          "en": "In Chaosah, we bury our mistakes!"
+        },
+        {
+          "id": "ep19-p02-b14",
+          "x": 71.29,
+          "y": 90.93,
+          "w": 18.95,
+          "h": 3.28,
+          "fr": "Alors tu te tais et tu CREUSES !!",
+          "en": "So you shut it and you DIG!!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E19P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/en_Pepper-and-Carrot_by-David-Revoy_E19P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep19-p03-b01",
+          "x": 57.29,
+          "y": 11.25,
+          "w": 11.97,
+          "h": 1.67,
+          "fr": "la tradition",
+          "en": "tradition"
+        },
+        {
+          "id": "ep19-p03-b02",
+          "x": 30.04,
+          "y": 12.84,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "on enterre nos échecs",
+          "en": "we bury our mistakes"
+        },
+        {
+          "id": "ep19-p03-b03",
+          "x": 79.72,
+          "y": 26.05,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "depuis la nuit des temps",
+          "en": "since the beginning of time"
+        },
+        {
+          "id": "ep19-p03-b04",
+          "x": 38.94,
+          "y": 44.74,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Mais OUI !",
+          "en": "OF COURSE!"
+        },
+        {
+          "id": "ep19-p03-b05",
+          "x": 68.7,
+          "y": 73.68,
+          "w": 8.27,
+          "h": 4.05,
+          "fr": "Allez, plus vite, Carrot !",
+          "en": "Come on, faster, Carrot!"
+        },
+        {
+          "id": "ep19-p03-b06",
+          "x": 53.42,
+          "y": 86.93,
+          "w": 2.74,
+          "h": 1.74,
+          "fr": "Zzzz",
+          "en": "Zzzz"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E19P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/en_Pepper-and-Carrot_by-David-Revoy_E19P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep19-p04-b01",
+          "x": 6.52,
+          "y": 36.93,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "\"Oh, beau guerrier blond aux cheveux d'or !\"",
+          "en": "\"Oh, handsome warrior, blond and golden-locked!\""
+        },
+        {
+          "id": "ep19-p04-b02",
+          "x": 49.63,
+          "y": 36.29,
+          "w": 21.95,
+          "h": 3.28,
+          "fr": "\"...Toi qui hantes mon chaos !\"",
+          "en": "\"...You who haunt my chaos!\""
+        },
+        {
+          "id": "ep19-p04-b03",
+          "x": 5.79,
+          "y": 57.11,
+          "w": 22.94,
+          "h": 3.28,
+          "fr": "\"...Tu es l'entropie de mes aurores.\"",
+          "en": "\"...You are the entropy of my auroras.\""
+        },
+        {
+          "id": "ep19-p04-b04",
+          "x": 12.07,
+          "y": 60.97,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "Belle poésie, maître Cayenne !",
+          "en": "Nice poetry, mistress Cayenne!"
+        },
+        {
+          "id": "ep19-p04-b05",
+          "x": 17.79,
+          "y": 64.91,
+          "w": 25.94,
+          "h": 6.49,
+          "fr": "C'est fou tout ce qu'on peut apprendre de sorcières qui enterrent tous leurs échecs !",
+          "en": "It's crazy what you can learn about witches who bury all of their mistakes!"
+        },
+        {
+          "id": "ep19-p04-b06",
+          "x": 44.46,
+          "y": 77.75,
+          "w": 3.41,
+          "h": 2.74,
+          "fr": "Journal Intime de Cayenne",
+          "en": "Cayenne's Private Journal"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E19P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/en_Pepper-and-Carrot_by-David-Revoy_E19P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep19-p05-b01",
+          "x": 9.03,
+          "y": 4.85,
+          "w": 16.96,
+          "h": 3.28,
+          "fr": "Nous avons toutes eu nos échecs.",
+          "en": "We have all had our failures."
+        },
+        {
+          "id": "ep19-p05-b02",
+          "x": 11.38,
+          "y": 9.34,
+          "w": 22.94,
+          "h": 3.28,
+          "fr": "Je ne suis plus la Cayenne qui a écrit ça.",
+          "en": "I am no longer the Cayenne who wrote that."
+        },
+        {
+          "id": "ep19-p05-b03",
+          "x": 74.22,
+          "y": 12.79,
+          "w": 16.24,
+          "h": 4.88,
+          "fr": "Ce journal a été enterré pour une raison précise.",
+          "en": "That journal was buried for a very specific reason."
+        },
+        {
+          "id": "ep19-p05-b04",
+          "x": 24.69,
+          "y": 25.01,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep19-p05-b05",
+          "x": 36.14,
+          "y": 24.49,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "D'accord !",
+          "en": "OK!"
+        },
+        {
+          "id": "ep19-p05-b06",
+          "x": 38.4,
+          "y": 27.55,
+          "w": 18.95,
+          "h": 3.28,
+          "fr": "Mais que dites-vous de ceci, hein ?",
+          "en": "But what do you say to this then?"
+        },
+        {
+          "id": "ep19-p05-b07",
+          "x": 58.12,
+          "y": 41.4,
+          "w": 6.34,
+          "h": 3.9,
+          "fr": "CHAOSAH SUTRA par Thym",
+          "en": "CHAOSAH SUTRA by Thyme"
+        },
+        {
+          "id": "ep19-p05-b08",
+          "x": 72.8,
+          "y": 56.74,
+          "w": 23.94,
+          "h": 6.49,
+          "fr": "C'est simplement un égarement de jeunesse... Et d'ailleurs, c'est pas de ton âge !",
+          "en": "It's simply an error of my youth, and in any case isn't appropriate for your age!"
+        },
+        {
+          "id": "ep19-p05-b09",
+          "x": 15.59,
+          "y": 84.54,
+          "w": 4.99,
+          "h": 1.67,
+          "fr": "Mm...",
+          "en": "Hmm..."
+        },
+        {
+          "id": "ep19-p05-b10",
+          "x": 17.32,
+          "y": 86.52,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Je vois...",
+          "en": "I see..."
+        },
+        {
+          "id": "ep19-p05-b11",
+          "x": 72.13,
+          "y": 90.21,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "Vous n'êtes pas vraiment embarrassées par tout ça...",
+          "en": "You really can't be embarrassed by any of this..."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E19P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/en_Pepper-and-Carrot_by-David-Revoy_E19P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep19-p06-b01",
+          "x": 30.62,
+          "y": 5.48,
+          "w": 15.16,
+          "h": 8.65,
+          "fr": "Ça ne nous a posé aucun problème jusque-là !",
+          "en": "It hasn't caused us any problems so far!"
+        },
+        {
+          "id": "ep19-p06-b02",
+          "x": 3.23,
+          "y": 25.29,
+          "w": 25.16,
+          "h": 3.76,
+          "fr": "Mais l'environnement ! La nature !",
+          "en": "But the environment! Nature!"
+        },
+        {
+          "id": "ep19-p06-b03",
+          "x": 28.41,
+          "y": 23.91,
+          "w": 21.95,
+          "h": 6.49,
+          "fr": "Nous sommes des sorcières de Chaosah ! Et nos problèmes, on les enterre",
+          "en": "We are witches of Chaosah! And our problems get buried"
+        },
+        {
+          "id": "ep19-p06-b04",
+          "x": 3.91,
+          "y": 29.29,
+          "w": 24.23,
+          "h": 6.49,
+          "fr": "On ne peut pas continuer à polluer tout comme ça sans subir de lourdes conséquences !!!",
+          "en": "We can't keep polluting everything like this without suffering serious consequences!!!"
+        },
+        {
+          "id": "ep19-p06-b05",
+          "x": 31.02,
+          "y": 32.82,
+          "w": 16.96,
+          "h": 3.28,
+          "fr": "On ne discute pas les traditions !",
+          "en": "We will not debate traditions!"
+        },
+        {
+          "id": "ep19-p06-b06",
+          "x": 31.14,
+          "y": 30.63,
+          "w": 17.69,
+          "h": 2.23,
+          "fr": "PROFONDÉMENT !",
+          "en": "deeply!"
+        },
+        {
+          "id": "ep19-p06-b07",
+          "x": 4.66,
+          "y": 40.84,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Oh, regardez ce que je viens de retrouver !",
+          "en": "Oh, look what I've just found!"
+        },
+        {
+          "id": "ep19-p06-b08",
+          "x": 8.84,
+          "y": 46.98,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "J'y crois pas !",
+          "en": "I can't believe it!"
+        },
+        {
+          "id": "ep19-p06-b09",
+          "x": 7.67,
+          "y": 60.41,
+          "w": 16.96,
+          "h": 3.28,
+          "fr": "Comment elle a pu atterrir ici ?",
+          "en": "How did this get down here?"
+        },
+        {
+          "id": "ep19-p06-b10",
+          "x": 7.57,
+          "y": 69.68,
+          "w": 25.94,
+          "h": 4.88,
+          "fr": "Elle a sans doute besoin d'un petit accordage, mais elle sonne toujours.",
+          "en": "She probably needs a little tuning, but still strums alright."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E19P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep19_Pollution/low-res/en_Pepper-and-Carrot_by-David-Revoy_E19P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep19-p07-b01",
+          "x": 41.88,
+          "y": 17.18,
+          "w": 15.15,
+          "h": 4.63,
+          "fr": "C'était comment déjà ? Cha~Cha Cha, Chaooosah !",
+          "en": "How did it go again? Cha~Cha Cha, Chaooosah!"
+        },
+        {
+          "id": "ep19-p07-b02",
+          "x": 26.59,
+          "y": 28.84,
+          "w": 14.35,
+          "h": 2.77,
+          "fr": "Haha, j'ai oublié les paroles !",
+          "en": "Haha, I've forgotten the lyrics!"
+        },
+        {
+          "id": "ep19-p07-b03",
+          "x": 30.02,
+          "y": 32.21,
+          "w": 16.03,
+          "h": 4.13,
+          "fr": "Sans doute mon livre de chants est par là...",
+          "en": "Maybe my song book is here somewhere too..."
+        },
+        {
+          "id": "ep19-p07-b04",
+          "x": 4.98,
+          "y": 49.39,
+          "w": 22.94,
+          "h": 6.49,
+          "fr": "...donc nous sommes toutes d'accord. Mise à jour des règles de Chaosah :",
+          "en": "...so, we're all in agreement. Update to the rules of Chaosah:"
+        },
+        {
+          "id": "ep19-p07-b05",
+          "x": 9.15,
+          "y": 56.13,
+          "w": 12.97,
+          "h": 1.67,
+          "fr": "désormais, on",
+          "en": "From now on, we"
+        },
+        {
+          "id": "ep19-p07-b06",
+          "x": 12.62,
+          "y": 59.77,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "on broie",
+          "en": "crush"
+        },
+        {
+          "id": "ep19-p07-b07",
+          "x": 12.88,
+          "y": 57.81,
+          "w": 4.99,
+          "h": 1.67,
+          "fr": "trie,",
+          "en": "sort,"
+        },
+        {
+          "id": "ep19-p07-b08",
+          "x": 9.21,
+          "y": 61.58,
+          "w": 19.95,
+          "h": 1.67,
+          "fr": "et on recycle tout !",
+          "en": "and recycle everything!"
+        },
+        {
+          "id": "ep19-p07-b09",
+          "x": 16.04,
+          "y": 63.62,
+          "w": 8.98,
+          "h": 2.08,
+          "fr": "TOUT !!!",
+          "en": "EVERYTHING!!"
+        },
+        {
+          "id": "ep19-p07-b10",
+          "x": 75.22,
+          "y": 82.21,
+          "w": 4.35,
+          "h": 1.83,
+          "fr": "verre",
+          "en": "glass"
+        },
+        {
+          "id": "ep19-p07-b11",
+          "x": 84.89,
+          "y": 80.68,
+          "w": 3.26,
+          "h": 1.5,
+          "fr": "métal",
+          "en": "metal"
+        },
+        {
+          "id": "ep19-p07-b12",
+          "x": 45.97,
+          "y": 89.98,
+          "w": 7.83,
+          "h": 3.13,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        },
+        {
+          "id": "ep19-p07-b13",
+          "x": 2.54,
+          "y": 93.84,
+          "w": 95.1,
+          "h": 1.5,
+          "fr": "Script doctor : Craig Maloney. Relecture et aide aux dialogues : Valvin, Seblediacre et Alex Gryson. Inspiration : \"The book of secrets\" by Juan José Segura",
+          "en": "Script doctor: Craig Maloney. Proofreading and assistance with dialog: Valvin, Seblediacre and Alex Gryson. Inspiration: \"The book of secrets\" by Juan José Segura"
+        },
+        {
+          "id": "ep19-p07-b14",
+          "x": 3.44,
+          "y": 94.91,
+          "w": 93.27,
+          "h": 1.5,
+          "fr": "Basé sur l'univers d'Hereva créé par David Revoy avec les contributions de Craig Maloney. Corrections de Willem Sonke, Moini, Hali, CGand et Alex Gryson.",
+          "en": "Based on the universe of Hereva created by David Revoy with contributions by Craig Maloney. Corrections by Willem Sonke, Moini, Hali, CGand and Alex Gryson."
+        },
+        {
+          "id": "ep19-p07-b15",
+          "x": 18.91,
+          "y": 95.99,
+          "w": 62.18,
+          "h": 1.5,
+          "fr": "Licence : Creative Commons Attribution 4.0, Logiciels : Krita 3.0.1, Inkscape 0.91 sur Arch Linux XFCE",
+          "en": "License: Creative Commons Attribution 4.0, Software: Krita 3.0.1, Inkscape 0.91 on Arch Linux XFCE"
+        },
+        {
+          "id": "ep19-p07-b16",
+          "x": 23.92,
+          "y": 92.49,
+          "w": 52.12,
+          "h": 1.5,
+          "fr": "09/2016 - www.peppercarrot.com - Dessin & Scénario : David Revoy",
+          "en": "09/2016 - www.peppercarrot.com - Art & Scenario: David Revoy"
+        }
+      ]
+    }
+  ]
+}

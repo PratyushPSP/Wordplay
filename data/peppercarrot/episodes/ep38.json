@@ -1,0 +1,921 @@
+{
+  "id": "ep38",
+  "number": 38,
+  "slug": "ep38_The-Healer",
+  "titleFr": "La Guérisseuse",
+  "titleEn": "The Healer",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E38.jpg",
+  "pageCount": 8,
+  "bubbleCount": 93,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E38P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/en_Pepper-and-Carrot_by-David-Revoy_E38P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep38-p01-b01",
+          "x": 71.57,
+          "y": 49.49,
+          "w": 10.82,
+          "h": 5.86,
+          "fr": "On a réussi à lui régler son compte à celui-là !",
+          "en": "We managed to finish off this one!"
+        },
+        {
+          "id": "ep38-p01-b02",
+          "x": 72.39,
+          "y": 47.51,
+          "w": 7.21,
+          "h": 1.51,
+          "fr": "Enfin...",
+          "en": "Finally..."
+        },
+        {
+          "id": "ep38-p01-b03",
+          "x": 78.84,
+          "y": 59.11,
+          "w": 19.84,
+          "h": 5.86,
+          "fr": "Oui, c'était difficile, ça explique pourquoi nombreux y sont restés...",
+          "en": "Yes, it was difficult. Now we understand why so many adventurers were stuck there."
+        },
+        {
+          "id": "ep38-p01-b04",
+          "x": 71.92,
+          "y": 66.43,
+          "w": 12.62,
+          "h": 1.51,
+          "fr": "Ça va Brasic ?",
+          "en": "How is Brasic?"
+        },
+        {
+          "id": "ep38-p01-b05",
+          "x": 6.48,
+          "y": 78.08,
+          "w": 25.26,
+          "h": 2.01,
+          "fr": "Brasic ? ... Brasic !",
+          "en": "Brasic? Brasic!"
+        },
+        {
+          "id": "ep38-p01-b06",
+          "x": 33.15,
+          "y": 77.97,
+          "w": 15.32,
+          "h": 6.23,
+          "fr": "Zut, j'avais pas vu que t'étais salement amoché !",
+          "en": "Damn! I didn't notice that you were so badly hurt!"
+        },
+        {
+          "id": "ep38-p01-b07",
+          "x": 77.33,
+          "y": 78.6,
+          "w": 17.11,
+          "h": 2.2,
+          "fr": "Guérisseuse !",
+          "en": "Healer!"
+        },
+        {
+          "id": "ep38-p01-b08",
+          "x": 85.87,
+          "y": 81.41,
+          "w": 14.13,
+          "h": 3.86,
+          "fr": "On a besoin d'aide, VITE !",
+          "en": "We need your help, FAST!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E38P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/en_Pepper-and-Carrot_by-David-Revoy_E38P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep38-p02-b01",
+          "x": 30.78,
+          "y": 18.69,
+          "w": 13.53,
+          "h": 1.51,
+          "fr": "Écartez-vous...",
+          "en": "Step aside..."
+        },
+        {
+          "id": "ep38-p02-b02",
+          "x": 34.08,
+          "y": 50.81,
+          "w": 6.28,
+          "h": 5.23,
+          "fr": "Dzing",
+          "en": "Dzing"
+        },
+        {
+          "id": "ep38-p02-b03",
+          "x": 4.7,
+          "y": 65.23,
+          "w": 12.62,
+          "h": 2.96,
+          "fr": "Mes blessures ont disparu...",
+          "en": "My wounds are gone."
+        },
+        {
+          "id": "ep38-p02-b04",
+          "x": 64.4,
+          "y": 66.18,
+          "w": 11.72,
+          "h": 4.41,
+          "fr": "Ne traînons pas, le butin nous attend !",
+          "en": "Let's not delay. The treasure is waiting for us!"
+        },
+        {
+          "id": "ep38-p02-b05",
+          "x": 12.59,
+          "y": 68.57,
+          "w": 19.84,
+          "h": 2.96,
+          "fr": "... à chaque fois, c'est le même miracle.",
+          "en": "Every time it's the same miracle."
+        },
+        {
+          "id": "ep38-p02-b06",
+          "x": 74.68,
+          "y": 71.39,
+          "w": 18.03,
+          "h": 2.96,
+          "fr": "Grâce à elle, on est invincibles !",
+          "en": "Thanks to her, we're invincible!"
+        },
+        {
+          "id": "ep38-p02-b07",
+          "x": 76.06,
+          "y": 74.91,
+          "w": 16.23,
+          "h": 2.96,
+          "fr": "En route pour le prochain monstre !",
+          "en": "Let's go find the next monster!"
+        },
+        {
+          "id": "ep38-p02-b08",
+          "x": 78.97,
+          "y": 68.72,
+          "w": 10.96,
+          "h": 1.84,
+          "fr": "Bien dit !",
+          "en": "Hear hear!"
+        },
+        {
+          "id": "ep38-p02-b09",
+          "x": 22.87,
+          "y": 91.52,
+          "w": 12.62,
+          "h": 4.41,
+          "fr": "Ton talent est incroyable, Guérisseuse !",
+          "en": "Your talent is incredible, Healer!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E38P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/en_Pepper-and-Carrot_by-David-Revoy_E38P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep38-p03-b01",
+          "x": 64.81,
+          "y": 39.76,
+          "w": 3.11,
+          "h": 2.39,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep38-p03-b02",
+          "x": 41.6,
+          "y": 44.62,
+          "w": 6.62,
+          "h": 1.5,
+          "fr": "Preums !",
+          "en": "Dibs!"
+        },
+        {
+          "id": "ep38-p03-b03",
+          "x": 50.46,
+          "y": 47.55,
+          "w": 7.32,
+          "h": 2.37,
+          "fr": "Non, moi ! Moi !",
+          "en": "No, me! Me!"
+        },
+        {
+          "id": "ep38-p03-b04",
+          "x": 74.15,
+          "y": 72.77,
+          "w": 14.43,
+          "h": 4.41,
+          "fr": "Tu m'expliques à quoi tu joues, là ?",
+          "en": "What do you think you're doing?"
+        },
+        {
+          "id": "ep38-p03-b05",
+          "x": 77.81,
+          "y": 77.87,
+          "w": 12.62,
+          "h": 4.41,
+          "fr": "Ça fait des mois qu'on te cherche.",
+          "en": "We've been looking for you for months."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E38P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/en_Pepper-and-Carrot_by-David-Revoy_E38P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep38-p04-b01",
+          "x": 26.92,
+          "y": 9.36,
+          "w": 13.53,
+          "h": 7.32,
+          "fr": "J'ai simplement décidé de tout plaquer et de changer de métier.",
+          "en": "I decided to give it all up and change my career."
+        },
+        {
+          "id": "ep38-p04-b02",
+          "x": 27.42,
+          "y": 4.89,
+          "w": 11.72,
+          "h": 2.96,
+          "fr": "Heuu ça se voit pas ?",
+          "en": "Isn't it obvious?"
+        },
+        {
+          "id": "ep38-p04-b03",
+          "x": 44.43,
+          "y": 4.54,
+          "w": 17.13,
+          "h": 7.32,
+          "fr": "Dorénavant, je suis la Grande Guérisseuse Peph'Ra comme tu peux le voir.",
+          "en": "From now on, I am the Great Healer Peph'Ra, as you can see."
+        },
+        {
+          "id": "ep38-p04-b04",
+          "x": 84.96,
+          "y": 31.57,
+          "w": 4.08,
+          "h": 2.28,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep38-p04-b05",
+          "x": 6.68,
+          "y": 42.16,
+          "w": 12.62,
+          "h": 4.41,
+          "fr": "Mais pourquoi, tu vas me demander ?!",
+          "en": "\"But why\", you might ask?!"
+        },
+        {
+          "id": "ep38-p04-b06",
+          "x": 41.17,
+          "y": 43.57,
+          "w": 12.62,
+          "h": 2.96,
+          "fr": "Eh bien c'est simple !",
+          "en": "It's simple!"
+        },
+        {
+          "id": "ep38-p04-b07",
+          "x": 61.93,
+          "y": 41.93,
+          "w": 18.94,
+          "h": 5.86,
+          "fr": "Là, au moins, on a besoin de moi et on m'apprécie pour mes qualités !",
+          "en": "At least here I'm needed and appreciated for my skills!"
+        },
+        {
+          "id": "ep38-p04-b08",
+          "x": 45.98,
+          "y": 48.23,
+          "w": 8.14,
+          "h": 3.81,
+          "fr": "J'EN AI MARRE !",
+          "en": "I HAVE HAD IT!"
+        },
+        {
+          "id": "ep38-p04-b09",
+          "x": 41.26,
+          "y": 61.36,
+          "w": 18.03,
+          "h": 14.57,
+          "fr": "Marre d'être recherchée, marre qu'on se moque de mes sorts, et par-dessus tout : marre de ne pas arriver à trouver du boulot après avoir étudié si longtemps !",
+          "en": "I'm sick of being hunted, sick of being laughed at, and above all, I'm sick of not being able to find work after studying for so long!"
+        },
+        {
+          "id": "ep38-p04-b10",
+          "x": 63.6,
+          "y": 66.35,
+          "w": 11.77,
+          "h": 1.52,
+          "fr": "Guérisseuse !",
+          "en": "Healer!"
+        },
+        {
+          "id": "ep38-p04-b11",
+          "x": 64.28,
+          "y": 72.05,
+          "w": 10.16,
+          "h": 3.82,
+          "fr": "Vinya s'est pris un sacré coup.",
+          "en": "Vinya took a nasty blow."
+        },
+        {
+          "id": "ep38-p04-b12",
+          "x": 64.73,
+          "y": 68.94,
+          "w": 9.38,
+          "h": 2.57,
+          "fr": "Ne t'éloigne pas trop !",
+          "en": "Don't stray too far!"
+        },
+        {
+          "id": "ep38-p04-b13",
+          "x": 37.31,
+          "y": 82.96,
+          "w": 5.4,
+          "h": 4.41,
+          "fr": "Dzing",
+          "en": "Dzing"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E38P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/en_Pepper-and-Carrot_by-David-Revoy_E38P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep38-p05-b01",
+          "x": 7.53,
+          "y": 4.9,
+          "w": 5.41,
+          "h": 1.51,
+          "fr": "Voilà.",
+          "en": "That's it."
+        },
+        {
+          "id": "ep38-p05-b02",
+          "x": 36.44,
+          "y": 9.0,
+          "w": 21.64,
+          "h": 5.86,
+          "fr": "Avoir ton nom sur un avis de recherche est normal pour une sorcière de Chaosah.",
+          "en": "Having your name on a wanted poster is normal for a Chaosah witch."
+        },
+        {
+          "id": "ep38-p05-b03",
+          "x": 39.76,
+          "y": 5.95,
+          "w": 4.33,
+          "h": 1.72,
+          "fr": "Oui.",
+          "en": "Yes."
+        },
+        {
+          "id": "ep38-p05-b04",
+          "x": 36.24,
+          "y": 19.85,
+          "w": 28.86,
+          "h": 5.86,
+          "fr": "Ignore les moqueries et les qu'en-dira-t-on, et crée-toi ton propre travail si personne ne t'en donne.",
+          "en": "Ignore the nay-sayers and what-have-you, and create your own career if nobody gives you one."
+        },
+        {
+          "id": "ep38-p05-b05",
+          "x": 37.63,
+          "y": 15.88,
+          "w": 20.74,
+          "h": 2.96,
+          "fr": "C'est même le signe d'une bonne réputation.",
+          "en": "It's even the sign of a good reputation."
+        },
+        {
+          "id": "ep38-p05-b06",
+          "x": 9.95,
+          "y": 25.63,
+          "w": 13.53,
+          "h": 2.96,
+          "fr": "Quelque chose à ajouter ?!",
+          "en": "Anything else?"
+        },
+        {
+          "id": "ep38-p05-b07",
+          "x": 45.06,
+          "y": 41.1,
+          "w": 14.72,
+          "h": 4.8,
+          "fr": "Et surtout : tu n'es pas une guérisseuse.",
+          "en": "And above all: you are not a healer."
+        },
+        {
+          "id": "ep38-p05-b08",
+          "x": 39.75,
+          "y": 47.75,
+          "w": 33.36,
+          "h": 8.77,
+          "fr": "Ils le remarqueront tôt ou tard quand tu seras à court de cette incroyable quantité de Larmes de Phénix que tu as sur toi et que tu utilises pour faire croire à tes nouveaux pouvoirs.",
+          "en": "They'll notice, sooner or later, when you've run out of that incredible amount of Phoenix Tears you're carrying around, pretending you have new powers."
+        },
+        {
+          "id": "ep38-p05-b09",
+          "x": 6.47,
+          "y": 64.36,
+          "w": 10.77,
+          "h": 2.25,
+          "fr": "Qu... ?!",
+          "en": "Wha... ?"
+        },
+        {
+          "id": "ep38-p05-b10",
+          "x": 6.95,
+          "y": 66.7,
+          "w": 10.77,
+          "h": 4.42,
+          "fr": "Comment as-tu...",
+          "en": "How did you..."
+        },
+        {
+          "id": "ep38-p05-b11",
+          "x": 23.6,
+          "y": 66.95,
+          "w": 10.77,
+          "h": 1.65,
+          "fr": "... deviné.",
+          "en": "...guess."
+        },
+        {
+          "id": "ep38-p05-b12",
+          "x": 85.06,
+          "y": 92.66,
+          "w": 6.1,
+          "h": 1.7,
+          "fr": "Tsss !",
+          "en": "Tsk!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E38P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/en_Pepper-and-Carrot_by-David-Revoy_E38P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep38-p06-b01",
+          "x": 18.17,
+          "y": 0.0,
+          "w": 81.83,
+          "h": 12.17,
+          "fr": "iiiiiiiiiiiiiiii",
+          "en": "eeeeeeeeeeeeeee"
+        },
+        {
+          "id": "ep38-p06-b02",
+          "x": 19.05,
+          "y": 0.0,
+          "w": 75.14,
+          "h": 14.1,
+          "fr": "CRiiiiiiiiiiiii",
+          "en": "CReeeeeeeee"
+        },
+        {
+          "id": "ep38-p06-b03",
+          "x": 26.68,
+          "y": 7.12,
+          "w": 15.33,
+          "h": 4.41,
+          "fr": "Eh bien j'irai en rechercher si j'en ai plus !",
+          "en": "Well, if I need more I'll go get more!"
+        },
+        {
+          "id": "ep38-p06-b04",
+          "x": 27.03,
+          "y": 5.05,
+          "w": 11.2,
+          "h": 2.29,
+          "fr": "Grrr !!!",
+          "en": "Grrr!!!"
+        },
+        {
+          "id": "ep38-p06-b05",
+          "x": 31.31,
+          "y": 11.92,
+          "w": 12.24,
+          "h": 3.65,
+          "fr": "Car ÇA, ça MARCHE !",
+          "en": "Because THIS WORKS!"
+        },
+        {
+          "id": "ep38-p06-b06",
+          "x": 27.05,
+          "y": 15.94,
+          "w": 16.23,
+          "h": 4.41,
+          "fr": "Pas comme tous vos trucs compliqués du Chaos !",
+          "en": "Unlike all of your twisted Chaosah stuff."
+        },
+        {
+          "id": "ep38-p06-b07",
+          "x": 11.76,
+          "y": 34.92,
+          "w": 11.98,
+          "h": 2.73,
+          "fr": "GRRR... !",
+          "en": "GRRR...!"
+        },
+        {
+          "id": "ep38-p06-b08",
+          "x": 66.31,
+          "y": 41.95,
+          "w": 14.53,
+          "h": 2.21,
+          "fr": "Attention !",
+          "en": "Watch out!"
+        },
+        {
+          "id": "ep38-p06-b09",
+          "x": 67.3,
+          "y": 45.05,
+          "w": 16.15,
+          "h": 3.32,
+          "fr": "Le monstre va se métamorphoser !",
+          "en": "The monster is shape-shifting!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E38P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/en_Pepper-and-Carrot_by-David-Revoy_E38P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep38-p07-b01",
+          "x": 0.0,
+          "y": 7.67,
+          "w": 61.57,
+          "h": 4.72,
+          "fr": "CRiiiiiiiiiiiiiiiiiii",
+          "en": "CReeeeeeeeeeeeeeeeee"
+        },
+        {
+          "id": "ep38-p07-b02",
+          "x": 0.0,
+          "y": 6.67,
+          "w": 76.56,
+          "h": 4.72,
+          "fr": "iiiiiiiiiiiiiiiiiiiiiiiii",
+          "en": "eeeeeeeeeeeeeeeee"
+        },
+        {
+          "id": "ep38-p07-b03",
+          "x": 55.88,
+          "y": 24.85,
+          "w": 15.02,
+          "h": 8.94,
+          "fr": "CRRRR ! ! !",
+          "en": "CRRRR! ! !"
+        },
+        {
+          "id": "ep38-p07-b04",
+          "x": 68.47,
+          "y": 24.3,
+          "w": 18.39,
+          "h": 10.93,
+          "fr": "Pok ! ! !",
+          "en": "Crack! ! !"
+        },
+        {
+          "id": "ep38-p07-b05",
+          "x": 77.53,
+          "y": 26.73,
+          "w": 20.89,
+          "h": 6.5,
+          "fr": "Pok ! ! !",
+          "en": "Crack! ! !"
+        },
+        {
+          "id": "ep38-p07-b06",
+          "x": 80.23,
+          "y": 27.68,
+          "w": 16.38,
+          "h": 10.72,
+          "fr": "Pok ! ! !",
+          "en": "Crack! ! !"
+        },
+        {
+          "id": "ep38-p07-b07",
+          "x": 86.01,
+          "y": 27.28,
+          "w": 13.99,
+          "h": 6.92,
+          "fr": "Pok ! ! !",
+          "en": "Crack! ! !"
+        },
+        {
+          "id": "ep38-p07-b08",
+          "x": 2.09,
+          "y": 29.45,
+          "w": 97.91,
+          "h": 7.32,
+          "fr": "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+          "en": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "id": "ep38-p07-b09",
+          "x": 47.66,
+          "y": 28.24,
+          "w": 15.47,
+          "h": 5.67,
+          "fr": "CRRRR ! ! !",
+          "en": "CRRRR! ! !"
+        },
+        {
+          "id": "ep38-p07-b10",
+          "x": 52.71,
+          "y": 34.59,
+          "w": 14.0,
+          "h": 10.91,
+          "fr": "CRRRR ! ! !",
+          "en": "CRRRR! ! !"
+        },
+        {
+          "id": "ep38-p07-b11",
+          "x": 67.52,
+          "y": 31.45,
+          "w": 18.6,
+          "h": 10.61,
+          "fr": "Pok ! ! !",
+          "en": "Crack! ! !"
+        },
+        {
+          "id": "ep38-p07-b12",
+          "x": 89.24,
+          "y": 32.29,
+          "w": 10.76,
+          "h": 8.64,
+          "fr": "Pok ! ! !",
+          "en": "Crack! ! !"
+        },
+        {
+          "id": "ep38-p07-b13",
+          "x": 0.0,
+          "y": 42.41,
+          "w": 34.63,
+          "h": 9.26,
+          "fr": "iiiiiiii...",
+          "en": "eeeeeeee..."
+        },
+        {
+          "id": "ep38-p07-b14",
+          "x": 47.93,
+          "y": 44.95,
+          "w": 27.74,
+          "h": 10.73,
+          "fr": "Dziiiooo !!",
+          "en": "Dzeeyoo !!"
+        },
+        {
+          "id": "ep38-p07-b15",
+          "x": 62.05,
+          "y": 55.58,
+          "w": 11.69,
+          "h": 2.56,
+          "fr": "Non mais quelle casserole !",
+          "en": "Oh my, what a ruckus!"
+        },
+        {
+          "id": "ep38-p07-b16",
+          "x": 29.76,
+          "y": 77.66,
+          "w": 16.23,
+          "h": 4.41,
+          "fr": "Allez, je vais lui faire ravaler son sifflet, moi !",
+          "en": "Cover me. I'm going to silence it for good!"
+        },
+        {
+          "id": "ep38-p07-b17",
+          "x": 82.8,
+          "y": 77.45,
+          "w": 11.72,
+          "h": 1.51,
+          "fr": "Guérisseuse ?",
+          "en": "Healer?"
+        },
+        {
+          "id": "ep38-p07-b18",
+          "x": 35.37,
+          "y": 84.91,
+          "w": 9.02,
+          "h": 1.51,
+          "fr": "Je fonce !",
+          "en": "You hear that, monster?!"
+        },
+        {
+          "id": "ep38-p07-b19",
+          "x": 35.65,
+          "y": 87.21,
+          "w": 12.62,
+          "h": 4.41,
+          "fr": "Garde un œil sur moi au cas où, Guériss...",
+          "en": "Keep an eye on me just in case, Healer..."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E38P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep38_The-Healer/low-res/en_Pepper-and-Carrot_by-David-Revoy_E38P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep38-p08-b01",
+          "x": 4.44,
+          "y": 11.77,
+          "w": 4.17,
+          "h": 1.5,
+          "fr": "OUPS !",
+          "en": "OOPS!"
+        },
+        {
+          "id": "ep38-p08-b02",
+          "x": 62.12,
+          "y": 4.59,
+          "w": 11.43,
+          "h": 1.74,
+          "fr": "Rho ho ho !",
+          "en": "Rho ho ho!"
+        },
+        {
+          "id": "ep38-p08-b03",
+          "x": 69.21,
+          "y": 5.59,
+          "w": 26.15,
+          "h": 5.86,
+          "fr": "Regardez ça ! Je crois que notre guérisseuse a été un peu trop impressionnée par le cri de la bête !",
+          "en": "Look at that! I think the beast's cry was too much for our healer's constitution."
+        },
+        {
+          "id": "ep38-p08-b04",
+          "x": 3.3,
+          "y": 14.21,
+          "w": 6.26,
+          "h": 2.28,
+          "fr": "Non, non, non !",
+          "en": "No, no, no!"
+        },
+        {
+          "id": "ep38-p08-b05",
+          "x": 45.56,
+          "y": 23.58,
+          "w": 11.67,
+          "h": 2.13,
+          "fr": "HoHo Ho !",
+          "en": "Bwa ha ha!"
+        },
+        {
+          "id": "ep38-p08-b06",
+          "x": 61.16,
+          "y": 23.79,
+          "w": 13.61,
+          "h": 1.97,
+          "fr": "HAHA HA HA !",
+          "en": "HAHA HA HA!"
+        },
+        {
+          "id": "ep38-p08-b07",
+          "x": 61.95,
+          "y": 26.17,
+          "w": 11.82,
+          "h": 2.28,
+          "fr": "Et en plus, c'est tout bleu !",
+          "en": "Not only that, but it's all blue!"
+        },
+        {
+          "id": "ep38-p08-b08",
+          "x": 79.01,
+          "y": 25.08,
+          "w": 12.79,
+          "h": 1.9,
+          "fr": "HAHA HA HA !",
+          "en": "HAHA HA HA!"
+        },
+        {
+          "id": "ep38-p08-b09",
+          "x": 68.16,
+          "y": 42.91,
+          "w": 11.38,
+          "h": 1.62,
+          "fr": "HAHA HA HA !",
+          "en": "HAHA HA HA!"
+        },
+        {
+          "id": "ep38-p08-b10",
+          "x": 68.32,
+          "y": 41.14,
+          "w": 9.04,
+          "h": 1.5,
+          "fr": "Arf, dégueu !",
+          "en": "Ugh, gross!"
+        },
+        {
+          "id": "ep38-p08-b11",
+          "x": 74.91,
+          "y": 37.49,
+          "w": 12.52,
+          "h": 3.4,
+          "fr": "Et vous croyez que ça peut guérir aussi ?",
+          "en": "And you think it can heal, too?"
+        },
+        {
+          "id": "ep38-p08-b12",
+          "x": 58.65,
+          "y": 49.77,
+          "w": 3.08,
+          "h": 1.66,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep38-p08-b13",
+          "x": 63.18,
+          "y": 46.55,
+          "w": 10.01,
+          "h": 2.06,
+          "fr": "HOHO HO !",
+          "en": "BWA HA HA!"
+        },
+        {
+          "id": "ep38-p08-b14",
+          "x": 17.54,
+          "y": 66.46,
+          "w": 4.9,
+          "h": 1.76,
+          "fr": "HÉÉÉ !",
+          "en": "HEY!"
+        },
+        {
+          "id": "ep38-p08-b15",
+          "x": 20.65,
+          "y": 70.24,
+          "w": 10.76,
+          "h": 3.76,
+          "fr": "Attends ! C'était juste pour rigoler !",
+          "en": "Wait! We were just joking!"
+        },
+        {
+          "id": "ep38-p08-b16",
+          "x": 25.23,
+          "y": 76.24,
+          "w": 9.99,
+          "h": 1.5,
+          "fr": "Guérisseuse !",
+          "en": "Healer!"
+        },
+        {
+          "id": "ep38-p08-b17",
+          "x": 70.99,
+          "y": 86.57,
+          "w": 9.92,
+          "h": 2.96,
+          "fr": "Bon retour parmi nous.",
+          "en": "Welcome back."
+        },
+        {
+          "id": "ep38-p08-b18",
+          "x": 46.03,
+          "y": 93.77,
+          "w": 7.83,
+          "h": 3.13,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

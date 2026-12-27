@@ -1,0 +1,1093 @@
+{
+  "id": "eveil-du-guerisseur-ep1",
+  "title": "L'Éveil du Guérisseur",
+  "titleEn": "The Healer's Awakening",
+  "episode": 1,
+  "episodeTitle": "La Main de Lumière",
+  "episodeTitleEn": "The Hand of Light",
+  "level": "A1",
+  "original": true,
+  "license": "Original story and art created for Wordplay French learning.",
+  "characters": {
+    "Léo": "Young dark-haired medical apprentice in a dark navy healer's coat with a glowing cyan crest.",
+    "Mira": "Silver-haired knight in light steel armor with a red scarf."
+  },
+  "pages": [
+    {
+      "index": 1,
+      "image": "assets/original-manhwa/p01.webp",
+      "width": 900,
+      "height": 1200,
+      "scene": "Moonlit academy courtyard: Léo runs toward a red alarm flare.",
+      "bubbles": [
+        {
+          "id": "p1-b1",
+          "x": 2,
+          "y": 1.5,
+          "w": 25,
+          "h": 7,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "C'est la nuit.",
+          "en": "It is night.",
+          "words": [
+            {
+              "t": "C'est",
+              "m": "it is",
+              "n": "ce + est, used to say what something is"
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "nuit",
+              "m": "night",
+              "n": "f. — la nuit"
+            }
+          ]
+        },
+        {
+          "id": "p1-b2",
+          "x": 45,
+          "y": 1.5,
+          "w": 31,
+          "h": 7.5,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "Je regarde le feu rouge !",
+          "en": "I see the red fire!",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "subject pronoun"
+            },
+            {
+              "t": "regarde",
+              "m": "look at / see",
+              "n": "regarder, je form"
+            },
+            {
+              "t": "le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "feu",
+              "m": "fire",
+              "n": "m. — le feu"
+            },
+            {
+              "t": "rouge",
+              "m": "red",
+              "n": "adjective, after the noun"
+            }
+          ]
+        },
+        {
+          "id": "p1-b3",
+          "x": 64,
+          "y": 90.5,
+          "w": 34,
+          "h": 7.5,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "Je cours vite !",
+          "en": "I run fast!",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "subject pronoun"
+            },
+            {
+              "t": "cours",
+              "m": "run",
+              "n": "courir, je form"
+            },
+            {
+              "t": "vite",
+              "m": "fast / quickly",
+              "n": "adverb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "image": "assets/original-manhwa/p02.webp",
+      "width": 900,
+      "height": 978,
+      "scene": "At the great stone gate, wounded Mira leans on the wall holding her bleeding arm.",
+      "bubbles": [
+        {
+          "id": "p2-b1",
+          "x": 64,
+          "y": 2,
+          "w": 34,
+          "h": 10,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Léo arrive à la grande porte.",
+          "en": "Léo arrives at the big gate.",
+          "words": [
+            {
+              "t": "Léo",
+              "m": "Léo",
+              "n": "name of the healer"
+            },
+            {
+              "t": "arrive",
+              "m": "arrives",
+              "n": "arriver, il form"
+            },
+            {
+              "t": "à",
+              "m": "at / to",
+              "n": "preposition"
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "grande",
+              "m": "big",
+              "n": "grand, feminine form"
+            },
+            {
+              "t": "porte",
+              "m": "gate / door",
+              "n": "f. — la porte"
+            }
+          ]
+        },
+        {
+          "id": "p2-b2",
+          "x": 1.5,
+          "y": 21,
+          "w": 27,
+          "h": 12,
+          "type": "speech",
+          "speaker": "Mira",
+          "fr": "Mon bras... il y a du sang.",
+          "en": "My arm... there is blood.",
+          "words": [
+            {
+              "t": "Mon",
+              "m": "my",
+              "n": "m., before a masculine noun"
+            },
+            {
+              "t": "bras",
+              "m": "arm",
+              "n": "m. — le bras"
+            },
+            {
+              "t": "il y a",
+              "m": "there is",
+              "n": "fixed phrase"
+            },
+            {
+              "t": "du",
+              "m": "some",
+              "n": "de + le"
+            },
+            {
+              "t": "sang",
+              "m": "blood",
+              "n": "m. — le sang"
+            }
+          ]
+        },
+        {
+          "id": "p2-b3",
+          "x": 2,
+          "y": 89,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "Vous êtes blessée ?",
+          "en": "Are you hurt?",
+          "words": [
+            {
+              "t": "Vous",
+              "m": "you",
+              "n": "polite / plural"
+            },
+            {
+              "t": "êtes",
+              "m": "are",
+              "n": "être, vous form"
+            },
+            {
+              "t": "blessée",
+              "m": "hurt / wounded",
+              "n": "feminine, because Mira is a woman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "image": "assets/original-manhwa/p03.webp",
+      "width": 900,
+      "height": 1200,
+      "scene": "Léo kneels and examines Mira's wound; glowing pulse lines show her racing heart.",
+      "bubbles": [
+        {
+          "id": "p3-b1",
+          "x": 2,
+          "y": 1.5,
+          "w": 27,
+          "h": 7.5,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Léo examine la blessure.",
+          "en": "Léo examines the wound.",
+          "words": [
+            {
+              "t": "Léo",
+              "m": "Léo",
+              "n": "name"
+            },
+            {
+              "t": "examine",
+              "m": "examines",
+              "n": "examiner, il form"
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "blessure",
+              "m": "wound / injury",
+              "n": "f. — la blessure"
+            }
+          ]
+        },
+        {
+          "id": "p3-b2",
+          "x": 45,
+          "y": 1.5,
+          "w": 32,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "Votre cœur bat très vite.",
+          "en": "Your heart is beating very fast.",
+          "words": [
+            {
+              "t": "Votre",
+              "m": "your",
+              "n": "polite your"
+            },
+            {
+              "t": "cœur",
+              "m": "heart",
+              "n": "m. — le cœur"
+            },
+            {
+              "t": "bat",
+              "m": "beats",
+              "n": "battre, il form"
+            },
+            {
+              "t": "très",
+              "m": "very",
+              "n": "adverb"
+            },
+            {
+              "t": "vite",
+              "m": "fast",
+              "n": "adverb"
+            }
+          ]
+        },
+        {
+          "id": "p3-b3",
+          "x": 3,
+          "y": 90.5,
+          "w": 42,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "Respirez doucement, Mira.",
+          "en": "Breathe gently, Mira.",
+          "words": [
+            {
+              "t": "Respirez",
+              "m": "breathe",
+              "n": "respirer, vous command"
+            },
+            {
+              "t": "doucement",
+              "m": "gently / softly",
+              "n": "adverb"
+            },
+            {
+              "t": "Mira",
+              "m": "Mira",
+              "n": "name of the knight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "image": "assets/original-manhwa/p04.webp",
+      "width": 900,
+      "height": 1200,
+      "scene": "A shadowy crystal wolf leaps from the dark archway.",
+      "bubbles": [
+        {
+          "id": "p4-b1",
+          "x": 28,
+          "y": 1.5,
+          "w": 42,
+          "h": 8,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Un loup noir saute vers eux.",
+          "en": "A black wolf leaps toward them.",
+          "words": [
+            {
+              "t": "Un",
+              "m": "a",
+              "n": "m. article"
+            },
+            {
+              "t": "loup",
+              "m": "wolf",
+              "n": "m. — le loup"
+            },
+            {
+              "t": "noir",
+              "m": "black",
+              "n": "adjective"
+            },
+            {
+              "t": "saute",
+              "m": "leaps / jumps",
+              "n": "sauter, il form"
+            },
+            {
+              "t": "vers",
+              "m": "toward",
+              "n": "preposition"
+            },
+            {
+              "t": "eux",
+              "m": "them",
+              "n": "stress pronoun"
+            }
+          ]
+        },
+        {
+          "id": "p4-b2",
+          "x": 2,
+          "y": 90,
+          "w": 36,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Mira",
+          "fr": "Attention, Léo ! Derrière nous !",
+          "en": "Watch out, Léo! Behind us!",
+          "words": [
+            {
+              "t": "Attention",
+              "m": "watch out / careful",
+              "n": "warning"
+            },
+            {
+              "t": "Léo",
+              "m": "Léo",
+              "n": "name"
+            },
+            {
+              "t": "Derrière",
+              "m": "behind",
+              "n": "preposition"
+            },
+            {
+              "t": "nous",
+              "m": "us",
+              "n": "after a preposition"
+            }
+          ]
+        },
+        {
+          "id": "p4-b3",
+          "x": 62,
+          "y": 90,
+          "w": 36,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "Le loup est derrière nous !",
+          "en": "The wolf is behind us!",
+          "words": [
+            {
+              "t": "Le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "loup",
+              "m": "wolf",
+              "n": "m."
+            },
+            {
+              "t": "est",
+              "m": "is",
+              "n": "être, il form"
+            },
+            {
+              "t": "derrière",
+              "m": "behind",
+              "n": "preposition"
+            },
+            {
+              "t": "nous",
+              "m": "us",
+              "n": "stress pronoun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "image": "assets/original-manhwa/p05.webp",
+      "width": 900,
+      "height": 1200,
+      "scene": "Mira raises her broken sword; Léo steps forward with glowing blue hands.",
+      "bubbles": [
+        {
+          "id": "p5-b1",
+          "x": 2,
+          "y": 1.5,
+          "w": 30,
+          "h": 8,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Mira lève son épée cassée.",
+          "en": "Mira raises her broken sword.",
+          "words": [
+            {
+              "t": "Mira",
+              "m": "Mira",
+              "n": "name"
+            },
+            {
+              "t": "lève",
+              "m": "raises",
+              "n": "lever, elle form"
+            },
+            {
+              "t": "son",
+              "m": "her",
+              "n": "m., before a masculine noun"
+            },
+            {
+              "t": "épée",
+              "m": "sword",
+              "n": "f. — l'épée"
+            },
+            {
+              "t": "cassée",
+              "m": "broken",
+              "n": "feminine adjective"
+            }
+          ]
+        },
+        {
+          "id": "p5-b2",
+          "x": 45,
+          "y": 1.5,
+          "w": 30,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Mira",
+          "fr": "Je bloque avec mon épée !",
+          "en": "I block with my sword!",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "subject pronoun"
+            },
+            {
+              "t": "bloque",
+              "m": "block",
+              "n": "bloquer, je form"
+            },
+            {
+              "t": "avec",
+              "m": "with",
+              "n": "preposition"
+            },
+            {
+              "t": "mon",
+              "m": "my",
+              "n": "m."
+            },
+            {
+              "t": "épée",
+              "m": "sword",
+              "n": "f."
+            }
+          ]
+        },
+        {
+          "id": "p5-b3",
+          "x": 2,
+          "y": 90,
+          "w": 40,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "Mes mains font de la lumière.",
+          "en": "My hands make light.",
+          "words": [
+            {
+              "t": "Mes",
+              "m": "my",
+              "n": "plural of mon/ma"
+            },
+            {
+              "t": "mains",
+              "m": "hands",
+              "n": "f. plural — la main"
+            },
+            {
+              "t": "font",
+              "m": "make",
+              "n": "faire, elles form"
+            },
+            {
+              "t": "de la",
+              "m": "some",
+              "n": "partitive, feminine"
+            },
+            {
+              "t": "lumière",
+              "m": "light",
+              "n": "f. — la lumière"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "image": "assets/original-manhwa/p06.webp",
+      "width": 900,
+      "height": 1200,
+      "scene": "Léo's aura becomes a blue shield as the wolf strikes it.",
+      "bubbles": [
+        {
+          "id": "p6-b1",
+          "x": 2,
+          "y": 1.5,
+          "w": 28,
+          "h": 8,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Un bouclier bleu apparaît.",
+          "en": "A blue shield appears.",
+          "words": [
+            {
+              "t": "Un",
+              "m": "a",
+              "n": "m. article"
+            },
+            {
+              "t": "bouclier",
+              "m": "shield",
+              "n": "m. — le bouclier"
+            },
+            {
+              "t": "bleu",
+              "m": "blue",
+              "n": "adjective"
+            },
+            {
+              "t": "apparaît",
+              "m": "appears",
+              "n": "apparaître, il form"
+            }
+          ]
+        },
+        {
+          "id": "p6-b2",
+          "x": 44,
+          "y": 1.5,
+          "w": 32,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "Je dois guérir Mira maintenant !",
+          "en": "I must heal Mira now!",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "subject pronoun"
+            },
+            {
+              "t": "dois",
+              "m": "must",
+              "n": "devoir, je form"
+            },
+            {
+              "t": "guérir",
+              "m": "to heal",
+              "n": "infinitive"
+            },
+            {
+              "t": "Mira",
+              "m": "Mira",
+              "n": "name"
+            },
+            {
+              "t": "maintenant",
+              "m": "now",
+              "n": "adverb"
+            }
+          ]
+        },
+        {
+          "id": "p6-b3",
+          "x": 28,
+          "y": 90.5,
+          "w": 44,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Mira",
+          "fr": "C'est une grande force !",
+          "en": "It is a great power!",
+          "words": [
+            {
+              "t": "C'est",
+              "m": "it is",
+              "n": "ce + est"
+            },
+            {
+              "t": "une",
+              "m": "a",
+              "n": "f. article"
+            },
+            {
+              "t": "grande",
+              "m": "great / big",
+              "n": "feminine of grand"
+            },
+            {
+              "t": "force",
+              "m": "strength / power",
+              "n": "f. — la force"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "image": "assets/original-manhwa/p07.webp",
+      "width": 900,
+      "height": 1017,
+      "scene": "The wolf shatters into light dust while Léo heals Mira's arm.",
+      "bubbles": [
+        {
+          "id": "p7-b1",
+          "x": 1.5,
+          "y": 1,
+          "w": 25,
+          "h": 7.5,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Le loup disparaît.",
+          "en": "The wolf disappears.",
+          "words": [
+            {
+              "t": "Le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "loup",
+              "m": "wolf",
+              "n": "m."
+            },
+            {
+              "t": "disparaît",
+              "m": "disappears",
+              "n": "disparaître, il form"
+            }
+          ]
+        },
+        {
+          "id": "p7-b2",
+          "x": 3,
+          "y": 91,
+          "w": 48,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Mira",
+          "fr": "Merci, Léo. Je suis vivante.",
+          "en": "Thank you, Léo. I am alive.",
+          "words": [
+            {
+              "t": "Merci",
+              "m": "thank you",
+              "n": "polite phrase"
+            },
+            {
+              "t": "Léo",
+              "m": "Léo",
+              "n": "name"
+            },
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "subject pronoun"
+            },
+            {
+              "t": "suis",
+              "m": "am",
+              "n": "être, je form"
+            },
+            {
+              "t": "vivante",
+              "m": "alive",
+              "n": "feminine of vivant"
+            }
+          ]
+        },
+        {
+          "id": "p7-b3",
+          "x": 55,
+          "y": 91,
+          "w": 42,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "La douleur va partir.",
+          "en": "The pain will go away.",
+          "words": [
+            {
+              "t": "La",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "douleur",
+              "m": "pain",
+              "n": "f. — la douleur"
+            },
+            {
+              "t": "va",
+              "m": "is going to",
+              "n": "aller, il form, near future"
+            },
+            {
+              "t": "partir",
+              "m": "to leave / go away",
+              "n": "infinitive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "image": "assets/original-manhwa/p08.webp",
+      "width": 900,
+      "height": 1008,
+      "scene": "At dawn, Léo looks at his glowing palm as a golden guild crest appears.",
+      "bubbles": [
+        {
+          "id": "p8-b1",
+          "x": 1.5,
+          "y": 1,
+          "w": 36,
+          "h": 7.5,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "C'est le matin. Le soleil arrive.",
+          "en": "It is morning. The sun is coming.",
+          "words": [
+            {
+              "t": "C'est",
+              "m": "it is",
+              "n": "ce + est"
+            },
+            {
+              "t": "le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "matin",
+              "m": "morning",
+              "n": "m. — le matin"
+            },
+            {
+              "t": "Le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "soleil",
+              "m": "sun",
+              "n": "m. — le soleil"
+            },
+            {
+              "t": "arrive",
+              "m": "arrives / is coming",
+              "n": "arriver, il form"
+            }
+          ]
+        },
+        {
+          "id": "p8-b2",
+          "x": 68,
+          "y": 1.5,
+          "w": 30,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Mira",
+          "fr": "Regardez le ciel doré !",
+          "en": "Look at the golden sky!",
+          "words": [
+            {
+              "t": "Regardez",
+              "m": "look",
+              "n": "regarder, vous command"
+            },
+            {
+              "t": "le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "ciel",
+              "m": "sky",
+              "n": "m. — le ciel"
+            },
+            {
+              "t": "doré",
+              "m": "golden",
+              "n": "adjective"
+            }
+          ]
+        },
+        {
+          "id": "p8-b3",
+          "x": 30,
+          "y": 90,
+          "w": 42,
+          "h": 8,
+          "type": "speech",
+          "speaker": "Léo",
+          "fr": "Mon voyage commence maintenant.",
+          "en": "My journey begins now.",
+          "words": [
+            {
+              "t": "Mon",
+              "m": "my",
+              "n": "m."
+            },
+            {
+              "t": "voyage",
+              "m": "journey / trip",
+              "n": "m. — le voyage"
+            },
+            {
+              "t": "commence",
+              "m": "begins",
+              "n": "commencer, il form"
+            },
+            {
+              "t": "maintenant",
+              "m": "now",
+              "n": "adverb"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "visualCards": [
+    {
+      "fr": "la nuit",
+      "en": "the night",
+      "note": "f. — time of day",
+      "category": "Everyday",
+      "pageIndex": 1,
+      "image": "assets/original-manhwa/p01.webp",
+      "exampleFr": "C'est la nuit.",
+      "exampleEn": "It is night."
+    },
+    {
+      "fr": "courir",
+      "en": "to run",
+      "note": "verb — action",
+      "category": "Action",
+      "pageIndex": 1,
+      "image": "assets/original-manhwa/p01.webp",
+      "exampleFr": "Je cours vite !",
+      "exampleEn": "I run fast!"
+    },
+    {
+      "fr": "la porte",
+      "en": "the gate / the door",
+      "note": "f. — place",
+      "category": "Everyday",
+      "pageIndex": 2,
+      "image": "assets/original-manhwa/p02.webp",
+      "exampleFr": "Léo arrive à la grande porte.",
+      "exampleEn": "Léo arrives at the big gate."
+    },
+    {
+      "fr": "le sang",
+      "en": "the blood",
+      "note": "m. — medical/body",
+      "category": "Medical",
+      "pageIndex": 2,
+      "image": "assets/original-manhwa/p02.webp",
+      "exampleFr": "Il y a du sang.",
+      "exampleEn": "There is blood."
+    },
+    {
+      "fr": "le cœur",
+      "en": "the heart",
+      "note": "m. — medical/body",
+      "category": "Medical",
+      "pageIndex": 3,
+      "image": "assets/original-manhwa/p03.webp",
+      "exampleFr": "Votre cœur bat très vite.",
+      "exampleEn": "Your heart is beating very fast."
+    },
+    {
+      "fr": "la blessure",
+      "en": "the wound",
+      "note": "f. — medical/body",
+      "category": "Medical",
+      "pageIndex": 3,
+      "image": "assets/original-manhwa/p03.webp",
+      "exampleFr": "Léo examine la blessure.",
+      "exampleEn": "Léo examines the wound."
+    },
+    {
+      "fr": "le loup",
+      "en": "the wolf",
+      "note": "m. — fantasy creature",
+      "category": "Fantasy",
+      "pageIndex": 4,
+      "image": "assets/original-manhwa/p04.webp",
+      "exampleFr": "Un loup noir saute vers eux.",
+      "exampleEn": "A black wolf leaps toward them."
+    },
+    {
+      "fr": "sauter",
+      "en": "to jump / to leap",
+      "note": "verb — action",
+      "category": "Action",
+      "pageIndex": 4,
+      "image": "assets/original-manhwa/p04.webp",
+      "exampleFr": "Le loup saute.",
+      "exampleEn": "The wolf leaps."
+    },
+    {
+      "fr": "l'épée",
+      "en": "the sword",
+      "note": "f. — fantasy weapon",
+      "category": "Fantasy",
+      "pageIndex": 5,
+      "image": "assets/original-manhwa/p05.webp",
+      "exampleFr": "Je bloque avec mon épée !",
+      "exampleEn": "I block with my sword!"
+    },
+    {
+      "fr": "les mains",
+      "en": "the hands",
+      "note": "f. plural — body",
+      "category": "Medical",
+      "pageIndex": 5,
+      "image": "assets/original-manhwa/p05.webp",
+      "exampleFr": "Mes mains font de la lumière.",
+      "exampleEn": "My hands make light."
+    },
+    {
+      "fr": "le bouclier",
+      "en": "the shield",
+      "note": "m. — fantasy defense",
+      "category": "Fantasy",
+      "pageIndex": 6,
+      "image": "assets/original-manhwa/p06.webp",
+      "exampleFr": "Un bouclier bleu apparaît.",
+      "exampleEn": "A blue shield appears."
+    },
+    {
+      "fr": "guérir",
+      "en": "to heal",
+      "note": "verb — medical",
+      "category": "Medical",
+      "pageIndex": 6,
+      "image": "assets/original-manhwa/p06.webp",
+      "exampleFr": "Je dois guérir Mira maintenant !",
+      "exampleEn": "I must heal Mira now!"
+    },
+    {
+      "fr": "la douleur",
+      "en": "the pain",
+      "note": "f. — medical",
+      "category": "Medical",
+      "pageIndex": 7,
+      "image": "assets/original-manhwa/p07.webp",
+      "exampleFr": "La douleur va partir.",
+      "exampleEn": "The pain will go away."
+    },
+    {
+      "fr": "merci",
+      "en": "thank you",
+      "note": "polite phrase",
+      "category": "Everyday",
+      "pageIndex": 7,
+      "image": "assets/original-manhwa/p07.webp",
+      "exampleFr": "Merci, Léo.",
+      "exampleEn": "Thank you, Léo."
+    },
+    {
+      "fr": "le matin",
+      "en": "the morning",
+      "note": "m. — time of day",
+      "category": "Everyday",
+      "pageIndex": 8,
+      "image": "assets/original-manhwa/p08.webp",
+      "exampleFr": "C'est le matin.",
+      "exampleEn": "It is morning."
+    },
+    {
+      "fr": "le voyage",
+      "en": "the journey",
+      "note": "m. — adventure",
+      "category": "Fantasy",
+      "pageIndex": 8,
+      "image": "assets/original-manhwa/p08.webp",
+      "exampleFr": "Mon voyage commence maintenant.",
+      "exampleEn": "My journey begins now."
+    }
+  ]
+}

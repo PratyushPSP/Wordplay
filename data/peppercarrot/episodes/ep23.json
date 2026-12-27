@@ -1,0 +1,552 @@
+{
+  "id": "ep23",
+  "number": 23,
+  "slug": "ep23_Take-a-Chance",
+  "titleFr": "Saisir la chance",
+  "titleEn": "Take a Chance",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E23.jpg",
+  "pageCount": 7,
+  "bubbleCount": 53,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E23P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/en_Pepper-and-Carrot_by-David-Revoy_E23P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep23-p01-b01",
+          "x": 0.0,
+          "y": 3.8,
+          "w": 21.95,
+          "h": 3.28,
+          "fr": "Marché de Komona, une semaine plus tard.",
+          "en": "Komona Market, one week later"
+        },
+        {
+          "id": "ep23-p01-b02",
+          "x": 4.46,
+          "y": 26.67,
+          "w": 21.2,
+          "h": 3.55,
+          "fr": "Célébrités",
+          "en": "Celebrity"
+        },
+        {
+          "id": "ep23-p01-b03",
+          "x": 35.49,
+          "y": 26.66,
+          "w": 14.84,
+          "h": 3.55,
+          "fr": "La Mode",
+          "en": "Fashion"
+        },
+        {
+          "id": "ep23-p01-b04",
+          "x": 70.66,
+          "y": 26.79,
+          "w": 8.48,
+          "h": 3.55,
+          "fr": "Chic",
+          "en": "Chic"
+        },
+        {
+          "id": "ep23-p01-b05",
+          "x": 13.46,
+          "y": 38.04,
+          "w": 9.87,
+          "h": 5.36,
+          "fr": "50 000 Ko",
+          "en": "50 000 Ko"
+        },
+        {
+          "id": "ep23-p01-b06",
+          "x": 12.76,
+          "y": 45.2,
+          "w": 17.0,
+          "h": 4.28,
+          "fr": "La victoire de Safran",
+          "en": "Saffron's Success"
+        },
+        {
+          "id": "ep23-p01-b07",
+          "x": 40.34,
+          "y": 45.4,
+          "w": 18.55,
+          "h": 4.12,
+          "fr": "Le Phénomène Safran",
+          "en": "The Saffron Phenomenon"
+        },
+        {
+          "id": "ep23-p01-b08",
+          "x": 71.87,
+          "y": 45.3,
+          "w": 10.82,
+          "h": 4.12,
+          "fr": "Spécial Safran",
+          "en": "Saffron Special"
+        },
+        {
+          "id": "ep23-p01-b09",
+          "x": 41.87,
+          "y": 72.89,
+          "w": 5.07,
+          "h": 10.2,
+          "fr": "PAF !",
+          "en": "PAF!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E23P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/en_Pepper-and-Carrot_by-David-Revoy_E23P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep23-p02-b01",
+          "x": 38.85,
+          "y": 42.21,
+          "w": 6.98,
+          "h": 3.28,
+          "fr": "Merci Carrot…",
+          "en": "Thanks, Carrot…"
+        },
+        {
+          "id": "ep23-p02-b02",
+          "x": 64.43,
+          "y": 42.28,
+          "w": 24.94,
+          "h": 4.88,
+          "fr": "Tu sais, je travaille dur tous les jours pour être une bonne sorcière…",
+          "en": "You know, I work hard every day to be a good witch…"
+        },
+        {
+          "id": "ep23-p02-b03",
+          "x": 5.95,
+          "y": 77.62,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "… dans le respect des traditions, des règles…",
+          "en": "…respecting the traditions, the rules…"
+        },
+        {
+          "id": "ep23-p02-b04",
+          "x": 12.73,
+          "y": 83.0,
+          "w": 28.93,
+          "h": 4.88,
+          "fr": "… C'est pas juste que Safran devienne aussi populaire avec ce genre de pratique…",
+          "en": "…it's not fair that Saffron should become so famous with those kinds of tactics."
+        },
+        {
+          "id": "ep23-p02-b05",
+          "x": 82.99,
+          "y": 91.69,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "… Vraiment pas juste.",
+          "en": "It's really unfair."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E23P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/en_Pepper-and-Carrot_by-David-Revoy_E23P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep23-p03-b01",
+          "x": 52.2,
+          "y": 6.21,
+          "w": 6.35,
+          "h": 8.65,
+          "fr": "Bong !",
+          "en": "Bong!"
+        },
+        {
+          "id": "ep23-p03-b02",
+          "x": 6.69,
+          "y": 74.37,
+          "w": 9.91,
+          "h": 1.84,
+          "fr": "Bonjour !",
+          "en": "Hello!"
+        },
+        {
+          "id": "ep23-p03-b03",
+          "x": 6.85,
+          "y": 81.31,
+          "w": 27.93,
+          "h": 6.49,
+          "fr": "je suis le Génie du Succès, à votre service vingt-quatre heures sur vingt-quatre, sept jours sur sept !*",
+          "en": "I am the Genie of Success, at your service twenty-four hours a day, seven days a week!*"
+        },
+        {
+          "id": "ep23-p03-b04",
+          "x": 8.71,
+          "y": 76.86,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Permettez-moi de me présenter :",
+          "en": "Please allow me to introduce myself:"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E23P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/en_Pepper-and-Carrot_by-David-Revoy_E23P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep23-p04-b01",
+          "x": 65.33,
+          "y": 5.85,
+          "w": 19.04,
+          "h": 5.16,
+          "fr": "*Hors week-ends et jours fériés, offre non cumulable dans la limite des stocks disponibles.",
+          "en": "*Excluding weekends and public holidays. Offer may not be combined. Limited to available stock."
+        },
+        {
+          "id": "ep23-p04-b02",
+          "x": 28.39,
+          "y": 33.38,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "Campagne de communication mondiale instantanée !",
+          "en": "Instant worldwide marketing campaign!"
+        },
+        {
+          "id": "ep23-p04-b03",
+          "x": 6.83,
+          "y": 58.96,
+          "w": 11.97,
+          "h": 4.88,
+          "fr": "Stylistes et coiffeurs inclus !",
+          "en": "Stylists and hairdressers included!"
+        },
+        {
+          "id": "ep23-p04-b04",
+          "x": 74.47,
+          "y": 54.28,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Renommée internationale !",
+          "en": "International renown!"
+        },
+        {
+          "id": "ep23-p04-b05",
+          "x": 59.23,
+          "y": 85.88,
+          "w": 17.96,
+          "h": 3.28,
+          "fr": "Résultats garantis et immédiats !",
+          "en": "Immediate results guaranteed!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E23P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/en_Pepper-and-Carrot_by-David-Revoy_E23P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep23-p05-b01",
+          "x": 2.91,
+          "y": 3.83,
+          "w": 21.95,
+          "h": 8.09,
+          "fr": "Juste une petite signature en bas de ce document, et les portes de la gloire s'ouvriront à vous !",
+          "en": "Just one tiny signature at the bottom of this document here and the doorway to glory will open before you!"
+        },
+        {
+          "id": "ep23-p05-b02",
+          "x": 49.95,
+          "y": 32.33,
+          "w": 6.98,
+          "h": 3.28,
+          "fr": "Eh, minute.",
+          "en": "Wait a minute."
+        },
+        {
+          "id": "ep23-p05-b03",
+          "x": 68.34,
+          "y": 33.07,
+          "w": 26.93,
+          "h": 6.49,
+          "fr": "Juste au moment où ça ne va pas, vous tombez du ciel avec la solution miracle à mon problème ?!",
+          "en": "Right at this very moment, when I'm at my lowest, you fall from the sky with a miracle solution to all my problems?!"
+        },
+        {
+          "id": "ep23-p05-b04",
+          "x": 74.13,
+          "y": 46.59,
+          "w": 17.96,
+          "h": 3.28,
+          "fr": "C'est quoi, ce Deus ex machina ?!",
+          "en": "What's up with this Deus ex machina ?!"
+        },
+        {
+          "id": "ep23-p05-b05",
+          "x": 77.15,
+          "y": 50.72,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Ça paraît louche tout ça, même très louche !",
+          "en": "It all looks suspicious to me; very suspicious!"
+        },
+        {
+          "id": "ep23-p05-b06",
+          "x": 4.73,
+          "y": 66.54,
+          "w": 27.93,
+          "h": 9.7,
+          "fr": "Ce truc-là aurait peut-être marché sur nous avant, mais maintenant on n'est plus assez idiots pour tomber dans ce genre de piège !",
+          "en": "This might have worked on us before, but we're no longer foolish enough to fall for this kind of con game!"
+        },
+        {
+          "id": "ep23-p05-b07",
+          "x": 14.23,
+          "y": 61.65,
+          "w": 6.98,
+          "h": 3.28,
+          "fr": "Viens Carrot.",
+          "en": "Come on Carrot."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E23P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/en_Pepper-and-Carrot_by-David-Revoy_E23P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep23-p06-b01",
+          "x": 80.87,
+          "y": 15.78,
+          "w": 4.67,
+          "h": 3.08,
+          "fr": "Piou !",
+          "en": "Coo!"
+        },
+        {
+          "id": "ep23-p06-b02",
+          "x": 82.03,
+          "y": 13.67,
+          "w": 5.09,
+          "h": 3.6,
+          "fr": "Piou !",
+          "en": "Tweet!"
+        },
+        {
+          "id": "ep23-p06-b03",
+          "x": 82.2,
+          "y": 17.96,
+          "w": 4.62,
+          "h": 3.43,
+          "fr": "Piou !",
+          "en": "Tweet!"
+        },
+        {
+          "id": "ep23-p06-b04",
+          "x": 82.94,
+          "y": 16.35,
+          "w": 4.67,
+          "h": 3.08,
+          "fr": "Piou !",
+          "en": "Cooo!"
+        },
+        {
+          "id": "ep23-p06-b05",
+          "x": 7.27,
+          "y": 57.25,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "Tu vois Carrot, je pense que c'est ça grandir.",
+          "en": "You see Carrot, I think that that's what it means to grow up."
+        },
+        {
+          "id": "ep23-p06-b06",
+          "x": 33.93,
+          "y": 57.07,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Éviter les pièges faciles, reprendre le goût de l'effort…",
+          "en": "Avoid the easy way out; appreciate the value of effort…"
+        },
+        {
+          "id": "ep23-p06-b07",
+          "x": 75.42,
+          "y": 56.16,
+          "w": 19.95,
+          "h": 6.49,
+          "fr": "… Rien ne sert de jalouser ceux qui connaissent le succès !",
+          "en": "…there's no point being jealous of the success of others!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E23P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep23_Take-a-Chance/low-res/en_Pepper-and-Carrot_by-David-Revoy_E23P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep23-p07-b01",
+          "x": 4.44,
+          "y": 4.97,
+          "w": 21.2,
+          "h": 3.55,
+          "fr": "Célébrités",
+          "en": "Celebrity"
+        },
+        {
+          "id": "ep23-p07-b02",
+          "x": 35.47,
+          "y": 4.96,
+          "w": 14.84,
+          "h": 3.55,
+          "fr": "La Mode",
+          "en": "Fashion"
+        },
+        {
+          "id": "ep23-p07-b03",
+          "x": 55.45,
+          "y": 9.0,
+          "w": 15.96,
+          "h": 6.49,
+          "fr": "La chance finira bien par nous sourire à nous aussi !",
+          "en": "Fortune will one day smile on us too!"
+        },
+        {
+          "id": "ep23-p07-b04",
+          "x": 70.64,
+          "y": 5.09,
+          "w": 8.48,
+          "h": 3.55,
+          "fr": "Chic",
+          "en": "Chic"
+        },
+        {
+          "id": "ep23-p07-b05",
+          "x": 13.65,
+          "y": 16.5,
+          "w": 9.88,
+          "h": 5.33,
+          "fr": "50 000 Ko",
+          "en": "50 000 Ko"
+        },
+        {
+          "id": "ep23-p07-b06",
+          "x": 12.54,
+          "y": 23.62,
+          "w": 17.0,
+          "h": 4.12,
+          "fr": "La victoire de Safran",
+          "en": "Saffron's Success"
+        },
+        {
+          "id": "ep23-p07-b07",
+          "x": 40.12,
+          "y": 23.71,
+          "w": 18.55,
+          "h": 4.12,
+          "fr": "Le Phénomène Safran",
+          "en": "The Saffron Phenomenon"
+        },
+        {
+          "id": "ep23-p07-b08",
+          "x": 71.75,
+          "y": 23.83,
+          "w": 10.82,
+          "h": 4.12,
+          "fr": "Spécial Safran",
+          "en": "Saffron Special"
+        },
+        {
+          "id": "ep23-p07-b09",
+          "x": 22.4,
+          "y": 43.27,
+          "w": 19.9,
+          "h": 5.53,
+          "fr": "Bziooo !",
+          "en": "Bzeeooo!"
+        },
+        {
+          "id": "ep23-p07-b10",
+          "x": 4.42,
+          "y": 60.96,
+          "w": 21.2,
+          "h": 3.55,
+          "fr": "Célébrités",
+          "en": "Celebrity"
+        },
+        {
+          "id": "ep23-p07-b11",
+          "x": 35.45,
+          "y": 60.95,
+          "w": 14.84,
+          "h": 3.55,
+          "fr": "La Mode",
+          "en": "Fashion"
+        },
+        {
+          "id": "ep23-p07-b12",
+          "x": 70.62,
+          "y": 61.07,
+          "w": 8.48,
+          "h": 3.55,
+          "fr": "Chic",
+          "en": "Chic"
+        },
+        {
+          "id": "ep23-p07-b13",
+          "x": 8.42,
+          "y": 79.03,
+          "w": 26.28,
+          "h": 4.12,
+          "fr": "La vie trépidante de Mlle Pigeon",
+          "en": "Ms. Pigeon's Fast-paced Life"
+        },
+        {
+          "id": "ep23-p07-b14",
+          "x": 40.16,
+          "y": 79.08,
+          "w": 18.55,
+          "h": 4.12,
+          "fr": "Le Phénomène Mlle Pigeon",
+          "en": "The Ms. Pigeon Phenomenon"
+        },
+        {
+          "id": "ep23-p07-b15",
+          "x": 69.49,
+          "y": 79.18,
+          "w": 17.0,
+          "h": 4.12,
+          "fr": "Spécial Mlle Pigeon",
+          "en": "Ms. Pigeon Special"
+        },
+        {
+          "id": "ep23-p07-b16",
+          "x": 43.76,
+          "y": 97.09,
+          "w": 11.95,
+          "h": 2.8,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}
