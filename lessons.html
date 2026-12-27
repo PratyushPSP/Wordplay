@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>All-in-One lessons</title>
+<title>Book Lessons · Wordplay</title>
 <meta name="claude:search" content="A study companion that teaches the French grammar book Complete French All-in-One chapter by chapter; you pick any chapter from a shelf of spines or a list. Each lesson has visual rule tables, verb charts, examples you tap to hear in French, quick self-check questions, and the exact pages and exercises to do in the book. It looks like a French school notebook under a blue band with a shelf of chapter spines. Also known as a grammar course, textbook companion or lesson planner.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+<script src="js/theme-boot.js"></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
 <style>
 /* VOICE everyday study: a calm teacher beside the textbook
    IDEA a French school cahier: lesson sheets with the red margin line, the book's chapters as spines on a shelf
@@ -28,7 +31,17 @@ button{cursor:pointer}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body>
+<body id="main">
+<a class="skip" href="#main">Skip to lessons</a>
+<nav class="siteNav" aria-label="Wordplay">
+<a class="brand" href="index.html"><i aria-hidden="true"></i>Wordplay</a>
+<div class="navLinks">
+<a href="index.html">Manga</a>
+<a href="word-player.html">Word Player</a>
+<a href="lessons.html" aria-current="page">Book Lessons</a>
+</div>
+<button class="themeBtn" id="themeBtn" type="button" aria-label="Toggle dark mode"></button>
+</nav>
 <style>
 .top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;padding-bottom:18px}
 .back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;background:var(--soft);color:var(--ink);text-decoration:none;font-weight:600;margin-bottom:12px}
@@ -36,7 +49,7 @@ button{cursor:pointer}
 .top p{margin:6px 0 0;color:var(--mute);max-width:62ch}
 </style>
 <header class="band" style="padding-bottom:0"><div class="wrap top">
-<div><a class="back" href="index.html"><svg viewBox="0 0 24 24"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg>Word player</a>
+<div>
 <h1>All-in-One lessons</h1>
 <p>Your teacher for <i>Complete French All-in-One</i>. Pick any chapter, learn it here, then do the pages and exercises in the book.</p></div>
 </div></header>
@@ -376,5 +389,6 @@ try{D=JSON.parse($('course').textContent);D.chapters.forEach(c=>BY[c.k]=c);route
 catch(e){$('tdate').textContent='Your lessons did not load.';$('view').innerHTML=`<p class="kick">Could not load the lessons (${esc(e.message||e)}). Reload the page to try again.</p>`}
 }
 </script>
+<script src="js/site.js"></script>
 </body>
 </html>
