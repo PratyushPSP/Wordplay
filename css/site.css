@@ -1,0 +1,44 @@
+/* Shared Wordplay chrome: top nav, theme toggle, skip link */
+.siteNav{
+  position:sticky;top:0;z-index:40;
+  display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;
+  padding:10px max(4vw,14px);
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+}
+.siteNav .brand{
+  display:inline-flex;align-items:center;gap:8px;
+  min-height:44px;text-decoration:none;color:var(--ink);
+  font:600 20px/1 Fraunces,Georgia,serif;letter-spacing:-.02em;
+}
+.siteNav .brand i{
+  width:10px;height:10px;border-radius:50%;background:var(--red);display:inline-block;
+}
+.siteNav .navLinks{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.siteNav .navLinks a{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;padding:0 14px;border-radius:99px;
+  text-decoration:none;font-weight:600;font-size:14.5px;color:var(--ink);
+  background:transparent;
+}
+.siteNav .navLinks a:hover{background:var(--soft)}
+.siteNav .navLinks a[aria-current=page]{background:var(--blue);color:#fff}
+.siteNav .themeBtn{
+  min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:99px;
+  background:var(--card);display:grid;place-items:center;padding:0;
+}
+.siteNav .themeBtn svg{width:20px;height:20px;fill:currentColor}
+.skip{
+  position:absolute;left:-999px;top:8px;background:var(--blue);color:#fff;
+  padding:8px 12px;border-radius:8px;z-index:80;
+}
+.skip:focus{left:8px}
+@media(max-width:640px){
+  .siteNav{
+    display:grid;grid-template-columns:1fr auto;align-items:center;
+    padding:8px 12px;gap:8px;
+  }
+  .siteNav .navLinks{grid-column:1/-1;width:100%;margin-left:0}
+  .siteNav .navLinks a{flex:1 1 0;padding:0 8px;font-size:13.5px}
+  .siteNav .themeBtn{justify-self:end}
+}
