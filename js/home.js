@@ -12,6 +12,22 @@
     if (!s.bubbles && !s.words) $('progLabel').textContent = 'Start with Episode 1. Five minutes is enough.';
     else if (s.healer < 24) $('progLabel').textContent = s.healer + ' of 24 beginner bubbles studied.';
     else $('progLabel').textContent = 'Episode 1 is studied. Keep going with a game or Pepper&Carrot.';
+
+    const daily = WP.loadDaily();
+    const ring = $('dailyRing');
+    const count = $('dailyCount');
+    if (ring && count) {
+      const c = 2 * Math.PI * 38;
+      const done = Math.min(daily.goal, daily.bubbles);
+      ring.style.strokeDasharray = String(c);
+      ring.style.strokeDashoffset = String(c * (1 - done / daily.goal));
+      count.textContent = done + '/' + daily.goal;
+    }
+    const start = $('startSession');
+    if (start) start.href = WP.resumeHref();
+    const hairH = $('hairHealer'); if (hairH) hairH.style.width = WP.seriesProgress('healer') + '%';
+    const hairP = $('hairPc'); if (hairP) hairP.style.width = WP.seriesProgress('peppercarrot') + '%';
+    const hairB = $('hairBj'); if (hairB) hairB.style.width = WP.seriesProgress('blackjack') + '%';
   }
   async function loadEpisodes(){
     const host = $('epGrid');

@@ -21,9 +21,17 @@
     showEn: true,
     pagesRead: new Set(),
     bubblesStudied: new Set(),
-    saved: []
+    saved: [],
+    rate: 1
   };
 
+  function pad(n){ return String(n).padStart(2,'0'); }
+  function useSheet(){
+    const w = innerWidth, h = innerHeight;
+    if (w < 768) return true;
+    if (w < 1120 && h >= w) return true;
+    return false;
+  }
   function params(){
     const q = new URLSearchParams(location.search);
     const series = q.get('series') || 'healer';
@@ -63,19 +71,21 @@
       const all = WP.loadJSON(WP.PC_KEY, {});
       all[state.ep] = payload;
       WP.saveJSON(WP.PC_KEY, all);
-      return;
+    } else {
+      WP.saveJSON(progressKey(), payload);
     }
-    WP.saveJSON(progressKey(), payload);
+    WP.saveLast({ series: state.series, ep: state.ep, page: state.page });
   }
   function loadPrefs(){
     const p = WP.loadJSON(PREF_KEY, {});
     if (p.overlay) state.overlay = p.overlay;
     if (p.read) state.read = p.read;
     if (typeof p.alwaysEn === 'boolean') state.alwaysEn = p.alwaysEn;
+    if (p.rate === 0.75 || p.rate === 1) state.rate = p.rate;
     state.showEn = state.alwaysEn ? true : (p.showEn !== false);
   }
   function savePrefs(){
-    WP.saveJSON(PREF_KEY, { overlay: state.overlay, read: state.read, alwaysEn: state.alwaysEn, showEn: state.showEn });
+    WP.saveJSON(PREF_KEY, { overlay: state.overlay, read: state.read, alwaysEn: state.alwaysEn, showEn: state.showEn, rate: state.rate });
   }
   function loadSaved(){ state.saved = WP.loadVocab(); }
 
@@ -101,6 +111,11 @@
     if (state.kind !== 'lettered') layoutAll();
   }
 
+  function paintStudied(){
+    document.querySelectorAll('.bubble, .hotspot, .pin').forEach(el => {
+      el.classList.toggle('studied', state.bubblesStudied.has(el.dataset.id));
+    });
+  }
   function updateStats(){
     const pages = state.data ? state.data.pages.length : 0;
     const totalB = state.bubbles.length;
@@ -109,12 +124,21 @@
     $('stVocab').textContent = String(state.saved.length);
     const count = document.getElementById('vocabCount');
     if (count) count.textContent = String(state.saved.length);
+    const readerVocab = $('readerVocab');
+    if (readerVocab) readerVocab.textContent = String(state.saved.length);
     const pct = totalB ? Math.round(100 * state.bubblesStudied.size / totalB) : 0;
     $('progBar').style.width = pct + '%';
     $('progLabel').textContent = pct + '% of bubbles studied';
+    const hud = $('hudCount');
+    if (hud) hud.textContent = pad(state.page) + '/' + pad(pages || 0);
+    paintStudied();
   }
   function markPage(n){
     if (!state.pagesRead.has(n)) { state.pagesRead.add(n); saveProgress(); updateStats(); }
+    else {
+      const hud = $('hudCount');
+      if (hud && state.data) hud.textContent = pad(n) + '/' + pad(state.data.pages.length);
+    }
   }
 
   function pageImage(p){
@@ -153,9 +177,14 @@
       if (img.complete) done();
       else img.addEventListener('load', done);
     });
-    const first = host.querySelector(state.kind === 'lettered' ? '.hotspot' : '.bubble');
-    if (first) first.classList.add('hint');
+    const firstUnread = state.bubbles.find(b => !state.bubblesStudied.has(b.id));
+    const hintId = firstUnread ? firstUnread.id : (state.bubbles[0] && state.bubbles[0].id);
+    if (hintId) {
+      const first = host.querySelector((state.kind === 'lettered' ? '.hotspot' : '.bubble') + '[data-id="'+hintId+'"]');
+      if (first) first.classList.add('hint');
+    }
     $('pageRange').max = String(state.data.pages.length);
+    paintStudied();
   }
   function swapLetteredImages(){
     state.data.pages.forEach(p => {
@@ -240,19 +269,22 @@
   function openBubble(id, opts){
     const b = findBubble(id);
     if (!b) return;
+    const fresh = !state.bubblesStudied.has(id);
     state.current = b;
     state.word = null;
     state.bubblesStudied.add(id);
+    if (fresh) WP.noteBubbleStudy();
     markPage(b.page);
     saveProgress();
     updateStats();
+    document.body.classList.add('spotlight');
     document.querySelectorAll('.bubble.on,.pin.on,.hotspot.on').forEach(el => el.classList.remove('on'));
     document.querySelectorAll(`[data-id="${id}"]`).forEach(el => el.classList.add('on'));
     const hint = document.querySelector('.bubble.hint, .hotspot.hint');
     if (hint) hint.classList.remove('hint');
     if (state.alwaysEn) state.showEn = true;
     renderStudy();
-    if (window.innerWidth < 980) openSheet();
+    if (useSheet()) openSheet();
     if (!(opts && opts.silentScroll) && state.read === 'scroll') {
       const el = document.querySelector(`.bubble[data-id="${id}"], .hotspot[data-id="${id}"]`);
       if (el) {
@@ -279,12 +311,12 @@
     bindStudy($('studySheetBody'));
   }
   function emptyStudy(){
-    return `<h2>Study a bubble</h2><p class="empty">Tap any speech bubble on the page. You’ll get the English meaning, a word-by-word breakdown, and audio.</p>`;
+    return `<h2>Breakdown lens</h2><p class="empty">Tap any speech bubble on the page. You’ll get the English meaning, a word-by-word matrix, and audio.</p>`;
   }
   function studyHTML(b){
     const idx = bubbleIndex(b.id);
     const words = b.words || [];
-    const tokens = words.map((w,i) => `<button type="button" class="tok${state.word===i?' on':''}" data-wi="${i}" lang="fr">${WP.escapeHTML(w.t)}</button>`).join('');
+    const tokens = words.map((w,i) => `<button type="button" class="tok${state.word===i?' on':''}" data-wi="${i}" lang="fr"><b>${WP.escapeHTML(w.t)}</b><span>${WP.escapeHTML(w.m)}</span></button>`).join('');
     const w = state.word != null ? words[state.word] : null;
     const saved = w && WP.hasWord(state.saved, w.t, w.m);
     const detail = w ? `<div class="detail">
@@ -293,19 +325,29 @@
         <div class="wordActs">
           <button type="button" data-act="slow">Slow 0.75×</button>
           <button type="button" data-act="say">Hear 1.0×</button>
-          <button type="button" data-act="save">${saved ? 'Saved' : '+ Save word'}</button>
+          <button type="button" class="primary" data-act="save">${saved ? 'Saved' : '+ Save'}</button>
         </div>
-      </div>` : `<p class="empty">Tap a French word to see its meaning in this sentence.</p>`;
+      </div>` : `<p class="empty">Tap a French chip to hear it and save it.</p>`;
     return `<h2>Page ${b.page} · bubble ${idx+1} of ${state.bubbles.length}</h2>
       <p class="frLine" lang="fr">${WP.escapeHTML(b.fr)}</p>
       <p class="enLine"${state.showEn?'':' hidden'}>${WP.escapeHTML(b.en)}</p>
+      <div class="audioBar">
+        <button type="button" class="playFr" data-act="listen">Play FR</button>
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="speedPills">
+          <button type="button" data-act="rateSlow" aria-pressed="${state.rate===0.75}">0.75×</button>
+          <button type="button" data-act="rateNorm" aria-pressed="${state.rate===1}">1.0×</button>
+        </div>
+      </div>
       <div class="tokens">${tokens}</div>
       ${detail}
       <div class="rowBtns">
-        <button type="button" class="primary" data-act="listen">Listen to full bubble</button>
         <button type="button" data-act="toggleEn">${state.showEn ? 'Hide English' : 'Show English'}</button>
-        <button type="button" data-act="prevB">Prev bubble</button>
-        <button type="button" data-act="nextB">Next bubble</button>
+      </div>
+      <div class="stepper">
+        <button type="button" data-act="prevB">← Prev Bubble</button>
+        <span>Bubble ${idx+1}/${state.bubbles.length}</span>
+        <button type="button" data-act="nextB">Next Bubble →</button>
       </div>
       <label class="always"><input type="checkbox" data-act="alwaysEn"${state.alwaysEn?' checked':''}> Always show English</label>`;
   }
@@ -313,16 +355,24 @@
     if (!root) return;
     root.onclick = (e) => {
       const tok = e.target.closest('.tok');
-      if (tok) { state.word = +tok.dataset.wi; renderStudy(); return; }
+      if (tok) {
+        state.word = +tok.dataset.wi;
+        const b = state.current;
+        if (b && b.words[state.word]) WP.speak(b.words[state.word].t, state.rate);
+        renderStudy();
+        return;
+      }
       const btn = e.target.closest('[data-act]');
       if (!btn) return;
       const act = btn.dataset.act;
       const b = state.current;
-      if (act === 'listen' && b) WP.speak(b.fr, 1);
+      if (act === 'listen' && b) WP.speak(b.fr, state.rate);
       if (act === 'toggleEn') { state.showEn = !state.showEn; savePrefs(); renderStudy(); }
       if (act === 'alwaysEn') { state.alwaysEn = btn.checked; if (state.alwaysEn) state.showEn = true; savePrefs(); renderStudy(); }
       if (act === 'prevB') stepBubble(-1);
       if (act === 'nextB') stepBubble(1);
+      if (act === 'rateSlow') { state.rate = 0.75; savePrefs(); if (b) WP.speak(b.fr, 0.75); renderStudy(); }
+      if (act === 'rateNorm') { state.rate = 1; savePrefs(); if (b) WP.speak(b.fr, 1); renderStudy(); }
       if (act === 'slow' && b && state.word != null) WP.speak(b.words[state.word].t, 0.75);
       if (act === 'say' && b && state.word != null) WP.speak(b.words[state.word].t, 1);
       if (act === 'save' && b && state.word != null) saveWord(b, b.words[state.word]);
@@ -342,6 +392,7 @@
     $('sheetMask').classList.remove('open');
     $('studySheet').classList.remove('open');
     $('studySheet').setAttribute('aria-hidden','true');
+    document.body.classList.remove('spotlight');
   }
 
   function showPage(n){
@@ -350,20 +401,25 @@
     state.page = Math.max(1, Math.min(total, n));
     document.querySelectorAll('.pageCard').forEach(c => c.classList.toggle('show', +c.dataset.page === state.page));
     $('pageRange').value = String(state.page);
-    $('pageLabel').textContent = state.page + ' / ' + total;
+    $('pageLabel').textContent = pad(state.page) + ' / ' + pad(total);
     markPage(state.page);
     saveProgress();
     const card = document.querySelector(`.pageCard[data-page="${state.page}"]`);
     if (card && state.kind !== 'lettered') layoutPage(card.querySelector('.page'));
     const first = state.bubbles.find(b => b.page === state.page);
     if (first && state.current && state.current.page !== state.page) openBubble(first.id, { silentScroll: true });
-    window.scrollTo({top: $('reader').offsetTop - 70, behavior: 'smooth'});
+    window.scrollTo({top: 0, behavior: 'smooth'});
   }
 
   function observePages(){
     const io = new IntersectionObserver((entries) => {
       entries.forEach(en => {
-        if (en.isIntersecting && en.intersectionRatio >= 0.45) markPage(+en.target.dataset.page);
+        if (en.isIntersecting && en.intersectionRatio >= 0.45) {
+          const n = +en.target.dataset.page;
+          state.page = n;
+          markPage(n);
+          updateStats();
+        }
       });
     }, { threshold: [0.45] });
     document.querySelectorAll('.page').forEach(p => io.observe(p));
@@ -389,12 +445,12 @@
     const orig = $('origBtn');
     if (state.kind === 'lettered') {
       orig.dataset.overlay = 'english';
-      orig.textContent = 'English';
+      orig.textContent = 'EN';
       $('epPick').hidden = false;
       $('epNav').classList.add('show');
     } else {
       orig.dataset.overlay = 'original';
-      orig.textContent = state.series === 'healer' ? 'Art only' : 'Original';
+      orig.textContent = 'ORIG';
       $('epPick').hidden = true;
       $('epNav').classList.remove('show');
     }
@@ -432,6 +488,7 @@
     state.bubbles = [];
     loadProgress();
     paintChrome();
+    WP.saveLast({ series: state.series, ep: state.ep, page: state.page });
 
     if (state.series === 'healer') {
       const res = await fetch('data/original-manhwa-ch1.json');
@@ -511,9 +568,56 @@
     }
   }
 
+  let lastY = 0;
+  addEventListener('scroll', () => {
+    if (innerWidth >= 768) { document.body.classList.remove('hud-hide'); return; }
+    const y = scrollY;
+    if (y > lastY + 8 && y > 40) document.body.classList.add('hud-hide');
+    else if (y < lastY - 8) document.body.classList.remove('hud-hide');
+    lastY = y;
+  }, { passive: true });
+
+  let touchX = null;
+  addEventListener('touchstart', (e) => {
+    if (state.read !== 'page') return;
+    touchX = e.changedTouches[0].clientX;
+  }, { passive: true });
+  addEventListener('touchend', (e) => {
+    if (state.read !== 'page' || touchX == null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) < 48) return;
+    if (dx < 0) showPage(state.page + 1);
+    else showPage(state.page - 1);
+  }, { passive: true });
+
+  const sheet = $('studySheet');
+  let dragY = null;
+  function dragStart(y){ dragY = y; }
+  function dragMove(y){
+    if (dragY == null) return;
+    const dy = Math.max(0, y - dragY);
+    sheet.style.transform = 'translateY(' + dy + 'px)';
+  }
+  function dragEnd(y){
+    if (dragY == null) return;
+    const dy = y - dragY;
+    dragY = null;
+    sheet.style.transform = '';
+    if (dy > 72) closeSheet();
+  }
+  sheet.addEventListener('touchstart', (e) => {
+    if (e.target.closest('#sheetGrab, .grab')) dragStart(e.touches[0].clientY);
+  }, { passive: true });
+  sheet.addEventListener('touchmove', (e) => { if (dragY != null) dragMove(e.touches[0].clientY); }, { passive: true });
+  sheet.addEventListener('touchend', (e) => { if (dragY != null) dragEnd(e.changedTouches[0].clientY); });
+
   document.addEventListener('click', (e) => {
     const bub = e.target.closest('.bubble, .pin, .hotspot');
     if (bub && bub.dataset.id) { openBubble(bub.dataset.id); return; }
+    if (e.target.closest('.page') && !e.target.closest('.bubble, .pin, .hotspot, .controlPill, .hud')) {
+      document.body.classList.remove('hud-hide');
+    }
     const ov = e.target.closest('[data-overlay]');
     if (ov) { setOverlay(ov.dataset.overlay); return; }
     const rd = e.target.closest('[data-read]');
@@ -531,7 +635,7 @@
     if (e.target.closest('#nextPage')) { showPage(state.page + 1); return; }
   });
   $('pageRange').addEventListener('input', e => showPage(+e.target.value));
-  addEventListener('resize', () => { layoutAll(); if (innerWidth >= 980) closeSheet(); });
+  addEventListener('resize', () => { layoutAll(); if (!useSheet()) closeSheet(); });
   addEventListener('keydown', (e) => {
     if (e.key === 'Escape') { closeSheet(); closeEp(); }
     if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
@@ -539,6 +643,9 @@
     if (e.key === 'ArrowLeft') stepBubble(-1);
   });
   window.addEventListener('wordplay-vocab', () => { loadSaved(); updateStats(); });
+  window.addEventListener('wordplay-speak', (e) => {
+    document.body.classList.toggle('speaking', !!(e.detail && e.detail.speaking));
+  });
   if (speechSynthesis) speechSynthesis.onvoiceschanged = () => {};
   boot();
 })();
