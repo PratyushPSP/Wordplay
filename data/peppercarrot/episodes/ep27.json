@@ -1,0 +1,858 @@
+{
+  "id": "ep27",
+  "number": 27,
+  "slug": "ep27_Coriander-s-Invention",
+  "titleFr": "L'Invention de Coriandre",
+  "titleEn": "Coriander's Invention",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E27.jpg",
+  "pageCount": 6,
+  "bubbleCount": 88,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E27P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/en_Pepper-and-Carrot_by-David-Revoy_E27P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep27-p01-b01",
+          "x": 5.98,
+          "y": 4.95,
+          "w": 16.96,
+          "h": 3.21,
+          "fr": "Qualicity, dans l'après-midi",
+          "en": "Qualicity in the afternoon"
+        },
+        {
+          "id": "ep27-p01-b02",
+          "x": 16.71,
+          "y": 49.24,
+          "w": 15.96,
+          "h": 4.75,
+          "fr": "S'il vous plaît, princesse Coriandre...",
+          "en": "Please, Princess Coriander..."
+        },
+        {
+          "id": "ep27-p01-b03",
+          "x": 59.39,
+          "y": 48.29,
+          "w": 4.59,
+          "h": 3.01,
+          "fr": "COURONNEMENT DE SA MAJESTÉ",
+          "en": "HER MAJESTY'S CORONATION"
+        },
+        {
+          "id": "ep27-p01-b04",
+          "x": 59.34,
+          "y": 56.89,
+          "w": 4.77,
+          "h": 2.46,
+          "fr": "LA REINE CORIANDRE",
+          "en": "QUEEN CORIANDER"
+        },
+        {
+          "id": "ep27-p01-b05",
+          "x": 11.24,
+          "y": 67.07,
+          "w": 14.96,
+          "h": 4.75,
+          "fr": "Pourriez-vous arrêter de bouger autant ?",
+          "en": "Would you stop moving so much?"
+        },
+        {
+          "id": "ep27-p01-b06",
+          "x": 65.72,
+          "y": 65.72,
+          "w": 14.96,
+          "h": 7.84,
+          "fr": "Il nous reste peu de temps et le couronnement commence dans trois heures.",
+          "en": "We are running out of time and your coronation ceremony starts in three hours."
+        },
+        {
+          "id": "ep27-p01-b07",
+          "x": 85.79,
+          "y": 67.33,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep27-p01-b08",
+          "x": 14.6,
+          "y": 74.07,
+          "w": 10.97,
+          "h": 3.21,
+          "fr": "D'accord, d'accord...",
+          "en": "Alright, alright..."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E27P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/en_Pepper-and-Carrot_by-David-Revoy_E27P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep27-p02-b01",
+          "x": 39.83,
+          "y": 3.62,
+          "w": 17.96,
+          "h": 7.84,
+          "fr": "Tant de jeunes reines et rois ont été assassinés lors de leur couronnement.",
+          "en": "So many young kings and queens were assassinated during their coronation ceremony."
+        },
+        {
+          "id": "ep27-p02-b02",
+          "x": 62.42,
+          "y": 3.83,
+          "w": 33.92,
+          "h": 7.84,
+          "fr": "Et maintenant, dans quelques heures, nous recevrons des milliers d'invités venant du monde entier, et je serai le centre d'attention.",
+          "en": "And now, in a couple of hours, we will receive thousands of guests from all over the world and I'll be at the center of attention."
+        },
+        {
+          "id": "ep27-p02-b03",
+          "x": 6.36,
+          "y": 4.31,
+          "w": 12.97,
+          "h": 1.67,
+          "fr": "Vous savez...",
+          "en": "You know..."
+        },
+        {
+          "id": "ep27-p02-b04",
+          "x": 13.12,
+          "y": 6.36,
+          "w": 16.96,
+          "h": 3.21,
+          "fr": "je pensais encore à la sécurité...",
+          "en": "I was thinking about the security again..."
+        },
+        {
+          "id": "ep27-p02-b05",
+          "x": 71.41,
+          "y": 11.9,
+          "w": 14.96,
+          "h": 3.21,
+          "fr": "J'ai vraiment, vraiment peur !",
+          "en": "I'm really, really afraid!"
+        },
+        {
+          "id": "ep27-p02-b06",
+          "x": 40.05,
+          "y": 12.8,
+          "w": 17.96,
+          "h": 3.21,
+          "fr": "Ma famille n'a pas été épargnée.",
+          "en": "It has become part of my family's history."
+        },
+        {
+          "id": "ep27-p02-b07",
+          "x": 34.04,
+          "y": 40.05,
+          "w": 17.96,
+          "h": 3.21,
+          "fr": "Ne t'inquiète pas, Coriandre.",
+          "en": "Don't worry, Coriander."
+        },
+        {
+          "id": "ep27-p02-b08",
+          "x": 79.52,
+          "y": 42.95,
+          "w": 11.97,
+          "h": 3.21,
+          "fr": "On va suivre notre plan.",
+          "en": "We'll follow our plan."
+        },
+        {
+          "id": "ep27-p02-b09",
+          "x": 79.99,
+          "y": 47.07,
+          "w": 16.28,
+          "h": 6.29,
+          "fr": "Shichimi et moi serons tes gardes du corps, tu te souviens ?",
+          "en": "Shichimi and I will be your bodyguards, remember?"
+        },
+        {
+          "id": "ep27-p02-b10",
+          "x": 4.76,
+          "y": 67.51,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Exactement.",
+          "en": "Exactly."
+        },
+        {
+          "id": "ep27-p02-b11",
+          "x": 27.51,
+          "y": 67.62,
+          "w": 19.95,
+          "h": 4.75,
+          "fr": "Hé ! Et si je vous montrais ma dernière invention ?",
+          "en": "Hey! Why don't I show you my latest invention?"
+        },
+        {
+          "id": "ep27-p02-b12",
+          "x": 4.87,
+          "y": 69.62,
+          "w": 15.96,
+          "h": 6.29,
+          "fr": "Tu devrais faire une pause et penser à autre chose.",
+          "en": "You should just take a break and think about something else for now."
+        },
+        {
+          "id": "ep27-p02-b13",
+          "x": 23.19,
+          "y": 71.42,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "OK.",
+          "en": "OK."
+        },
+        {
+          "id": "ep27-p02-b14",
+          "x": 56.13,
+          "y": 70.18,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep27-p02-b15",
+          "x": 72.73,
+          "y": 68.03,
+          "w": 16.96,
+          "h": 3.21,
+          "fr": "C'est en bas, dans mon atelier.",
+          "en": "It's downstairs in my workshop."
+        },
+        {
+          "id": "ep27-p02-b16",
+          "x": 79.89,
+          "y": 71.67,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Suivez-moi.",
+          "en": "Follow me."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E27P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/en_Pepper-and-Carrot_by-David-Revoy_E27P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep27-p03-b01",
+          "x": 46.57,
+          "y": 41.91,
+          "w": 20.95,
+          "h": 6.29,
+          "fr": "Vous allez bientôt comprendre pourquoi je voulais construire celui-ci.",
+          "en": "You'll soon understand why I wanted to build this new one."
+        },
+        {
+          "id": "ep27-p03-b02",
+          "x": 78.5,
+          "y": 52.23,
+          "w": 14.96,
+          "h": 6.29,
+          "fr": "Ça concerne mes inquiétudes au sujet du couronnement.",
+          "en": "It has to do with my worries about the coronation."
+        },
+        {
+          "id": "ep27-p03-b03",
+          "x": 8.84,
+          "y": 69.12,
+          "w": 20.95,
+          "h": 4.75,
+          "fr": "Laissez-moi vous présenter ma nouvelle invention...",
+          "en": "Let me introduce you to my new invention..."
+        },
+        {
+          "id": "ep27-p03-b04",
+          "x": 38.36,
+          "y": 69.44,
+          "w": 4.97,
+          "h": 2.47,
+          "fr": "Hello, world !",
+          "en": "Hello world."
+        },
+        {
+          "id": "ep27-p03-b05",
+          "x": 52.36,
+          "y": 70.35,
+          "w": 12.77,
+          "h": 3.75,
+          "fr": "Je suis votre ROBOT PSYCHOLOGUE. Bip, Bip !",
+          "en": "I'm your PSYCHOLOGIST-BOT bleep, bloop!"
+        },
+        {
+          "id": "ep27-p03-b06",
+          "x": 79.53,
+          "y": 69.83,
+          "w": 9.93,
+          "h": 5.94,
+          "fr": "Veuillez vous allonger sur mon divan pour une séance gratuite.",
+          "en": "Please lie down on my couch for a free examination."
+        },
+        {
+          "id": "ep27-p03-b07",
+          "x": 34.37,
+          "y": 82.1,
+          "w": 5.38,
+          "h": 2.78,
+          "fr": "Clic !",
+          "en": "Click!"
+        },
+        {
+          "id": "ep27-p03-b08",
+          "x": 90.93,
+          "y": 79.42,
+          "w": 4.54,
+          "h": 2.62,
+          "fr": "Tap !",
+          "en": "Tap!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E27P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/en_Pepper-and-Carrot_by-David-Revoy_E27P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep27-p04-b01",
+          "x": 80.94,
+          "y": 3.45,
+          "w": 3.99,
+          "h": 1.67,
+          "fr": "Bah.",
+          "en": "Bah."
+        },
+        {
+          "id": "ep27-p04-b02",
+          "x": 36.76,
+          "y": 4.01,
+          "w": 13.97,
+          "h": 3.21,
+          "fr": "Alors, vous en dites quoi ?",
+          "en": "So, what do you think?"
+        },
+        {
+          "id": "ep27-p04-b03",
+          "x": 45.21,
+          "y": 7.69,
+          "w": 10.97,
+          "h": 3.21,
+          "fr": "Vous voulez essayer ?",
+          "en": "Do you want to try it?"
+        },
+        {
+          "id": "ep27-p04-b04",
+          "x": 81.52,
+          "y": 5.34,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Pas besoin.",
+          "en": "No need."
+        },
+        {
+          "id": "ep27-p04-b05",
+          "x": 81.61,
+          "y": 7.23,
+          "w": 14.28,
+          "h": 4.75,
+          "fr": "Je n'ai aucun problème psychologique.",
+          "en": "I don't have any psychological issues."
+        },
+        {
+          "id": "ep27-p04-b06",
+          "x": 29.37,
+          "y": 32.56,
+          "w": 9.57,
+          "h": 10.43,
+          "fr": "G",
+          "en": "B"
+        },
+        {
+          "id": "ep27-p04-b07",
+          "x": 33.88,
+          "y": 32.66,
+          "w": 8.43,
+          "h": 9.25,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p04-b08",
+          "x": 37.16,
+          "y": 32.89,
+          "w": 7.67,
+          "h": 8.47,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p04-b09",
+          "x": 40.26,
+          "y": 33.59,
+          "w": 6.34,
+          "h": 7.22,
+          "fr": "T",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p04-b10",
+          "x": 42.78,
+          "y": 31.22,
+          "w": 7.58,
+          "h": 9.91,
+          "fr": "!",
+          "en": "!"
+        },
+        {
+          "id": "ep27-p04-b11",
+          "x": 51.02,
+          "y": 31.03,
+          "w": 20.71,
+          "h": 5.76,
+          "fr": "EH, C'EST QUOI LE PROBLÈME AVEC TON ROBOT ?!",
+          "en": "HEY, WHAT'S WRONG WITH YOUR ROBOT?!"
+        },
+        {
+          "id": "ep27-p04-b12",
+          "x": 74.93,
+          "y": 34.13,
+          "w": 21.95,
+          "h": 3.21,
+          "fr": "Je n'arrive toujours pas à corriger ce bug.",
+          "en": "It still has this bug that I can't solve."
+        },
+        {
+          "id": "ep27-p04-b13",
+          "x": 80.36,
+          "y": 31.6,
+          "w": 10.68,
+          "h": 1.91,
+          "fr": "Désolée !",
+          "en": "Sorry!"
+        },
+        {
+          "id": "ep27-p04-b14",
+          "x": 74.49,
+          "y": 38.34,
+          "w": 21.95,
+          "h": 4.75,
+          "fr": "Il envoie une décharge électrique dès qu'il détecte un mensonge.",
+          "en": "It gives off an electric shock as soon as it detects a lie."
+        },
+        {
+          "id": "ep27-p04-b15",
+          "x": 48.25,
+          "y": 64.42,
+          "w": 8.92,
+          "h": 2.07,
+          "fr": "C'EST...",
+          "en": "THAT'S..."
+        },
+        {
+          "id": "ep27-p04-b16",
+          "x": 57.69,
+          "y": 65.89,
+          "w": 6.69,
+          "h": 2.07,
+          "fr": "PAS...",
+          "en": "NOT..."
+        },
+        {
+          "id": "ep27-p04-b17",
+          "x": 64.09,
+          "y": 66.85,
+          "w": 20.6,
+          "h": 3.7,
+          "fr": "DRÔLE !!!",
+          "en": "FUNNY!!!"
+        },
+        {
+          "id": "ep27-p04-b18",
+          "x": 38.27,
+          "y": 82.96,
+          "w": 7.58,
+          "h": 9.91,
+          "fr": "!",
+          "en": "!"
+        },
+        {
+          "id": "ep27-p04-b19",
+          "x": 11.72,
+          "y": 88.35,
+          "w": 11.92,
+          "h": 3.67,
+          "fr": "Un Mensonge ?!",
+          "en": "A lie?!"
+        },
+        {
+          "id": "ep27-p04-b20",
+          "x": 25.03,
+          "y": 84.46,
+          "w": 9.21,
+          "h": 12.05,
+          "fr": "G",
+          "en": "B"
+        },
+        {
+          "id": "ep27-p04-b21",
+          "x": 29.37,
+          "y": 84.6,
+          "w": 7.71,
+          "h": 10.38,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p04-b22",
+          "x": 32.53,
+          "y": 84.73,
+          "w": 7.57,
+          "h": 9.4,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p04-b23",
+          "x": 35.92,
+          "y": 85.02,
+          "w": 6.71,
+          "h": 7.94,
+          "fr": "T",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p04-b24",
+          "x": 12.05,
+          "y": 92.01,
+          "w": 11.02,
+          "h": 5.55,
+          "fr": "Mais je n'ai jamais menti de toute ma VIE !",
+          "en": "But I've never told a lie in my entire LIFE!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E27P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/en_Pepper-and-Carrot_by-David-Revoy_E27P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep27-p05-b01",
+          "x": 61.17,
+          "y": 2.76,
+          "w": 12.89,
+          "h": 8.0,
+          "fr": "G",
+          "en": "B"
+        },
+        {
+          "id": "ep27-p05-b02",
+          "x": 65.58,
+          "y": 3.82,
+          "w": 10.85,
+          "h": 7.99,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p05-b03",
+          "x": 30.36,
+          "y": 4.71,
+          "w": 13.97,
+          "h": 4.75,
+          "fr": "Drôle ? Non, bien sûr que non ! Désolée.",
+          "en": "Funny? No, of course not! Sorry."
+        },
+        {
+          "id": "ep27-p05-b04",
+          "x": 43.76,
+          "y": 6.15,
+          "w": 15.96,
+          "h": 4.75,
+          "fr": "Hi, hi ! C'est vrai ! Pas drôle du tout !",
+          "en": "He he! True! Not funny at all!"
+        },
+        {
+          "id": "ep27-p05-b05",
+          "x": 68.49,
+          "y": 5.65,
+          "w": 8.79,
+          "h": 6.98,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p05-b06",
+          "x": 70.91,
+          "y": 7.5,
+          "w": 8.61,
+          "h": 5.83,
+          "fr": "T",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p05-b07",
+          "x": 73.83,
+          "y": 7.53,
+          "w": 11.29,
+          "h": 6.85,
+          "fr": "!",
+          "en": "!"
+        },
+        {
+          "id": "ep27-p05-b08",
+          "x": 16.66,
+          "y": 31.79,
+          "w": 4.99,
+          "h": 1.67,
+          "fr": "Ha...",
+          "en": "Ha..."
+        },
+        {
+          "id": "ep27-p05-b09",
+          "x": 19.08,
+          "y": 33.96,
+          "w": 4.99,
+          "h": 1.67,
+          "fr": "Ha...",
+          "en": "Ha..."
+        },
+        {
+          "id": "ep27-p05-b10",
+          "x": 21.94,
+          "y": 35.96,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "Ha.",
+          "en": "Ha."
+        },
+        {
+          "id": "ep27-p05-b11",
+          "x": 4.91,
+          "y": 59.79,
+          "w": 24.94,
+          "h": 4.75,
+          "fr": "Ma robe pour la cérémonie est fichue ! Mon tailleur va être furieux !",
+          "en": "My robe for the ceremony is ruined! My tailor will be furious!"
+        },
+        {
+          "id": "ep27-p05-b12",
+          "x": 11.01,
+          "y": 57.26,
+          "w": 12.23,
+          "h": 2.88,
+          "fr": "OH NON !",
+          "en": "OH NO!"
+        },
+        {
+          "id": "ep27-p05-b13",
+          "x": 34.6,
+          "y": 57.99,
+          "w": 16.99,
+          "h": 2.35,
+          "fr": "Vilain robot !",
+          "en": "Bad robot!"
+        },
+        {
+          "id": "ep27-p05-b14",
+          "x": 33.59,
+          "y": 60.19,
+          "w": 18.51,
+          "h": 5.46,
+          "fr": "Je vais corriger ton bug pour de bon !",
+          "en": "I'll fix your bug, permanently!"
+        },
+        {
+          "id": "ep27-p05-b15",
+          "x": 55.01,
+          "y": 60.56,
+          "w": 16.84,
+          "h": 3.17,
+          "fr": "ATTENDS !!!",
+          "en": "WAIT!!!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E27P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep27_Coriander-s-Invention/low-res/en_Pepper-and-Carrot_by-David-Revoy_E27P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep27-p06-b01",
+          "x": 4.25,
+          "y": 4.43,
+          "w": 18.95,
+          "h": 4.75,
+          "fr": "J'ai ma petite idée pour exploiter ce bug.",
+          "en": "I have an idea on how we could use this bug."
+        },
+        {
+          "id": "ep27-p06-b02",
+          "x": 40.5,
+          "y": 4.29,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "Dans la soirée...",
+          "en": "In the evening..."
+        },
+        {
+          "id": "ep27-p06-b03",
+          "x": 57.42,
+          "y": 11.8,
+          "w": 5.57,
+          "h": 5.84,
+          "fr": "G",
+          "en": "B"
+        },
+        {
+          "id": "ep27-p06-b04",
+          "x": 59.79,
+          "y": 11.82,
+          "w": 4.9,
+          "h": 5.18,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p06-b05",
+          "x": 61.7,
+          "y": 11.95,
+          "w": 4.46,
+          "h": 4.74,
+          "fr": "Z",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p06-b06",
+          "x": 64.88,
+          "y": 10.85,
+          "w": 4.41,
+          "h": 5.55,
+          "fr": "!",
+          "en": "!"
+        },
+        {
+          "id": "ep27-p06-b07",
+          "x": 76.73,
+          "y": 10.62,
+          "w": 4.57,
+          "h": 3.0,
+          "fr": "COURONNEMENT DE SA MAJESTÉ",
+          "en": "HER MAJESTY'S CORONATION"
+        },
+        {
+          "id": "ep27-p06-b08",
+          "x": 26.88,
+          "y": 17.05,
+          "w": 8.36,
+          "h": 4.63,
+          "fr": "Ting !",
+          "en": "Ting!"
+        },
+        {
+          "id": "ep27-p06-b09",
+          "x": 63.66,
+          "y": 12.17,
+          "w": 3.69,
+          "h": 4.04,
+          "fr": "T",
+          "en": "Z"
+        },
+        {
+          "id": "ep27-p06-b10",
+          "x": 76.5,
+          "y": 19.15,
+          "w": 4.79,
+          "h": 2.49,
+          "fr": "LA REINE CORIANDRE",
+          "en": "QUEEN CORIANDER"
+        },
+        {
+          "id": "ep27-p06-b11",
+          "x": 7.71,
+          "y": 33.47,
+          "w": 12.97,
+          "h": 3.21,
+          "fr": "Pepper, tu es un génie !",
+          "en": "Pepper, you're a genius!"
+        },
+        {
+          "id": "ep27-p06-b12",
+          "x": 78.33,
+          "y": 40.82,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "Non, c'est toi.",
+          "en": "No, you are."
+        },
+        {
+          "id": "ep27-p06-b13",
+          "x": 81.07,
+          "y": 43.23,
+          "w": 10.97,
+          "h": 3.21,
+          "fr": "C'est ton invention !",
+          "en": "It's your invention!"
+        },
+        {
+          "id": "ep27-p06-b14",
+          "x": 26.22,
+          "y": 54.73,
+          "w": 7.25,
+          "h": 2.29,
+          "fr": "Suivant, je vous prie.",
+          "en": "Next, please."
+        },
+        {
+          "id": "ep27-p06-b15",
+          "x": 32.04,
+          "y": 58.54,
+          "w": 5.32,
+          "h": 1.5,
+          "fr": "Bonsoir,",
+          "en": "Hello,"
+        },
+        {
+          "id": "ep27-p06-b16",
+          "x": 32.16,
+          "y": 61.79,
+          "w": 9.22,
+          "h": 3.75,
+          "fr": "Prévoyez-vous un assassinat ce soir ?",
+          "en": "are you planning an assassination tonight?"
+        },
+        {
+          "id": "ep27-p06-b17",
+          "x": 48.1,
+          "y": 97.39,
+          "w": 11.02,
+          "h": 1.69,
+          "fr": "À SUIVRE...",
+          "en": "TO BE CONTINUED..."
+        }
+      ]
+    }
+  ]
+}

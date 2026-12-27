@@ -1,0 +1,228 @@
+{
+  "id": "ep08",
+  "number": 8,
+  "slug": "ep08_Pepper-s-Birthday-Party",
+  "titleFr": "L'anniversaire de Pepper",
+  "titleEn": "Pepper's Birthday Party",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E08.jpg",
+  "pageCount": 6,
+  "bubbleCount": 18,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E08P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E08P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep08-p01-b01",
+          "x": 67.37,
+          "y": 47.33,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "C'est bientôt mon anniversaire et j'ai même pas d'amis avec qui fêter ça...",
+          "en": "It's nearly my birthday and I don't have any friends to celebrate it with..."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E08P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E08P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep08-p02-b01",
+          "x": 1.83,
+          "y": 3.42,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Oh, inviter les sorcières qu'on a rencontrées au concours de potion ?",
+          "en": "Oh, invite the other witches we met at the Potion Contest?"
+        },
+        {
+          "id": "ep08-p02-b02",
+          "x": 40.28,
+          "y": 20.22,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "Bonne idée, Carrot !",
+          "en": "Great idea Carrot!"
+        },
+        {
+          "id": "ep08-p02-b03",
+          "x": 33.25,
+          "y": 42.2,
+          "w": 10.53,
+          "h": 3.22,
+          "fr": "Invitation",
+          "en": "Invitation"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E08P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E08P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep08-p03-b01",
+          "x": 33.82,
+          "y": 10.7,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "Et voilà...",
+          "en": "And there we go..."
+        },
+        {
+          "id": "ep08-p03-b02",
+          "x": 36.83,
+          "y": 32.99,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "... tout est prêt, il n'y a plus qu'à les attendre !",
+          "en": "...everything is ready, all we need to do now is wait for them to arrive."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E08P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E08P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep08-p04-b01",
+          "x": 31.81,
+          "y": 9.06,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "Mais si, je suis sûre...",
+          "en": "But I'm sure that ... I'm certain ..."
+        },
+        {
+          "id": "ep08-p04-b02",
+          "x": 39.67,
+          "y": 14.18,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "...elles viendront !",
+          "en": "... they'll come ..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E08P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E08P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep08-p05-b01",
+          "x": 64.7,
+          "y": 2.49,
+          "w": 21.31,
+          "h": 10.68,
+          "fr": "Incantations des Démons CHAOSAH Vol .1",
+          "en": "Incantations for Demons of CHAOSAH Vol .1"
+        },
+        {
+          "id": "ep08-p05-b02",
+          "x": 3.66,
+          "y": 4.89,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Comment peuvent-elles me faire ça ?!! À moi !!!",
+          "en": "How could they do this to me ?!! To"
+        },
+        {
+          "id": "ep08-p05-b03",
+          "x": 62.8,
+          "y": 44.36,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "... Puisque je ne peux pas compter sur elles...",
+          "en": "... since I can't count on them ..."
+        },
+        {
+          "id": "ep08-p05-b04",
+          "x": 0.0,
+          "y": 84.62,
+          "w": 47.32,
+          "h": 15.38,
+          "fr": "DZZZOOO",
+          "en": "DZZZOOO"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E08P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep08_Pepper-s-Birthday-Party/low-res/en_Pepper-and-Carrot_by-David-Revoy_E08P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep08-p06-b01",
+          "x": 4.06,
+          "y": 3.21,
+          "w": 26.71,
+          "h": 6.8,
+          "fr": "Démons de Chaosāh à votre šeŗvice !",
+          "en": "Monšters of Chaosāh àt your šeŗvice!"
+        },
+        {
+          "id": "ep08-p06-b02",
+          "x": 65.4,
+          "y": 3.09,
+          "w": 24.99,
+          "h": 3.63,
+          "fr": "Qui devonš-nous",
+          "en": "Who do yôu wišh uš to"
+        },
+        {
+          "id": "ep08-p06-b03",
+          "x": 72.66,
+          "y": 4.58,
+          "w": 20.06,
+          "h": 4.99,
+          "fr": "attaqueŗ ?...",
+          "en": "àttack ? ..."
+        },
+        {
+          "id": "ep08-p06-b04",
+          "x": 19.82,
+          "y": 95.49,
+          "w": 62.76,
+          "h": 1.5,
+          "fr": "Juin 2015 - Dessin et Scénario : David Revoy",
+          "en": "June 2015 - www.peppercarrot.com - Artwork and story by David Revoy - Translation by Alex Gryson"
+        },
+        {
+          "id": "ep08-p06-b05",
+          "x": 53.31,
+          "y": 97.43,
+          "w": 41.96,
+          "h": 1.63,
+          "fr": "Épisode 8 : L'anniversaire de Pepper",
+          "en": "Episode 8: Pepper's Birthday Party"
+        },
+        {
+          "id": "ep08-p06-b06",
+          "x": 76.71,
+          "y": 96.97,
+          "w": 23.29,
+          "h": 3.03,
+          "fr": "FIN",
+          "en": "FIN"
+        }
+      ]
+    }
+  ]
+}

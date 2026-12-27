@@ -1,0 +1,63 @@
+{
+  "id": "ep05",
+  "number": 5,
+  "slug": "ep05_Special-holiday-episode",
+  "titleFr": "Épisode spécial de Noël",
+  "titleEn": "Special holiday episode",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep05_Special-holiday-episode/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E05.jpg",
+  "pageCount": 4,
+  "bubbleCount": 2,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep05_Special-holiday-episode/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E05P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep05_Special-holiday-episode/low-res/en_Pepper-and-Carrot_by-David-Revoy_E05P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep05_Special-holiday-episode/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E05P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep05_Special-holiday-episode/low-res/en_Pepper-and-Carrot_by-David-Revoy_E05P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep05_Special-holiday-episode/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E05P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep05_Special-holiday-episode/low-res/en_Pepper-and-Carrot_by-David-Revoy_E05P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep05_Special-holiday-episode/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E05P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep05_Special-holiday-episode/low-res/en_Pepper-and-Carrot_by-David-Revoy_E05P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep05-p04-b01",
+          "x": 39.16,
+          "y": 87.2,
+          "w": 29.21,
+          "h": 3.18,
+          "fr": "Joyeuses",
+          "en": "Happy"
+        },
+        {
+          "id": "ep05-p04-b02",
+          "x": 49.08,
+          "y": 84.5,
+          "w": 27.53,
+          "h": 5.09,
+          "fr": "Fêtes",
+          "en": "Holidays"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "id": "ep28",
+  "number": 28,
+  "slug": "ep28_The-Festivities",
+  "titleFr": "Les festivités",
+  "titleEn": "The Festivities",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28.jpg",
+  "pageCount": 9,
+  "bubbleCount": 51,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/en_Pepper-and-Carrot_by-David-Revoy_E28P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep28-p01-b01",
+          "x": 8.14,
+          "y": 5.59,
+          "w": 15.96,
+          "h": 6.29,
+          "fr": "Les trois lunes d'Hereva étaient alignées cette nuit-là...",
+          "en": "The three moons of Hereva were in alignment that night,"
+        },
+        {
+          "id": "ep28-p01-b02",
+          "x": 20.93,
+          "y": 32.77,
+          "w": 18.95,
+          "h": 7.84,
+          "fr": "... et leur éclat offrait un fabuleux spectacle dans la cathédrale de Zombiah.",
+          "en": "and their reflected light caused quite a spectacle in the Zombiah cathedral."
+        },
+        {
+          "id": "ep28-p01-b03",
+          "x": 70.53,
+          "y": 63.56,
+          "w": 19.95,
+          "h": 6.29,
+          "fr": "Ce fut sous cette lumière magique que Coriandre, mon amie, devint...",
+          "en": "It was under this magical light that Coriander, my friend, became..."
+        },
+        {
+          "id": "ep28-p01-b04",
+          "x": 61.11,
+          "y": 85.37,
+          "w": 22.94,
+          "h": 1.67,
+          "fr": "... reine de Qualicity.",
+          "en": "Queen of Qualicity."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28P02.gif",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/en_Pepper-and-Carrot_by-David-Revoy_E28P02.gif",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/en_Pepper-and-Carrot_by-David-Revoy_E28P03.jpg",
+      "width": 2481,
+      "height": 2410,
+      "bubbles": [
+        {
+          "id": "ep28-p03-b01",
+          "x": 3.6,
+          "y": 7.43,
+          "w": 20.95,
+          "h": 4.67,
+          "fr": "Les festivités débutèrent peu après.",
+          "en": "The festivities began soon after."
+        },
+        {
+          "id": "ep28-p03-b02",
+          "x": 5.68,
+          "y": 45.55,
+          "w": 22.94,
+          "h": 11.39,
+          "fr": "Une immense fête avec toutes les écoles de magie, et des centaines d'invités prestigieux venus de tout Hereva.",
+          "en": "A giant party with all of the magic schools and hundreds of prestigious guests from all over Hereva."
+        },
+        {
+          "id": "ep28-p03-b03",
+          "x": 90.87,
+          "y": 78.5,
+          "w": 3.34,
+          "h": 4.25,
+          "fr": "?!",
+          "en": "!?"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/en_Pepper-and-Carrot_by-David-Revoy_E28P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep28-p04-b01",
+          "x": 7.98,
+          "y": 5.69,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "Oh, c'est toi !",
+          "en": "Oh! It's you!"
+        },
+        {
+          "id": "ep28-p04-b02",
+          "x": 26.06,
+          "y": 11.01,
+          "w": 4.08,
+          "h": 4.61,
+          "fr": "frou frou",
+          "en": "rub rub"
+        },
+        {
+          "id": "ep28-p04-b03",
+          "x": 80.49,
+          "y": 4.07,
+          "w": 14.96,
+          "h": 7.84,
+          "fr": "Je vais à l'intérieur. Il commence à faire froid dehors.",
+          "en": "I'm going inside. It's getting cold out here."
+        },
+        {
+          "id": "ep28-p04-b04",
+          "x": 47.49,
+          "y": 23.47,
+          "w": 11.97,
+          "h": 4.75,
+          "fr": "J'étais perdue dans mes pensées.",
+          "en": "I was deep in my own thoughts."
+        },
+        {
+          "id": "ep28-p04-b05",
+          "x": 30.82,
+          "y": 35.01,
+          "w": 8.33,
+          "h": 1.5,
+          "fr": "La voilà !",
+          "en": "Quick! It's her!"
+        },
+        {
+          "id": "ep28-p04-b06",
+          "x": 46.04,
+          "y": 34.84,
+          "w": 5.0,
+          "h": 1.5,
+          "fr": "Vite !",
+          "en": "Hurry! She's here!"
+        },
+        {
+          "id": "ep28-p04-b07",
+          "x": 4.66,
+          "y": 54.71,
+          "w": 20.95,
+          "h": 6.29,
+          "fr": "Mademoiselle Safran ! Quelques mots pour le « Qualicity Daily » ?",
+          "en": "Miss Saffron! Can you say a few words for the Qualicity Daily?"
+        },
+        {
+          "id": "ep28-p04-b08",
+          "x": 26.35,
+          "y": 53.49,
+          "w": 4.93,
+          "h": 4.13,
+          "fr": "FLASH",
+          "en": "FLASH"
+        },
+        {
+          "id": "ep28-p04-b09",
+          "x": 41.89,
+          "y": 53.69,
+          "w": 4.93,
+          "h": 4.13,
+          "fr": "FLASH",
+          "en": "FLASH"
+        },
+        {
+          "id": "ep28-p04-b10",
+          "x": 90.13,
+          "y": 54.55,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep28-p04-b11",
+          "x": 14.12,
+          "y": 61.8,
+          "w": 4.93,
+          "h": 4.13,
+          "fr": "FLASH",
+          "en": "FLASH"
+        },
+        {
+          "id": "ep28-p04-b12",
+          "x": 43.35,
+          "y": 63.11,
+          "w": 4.93,
+          "h": 4.13,
+          "fr": "FLASH",
+          "en": "FLASH"
+        },
+        {
+          "id": "ep28-p04-b13",
+          "x": 38.7,
+          "y": 73.61,
+          "w": 9.98,
+          "h": 3.08,
+          "fr": "Oui, bien sûr !",
+          "en": "Yes, of course!"
+        },
+        {
+          "id": "ep28-p04-b14",
+          "x": 78.75,
+          "y": 68.52,
+          "w": 16.96,
+          "h": 9.38,
+          "fr": "Tu vois, Carrot ? Je pense que je comprends pourquoi je ne suis pas dans l'ambiance.",
+          "en": "You see, Carrot? I think I understand why I'm not in the mood."
+        },
+        {
+          "id": "ep28-p04-b15",
+          "x": 29.59,
+          "y": 82.61,
+          "w": 16.32,
+          "h": 4.32,
+          "fr": "Mademoiselle Safran ! « Gazette Hereva Style ».",
+          "en": "Miss Saffron! Hereva Style Gazette."
+        },
+        {
+          "id": "ep28-p04-b16",
+          "x": 36.42,
+          "y": 88.78,
+          "w": 13.97,
+          "h": 4.75,
+          "fr": "Quel couturier portez-vous ce soir ?",
+          "en": "Which designer are you wearing tonight?"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/en_Pepper-and-Carrot_by-David-Revoy_E28P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep28-p05-b01",
+          "x": 4.35,
+          "y": 5.63,
+          "w": 18.95,
+          "h": 7.84,
+          "fr": "Toutes mes amies ont du succès, et parfois j'aimerais avoir le quart de ce qu'elles ont.",
+          "en": "All my friends are so successful and sometimes I wish I had just a fraction of what they have."
+        },
+        {
+          "id": "ep28-p05-b02",
+          "x": 79.41,
+          "y": 16.54,
+          "w": 13.97,
+          "h": 3.21,
+          "fr": "Coriandre est une reine.",
+          "en": "Coriander is a queen."
+        },
+        {
+          "id": "ep28-p05-b03",
+          "x": 78.77,
+          "y": 21.11,
+          "w": 15.96,
+          "h": 3.21,
+          "fr": "Safran est riche et célèbre.",
+          "en": "Saffron is a rich superstar."
+        },
+        {
+          "id": "ep28-p05-b04",
+          "x": 5.72,
+          "y": 31.64,
+          "w": 15.28,
+          "h": 4.75,
+          "fr": "Même Shichimi semble parfaite avec son école.",
+          "en": "Even Shichimi looks so perfect with her school."
+        },
+        {
+          "id": "ep28-p05-b05",
+          "x": 76.06,
+          "y": 31.65,
+          "w": 19.95,
+          "h": 3.21,
+          "fr": "Et moi ? Qu'est-ce que j'ai ?",
+          "en": "And me? What do I have?"
+        },
+        {
+          "id": "ep28-p05-b06",
+          "x": 35.18,
+          "y": 66.17,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "Ça.",
+          "en": "This."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/en_Pepper-and-Carrot_by-David-Revoy_E28P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep28-p06-b01",
+          "x": 8.07,
+          "y": 51.52,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Pepper ?",
+          "en": "Pepper?"
+        },
+        {
+          "id": "ep28-p06-b02",
+          "x": 55.29,
+          "y": 50.22,
+          "w": 11.97,
+          "h": 4.75,
+          "fr": "J'ai pris un en-cas, tu en veux ?",
+          "en": "I snuck out some food. Do you want any?"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/en_Pepper-and-Carrot_by-David-Revoy_E28P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep28-p07-b01",
+          "x": 4.98,
+          "y": 3.5,
+          "w": 20.95,
+          "h": 4.75,
+          "fr": "C'est bizarre d'avoir à se cacher pour manger.",
+          "en": "It feels weird that I have to sneak around to eat any food."
+        },
+        {
+          "id": "ep28-p07-b02",
+          "x": 74.03,
+          "y": 4.99,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "Ah ! Vous voilà !",
+          "en": "Ha! There you are!"
+        },
+        {
+          "id": "ep28-p07-b03",
+          "x": 4.36,
+          "y": 26.41,
+          "w": 21.95,
+          "h": 6.29,
+          "fr": "Mais notre maître dit qu'on doit avoir l'air d'esprits purs sans besoins matériels.",
+          "en": "But our teacher tells us we must look like pure spirits with no basic human needs."
+        },
+        {
+          "id": "ep28-p07-b04",
+          "x": 8.64,
+          "y": 38.87,
+          "w": 14.96,
+          "h": 6.29,
+          "fr": "Enfin ! Un endroit pour me cacher des photographes !",
+          "en": "Finally! Somewhere I can go to get away from the photographers."
+        },
+        {
+          "id": "ep28-p07-b05",
+          "x": 8.26,
+          "y": 46.25,
+          "w": 14.96,
+          "h": 3.21,
+          "fr": "Ils me rendent folle !",
+          "en": "They drive me crazy."
+        },
+        {
+          "id": "ep28-p07-b06",
+          "x": 5.95,
+          "y": 63.04,
+          "w": 17.96,
+          "h": 1.67,
+          "fr": "Des photographes ?",
+          "en": "Photographers?"
+        },
+        {
+          "id": "ep28-p07-b07",
+          "x": 30.16,
+          "y": 62.81,
+          "w": 23.94,
+          "h": 7.84,
+          "fr": "Essayez plutôt d'éviter les discussions ennuyeuses avec les politiciens quand vous avez ça sur la tête.",
+          "en": "Try avoiding boring discussions with politicians when you have this thing on your head."
+        },
+        {
+          "id": "ep28-p07-b08",
+          "x": 61.5,
+          "y": 66.54,
+          "w": 3.81,
+          "h": 3.55,
+          "fr": "grat' grat'",
+          "en": "scratch scratch"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/en_Pepper-and-Carrot_by-David-Revoy_E28P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep28-p08-b01",
+          "x": 5.68,
+          "y": 35.22,
+          "w": 19.95,
+          "h": 4.75,
+          "fr": "Au fait, Pepper, j'ai enfin rencontré tes marraines.",
+          "en": "By the way, Pepper, I finally met your godmothers."
+        },
+        {
+          "id": "ep28-p08-b02",
+          "x": 45.47,
+          "y": 34.87,
+          "w": 6.27,
+          "h": 3.72,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep28-p08-b03",
+          "x": 53.72,
+          "y": 34.11,
+          "w": 18.95,
+          "h": 3.21,
+          "fr": "Je veux dire, tu as beaucoup de chance.",
+          "en": "I mean, you are so lucky."
+        },
+        {
+          "id": "ep28-p08-b04",
+          "x": 13.07,
+          "y": 59.27,
+          "w": 18.95,
+          "h": 3.21,
+          "fr": "Elles sont vraiment « spéciales ».",
+          "en": "They really are “special”."
+        },
+        {
+          "id": "ep28-p08-b05",
+          "x": 79.43,
+          "y": 56.32,
+          "w": 16.96,
+          "h": 6.29,
+          "fr": "Je suis sûre qu'elles te laissent faire ce que tu veux.",
+          "en": "I'm sure they let you do whatever you want."
+        },
+        {
+          "id": "ep28-p08-b06",
+          "x": 12.35,
+          "y": 66.39,
+          "w": 24.94,
+          "h": 9.38,
+          "fr": "Comme laisser tomber les poses officielles et bavardages inutiles sans risquer un incident diplomatique.",
+          "en": "Like, defying this useless posturing and banter without worrying about diplomacy."
+        },
+        {
+          "id": "ep28-p08-b07",
+          "x": 49.22,
+          "y": 65.92,
+          "w": 12.97,
+          "h": 7.84,
+          "fr": "Ou danser et s'amuser sans se soucier du regard des autres.",
+          "en": "Or dancing and having fun without caring what people might think."
+        },
+        {
+          "id": "ep28-p08-b08",
+          "x": 67.32,
+          "y": 66.5,
+          "w": 16.96,
+          "h": 6.29,
+          "fr": "Ou pouvoir goûter les plats du buffet devant tout le monde !",
+          "en": "Or tasting all the food at the buffet without fearing that someone will see you!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E28P09.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep28_The-Festivities/low-res/en_Pepper-and-Carrot_by-David-Revoy_E28P09.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep28-p09-b01",
+          "x": 78.71,
+          "y": 3.36,
+          "w": 17.96,
+          "h": 1.67,
+          "fr": "Non, pas du tout !",
+          "en": "Not at all!"
+        },
+        {
+          "id": "ep28-p09-b02",
+          "x": 48.33,
+          "y": 4.7,
+          "w": 13.97,
+          "h": 6.29,
+          "fr": "Oh ! Pepper ?! On a dit quelque chose de mal ?",
+          "en": "Oh! Pepper!? Did we say something to upset you?"
+        },
+        {
+          "id": "ep28-p09-b03",
+          "x": 80.92,
+          "y": 27.76,
+          "w": 10.97,
+          "h": 3.21,
+          "fr": "Merci, les amies !",
+          "en": "Thank you, my friends!"
+        },
+        {
+          "id": "ep28-p09-b04",
+          "x": 45.63,
+          "y": 97.29,
+          "w": 9.16,
+          "h": 1.69,
+          "fr": "À SUIVRE…",
+          "en": "TO BE CONTINUED..."
+        }
+      ]
+    }
+  ]
+}

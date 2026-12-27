@@ -1,0 +1,272 @@
+{
+  "id": "ep07",
+  "number": 7,
+  "slug": "ep07_The-Wish",
+  "titleFr": "Le souhait",
+  "titleEn": "The Wish",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E07.jpg",
+  "pageCount": 5,
+  "bubbleCount": 24,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E07P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/en_Pepper-and-Carrot_by-David-Revoy_E07P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep07-p01-b01",
+          "x": 37.26,
+          "y": 39.18,
+          "w": 17.92,
+          "h": 3.24,
+          "fr": "CARROT !",
+          "en": "CARROT!"
+        },
+        {
+          "id": "ep07-p01-b02",
+          "x": 66.45,
+          "y": 82.69,
+          "w": 32.31,
+          "h": 5.3,
+          "fr": "CARROT !",
+          "en": "CARROT!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E07P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/en_Pepper-and-Carrot_by-David-Revoy_E07P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep07-p02-b01",
+          "x": 10.89,
+          "y": 10.87,
+          "w": 12.66,
+          "h": 3.65,
+          "fr": "Zzzzz",
+          "en": "Zzzzz"
+        },
+        {
+          "id": "ep07-p02-b02",
+          "x": 9.13,
+          "y": 13.93,
+          "w": 11.28,
+          "h": 3.04,
+          "fr": "Zzzzz",
+          "en": "Zzzzz"
+        },
+        {
+          "id": "ep07-p02-b03",
+          "x": 65.01,
+          "y": 25.83,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "Ah ! Te voilà !",
+          "en": "Found you!"
+        },
+        {
+          "id": "ep07-p02-b04",
+          "x": 1.27,
+          "y": 42.51,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Allez, c'est fini le gros dodo, on rentre à la maison !",
+          "en": "Come on, nap-time is over, time to go home!"
+        },
+        {
+          "id": "ep07-p02-b05",
+          "x": 79.88,
+          "y": 59.5,
+          "w": 20.12,
+          "h": 14.45,
+          "fr": "BZZZ",
+          "en": "BZZZ"
+        },
+        {
+          "id": "ep07-p02-b06",
+          "x": 19.89,
+          "y": 64.96,
+          "w": 10.62,
+          "h": 2.86,
+          "fr": "Zzzzz",
+          "en": "Zzzzz"
+        },
+        {
+          "id": "ep07-p02-b07",
+          "x": 21.47,
+          "y": 62.54,
+          "w": 11.52,
+          "h": 3.11,
+          "fr": "Zzzzz",
+          "en": "Zzzzz"
+        },
+        {
+          "id": "ep07-p02-b08",
+          "x": 76.9,
+          "y": 80.6,
+          "w": 23.1,
+          "h": 12.69,
+          "fr": "POUF !",
+          "en": "POOF!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E07P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/en_Pepper-and-Carrot_by-David-Revoy_E07P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E07P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/en_Pepper-and-Carrot_by-David-Revoy_E07P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep07-p04-b01",
+          "x": 3.2,
+          "y": 4.79,
+          "w": 26.25,
+          "h": 10.27,
+          "fr": "Bienvenue... dans la grotte magique des fées, aventuriers...",
+          "en": "Welcome... adventurers, to the magical Fairy Cave..."
+        },
+        {
+          "id": "ep07-p04-b02",
+          "x": 69.6,
+          "y": 24.68,
+          "w": 26.25,
+          "h": 10.27,
+          "fr": "...Exprimez n'importe quel souhait et nous l'exaucerons !",
+          "en": "... we grant you a single wish, anything you desire and we will make it reality!"
+        },
+        {
+          "id": "ep07-p04-b03",
+          "x": 13.77,
+          "y": 38.48,
+          "w": 21.77,
+          "h": 5.14,
+          "fr": "... n'importe... ... lequel ?",
+          "en": "... anything ... ... I desire"
+        },
+        {
+          "id": "ep07-p04-b04",
+          "x": 33.88,
+          "y": 78.77,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Je ... Je souhaiterai, enfin, ce que je veux ce serai",
+          "en": "I... I'd like to, uh, what I'd like is that ..."
+        },
+        {
+          "id": "ep07-p04-b05",
+          "x": 42.77,
+          "y": 83.87,
+          "w": 12.59,
+          "h": 3.77,
+          "fr": "Miaou !",
+          "en": "Meow!"
+        },
+        {
+          "id": "ep07-p04-b06",
+          "x": 54.64,
+          "y": 82.64,
+          "w": 9.88,
+          "h": 2.7,
+          "fr": "Zzzzz",
+          "en": "Zzzzz"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E07P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep07_The-Wish/low-res/en_Pepper-and-Carrot_by-David-Revoy_E07P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep07-p05-b01",
+          "x": 48.65,
+          "y": 27.52,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Je sais bien que parfois le meilleur des souhaits, c'est que rien ne change...",
+          "en": "I know that sometimes the best wish is for nothing to change..."
+        },
+        {
+          "id": "ep07-p05-b02",
+          "x": 54.06,
+          "y": 39.68,
+          "w": 24.28,
+          "h": 3.24,
+          "fr": "... mais quand même !",
+          "en": "... but seriously?"
+        },
+        {
+          "id": "ep07-p05-b03",
+          "x": 61.95,
+          "y": 44.66,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "\"souhaiter retourner dormir\" ? Quel gâchis !",
+          "en": "\"I wish to go back to sleep\"? What a waste!"
+        },
+        {
+          "id": "ep07-p05-b04",
+          "x": 30.93,
+          "y": 65.17,
+          "w": 10.62,
+          "h": 2.86,
+          "fr": "Zzzzz",
+          "en": "Zzzzz"
+        },
+        {
+          "id": "ep07-p05-b05",
+          "x": 32.51,
+          "y": 62.75,
+          "w": 11.52,
+          "h": 3.11,
+          "fr": "Zzzzz",
+          "en": "Zzzzz"
+        },
+        {
+          "id": "ep07-p05-b06",
+          "x": 9.48,
+          "y": 94.09,
+          "w": 81.08,
+          "h": 1.77,
+          "fr": "Avril 2015 - www.peppercarrot.com - Dessin et Scénario : David Revoy, corrections : Aurélien Gâteau",
+          "en": "April 2015 - www.peppercarrot.com - Artwork and story by David Revoy - Translation by Alex Gryson"
+        },
+        {
+          "id": "ep07-p05-b07",
+          "x": 53.9,
+          "y": 97.69,
+          "w": 41.96,
+          "h": 1.63,
+          "fr": "Épisode 7 : le souhait",
+          "en": "Episode 7: The Wish"
+        },
+        {
+          "id": "ep07-p05-b08",
+          "x": 76.54,
+          "y": 97.2,
+          "w": 23.46,
+          "h": 2.8,
+          "fr": "FIN",
+          "en": "FIN"
+        }
+      ]
+    }
+  ]
+}

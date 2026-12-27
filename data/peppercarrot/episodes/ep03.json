@@ -1,0 +1,399 @@
+{
+  "id": "ep03",
+  "number": 3,
+  "slug": "ep03_The-secret-ingredients",
+  "titleFr": "L'ingrédient secret",
+  "titleEn": "The Secret Ingredients",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E03.jpg",
+  "pageCount": 7,
+  "bubbleCount": 36,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E03P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/en_Pepper-and-Carrot_by-David-Revoy_E03P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep03-p01-b01",
+          "x": 7.62,
+          "y": 4.35,
+          "w": 30.1,
+          "h": 5.78,
+          "fr": "Ville de Komona, jour de marché.",
+          "en": "Komona City; Market day"
+        },
+        {
+          "id": "ep03-p01-b02",
+          "x": 7.0,
+          "y": 62.55,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Bonjour monsieur, je voudrais huit courgétoiles, s'il vous plaît !",
+          "en": "Good morning Sir, I would like eight pumpkinstars, please."
+        },
+        {
+          "id": "ep03-p01-b03",
+          "x": 39.74,
+          "y": 62.72,
+          "w": 24.28,
+          "h": 5.73,
+          "fr": "Et voilà ! Ça fait 60Ko*.",
+          "en": "Here you are, that's 60Ko.*"
+        },
+        {
+          "id": "ep03-p01-b04",
+          "x": 77.32,
+          "y": 71.03,
+          "w": 22.68,
+          "h": 3.24,
+          "fr": "Zut ...",
+          "en": "...Oh dear."
+        },
+        {
+          "id": "ep03-p01-b05",
+          "x": 36.86,
+          "y": 97.14,
+          "w": 23.72,
+          "h": 1.5,
+          "fr": "* Ko = unité monétaire de Komona",
+          "en": "* Ko = the Komona currency unit"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E03P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/en_Pepper-and-Carrot_by-David-Revoy_E03P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep03-p02-b01",
+          "x": 11.51,
+          "y": 4.37,
+          "w": 22.4,
+          "h": 7.15,
+          "fr": "Heuu, désolée, je vais en prendre que quatre finalement.",
+          "en": "Uhh sorry, I'll have to take only four..."
+        },
+        {
+          "id": "ep03-p02-b02",
+          "x": 69.44,
+          "y": 6.73,
+          "w": 19.05,
+          "h": 2.7,
+          "fr": "Grrr...",
+          "en": "Grrr..."
+        },
+        {
+          "id": "ep03-p02-b03",
+          "x": 36.25,
+          "y": 33.39,
+          "w": 21.23,
+          "h": 9.01,
+          "fr": "Bonjour cher marchand, s'il vous plaît deux dizaines de chaque. Qualité premium, comme d'habitude.",
+          "en": "Greetings, good Sir. Please prepare two dozen of everything for me. Premium quality, as usual."
+        },
+        {
+          "id": "ep03-p02-b04",
+          "x": 37.9,
+          "y": 46.85,
+          "w": 20.13,
+          "h": 5.37,
+          "fr": "C'est toujours un plaisir de vous servir, mademoiselle Safran.",
+          "en": "It's always a pleasure to serve you, Miss Saffron."
+        },
+        {
+          "id": "ep03-p02-b05",
+          "x": 47.35,
+          "y": 55.72,
+          "w": 16.1,
+          "h": 5.88,
+          "fr": "Hé, mais regardez-moi ça, c'est Pepper !",
+          "en": "Hey look, it's Pepper."
+        },
+        {
+          "id": "ep03-p02-b06",
+          "x": 43.57,
+          "y": 62.16,
+          "w": 22.41,
+          "h": 8.19,
+          "fr": "Dis donc, je vois que les affaires marchent bien à la campagne ?",
+          "en": "Oh, let me guess business is booming in the countryside?"
+        },
+        {
+          "id": "ep03-p02-b07",
+          "x": 57.84,
+          "y": 72.91,
+          "w": 14.23,
+          "h": 4.99,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep03-p02-b08",
+          "x": 29.27,
+          "y": 82.7,
+          "w": 20.41,
+          "h": 11.92,
+          "fr": "J'imagine que tu prépares déjà tes ingrédients pour le concours de potions de demain ?",
+          "en": "I guess you're preparing the ingredients for tomorrow's potion challenge?"
+        },
+        {
+          "id": "ep03-p02-b09",
+          "x": 51.87,
+          "y": 82.76,
+          "w": 14.4,
+          "h": 5.17,
+          "fr": "... un concours de potions ?",
+          "en": "...a potion challenge?"
+        },
+        {
+          "id": "ep03-p02-b10",
+          "x": 53.74,
+          "y": 90.22,
+          "w": 13.22,
+          "h": 3.24,
+          "fr": "... demain ?",
+          "en": "...tomorrow?"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E03P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/en_Pepper-and-Carrot_by-David-Revoy_E03P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep03-p03-b01",
+          "x": 11.92,
+          "y": 47.81,
+          "w": 46.3,
+          "h": 7.72,
+          "fr": "Concours de Potions de Komona",
+          "en": "Komona Potion Challenge"
+        },
+        {
+          "id": "ep03-p03-b02",
+          "x": 18.62,
+          "y": 53.38,
+          "w": 38.22,
+          "h": 6.5,
+          "fr": "grand prix de 50 000Ko POUR LA MEILLEURE POTION",
+          "en": "50 000Ko grand prize FOR THE BEST POTION"
+        },
+        {
+          "id": "ep03-p03-b03",
+          "x": 24.07,
+          "y": 59.94,
+          "w": 46.36,
+          "h": 7.5,
+          "fr": "Azarday, 3 Pinkmoon Grand' place de Komona",
+          "en": "On Azarday, 3 Pinkmoon Grand Plaza of Komona"
+        },
+        {
+          "id": "ep03-p03-b04",
+          "x": 53.28,
+          "y": 77.17,
+          "w": 29.33,
+          "h": 6.26,
+          "fr": "Quelle chance ce concours ! Et j'ai encore un jour complet pour me préparer...",
+          "en": "Lucky me, I still have a full day to prepare!"
+        },
+        {
+          "id": "ep03-p03-b05",
+          "x": 53.1,
+          "y": 86.04,
+          "w": 20.72,
+          "h": 7.8,
+          "fr": "Bien sûr que je vais participer !",
+          "en": "Let's win this challenge!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E03P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/en_Pepper-and-Carrot_by-David-Revoy_E03P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep03-p04-b01",
+          "x": 6.76,
+          "y": 38.26,
+          "w": 9.99,
+          "h": 3.24,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep03-p04-b02",
+          "x": 6.27,
+          "y": 61.76,
+          "w": 9.99,
+          "h": 6.25,
+          "fr": "Oh ... ! je sais ! ...",
+          "en": "Oh ...! I know ..."
+        },
+        {
+          "id": "ep03-p04-b03",
+          "x": 40.3,
+          "y": 61.53,
+          "w": 18.93,
+          "h": 4.12,
+          "fr": "... c'est exactement ce qu'il me faut !",
+          "en": "...that's exactly what I need!"
+        },
+        {
+          "id": "ep03-p04-b04",
+          "x": 64.48,
+          "y": 61.56,
+          "w": 32.07,
+          "h": 6.49,
+          "fr": "Carrot !",
+          "en": "Carrot!"
+        },
+        {
+          "id": "ep03-p04-b05",
+          "x": 69.54,
+          "y": 65.21,
+          "w": 20.29,
+          "h": 5.91,
+          "fr": "Prépare-toi, on part à la chasse aux ingrédients !",
+          "en": "Get ready, we'll hunt the ingredients together."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E03P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/en_Pepper-and-Carrot_by-David-Revoy_E03P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep03-p05-b01",
+          "x": 65.17,
+          "y": 19.28,
+          "w": 23.99,
+          "h": 7.98,
+          "fr": "Premièrement, il me faudrait des perles de brumes de nuages noirs...",
+          "en": "First, I need a few pearls of mist from those black clouds..."
+        },
+        {
+          "id": "ep03-p05-b02",
+          "x": 44.53,
+          "y": 51.44,
+          "w": 19.78,
+          "h": 8.99,
+          "fr": "... et quelques baies rouges de la forêt maléfique...",
+          "en": "...and some red berries from the haunted jungle."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E03P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/en_Pepper-and-Carrot_by-David-Revoy_E03P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep03-p06-b01",
+          "x": 1.87,
+          "y": 21.71,
+          "w": 27.28,
+          "h": 8.82,
+          "fr": "... puis quelques coquilles d'œuf de Phénix de la vallée des volcans...",
+          "en": "...plus egg shells from the Phoenix valley of the volcanos..."
+        },
+        {
+          "id": "ep03-p06-b02",
+          "x": 50.18,
+          "y": 87.44,
+          "w": 25.24,
+          "h": 5.88,
+          "fr": "... et enfin quelques gouttes de lait d'une jeune Dragonvache.",
+          "en": "...and finally a drop of milk from a young DragonCow."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E03P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep03_The-secret-ingredients/low-res/en_Pepper-and-Carrot_by-David-Revoy_E03P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep03-p07-b01",
+          "x": 21.92,
+          "y": 3.84,
+          "w": 22.5,
+          "h": 6.48,
+          "fr": "Ça y est, Carrot, je pense qu'on a tout.",
+          "en": "That's it Carrot, I think I have everything I need."
+        },
+        {
+          "id": "ep03-p07-b02",
+          "x": 15.38,
+          "y": 32.32,
+          "w": 26.06,
+          "h": 2.28,
+          "fr": "Ça m'a l'air...",
+          "en": "It looks..."
+        },
+        {
+          "id": "ep03-p07-b03",
+          "x": 17.59,
+          "y": 35.27,
+          "w": 26.06,
+          "h": 2.28,
+          "fr": "... parfait !",
+          "en": "...Perfect"
+        },
+        {
+          "id": "ep03-p07-b04",
+          "x": 13.29,
+          "y": 66.37,
+          "w": 28.87,
+          "h": 6.62,
+          "fr": "Best... Café... Ever !",
+          "en": "Best... Coffee... Ever!"
+        },
+        {
+          "id": "ep03-p07-b05",
+          "x": 13.53,
+          "y": 62.24,
+          "w": 26.06,
+          "h": 2.28,
+          "fr": "Mmm ...",
+          "en": "Mmm..."
+        },
+        {
+          "id": "ep03-p07-b06",
+          "x": 12.07,
+          "y": 73.59,
+          "w": 27.27,
+          "h": 11.43,
+          "fr": "C'est tout ce dont j'avais besoin avant de bosser toute la nuit sur la meilleure potion pour le concours de demain.",
+          "en": "It's everything I'll need to work all night long and make the best potion for tomorrow's challenge."
+        },
+        {
+          "id": "ep03-p07-b07",
+          "x": 76.69,
+          "y": 97.65,
+          "w": 23.31,
+          "h": 2.35,
+          "fr": "à suivre ...",
+          "en": "To be continued..."
+        }
+      ]
+    }
+  ]
+}

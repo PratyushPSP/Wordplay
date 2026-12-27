@@ -1,0 +1,1164 @@
+{
+  "id": "ep34",
+  "number": 34,
+  "slug": "ep34_The-Knighting-of-Shichimi",
+  "titleFr": "L'Adoubement de Shichimi",
+  "titleEn": "The Knighting of Shichimi",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34.jpg",
+  "pageCount": 10,
+  "bubbleCount": 118,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p01-b01",
+          "x": 5.71,
+          "y": 4.1,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "La même nuit...",
+          "en": "That same night..."
+        },
+        {
+          "id": "ep34-p01-b02",
+          "x": 3.14,
+          "y": 54.7,
+          "w": 26.93,
+          "h": 6.49,
+          "fr": "... et ainsi, ce soir, nous t'accueillons, Shichimi, en tant que plus jeune chevalier de Ah.",
+          "en": "...and so, tonight, we welcome you, Shichimi, as our youngest Knight of Ah."
+        },
+        {
+          "id": "ep34-p01-b03",
+          "x": 4.37,
+          "y": 72.79,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Toujours aucun signe de Pepper ?",
+          "en": "Still no trace of Pepper?"
+        },
+        {
+          "id": "ep34-p01-b04",
+          "x": 47.32,
+          "y": 75.95,
+          "w": 26.93,
+          "h": 4.88,
+          "fr": "Elle ferait mieux de se dépêcher, ou elle va louper le discours de Shichimi.",
+          "en": "She'd better hurry, or she'll miss Shichimi's speech."
+        },
+        {
+          "id": "ep34-p01-b05",
+          "x": 48.25,
+          "y": 72.13,
+          "w": 7.98,
+          "h": 3.28,
+          "fr": "Toujours pas.",
+          "en": "Not yet."
+        },
+        {
+          "id": "ep34-p01-b06",
+          "x": 70.84,
+          "y": 82.08,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "Merci.",
+          "en": "Thank you."
+        },
+        {
+          "id": "ep34-p01-b07",
+          "x": 71.12,
+          "y": 84.35,
+          "w": 10.97,
+          "h": 3.28,
+          "fr": "Je voudrais...",
+          "en": "I'd like to..."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p02-b01",
+          "x": 6.35,
+          "y": 0.17,
+          "w": 19.53,
+          "h": 6.79,
+          "fr": "ZiooOOOOO",
+          "en": "ZiooOOOOO"
+        },
+        {
+          "id": "ep34-p02-b02",
+          "x": 8.62,
+          "y": 0.0,
+          "w": 19.11,
+          "h": 10.77,
+          "fr": "CRASH !",
+          "en": "CRASH!"
+        },
+        {
+          "id": "ep34-p02-b03",
+          "x": 31.0,
+          "y": 2.34,
+          "w": 21.98,
+          "h": 7.29,
+          "fr": "ZiooOOOOO",
+          "en": "ZiooOOOOO"
+        },
+        {
+          "id": "ep34-p02-b04",
+          "x": 59.81,
+          "y": 5.99,
+          "w": 17.47,
+          "h": 2.09,
+          "fr": "Chaud devant !",
+          "en": "Incoming!"
+        },
+        {
+          "id": "ep34-p02-b05",
+          "x": 64.52,
+          "y": 8.74,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Attention !",
+          "en": "Watch out!"
+        },
+        {
+          "id": "ep34-p02-b06",
+          "x": 68.31,
+          "y": 10.93,
+          "w": 12.97,
+          "h": 1.67,
+          "fr": "ATTENTION !!!",
+          "en": "WATCH OUT!!!"
+        },
+        {
+          "id": "ep34-p02-b07",
+          "x": 8.08,
+          "y": 60.72,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "Oups !",
+          "en": "Whoops!"
+        },
+        {
+          "id": "ep34-p02-b08",
+          "x": 9.54,
+          "y": 63.86,
+          "w": 22.94,
+          "h": 3.28,
+          "fr": "Tout le monde va bien ? Rien de cassé ?",
+          "en": "Is everyone OK? Nothing broken?"
+        },
+        {
+          "id": "ep34-p02-b09",
+          "x": 53.27,
+          "y": 60.4,
+          "w": 9.85,
+          "h": 2.06,
+          "fr": "Pepper !",
+          "en": "Pepper!"
+        },
+        {
+          "id": "ep34-p02-b10",
+          "x": 72.31,
+          "y": 63.27,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "Désolée pour l'entrée fracassante, et pour le retard !",
+          "en": "Sorry for the dramatic entrance and for being late!"
+        },
+        {
+          "id": "ep34-p02-b11",
+          "x": 73.53,
+          "y": 60.32,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "Salut, Shichimi !",
+          "en": "Hello Shichimi!"
+        },
+        {
+          "id": "ep34-p02-b12",
+          "x": 71.83,
+          "y": 68.91,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "J'ai couru toute la journée, mais c'est une longue histoire.",
+          "en": "I've been running all day, but that's a long story."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p03-b01",
+          "x": 31.68,
+          "y": 3.42,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Carrot, ça va aller ?",
+          "en": "Carrot, are you OK?"
+        },
+        {
+          "id": "ep34-p03-b02",
+          "x": 6.74,
+          "y": 4.35,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "C'est une de tes invités ?",
+          "en": "Is she one of your guests?"
+        },
+        {
+          "id": "ep34-p03-b03",
+          "x": 13.75,
+          "y": 10.81,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Oui. C'est mon amie Pepper. Tout va bien.",
+          "en": "Yes. She is my friend Pepper. Everything is fine."
+        },
+        {
+          "id": "ep34-p03-b04",
+          "x": 30.07,
+          "y": 7.58,
+          "w": 15.07,
+          "h": 7.19,
+          "fr": "Désolée, je ne maitrise pas encore très bien l'atterrissage en hypervitesse.",
+          "en": "Sorry about the landing, I haven't mastered it yet while using hyperspeed."
+        },
+        {
+          "id": "ep34-p03-b05",
+          "x": 59.42,
+          "y": 5.31,
+          "w": 21.95,
+          "h": 3.28,
+          "fr": "Et encore désolée pour le dérangement,",
+          "en": "And again sorry to everyone for the trouble,"
+        },
+        {
+          "id": "ep34-p03-b06",
+          "x": 75.7,
+          "y": 9.41,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "et aussi pour ma tenue...",
+          "en": "and as for how I'm dressed..."
+        },
+        {
+          "id": "ep34-p03-b07",
+          "x": 27.29,
+          "y": 51.77,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Hi, hi !",
+          "en": "tee hee"
+        },
+        {
+          "id": "ep34-p03-b08",
+          "x": 32.68,
+          "y": 59.97,
+          "w": 8.98,
+          "h": 1.67,
+          "fr": "Shichimi,",
+          "en": "Shichimi,"
+        },
+        {
+          "id": "ep34-p03-b09",
+          "x": 35.51,
+          "y": 62.39,
+          "w": 24.94,
+          "h": 6.49,
+          "fr": "cette jeune sorcière qui vient d'arriver, est-elle vraiment une de tes amies ?",
+          "en": "this young witch who has arrived, is she really a friend of yours?"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p04-b01",
+          "x": 30.5,
+          "y": 10.16,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Elle s'appelle Pepper, de l'école de Chaosah.",
+          "en": "Her name is Pepper, of the School of Chaosah."
+        },
+        {
+          "id": "ep34-p04-b02",
+          "x": 33.95,
+          "y": 5.49,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Oui, votre altesse.",
+          "en": "Yes, your highness."
+        },
+        {
+          "id": "ep34-p04-b03",
+          "x": 9.86,
+          "y": 37.2,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "Sa présence ici pollue la nature sacrée de notre école.",
+          "en": "Her presence here pollutes the sacred nature of our school."
+        },
+        {
+          "id": "ep34-p04-b04",
+          "x": 41.45,
+          "y": 37.15,
+          "w": 14.96,
+          "h": 4.88,
+          "fr": "Mets-la hors de ma vue, immédiatement.",
+          "en": "Get her out of my sight, immediately."
+        },
+        {
+          "id": "ep34-p04-b05",
+          "x": 38.5,
+          "y": 65.03,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Mais...",
+          "en": "But..."
+        },
+        {
+          "id": "ep34-p04-b06",
+          "x": 33.48,
+          "y": 68.55,
+          "w": 15.96,
+          "h": 1.67,
+          "fr": "Maître Wasabi...",
+          "en": "Master Wasabi..."
+        },
+        {
+          "id": "ep34-p04-b07",
+          "x": 52.49,
+          "y": 88.58,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "Préfères-tu qu'on te bannisse de notre école ?",
+          "en": "Would you prefer to be banished from our school?"
+        },
+        {
+          "id": "ep34-p04-b08",
+          "x": 54.11,
+          "y": 85.72,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Mais quoi ?",
+          "en": "But what?"
+        },
+        {
+          "id": "ep34-p04-b09",
+          "x": 84.74,
+          "y": 87.35,
+          "w": 13.39,
+          "h": 8.49,
+          "fr": "!!!",
+          "en": "!!!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p05-b01",
+          "x": 11.9,
+          "y": 2.5,
+          "w": 35.25,
+          "h": 22.68,
+          "fr": "SHRRIiii !",
+          "en": "SHRRIiii!"
+        },
+        {
+          "id": "ep34-p05-b02",
+          "x": 12.13,
+          "y": 4.43,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "Désolée Pepper, mais tu dois partir.",
+          "en": "Sorry Pepper, but you need to leave."
+        },
+        {
+          "id": "ep34-p05-b03",
+          "x": 17.45,
+          "y": 9.59,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Maintenant.",
+          "en": "Now."
+        },
+        {
+          "id": "ep34-p05-b04",
+          "x": 53.09,
+          "y": 4.46,
+          "w": 18.95,
+          "h": 6.49,
+          "fr": "Hop, hop, hop, une minute ! Je suis sûre qu'il y a un malentendu.",
+          "en": "Hey hey hey, wait a minute! I'm sure there's a misunderstanding."
+        },
+        {
+          "id": "ep34-p05-b05",
+          "x": 24.48,
+          "y": 23.1,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "Hein ?",
+          "en": "Huh?"
+        },
+        {
+          "id": "ep34-p05-b06",
+          "x": 75.11,
+          "y": 25.27,
+          "w": 22.94,
+          "h": 4.88,
+          "fr": "S'il te plaît, Pepper, ne rends pas les choses plus difficiles.",
+          "en": "Please Pepper, don't make this difficult."
+        },
+        {
+          "id": "ep34-p05-b07",
+          "x": 65.51,
+          "y": 34.5,
+          "w": 8.18,
+          "h": 1.96,
+          "fr": "Pfff...",
+          "en": "Tsss..."
+        },
+        {
+          "id": "ep34-p05-b08",
+          "x": 18.46,
+          "y": 37.37,
+          "w": 19.95,
+          "h": 8.09,
+          "fr": "Hé ! Toi, là, sur le trône ! Si t'as un problème avec moi, descends et viens me le dire toi-même !",
+          "en": "Hey! You there, on the throne. If you have a problem with me, come down and tell me yourself!"
+        },
+        {
+          "id": "ep34-p05-b09",
+          "x": 63.84,
+          "y": 43.82,
+          "w": 10.97,
+          "h": 4.88,
+          "fr": "Shichimi, tu as dix secondes...",
+          "en": "Shichimi, you have ten seconds..."
+        },
+        {
+          "id": "ep34-p05-b10",
+          "x": 4.99,
+          "y": 52.72,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "neuf...",
+          "en": "nine..."
+        },
+        {
+          "id": "ep34-p05-b11",
+          "x": 12.62,
+          "y": 54.22,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "huit...",
+          "en": "eight..."
+        },
+        {
+          "id": "ep34-p05-b12",
+          "x": 19.27,
+          "y": 56.61,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "sept...",
+          "en": "seven..."
+        },
+        {
+          "id": "ep34-p05-b13",
+          "x": 28.72,
+          "y": 58.69,
+          "w": 14.37,
+          "h": 6.07,
+          "fr": "ÇA SUFFIT, PEPPER ! VA T'EN !!!",
+          "en": "ENOUGH, PEPPER! GO AWAY!!!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p06-b01",
+          "x": 3.96,
+          "y": 3.47,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Shichimi, s'il te plaît, calme-t...",
+          "en": "Shichimi, please calm d..."
+        },
+        {
+          "id": "ep34-p06-b02",
+          "x": 50.88,
+          "y": 0.0,
+          "w": 27.55,
+          "h": 22.91,
+          "fr": "BADouM !",
+          "en": "BADuuM!"
+        },
+        {
+          "id": "ep34-p06-b03",
+          "x": 51.59,
+          "y": 1.91,
+          "w": 15.58,
+          "h": 8.02,
+          "fr": "VA T'EN !!!",
+          "en": "GO AWAY!!!"
+        },
+        {
+          "id": "ep34-p06-b04",
+          "x": 37.12,
+          "y": 33.34,
+          "w": 12.32,
+          "h": 4.29,
+          "fr": "VA T'EN !!!",
+          "en": "GO AWAY!!!"
+        },
+        {
+          "id": "ep34-p06-b05",
+          "x": 77.64,
+          "y": 33.84,
+          "w": 8.49,
+          "h": 2.2,
+          "fr": "Outch !",
+          "en": "Ouch!"
+        },
+        {
+          "id": "ep34-p06-b06",
+          "x": 42.31,
+          "y": 36.72,
+          "w": 10.66,
+          "h": 4.12,
+          "fr": "VA T'EN !!!",
+          "en": "GO AWAY!!!"
+        },
+        {
+          "id": "ep34-p06-b07",
+          "x": 71.24,
+          "y": 39.88,
+          "w": 7.86,
+          "h": 3.55,
+          "fr": "PAF !",
+          "en": "PAF!"
+        },
+        {
+          "id": "ep34-p06-b08",
+          "x": 76.54,
+          "y": 36.93,
+          "w": 18.43,
+          "h": 5.06,
+          "fr": "Hé ! Ce n'est... p-PAS... ouille... sympa !",
+          "en": "Hey! That's... n-NOT... Owww... Nice!"
+        },
+        {
+          "id": "ep34-p06-b09",
+          "x": 57.58,
+          "y": 44.59,
+          "w": 9.02,
+          "h": 4.26,
+          "fr": "POF !",
+          "en": "POF!"
+        },
+        {
+          "id": "ep34-p06-b10",
+          "x": 85.74,
+          "y": 44.51,
+          "w": 8.88,
+          "h": 4.8,
+          "fr": "POF !",
+          "en": "POF!"
+        },
+        {
+          "id": "ep34-p06-b11",
+          "x": 15.39,
+          "y": 53.29,
+          "w": 8.31,
+          "h": 5.17,
+          "fr": "CREEEEE !!!",
+          "en": "CREEEEE!!!"
+        },
+        {
+          "id": "ep34-p06-b12",
+          "x": 58.72,
+          "y": 53.97,
+          "w": 9.52,
+          "h": 4.55,
+          "fr": "PAF !",
+          "en": "PAF!"
+        },
+        {
+          "id": "ep34-p06-b13",
+          "x": 35.11,
+          "y": 61.44,
+          "w": 17.61,
+          "h": 4.34,
+          "fr": "SHICHIMI ! PEPPER ! ARRÊTEZ, S'IL VOUS PLAÎT !",
+          "en": "SHICHIMI! PEPPER! PLEASE STOP!"
+        },
+        {
+          "id": "ep34-p06-b14",
+          "x": 54.65,
+          "y": 71.21,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Attends.",
+          "en": "Wait."
+        },
+        {
+          "id": "ep34-p06-b15",
+          "x": 10.7,
+          "y": 82.9,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "Grrr !",
+          "en": "Grrr!"
+        },
+        {
+          "id": "ep34-p06-b16",
+          "x": 70.03,
+          "y": 77.54,
+          "w": 5.19,
+          "h": 1.73,
+          "fr": "Hmm !",
+          "en": "Hmm!"
+        },
+        {
+          "id": "ep34-p06-b17",
+          "x": 70.07,
+          "y": 83.56,
+          "w": 18.51,
+          "h": 9.08,
+          "fr": "BRZOO !!",
+          "en": "BRZOO!!"
+        },
+        {
+          "id": "ep34-p06-b18",
+          "x": 7.23,
+          "y": 86.01,
+          "w": 11.0,
+          "h": 5.38,
+          "fr": "OK, tu l'auras cherché !",
+          "en": "OK, you asked for it!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p07-b01",
+          "x": 7.16,
+          "y": 8.99,
+          "w": 13.93,
+          "h": 6.55,
+          "fr": "CURSUS CANCELLARE MAXIMUS !!!",
+          "en": "CURSUS CANCELLARE MAXIMUS!!!"
+        },
+        {
+          "id": "ep34-p07-b02",
+          "x": 16.13,
+          "y": 26.3,
+          "w": 8.58,
+          "h": 2.21,
+          "fr": "Outch !",
+          "en": "Ouch!"
+        },
+        {
+          "id": "ep34-p07-b03",
+          "x": 52.62,
+          "y": 23.14,
+          "w": 12.37,
+          "h": 8.24,
+          "fr": "PAF !!",
+          "en": "PAF!!"
+        },
+        {
+          "id": "ep34-p07-b04",
+          "x": 99.0,
+          "y": 32.34,
+          "w": 2.0,
+          "h": 8.45,
+          "fr": "SHKLAK !",
+          "en": "SHKLAK!"
+        },
+        {
+          "id": "ep34-p07-b05",
+          "x": 3.5,
+          "y": 41.84,
+          "w": 18.72,
+          "h": 7.16,
+          "fr": "Même ton meilleur sort d'annulation n'a aucun effet sur moi !",
+          "en": "Even your best cancellation spell has no effect on me!"
+        },
+        {
+          "id": "ep34-p07-b06",
+          "x": 67.21,
+          "y": 67.82,
+          "w": 27.71,
+          "h": 7.21,
+          "fr": "Oh, mon sort d'annulation a très bien marché, sauf que ce n'était pas toi la cible.",
+          "en": "Oh, my cancellation spell worked just fine, but you weren't the target."
+        },
+        {
+          "id": "ep34-p07-b07",
+          "x": 17.1,
+          "y": 71.88,
+          "w": 17.96,
+          "h": 3.28,
+          "fr": "Abandonne, Pepper, et va t'en !",
+          "en": "Give up, Pepper, and go away!"
+        },
+        {
+          "id": "ep34-p07-b08",
+          "x": 43.84,
+          "y": 68.66,
+          "w": 20.48,
+          "h": 6.33,
+          "fr": "Ne m'oblige pas à te faire plus de mal !",
+          "en": "Stop making me hurt you!"
+        },
+        {
+          "id": "ep34-p07-b09",
+          "x": 60.62,
+          "y": 78.82,
+          "w": 6.65,
+          "h": 1.86,
+          "fr": "Hein ?",
+          "en": "Huh?"
+        },
+        {
+          "id": "ep34-p07-b10",
+          "x": 66.07,
+          "y": 80.38,
+          "w": 12.19,
+          "h": 3.64,
+          "fr": "Que veux-tu dire ?!",
+          "en": "What do you mean?!"
+        },
+        {
+          "id": "ep34-p07-b11",
+          "x": 24.29,
+          "y": 85.09,
+          "w": 9.22,
+          "h": 5.04,
+          "fr": "Pshh...",
+          "en": "Pshh..."
+        },
+        {
+          "id": "ep34-p07-b12",
+          "x": 70.74,
+          "y": 85.43,
+          "w": 9.22,
+          "h": 5.04,
+          "fr": "Pshh...",
+          "en": "Pshh..."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p08-b01",
+          "x": 8.04,
+          "y": 4.39,
+          "w": 5.67,
+          "h": 3.22,
+          "fr": "?!!",
+          "en": "?!!"
+        },
+        {
+          "id": "ep34-p08-b02",
+          "x": 30.16,
+          "y": 6.61,
+          "w": 16.65,
+          "h": 4.12,
+          "fr": "Ma cible, c'était elle !",
+          "en": "She was the target!"
+        },
+        {
+          "id": "ep34-p08-b03",
+          "x": 60.21,
+          "y": 4.69,
+          "w": 27.05,
+          "h": 7.04,
+          "fr": "J'ai simplement annulé son Sort de Jouvence, qui lui donne une apparence plus jeune.",
+          "en": "I just canceled her Glamour Spell which keeps her looking young."
+        },
+        {
+          "id": "ep34-p08-b04",
+          "x": 13.83,
+          "y": 52.77,
+          "w": 11.97,
+          "h": 4.88,
+          "fr": "Je l'ai remarqué dès mon arrivée.",
+          "en": "I noticed this spell as soon as I got here."
+        },
+        {
+          "id": "ep34-p08-b05",
+          "x": 71.3,
+          "y": 55.44,
+          "w": 23.94,
+          "h": 8.09,
+          "fr": "Et ça, ce n'est qu'un aperçu de ce que tu mérites pour avoir forcé Shichimi à se battre contre moi !",
+          "en": "So, I gave you a small token of what you deserve for making Shichimi fight me!"
+        },
+        {
+          "id": "ep34-p08-b06",
+          "x": 6.62,
+          "y": 71.57,
+          "w": 12.6,
+          "h": 2.59,
+          "fr": "INSOLENTE !",
+          "en": "INSOLENCE!"
+        },
+        {
+          "id": "ep34-p08-b07",
+          "x": 81.74,
+          "y": 71.48,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Estime-toi heureuse !",
+          "en": "Consider yourself lucky!"
+        },
+        {
+          "id": "ep34-p08-b08",
+          "x": 7.93,
+          "y": 82.4,
+          "w": 9.98,
+          "h": 5.42,
+          "fr": "et devant toute mon école !",
+          "en": "and in front of my whole school!"
+        },
+        {
+          "id": "ep34-p08-b09",
+          "x": 8.2,
+          "y": 76.98,
+          "w": 10.29,
+          "h": 4.22,
+          "fr": "Comment oses-tu,",
+          "en": "How dare you,"
+        },
+        {
+          "id": "ep34-p08-b10",
+          "x": 79.34,
+          "y": 76.77,
+          "w": 15.96,
+          "h": 6.49,
+          "fr": "Si j'avais plus de Réa, j'aurais été bien plus loin !",
+          "en": "If I had all of my Rea, I wouldn't have stopped there."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P09.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P09.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p09-b01",
+          "x": 23.6,
+          "y": 3.71,
+          "w": 19.95,
+          "h": 8.09,
+          "fr": "Je vois... tu as atteint le niveau de tes prédécesseurs bien plus tôt que je ne l'avais prévu...",
+          "en": "I see. You have reached the level of your predecessors much sooner than I anticipated..."
+        },
+        {
+          "id": "ep34-p09-b02",
+          "x": 64.21,
+          "y": 4.24,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Tes plans ?",
+          "en": "Your plans?"
+        },
+        {
+          "id": "ep34-p09-b03",
+          "x": 71.28,
+          "y": 5.7,
+          "w": 20.95,
+          "h": 6.49,
+          "fr": "Donc ce n'était qu'un test, et tout ça n'a aucun rapport avec mon retard ?",
+          "en": "So you were just testing me, and this had nothing to do with my being late?"
+        },
+        {
+          "id": "ep34-p09-b04",
+          "x": 4.82,
+          "y": 26.36,
+          "w": 14.52,
+          "h": 7.45,
+          "fr": "DRZOO !!",
+          "en": "DRZOW!!"
+        },
+        {
+          "id": "ep34-p09-b05",
+          "x": 42.42,
+          "y": 27.73,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "Cela précipite mes plans, mais c'est une bonne nouvelle.",
+          "en": "This accelerates my plans, but that is good news."
+        },
+        {
+          "id": "ep34-p09-b06",
+          "x": 31.37,
+          "y": 35.25,
+          "w": 27.05,
+          "h": 3.77,
+          "fr": "QU'EST-CE QUE VOUS REGARDEZ, VOUS AUTRES ?",
+          "en": "WHAT ARE YOU ALL STARING AT?!"
+        },
+        {
+          "id": "ep34-p09-b07",
+          "x": 80.86,
+          "y": 28.86,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "Tu es vraiment tordue !",
+          "en": "You really are twisted!"
+        },
+        {
+          "id": "ep34-p09-b08",
+          "x": 34.84,
+          "y": 39.59,
+          "w": 32.48,
+          "h": 5.15,
+          "fr": "JE VIENS DE ME FAIRE ATTAQUER, ET VOUS RESTEZ PLANTÉS LÀ ?! ATTRAPEZ-LA !!!",
+          "en": "I WAS JUST ATTACKED, AND YOU DO NOTHING BUT STAND THERE?! GET HER!!!"
+        },
+        {
+          "id": "ep34-p09-b09",
+          "x": 10.2,
+          "y": 45.36,
+          "w": 4.99,
+          "h": 1.67,
+          "fr": "Ha...",
+          "en": "tee..."
+        },
+        {
+          "id": "ep34-p09-b10",
+          "x": 11.69,
+          "y": 47.54,
+          "w": 2.99,
+          "h": 1.67,
+          "fr": "ha.",
+          "en": "hee."
+        },
+        {
+          "id": "ep34-p09-b11",
+          "x": 7.0,
+          "y": 62.37,
+          "w": 12.88,
+          "h": 4.02,
+          "fr": "JE LA VEUX VIVANTE !",
+          "en": "I WANT HER ALIVE!"
+        },
+        {
+          "id": "ep34-p09-b12",
+          "x": 38.25,
+          "y": 62.44,
+          "w": 16.96,
+          "h": 2.33,
+          "fr": "ATTRAPEZ-LA !!!",
+          "en": "GET HER!!!"
+        },
+        {
+          "id": "ep34-p09-b13",
+          "x": 67.76,
+          "y": 63.51,
+          "w": 23.94,
+          "h": 6.49,
+          "fr": "Désolée, Carrot, mais on va devoir partir d'ici en hypervitesse une fois de plus.",
+          "en": "I'm sorry, Carrot, but we'll have to take off at hyperspeed again."
+        },
+        {
+          "id": "ep34-p09-b14",
+          "x": 41.48,
+          "y": 70.1,
+          "w": 10.97,
+          "h": 6.49,
+          "fr": "Shichimi, on en reparlera plus tard !",
+          "en": "Shichimi, we'll have to talk about this later!"
+        },
+        {
+          "id": "ep34-p09-b15",
+          "x": 72.62,
+          "y": 70.93,
+          "w": 13.97,
+          "h": 1.67,
+          "fr": "Accroche-toi !",
+          "en": "Hold on tight!"
+        },
+        {
+          "id": "ep34-p09-b16",
+          "x": 67.27,
+          "y": 81.39,
+          "w": 3.29,
+          "h": 3.09,
+          "fr": "Tap !",
+          "en": "Tap!"
+        },
+        {
+          "id": "ep34-p09-b17",
+          "x": 67.47,
+          "y": 82.87,
+          "w": 3.76,
+          "h": 3.53,
+          "fr": "Tap !",
+          "en": "Tap!"
+        },
+        {
+          "id": "ep34-p09-b18",
+          "x": 74.75,
+          "y": 83.6,
+          "w": 18.74,
+          "h": 8.17,
+          "fr": "ZiiooOO !!",
+          "en": "ZiiooOO!!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E34P10.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep34_The-Knighting-of-Shichimi/low-res/en_Pepper-and-Carrot_by-David-Revoy_E34P10.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep34-p10-b01",
+          "x": 18.18,
+          "y": 0.0,
+          "w": 18.37,
+          "h": 4.26,
+          "fr": "ziooOOOO !",
+          "en": "ziooOOOO!"
+        },
+        {
+          "id": "ep34-p10-b02",
+          "x": 46.23,
+          "y": 3.95,
+          "w": 18.94,
+          "h": 2.08,
+          "fr": "ATTRAPEZ-LA !!!",
+          "en": "GET HER!!!"
+        },
+        {
+          "id": "ep34-p10-b03",
+          "x": 76.33,
+          "y": 6.13,
+          "w": 3.99,
+          "h": 1.67,
+          "fr": "Zut.",
+          "en": "Oh dear."
+        },
+        {
+          "id": "ep34-p10-b04",
+          "x": 8.29,
+          "y": 25.56,
+          "w": 10.35,
+          "h": 9.32,
+          "fr": "?!",
+          "en": "?!"
+        },
+        {
+          "id": "ep34-p10-b05",
+          "x": 17.65,
+          "y": 36.21,
+          "w": 29.65,
+          "h": 1.91,
+          "fr": "Pepper, prends mon balai !",
+          "en": "Pepper, take my broom!"
+        },
+        {
+          "id": "ep34-p10-b06",
+          "x": 37.79,
+          "y": 41.27,
+          "w": 9.2,
+          "h": 4.01,
+          "fr": "Fizzz !",
+          "en": "Fizzz!"
+        },
+        {
+          "id": "ep34-p10-b07",
+          "x": 74.39,
+          "y": 41.37,
+          "w": 4.92,
+          "h": 2.96,
+          "fr": "Toc !",
+          "en": "Toc!"
+        },
+        {
+          "id": "ep34-p10-b08",
+          "x": 75.76,
+          "y": 36.52,
+          "w": 12.95,
+          "h": 1.97,
+          "fr": "Oh, super !",
+          "en": "Oh wow!"
+        },
+        {
+          "id": "ep34-p10-b09",
+          "x": 81.11,
+          "y": 38.6,
+          "w": 7.98,
+          "h": 3.28,
+          "fr": "Merci, Safran !",
+          "en": "Thank you, Saffron!"
+        },
+        {
+          "id": "ep34-p10-b10",
+          "x": 85.86,
+          "y": 97.43,
+          "w": 10.66,
+          "h": 1.91,
+          "fr": "À SUIVRE...",
+          "en": "TO BE CONTINUED..."
+        }
+      ]
+    }
+  ]
+}

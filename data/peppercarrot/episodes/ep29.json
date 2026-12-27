@@ -1,0 +1,714 @@
+{
+  "id": "ep29",
+  "number": 29,
+  "slug": "ep29_Destroyer-of-Worlds",
+  "titleFr": "Le Destructeur de Mondes",
+  "titleEn": "Destroyer of Worlds",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E29.jpg",
+  "pageCount": 8,
+  "bubbleCount": 70,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E29P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/en_Pepper-and-Carrot_by-David-Revoy_E29P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep29-p01-b01",
+          "x": 8.49,
+          "y": 5.03,
+          "w": 14.96,
+          "h": 4.75,
+          "fr": "Au même moment, dans une autre dimension…",
+          "en": "Meanwhile, in another dimension…"
+        },
+        {
+          "id": "ep29-p01-b02",
+          "x": 29.67,
+          "y": 22.27,
+          "w": 26.71,
+          "h": 3.84,
+          "fr": "…Enfin !",
+          "en": "At last!"
+        },
+        {
+          "id": "ep29-p01-b03",
+          "x": 33.98,
+          "y": 24.87,
+          "w": 26.71,
+          "h": 6.8,
+          "fr": "Un déchirement interdimensionnel !",
+          "en": "An interdimensional rupture!"
+        },
+        {
+          "id": "ep29-p01-b04",
+          "x": 57.19,
+          "y": 43.99,
+          "w": 26.71,
+          "h": 10.52,
+          "fr": "Sans doute causé par un alignement d'astre ou un grand événement !",
+          "en": "Probably caused by some major cosmic event!"
+        },
+        {
+          "id": "ep29-p01-b05",
+          "x": 0.0,
+          "y": 67.45,
+          "w": 26.71,
+          "h": 10.52,
+          "fr": "Grandis… Grandis, petite faille !",
+          "en": "Grow! Grow, small breach!"
+        },
+        {
+          "id": "ep29-p01-b06",
+          "x": 14.22,
+          "y": 67.49,
+          "w": 27.31,
+          "h": 13.8,
+          "fr": "Et dévoile-moi ce nouveau monde à ASSERVIR ET DOMINER !",
+          "en": "And unveil this new world to ENSLAVE and DOMINATE!"
+        },
+        {
+          "id": "ep29-p01-b07",
+          "x": 38.43,
+          "y": 69.67,
+          "w": 27.31,
+          "h": 3.84,
+          "fr": "Oh oh…",
+          "en": "Oh my…"
+        },
+        {
+          "id": "ep29-p01-b08",
+          "x": 40.74,
+          "y": 91.52,
+          "w": 27.31,
+          "h": 6.8,
+          "fr": "Voilà quelque chose de bien intéressant.",
+          "en": "Now that's interesting."
+        },
+        {
+          "id": "ep29-p01-b09",
+          "x": 70.56,
+          "y": 87.77,
+          "w": 27.31,
+          "h": 12.23,
+          "fr": "On peut même dire que c'est mon jour de chance…",
+          "en": "This must be my lucky day…"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E29P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/en_Pepper-and-Carrot_by-David-Revoy_E29P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep29-p02-b01",
+          "x": 0.2,
+          "y": 7.42,
+          "w": 27.31,
+          "h": 13.8,
+          "fr": "Une dimension peuplée de créatures intelligentes !",
+          "en": "A dimension inhabited by intelligent creatures!"
+        },
+        {
+          "id": "ep29-p02-b02",
+          "x": 1.15,
+          "y": 20.71,
+          "w": 27.31,
+          "h": 6.8,
+          "fr": "Grandis, petite faille !",
+          "en": "Faster, small breach!"
+        },
+        {
+          "id": "ep29-p02-b03",
+          "x": 0.73,
+          "y": 34.33,
+          "w": 27.31,
+          "h": 9.76,
+          "fr": "Gŗandis… Mouhaha hahaha !",
+          "en": "Grow! Muhaha hahaha!"
+        },
+        {
+          "id": "ep29-p02-b04",
+          "x": 16.66,
+          "y": 57.5,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Pfiou !",
+          "en": "Phew!"
+        },
+        {
+          "id": "ep29-p02-b05",
+          "x": 20.58,
+          "y": 60.13,
+          "w": 10.97,
+          "h": 4.75,
+          "fr": "Mais quelle soirée mes amies !",
+          "en": "What a great party, my friends!"
+        },
+        {
+          "id": "ep29-p02-b06",
+          "x": 6.83,
+          "y": 85.22,
+          "w": 22.94,
+          "h": 9.38,
+          "fr": "Pepper, j'étais justement en train de réaliser avec Safran qu'on avait aucune idée de comment fonctionnait ta magie, Chaosah.",
+          "en": "Hey Pepper, Saffron and I just realised we have no clue how your Chaosah magic works."
+        },
+        {
+          "id": "ep29-p02-b07",
+          "x": 72.39,
+          "y": 87.01,
+          "w": 21.95,
+          "h": 4.75,
+          "fr": "C'est bien mystérieux, tu pourrais nous en dire un peu plus ?",
+          "en": "It's quite the mystery. Would you tell us more about it?"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E29P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/en_Pepper-and-Carrot_by-David-Revoy_E29P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep29-p03-b01",
+          "x": 7.57,
+          "y": 4.03,
+          "w": 17.96,
+          "h": 3.21,
+          "fr": "Haha, ça va être un peu compliqué !",
+          "en": "Haha, it's a little difficult to explain."
+        },
+        {
+          "id": "ep29-p03-b02",
+          "x": 69.38,
+          "y": 4.58,
+          "w": 25.94,
+          "h": 7.84,
+          "fr": "Mais bon, on peut dire que c'est essentiellement basé sur la compréhension des lois derrière tous les systèmes chaotiques…",
+          "en": "Well, you could say that it's based on the understanding of the underlying laws of chaotic systems…"
+        },
+        {
+          "id": "ep29-p03-b03",
+          "x": 76.69,
+          "y": 13.46,
+          "w": 16.96,
+          "h": 3.21,
+          "fr": "… des plus petits aux plus grands.",
+          "en": "…from the smallest to the largest."
+        },
+        {
+          "id": "ep29-p03-b04",
+          "x": 61.94,
+          "y": 34.91,
+          "w": 3.32,
+          "h": 2.27,
+          "fr": "GRAT",
+          "en": "SCRATCH"
+        },
+        {
+          "id": "ep29-p03-b05",
+          "x": 71.5,
+          "y": 30.35,
+          "w": 15.96,
+          "h": 6.29,
+          "fr": "Rhôô ! Attendez, je vais vous faire un exemple tout simple.",
+          "en": "Hold on, let me show you a simple example."
+        },
+        {
+          "id": "ep29-p03-b06",
+          "x": 61.98,
+          "y": 36.44,
+          "w": 2.97,
+          "h": 1.52,
+          "fr": "GRAT",
+          "en": "SCRATCH"
+        },
+        {
+          "id": "ep29-p03-b07",
+          "x": 4.81,
+          "y": 46.7,
+          "w": 20.95,
+          "h": 4.75,
+          "fr": "C'est certain que dit comme ça, c'est tout de suite plus clair…",
+          "en": "Well, that certainly clears things up."
+        },
+        {
+          "id": "ep29-p03-b08",
+          "x": 20.42,
+          "y": 56.23,
+          "w": 27.93,
+          "h": 4.75,
+          "fr": "Laissez-moi juste une minute avec un peu de bon sens de Chaosah…",
+          "en": "Just give me a second with some good old Chaosah wisdom…"
+        },
+        {
+          "id": "ep29-p03-b09",
+          "x": 55.47,
+          "y": 56.51,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Trouvé !",
+          "en": "Gotcha!"
+        },
+        {
+          "id": "ep29-p03-b10",
+          "x": 6.64,
+          "y": 81.86,
+          "w": 23.94,
+          "h": 4.75,
+          "fr": "Regardez ce pic à boulettes qui était coincé entre deux pavés.",
+          "en": "See this skewer that was stuck between those cobblestones?"
+        },
+        {
+          "id": "ep29-p03-b11",
+          "x": 67.12,
+          "y": 82.35,
+          "w": 28.93,
+          "h": 7.84,
+          "fr": "Un petit changement positif dans le grand système chaotique de l'existence, qui peut avoir d'énormes conséquences.",
+          "en": "A small, positive change in the grand chaotic system of existence can have tremendous consequences."
+        },
+        {
+          "id": "ep29-p03-b12",
+          "x": 6.54,
+          "y": 87.79,
+          "w": 24.94,
+          "h": 7.84,
+          "fr": "Le fait de l'avoir trouvé et ramassé évitera certainement à quelqu'un de se le prendre dans les pieds.",
+          "en": "By picking this up I've surely prevented someone from stepping on it."
+        },
+        {
+          "id": "ep29-p03-b13",
+          "x": 69.4,
+          "y": 91.67,
+          "w": 24.44,
+          "h": 2.27,
+          "fr": "C'est ça Chaosah !",
+          "en": "That's what Chaosah is all about!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E29P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/en_Pepper-and-Carrot_by-David-Revoy_E29P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep29-p04-b01",
+          "x": 6.06,
+          "y": 7.14,
+          "w": 8.28,
+          "h": 1.5,
+          "fr": "Oh beurk !",
+          "en": "Oh yuck!"
+        },
+        {
+          "id": "ep29-p04-b02",
+          "x": 16.34,
+          "y": 4.71,
+          "w": 10.76,
+          "h": 6.5,
+          "fr": "Pouah ! Ce truc était dans la bouche de quelqu'un !",
+          "en": "Ewwww! That thing was in someone's mouth!"
+        },
+        {
+          "id": "ep29-p04-b03",
+          "x": 28.47,
+          "y": 4.57,
+          "w": 14.96,
+          "h": 6.29,
+          "fr": "Haha ! Impressionnant comme toujours, Pepper !",
+          "en": "Ha ha! Impressive as always, Pepper!"
+        },
+        {
+          "id": "ep29-p04-b04",
+          "x": 69.5,
+          "y": 4.25,
+          "w": 22.94,
+          "h": 3.21,
+          "fr": "Bon, merci Pepper pour cette… « explication ».",
+          "en": "Alright Pepper, thanks for this… “explanation”."
+        },
+        {
+          "id": "ep29-p04-b05",
+          "x": 66.67,
+          "y": 24.61,
+          "w": 16.96,
+          "h": 4.75,
+          "fr": "Il est temps d'aller dormir vous croyez pas ?",
+          "en": "It's time to go to sleep now, isn't it?"
+        },
+        {
+          "id": "ep29-p04-b06",
+          "x": 82.66,
+          "y": 26.18,
+          "w": 12.41,
+          "h": 3.94,
+          "fr": "Et de se laver les mains pour certaines.",
+          "en": "And for someone to wash their hands."
+        },
+        {
+          "id": "ep29-p04-b07",
+          "x": 37.82,
+          "y": 34.4,
+          "w": 13.97,
+          "h": 3.21,
+          "fr": "Eh ! Mais attendez-moi !",
+          "en": "Hey! Wait up!"
+        },
+        {
+          "id": "ep29-p04-b08",
+          "x": 74.53,
+          "y": 39.61,
+          "w": 6.3,
+          "h": 4.62,
+          "fr": "Poc !",
+          "en": "Flick!"
+        },
+        {
+          "id": "ep29-p04-b09",
+          "x": 47.73,
+          "y": 66.22,
+          "w": 9.4,
+          "h": 10.22,
+          "fr": "PAF !",
+          "en": "POW!"
+        },
+        {
+          "id": "ep29-p04-b10",
+          "x": 75.35,
+          "y": 64.9,
+          "w": 3.08,
+          "h": 2.56,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep29-p04-b11",
+          "x": 17.96,
+          "y": 74.94,
+          "w": 5.16,
+          "h": 3.67,
+          "fr": "Poc !",
+          "en": "Tuck!"
+        },
+        {
+          "id": "ep29-p04-b12",
+          "x": 24.9,
+          "y": 74.66,
+          "w": 5.16,
+          "h": 3.67,
+          "fr": "Poc !",
+          "en": "Tuck!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E29P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/en_Pepper-and-Carrot_by-David-Revoy_E29P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep29-p05-b01",
+          "x": 12.13,
+          "y": 6.75,
+          "w": 5.5,
+          "h": 4.06,
+          "fr": "Ssss !",
+          "en": "Ssss!"
+        },
+        {
+          "id": "ep29-p05-b02",
+          "x": 47.02,
+          "y": 14.84,
+          "w": 6.3,
+          "h": 4.62,
+          "fr": "Poc !",
+          "en": "Poof!"
+        },
+        {
+          "id": "ep29-p05-b03",
+          "x": 19.25,
+          "y": 59.05,
+          "w": 4.36,
+          "h": 2.04,
+          "fr": "Toc !",
+          "en": "Tock!"
+        },
+        {
+          "id": "ep29-p05-b04",
+          "x": 45.0,
+          "y": 77.93,
+          "w": 11.5,
+          "h": 8.81,
+          "fr": "CLING !",
+          "en": "CRASH!"
+        },
+        {
+          "id": "ep29-p05-b05",
+          "x": 84.04,
+          "y": 81.04,
+          "w": 6.86,
+          "h": 3.16,
+          "fr": "Frrfrf…",
+          "en": "Shrroof…"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E29P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/en_Pepper-and-Carrot_by-David-Revoy_E29P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep29-p06-b01",
+          "x": 14.8,
+          "y": 8.72,
+          "w": 15.72,
+          "h": 2.23,
+          "fr": "FEUX D'ARTIFICE",
+          "en": "STORAGE"
+        },
+        {
+          "id": "ep29-p06-b02",
+          "x": 18.32,
+          "y": 4.79,
+          "w": 8.45,
+          "h": 2.18,
+          "fr": "ENTREPÔT",
+          "en": "FIREWORKS"
+        },
+        {
+          "id": "ep29-p06-b03",
+          "x": 53.34,
+          "y": 10.27,
+          "w": 6.83,
+          "h": 4.67,
+          "fr": "Frr !!",
+          "en": "Shrr!!"
+        },
+        {
+          "id": "ep29-p06-b04",
+          "x": 77.21,
+          "y": 18.76,
+          "w": 17.26,
+          "h": 14.69,
+          "fr": "BOUM !",
+          "en": "BOOM!"
+        },
+        {
+          "id": "ep29-p06-b05",
+          "x": 16.1,
+          "y": 22.15,
+          "w": 10.99,
+          "h": 7.24,
+          "fr": "FrrOuf !!",
+          "en": "ShrrOof!!"
+        },
+        {
+          "id": "ep29-p06-b06",
+          "x": 1.66,
+          "y": 43.84,
+          "w": 27.31,
+          "h": 6.8,
+          "fr": "MouhahaHAHA ! Enfin !",
+          "en": "MuhahaHAHA! Finally!"
+        },
+        {
+          "id": "ep29-p06-b07",
+          "x": 59.49,
+          "y": 44.46,
+          "w": 34.52,
+          "h": 5.39,
+          "fr": "À L'ATTAQUE !!!",
+          "en": "ATTACK!!!"
+        },
+        {
+          "id": "ep29-p06-b08",
+          "x": 0.0,
+          "y": 66.56,
+          "w": 45.21,
+          "h": 5.82,
+          "fr": "!?",
+          "en": "!?"
+        },
+        {
+          "id": "ep29-p06-b09",
+          "x": 68.32,
+          "y": 67.1,
+          "w": 16.91,
+          "h": 5.02,
+          "fr": "Zwiff !!",
+          "en": "Fizzz!!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E29P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/en_Pepper-and-Carrot_by-David-Revoy_E29P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep29-p07-b01",
+          "x": 9.55,
+          "y": 33.85,
+          "w": 13.3,
+          "h": 12.2,
+          "fr": "BOUM!",
+          "en": "BOOM!"
+        },
+        {
+          "id": "ep29-p07-b02",
+          "x": 13.4,
+          "y": 31.05,
+          "w": 7.88,
+          "h": 8.13,
+          "fr": "PAF !",
+          "en": "CRACK!"
+        },
+        {
+          "id": "ep29-p07-b03",
+          "x": 12.2,
+          "y": 40.08,
+          "w": 8.52,
+          "h": 6.79,
+          "fr": "BoUM !",
+          "en": "BoOM!"
+        },
+        {
+          "id": "ep29-p07-b04",
+          "x": 14.59,
+          "y": 41.12,
+          "w": 10.43,
+          "h": 7.29,
+          "fr": "Zwiff !!",
+          "en": "Fizzz!!"
+        },
+        {
+          "id": "ep29-p07-b05",
+          "x": 9.22,
+          "y": 47.02,
+          "w": 11.74,
+          "h": 4.68,
+          "fr": "PoUF !",
+          "en": "PoOF!"
+        },
+        {
+          "id": "ep29-p07-b06",
+          "x": 12.74,
+          "y": 62.06,
+          "w": 14.96,
+          "h": 3.21,
+          "fr": "T'inquiète pas, Carrot.",
+          "en": "Don't worry, Carrot."
+        },
+        {
+          "id": "ep29-p07-b07",
+          "x": 27.06,
+          "y": 62.01,
+          "w": 17.96,
+          "h": 4.75,
+          "fr": "Ça doit juste être des gens qui font encore la fête…",
+          "en": "That's probably just some people still partying."
+        },
+        {
+          "id": "ep29-p07-b08",
+          "x": 26.5,
+          "y": 83.93,
+          "w": 8.98,
+          "h": 3.21,
+          "fr": "Allez, au dodo !",
+          "en": "Alright, sleep tight!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E29P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep29_Destroyer-of-Worlds/low-res/en_Pepper-and-Carrot_by-David-Revoy_E29P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep29-p08-b01",
+          "x": 4.63,
+          "y": 35.0,
+          "w": 29.93,
+          "h": 6.29,
+          "fr": "Vraiment ?… Elle aurait réussi une réaction en chaîne de si grande échelle sans même s'en rendre compte ?",
+          "en": "Really? She managed to set off such a large-scale chain reaction, without even realizing it?"
+        },
+        {
+          "id": "ep29-p08-b02",
+          "x": 52.77,
+          "y": 35.1,
+          "w": 10.97,
+          "h": 3.21,
+          "fr": "Aucun doute là-dessus.",
+          "en": "No doubt about it."
+        },
+        {
+          "id": "ep29-p08-b03",
+          "x": 71.51,
+          "y": 34.54,
+          "w": 19.95,
+          "h": 4.75,
+          "fr": "Mesdames, je crois que notre Pepper est enfin prête !",
+          "en": "Ladies, I think this Pepper of ours is finally ready!"
+        },
+        {
+          "id": "ep29-p08-b04",
+          "x": 35.66,
+          "y": 62.21,
+          "w": 10.46,
+          "h": 3.65,
+          "fr": "Pchhh !!",
+          "en": "Fshhhh!!"
+        },
+        {
+          "id": "ep29-p08-b05",
+          "x": 57.73,
+          "y": 67.49,
+          "w": 27.31,
+          "h": 5.41,
+          "fr": "...",
+          "en": "..."
+        },
+        {
+          "id": "ep29-p08-b06",
+          "x": 75.95,
+          "y": 85.65,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "Plop !",
+          "en": "Fwip!"
+        },
+        {
+          "id": "ep29-p08-b07",
+          "x": 31.35,
+          "y": 97.39,
+          "w": 37.17,
+          "h": 1.69,
+          "fr": "- TRILOGIE DU SACRE DE CORIANDRE, FIN -",
+          "en": "- THE CORONATION OF CORIANDER TRILOGY, THE END -"
+        }
+      ]
+    }
+  ]
+}

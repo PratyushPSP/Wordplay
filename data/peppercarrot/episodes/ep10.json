@@ -1,0 +1,71 @@
+{
+  "id": "ep10",
+  "number": 10,
+  "slug": "ep10_Summer-Special",
+  "titleFr": "Spécial été",
+  "titleEn": "Summer Special",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E10.jpg",
+  "pageCount": 5,
+  "bubbleCount": 2,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E10P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/en_Pepper-and-Carrot_by-David-Revoy_E10P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E10P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/en_Pepper-and-Carrot_by-David-Revoy_E10P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E10P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/en_Pepper-and-Carrot_by-David-Revoy_E10P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E10P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/en_Pepper-and-Carrot_by-David-Revoy_E10P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E10P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep10_Summer-Special/low-res/en_Pepper-and-Carrot_by-David-Revoy_E10P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep10-p05-b01",
+          "x": 33.09,
+          "y": 97.14,
+          "w": 31.08,
+          "h": 2.86,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        },
+        {
+          "id": "ep10-p05-b02",
+          "x": 43.86,
+          "y": 95.82,
+          "w": 51.73,
+          "h": 1.5,
+          "fr": "08/2015 - Dessin & Scénario : David Revoy",
+          "en": "08/2015 - Art & Scenario: David Revoy - Translation: Alex Gryson"
+        }
+      ]
+    }
+  ]
+}

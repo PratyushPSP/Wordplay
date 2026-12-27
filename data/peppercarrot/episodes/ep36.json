@@ -1,0 +1,1956 @@
+{
+  "id": "ep36",
+  "number": 36,
+  "slug": "ep36_The-Surprise-Attack",
+  "titleFr": "L'attaque Surprise",
+  "titleEn": "The Surprise Attack",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36.jpg",
+  "pageCount": 15,
+  "bubbleCount": 201,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p01-b01",
+          "x": 41.0,
+          "y": 56.53,
+          "w": 16.96,
+          "h": 3.28,
+          "fr": "Mais de qui tu te moques ?!",
+          "en": "You can't be serious!"
+        },
+        {
+          "id": "ep36-p01-b02",
+          "x": 41.06,
+          "y": 54.0,
+          "w": 14.26,
+          "h": 1.67,
+          "fr": "DES EXCUSES ?!",
+          "en": "AN APOLOGY?"
+        },
+        {
+          "id": "ep36-p01-b03",
+          "x": 41.71,
+          "y": 72.14,
+          "w": 15.83,
+          "h": 4.88,
+          "fr": "JETEZ-MOI ÇA EN PRISON TOUT DE SUITE !",
+          "en": "THROW THIS FOOL IN JAIL!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p02-b01",
+          "x": 22.18,
+          "y": 62.51,
+          "w": 13.35,
+          "h": 4.79,
+          "fr": "Pschh...",
+          "en": "Fschh..."
+        },
+        {
+          "id": "ep36-p02-b02",
+          "x": 77.75,
+          "y": 64.85,
+          "w": 16.96,
+          "h": 3.28,
+          "fr": "Fichue prison magique ! Grrrr !",
+          "en": "Damn magical prison! Grrrr!"
+        },
+        {
+          "id": "ep36-p02-b03",
+          "x": 78.03,
+          "y": 82.65,
+          "w": 7.93,
+          "h": 4.18,
+          "fr": "CLING !",
+          "en": "CLANG!"
+        },
+        {
+          "id": "ep36-p02-b04",
+          "x": 58.1,
+          "y": 89.89,
+          "w": 5.96,
+          "h": 2.0,
+          "fr": "Zut !",
+          "en": "Darn!"
+        },
+        {
+          "id": "ep36-p02-b05",
+          "x": 60.35,
+          "y": 91.73,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Je ne peux rien faire ici !",
+          "en": "I can't do anything in here!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p03-b01",
+          "x": 20.66,
+          "y": 7.47,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "Mais qu'est-ce que j'ai pu être naïve !",
+          "en": "How could I be so naive!"
+        },
+        {
+          "id": "ep36-p03-b02",
+          "x": 65.71,
+          "y": 11.81,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Fais moins de bruit.",
+          "en": "Keep it down."
+        },
+        {
+          "id": "ep36-p03-b03",
+          "x": 66.86,
+          "y": 6.72,
+          "w": 7.98,
+          "h": 3.28,
+          "fr": "Chhhhh Pepper !",
+          "en": "Shhhhh, Pepper!"
+        },
+        {
+          "id": "ep36-p03-b04",
+          "x": 42.99,
+          "y": 38.06,
+          "w": 14.63,
+          "h": 2.04,
+          "fr": "Qui va là ?!",
+          "en": "Who's there?!"
+        },
+        {
+          "id": "ep36-p03-b05",
+          "x": 6.62,
+          "y": 64.17,
+          "w": 20.95,
+          "h": 1.67,
+          "fr": "Chhhhh ! J't'ai dit !",
+          "en": "Shhhhh! Quiet already!"
+        },
+        {
+          "id": "ep36-p03-b06",
+          "x": 21.97,
+          "y": 67.35,
+          "w": 8.98,
+          "h": 1.67,
+          "fr": "Approche.",
+          "en": "Over here."
+        },
+        {
+          "id": "ep36-p03-b07",
+          "x": 78.07,
+          "y": 63.01,
+          "w": 12.78,
+          "h": 6.26,
+          "fr": "Dzii...",
+          "en": "Kshiii..."
+        },
+        {
+          "id": "ep36-p03-b08",
+          "x": 34.34,
+          "y": 68.19,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Je suis venue te libérer.",
+          "en": "I'm here to get you out."
+        },
+        {
+          "id": "ep36-p03-b09",
+          "x": 59.57,
+          "y": 86.65,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Shichimi ?",
+          "en": "Shichimi?"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p04-b01",
+          "x": 5.8,
+          "y": 3.93,
+          "w": 16.96,
+          "h": 6.49,
+          "fr": "Je suis... je suis désolée pour ce qui s'est passé...",
+          "en": "I... I am sorry for what happened..."
+        },
+        {
+          "id": "ep36-p04-b02",
+          "x": 65.24,
+          "y": 4.63,
+          "w": 12.97,
+          "h": 4.88,
+          "fr": "Ne t'inquiète pas, j'avais compris.",
+          "en": "Don't worry – I know."
+        },
+        {
+          "id": "ep36-p04-b03",
+          "x": 5.4,
+          "y": 27.48,
+          "w": 11.97,
+          "h": 4.88,
+          "fr": "... tu sais, pour notre combat.",
+          "en": "...you know, with our fight."
+        },
+        {
+          "id": "ep36-p04-b04",
+          "x": 18.55,
+          "y": 31.2,
+          "w": 8.98,
+          "h": 3.28,
+          "fr": "Je devais le faire.",
+          "en": "I had to do it."
+        },
+        {
+          "id": "ep36-p04-b05",
+          "x": 18.65,
+          "y": 29.0,
+          "w": 4.99,
+          "h": 1.67,
+          "fr": "Je...",
+          "en": "I..."
+        },
+        {
+          "id": "ep36-p04-b06",
+          "x": 65.4,
+          "y": 30.67,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Merci d'être venue.",
+          "en": "Thanks for coming."
+        },
+        {
+          "id": "ep36-p04-b07",
+          "x": 42.54,
+          "y": 49.83,
+          "w": 30.93,
+          "h": 4.88,
+          "fr": "Cette cellule magique est vraiment puissante, ils ont mis le paquet pour toi.",
+          "en": "This magical cell is really strong – they've gone all out for you!"
+        },
+        {
+          "id": "ep36-p04-b08",
+          "x": 43.12,
+          "y": 56.84,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Ha, ha !",
+          "en": "Ha ha!"
+        },
+        {
+          "id": "ep36-p04-b09",
+          "x": 53.09,
+          "y": 57.27,
+          "w": 12.89,
+          "h": 4.51,
+          "fr": "Moins fort, tu vas nous faire repérer.",
+          "en": "Keep it down, they'll hear us."
+        },
+        {
+          "id": "ep36-p04-b10",
+          "x": 68.69,
+          "y": 72.21,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "LAP",
+          "en": "LAP"
+        },
+        {
+          "id": "ep36-p04-b11",
+          "x": 70.04,
+          "y": 72.97,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "LAP",
+          "en": "LAP"
+        },
+        {
+          "id": "ep36-p04-b12",
+          "x": 70.77,
+          "y": 73.95,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "LAP",
+          "en": "LAP"
+        },
+        {
+          "id": "ep36-p04-b13",
+          "x": 7.95,
+          "y": 81.55,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Tu sais,",
+          "en": "You know,"
+        },
+        {
+          "id": "ep36-p04-b14",
+          "x": 12.24,
+          "y": 83.73,
+          "w": 28.93,
+          "h": 6.49,
+          "fr": "je suis aussi là car, juste après la cérémonie, j'ai pu intégrer le cercle de confiance de Wasabi.",
+          "en": "another reason I came is that I was admitted into Wasabi's inner circle right after the ceremony."
+        },
+        {
+          "id": "ep36-p04-b15",
+          "x": 37.77,
+          "y": 89.3,
+          "w": 18.95,
+          "h": 3.28,
+          "fr": "Et ainsi, connaître ses plans...",
+          "en": "And I learned of her plans..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p05-b01",
+          "x": 4.91,
+          "y": 11.98,
+          "w": 23.94,
+          "h": 6.49,
+          "fr": "Wasabi veut dominer, purement et simplement, toutes les autres écoles de magie...",
+          "en": "Wasabi wants to dominate all other schools of magic, pure and simple..."
+        },
+        {
+          "id": "ep36-p05-b02",
+          "x": 5.45,
+          "y": 7.29,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "C'est terrible, Pepper.",
+          "en": "It's awful, Pepper."
+        },
+        {
+          "id": "ep36-p05-b03",
+          "x": 54.62,
+          "y": 4.51,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Oh non !",
+          "en": "Oh, no!"
+        },
+        {
+          "id": "ep36-p05-b04",
+          "x": 56.64,
+          "y": 8.36,
+          "w": 15.96,
+          "h": 1.67,
+          "fr": "Et son royaume !",
+          "en": "And her kingdom!"
+        },
+        {
+          "id": "ep36-p05-b05",
+          "x": 59.05,
+          "y": 6.28,
+          "w": 10.57,
+          "h": 1.77,
+          "fr": "Coriandre.",
+          "en": "Coriander!"
+        },
+        {
+          "id": "ep36-p05-b06",
+          "x": 3.95,
+          "y": 20.28,
+          "w": 27.93,
+          "h": 4.88,
+          "fr": "Elle partira demain à l'aube avec une armée de sorcières pour Qualicity...",
+          "en": "She will leave at dawn with an army of witches for Qualicity..."
+        },
+        {
+          "id": "ep36-p05-b07",
+          "x": 49.31,
+          "y": 22.83,
+          "w": 21.95,
+          "h": 3.28,
+          "fr": "Nous devons la prévenir au plus vite.",
+          "en": "We must warn her at once!"
+        },
+        {
+          "id": "ep36-p05-b08",
+          "x": 50.84,
+          "y": 20.21,
+          "w": 20.95,
+          "h": 1.67,
+          "fr": "Et la magie Zombiah !",
+          "en": "And Zombiah magic!"
+        },
+        {
+          "id": "ep36-p05-b09",
+          "x": 68.25,
+          "y": 24.42,
+          "w": 27.93,
+          "h": 4.88,
+          "fr": "Une pilote et un dragon nous attendent sur la plateforme afin de partir d'ici.",
+          "en": "A pilot and dragon await us on the platform, to get us out of here."
+        },
+        {
+          "id": "ep36-p05-b10",
+          "x": 8.6,
+          "y": 33.09,
+          "w": 18.62,
+          "h": 3.06,
+          "fr": "Ça y est, la serrure a fini par céder !",
+          "en": "That's it, the lock finally gave way!"
+        },
+        {
+          "id": "ep36-p05-b11",
+          "x": 29.17,
+          "y": 33.04,
+          "w": 6.52,
+          "h": 1.56,
+          "fr": "Bravo !",
+          "en": "Bravo!"
+        },
+        {
+          "id": "ep36-p05-b12",
+          "x": 34.69,
+          "y": 34.16,
+          "w": 14.9,
+          "h": 4.56,
+          "fr": "Je file chercher Carrot et mon chapeau.",
+          "en": "I'll get Carrot and my hat."
+        },
+        {
+          "id": "ep36-p05-b13",
+          "x": 54.09,
+          "y": 29.91,
+          "w": 16.3,
+          "h": 13.74,
+          "fr": "scouiiik",
+          "en": "squeak!"
+        },
+        {
+          "id": "ep36-p05-b14",
+          "x": 78.95,
+          "y": 33.26,
+          "w": 18.44,
+          "h": 12.07,
+          "fr": "KKKKSSS !",
+          "en": "HISSSS!"
+        },
+        {
+          "id": "ep36-p05-b15",
+          "x": 85.02,
+          "y": 28.45,
+          "w": 14.98,
+          "h": 20.46,
+          "fr": "skiiiiiiiiiik !",
+          "en": "squeeee!"
+        },
+        {
+          "id": "ep36-p05-b16",
+          "x": 16.76,
+          "y": 37.69,
+          "w": 4.37,
+          "h": 2.36,
+          "fr": "Dzing !",
+          "en": "Ching!"
+        },
+        {
+          "id": "ep36-p05-b17",
+          "x": 66.15,
+          "y": 47.11,
+          "w": 7.93,
+          "h": 4.18,
+          "fr": "CLING !",
+          "en": "CLANG!"
+        },
+        {
+          "id": "ep36-p05-b18",
+          "x": 47.11,
+          "y": 57.3,
+          "w": 4.47,
+          "h": 3.91,
+          "fr": "CLING !",
+          "en": "CLUNK!"
+        },
+        {
+          "id": "ep36-p05-b19",
+          "x": 56.26,
+          "y": 59.31,
+          "w": 5.11,
+          "h": 2.89,
+          "fr": "CLING !",
+          "en": "CLANK!"
+        },
+        {
+          "id": "ep36-p05-b20",
+          "x": 58.05,
+          "y": 55.73,
+          "w": 4.98,
+          "h": 3.58,
+          "fr": "CLING !",
+          "en": "CLANG!"
+        },
+        {
+          "id": "ep36-p05-b21",
+          "x": 63.64,
+          "y": 59.84,
+          "w": 4.91,
+          "h": 3.67,
+          "fr": "CLING !",
+          "en": "CLANG!"
+        },
+        {
+          "id": "ep36-p05-b22",
+          "x": 68.57,
+          "y": 59.34,
+          "w": 7.22,
+          "h": 4.67,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep36-p05-b23",
+          "x": 81.35,
+          "y": 58.94,
+          "w": 7.22,
+          "h": 4.67,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep36-p05-b24",
+          "x": 8.78,
+          "y": 77.39,
+          "w": 11.89,
+          "h": 3.72,
+          "fr": "GARDE !",
+          "en": "GUARD!"
+        },
+        {
+          "id": "ep36-p05-b25",
+          "x": 18.02,
+          "y": 79.49,
+          "w": 14.4,
+          "h": 4.17,
+          "fr": "ALERTE !",
+          "en": "COME HERE!"
+        },
+        {
+          "id": "ep36-p05-b26",
+          "x": 43.2,
+          "y": 78.33,
+          "w": 18.58,
+          "h": 6.65,
+          "fr": "UN INTRUS ESSAIE DE FAIRE ÉVADER UNE PRISONNIÈRE !",
+          "en": "AN INTRUDER IS FREEING THE PRISONER!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p06-b01",
+          "x": 39.35,
+          "y": 46.71,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Oui, si proches...",
+          "en": "Yeah, so close."
+        },
+        {
+          "id": "ep36-p06-b02",
+          "x": 69.1,
+          "y": 45.53,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Au fait, sais-tu pourquoi Wasabi en a tant après moi ?",
+          "en": "By the way, do you know why Wasabi has it out for me?"
+        },
+        {
+          "id": "ep36-p06-b03",
+          "x": 19.53,
+          "y": 56.4,
+          "w": 10.97,
+          "h": 4.88,
+          "fr": "On était si proches du but...",
+          "en": "We were so close..."
+        },
+        {
+          "id": "ep36-p06-b04",
+          "x": 5.61,
+          "y": 66.15,
+          "w": 24.94,
+          "h": 3.28,
+          "fr": "Elle a peur des sorcières de Chaosah, Pepper...",
+          "en": "She's afraid of the Chaosah witches, Pepper..."
+        },
+        {
+          "id": "ep36-p06-b05",
+          "x": 37.13,
+          "y": 67.19,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "Ah, ça, pfff...",
+          "en": "Oh, that, pfff..."
+        },
+        {
+          "id": "ep36-p06-b06",
+          "x": 67.52,
+          "y": 65.59,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Vraiment ?",
+          "en": "Really?"
+        },
+        {
+          "id": "ep36-p06-b07",
+          "x": 83.14,
+          "y": 66.08,
+          "w": 11.24,
+          "h": 2.84,
+          "fr": "Oui vraiment, hahaha !",
+          "en": "Yes, really, ha ha ha!"
+        },
+        {
+          "id": "ep36-p06-b08",
+          "x": 8.42,
+          "y": 70.04,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "Et surtout de vos réactions en chaîne.",
+          "en": "Especially of your chain reactions."
+        },
+        {
+          "id": "ep36-p06-b09",
+          "x": 10.43,
+          "y": 74.01,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "C'est une menace majeure pour ses plans d'après elle.",
+          "en": "She believes they are a major threat to her plans."
+        },
+        {
+          "id": "ep36-p06-b10",
+          "x": 40.07,
+          "y": 70.25,
+          "w": 13.97,
+          "h": 8.09,
+          "fr": "Elle n'a pas à s'en faire : j'en ai encore jamais réussi une seule.",
+          "en": "No need for her to fret; I've never managed to set off any of those."
+        },
+        {
+          "id": "ep36-p06-b11",
+          "x": 84.69,
+          "y": 81.74,
+          "w": 7.54,
+          "h": 1.58,
+          "fr": "Hihihi !",
+          "en": "Hee-hee!"
+        },
+        {
+          "id": "ep36-p06-b12",
+          "x": 81.22,
+          "y": 84.28,
+          "w": 14.7,
+          "h": 2.84,
+          "fr": "Elle est vraiment parano...",
+          "en": "She's so paranoid..."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p07-b01",
+          "x": 52.62,
+          "y": 67.59,
+          "w": 8.98,
+          "h": 4.88,
+          "fr": "Hautement probable, mon roi !",
+          "en": "Highly likely, my liege!"
+        },
+        {
+          "id": "ep36-p07-b02",
+          "x": 4.63,
+          "y": 90.53,
+          "w": 22.94,
+          "h": 4.88,
+          "fr": "Confirmez-vous que ceci est bien le temple de cette sorcière ?",
+          "en": "Can you confirm that this is the temple of that witch?"
+        },
+        {
+          "id": "ep36-p07-b03",
+          "x": 5.08,
+          "y": 87.28,
+          "w": 12.07,
+          "h": 2.02,
+          "fr": "Officier !",
+          "en": "Officer!"
+        },
+        {
+          "id": "ep36-p07-b04",
+          "x": 42.04,
+          "y": 90.21,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "Plusieurs de nos informateurs l'ont aperçue ici récemment.",
+          "en": "Several of our spies have spotted her here recently."
+        },
+        {
+          "id": "ep36-p07-b05",
+          "x": 66.15,
+          "y": 89.5,
+          "w": 22.94,
+          "h": 6.49,
+          "fr": "C'est donc là que vit cette menace qui nuit à notre art de la guerre et nos traditions !",
+          "en": "So, that threat to our art of war and traditions lives here!"
+        },
+        {
+          "id": "ep36-p07-b06",
+          "x": 72.16,
+          "y": 87.0,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "GRrrr...",
+          "en": "GRrrr..."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p08-b01",
+          "x": 19.47,
+          "y": 4.52,
+          "w": 33.92,
+          "h": 4.88,
+          "fr": "En représailles, célébrons notre alliance en rayant ce temple de la surface d'Hereva.",
+          "en": "Let us celebrate our alliance by retaliating and razing this temple from the surface of Hereva."
+        },
+        {
+          "id": "ep36-p08-b02",
+          "x": 49.14,
+          "y": 11.73,
+          "w": 3.0,
+          "h": 2.93,
+          "fr": "Tap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep36-p08-b03",
+          "x": 57.86,
+          "y": 6.65,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Bien dit !",
+          "en": "Well said!"
+        },
+        {
+          "id": "ep36-p08-b04",
+          "x": 4.43,
+          "y": 18.44,
+          "w": 5.96,
+          "h": 3.08,
+          "fr": "Ouaiiiis !",
+          "en": "Yeah!"
+        },
+        {
+          "id": "ep36-p08-b05",
+          "x": 4.77,
+          "y": 19.93,
+          "w": 4.23,
+          "h": 3.04,
+          "fr": "Yaaa !",
+          "en": "Yeah!"
+        },
+        {
+          "id": "ep36-p08-b06",
+          "x": 8.85,
+          "y": 18.98,
+          "w": 4.55,
+          "h": 2.85,
+          "fr": "Yihaaa !",
+          "en": "Yeehaw!"
+        },
+        {
+          "id": "ep36-p08-b07",
+          "x": 87.95,
+          "y": 18.52,
+          "w": 3.74,
+          "h": 2.59,
+          "fr": "Houra !",
+          "en": "Hurrah!"
+        },
+        {
+          "id": "ep36-p08-b08",
+          "x": 91.22,
+          "y": 19.42,
+          "w": 4.55,
+          "h": 2.85,
+          "fr": "Yihaaa !",
+          "en": "Yeee-haw!"
+        },
+        {
+          "id": "ep36-p08-b09",
+          "x": 91.95,
+          "y": 17.4,
+          "w": 4.54,
+          "h": 3.03,
+          "fr": "Ouais !",
+          "en": "Yeah!"
+        },
+        {
+          "id": "ep36-p08-b10",
+          "x": 41.82,
+          "y": 21.31,
+          "w": 4.01,
+          "h": 2.68,
+          "fr": "Yuurr !",
+          "en": "Yarr!"
+        },
+        {
+          "id": "ep36-p08-b11",
+          "x": 44.37,
+          "y": 21.61,
+          "w": 3.74,
+          "h": 2.59,
+          "fr": "Ouais !",
+          "en": "Yaaa!"
+        },
+        {
+          "id": "ep36-p08-b12",
+          "x": 48.2,
+          "y": 20.53,
+          "w": 3.47,
+          "h": 2.51,
+          "fr": "Yâaa !",
+          "en": "Yeah!"
+        },
+        {
+          "id": "ep36-p08-b13",
+          "x": 49.98,
+          "y": 21.36,
+          "w": 4.55,
+          "h": 2.85,
+          "fr": "Yihaaa !",
+          "en": "Yeehaaa!"
+        },
+        {
+          "id": "ep36-p08-b14",
+          "x": 65.43,
+          "y": 35.93,
+          "w": 24.14,
+          "h": 4.92,
+          "fr": "hôoWOUUUUUUUUUU !",
+          "en": "huUWOOOOOOOOOOO!"
+        },
+        {
+          "id": "ep36-p08-b15",
+          "x": 66.48,
+          "y": 31.71,
+          "w": 15.76,
+          "h": 2.32,
+          "fr": "CATAPULTES !",
+          "en": "CATAPULTS!"
+        },
+        {
+          "id": "ep36-p08-b16",
+          "x": 81.16,
+          "y": 33.15,
+          "w": 14.02,
+          "h": 2.42,
+          "fr": "FEUUUU !!!",
+          "en": "FIRE!!!"
+        },
+        {
+          "id": "ep36-p08-b17",
+          "x": 20.72,
+          "y": 47.98,
+          "w": 14.76,
+          "h": 4.95,
+          "fr": "Schwisss !",
+          "en": "Whooosh!"
+        },
+        {
+          "id": "ep36-p08-b18",
+          "x": 38.6,
+          "y": 49.01,
+          "w": 16.01,
+          "h": 4.75,
+          "fr": "Schwisss !",
+          "en": "Whooosh!"
+        },
+        {
+          "id": "ep36-p08-b19",
+          "x": 14.24,
+          "y": 61.53,
+          "w": 16.1,
+          "h": 1.8,
+          "fr": "À L'ASSAUUUT !!!",
+          "en": "ATTAAAAAAACK!!!"
+        },
+        {
+          "id": "ep36-p08-b20",
+          "x": 4.57,
+          "y": 68.81,
+          "w": 11.97,
+          "h": 3.28,
+          "fr": "Que se passe-t-il ?",
+          "en": "What's going on?"
+        },
+        {
+          "id": "ep36-p08-b21",
+          "x": 8.27,
+          "y": 73.13,
+          "w": 13.97,
+          "h": 1.67,
+          "fr": "Une attaque ?!",
+          "en": "An attack?!"
+        },
+        {
+          "id": "ep36-p08-b22",
+          "x": 21.01,
+          "y": 73.46,
+          "w": 10.33,
+          "h": 7.84,
+          "fr": "BOUM !",
+          "en": "BOOM!"
+        },
+        {
+          "id": "ep36-p08-b23",
+          "x": 33.45,
+          "y": 73.08,
+          "w": 11.93,
+          "h": 8.45,
+          "fr": "BOOUM !",
+          "en": "BOOOM!"
+        },
+        {
+          "id": "ep36-p08-b24",
+          "x": 48.89,
+          "y": 72.4,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Quoi ?!",
+          "en": "What?!"
+        },
+        {
+          "id": "ep36-p08-b25",
+          "x": 69.16,
+          "y": 69.23,
+          "w": 20.02,
+          "h": 8.59,
+          "fr": "BA~DOUM !",
+          "en": "BOO~OOOM!"
+        },
+        {
+          "id": "ep36-p08-b26",
+          "x": 69.67,
+          "y": 86.01,
+          "w": 10.51,
+          "h": 5.31,
+          "fr": "BOUM !",
+          "en": "BOOM!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P09.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P09.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p09-b01",
+          "x": 48.31,
+          "y": 5.03,
+          "w": 14.87,
+          "h": 3.5,
+          "fr": "Shichimi ! Tout va bien ?",
+          "en": "Shichimi! Are you alright?"
+        },
+        {
+          "id": "ep36-p09-b02",
+          "x": 66.19,
+          "y": 4.38,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Oui, rien de cassé !",
+          "en": "Yes, I'm fine!"
+        },
+        {
+          "id": "ep36-p09-b03",
+          "x": 68.9,
+          "y": 8.67,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Et toi ?",
+          "en": "What about you?"
+        },
+        {
+          "id": "ep36-p09-b04",
+          "x": 71.4,
+          "y": 11.15,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Carrot ?",
+          "en": "And Carrot?"
+        },
+        {
+          "id": "ep36-p09-b05",
+          "x": 27.48,
+          "y": 12.3,
+          "w": 2.91,
+          "h": 2.18,
+          "fr": "KOF",
+          "en": "cough"
+        },
+        {
+          "id": "ep36-p09-b06",
+          "x": 29.64,
+          "y": 12.91,
+          "w": 5.51,
+          "h": 2.72,
+          "fr": "KOF !!",
+          "en": "cough!!"
+        },
+        {
+          "id": "ep36-p09-b07",
+          "x": 80.41,
+          "y": 20.66,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "On va bien.",
+          "en": "We're fine."
+        },
+        {
+          "id": "ep36-p09-b08",
+          "x": 9.2,
+          "y": 35.37,
+          "w": 10.97,
+          "h": 3.28,
+          "fr": "Non mais ça alors...",
+          "en": "What the heck..."
+        },
+        {
+          "id": "ep36-p09-b09",
+          "x": 11.21,
+          "y": 40.5,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "J'y... crois... pas...",
+          "en": "I... can't... believe it..."
+        },
+        {
+          "id": "ep36-p09-b10",
+          "x": 43.13,
+          "y": 57.93,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "Des catapultes ?!",
+          "en": "And with catapults?!"
+        },
+        {
+          "id": "ep36-p09-b11",
+          "x": 44.39,
+          "y": 53.3,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "D'où viennent ces armées ?!",
+          "en": "Where did those soldiers come from?!"
+        },
+        {
+          "id": "ep36-p09-b12",
+          "x": 61.76,
+          "y": 58.01,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "Je ne sais pas...",
+          "en": "I don't know..."
+        },
+        {
+          "id": "ep36-p09-b13",
+          "x": 5.29,
+          "y": 67.81,
+          "w": 3.81,
+          "h": 2.7,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep36-p09-b14",
+          "x": 43.41,
+          "y": 60.79,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Qu'est-ce qu'ils nous veulent ?!",
+          "en": "What do they want?"
+        },
+        {
+          "id": "ep36-p09-b15",
+          "x": 62.93,
+          "y": 60.68,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "Mais je connais ces deux-là.",
+          "en": "But those two I do know."
+        },
+        {
+          "id": "ep36-p09-b16",
+          "x": 29.09,
+          "y": 69.51,
+          "w": 4.68,
+          "h": 2.47,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep36-p09-b17",
+          "x": 46.56,
+          "y": 69.46,
+          "w": 8.23,
+          "h": 3.0,
+          "fr": "Torreya, par ici !",
+          "en": "Torreya, over here!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P10.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P10.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p10-b01",
+          "x": 18.83,
+          "y": 10.18,
+          "w": 18.95,
+          "h": 4.88,
+          "fr": "Les esprits soient loués ! Tu es saine et sauve.",
+          "en": "Spirits be praised, you are safe and sound."
+        },
+        {
+          "id": "ep36-p10-b02",
+          "x": 22.37,
+          "y": 7.47,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Shichimi !",
+          "en": "Shichimi!"
+        },
+        {
+          "id": "ep36-p10-b03",
+          "x": 91.63,
+          "y": 25.77,
+          "w": 3.01,
+          "h": 3.14,
+          "fr": "Tap",
+          "en": "Grab"
+        },
+        {
+          "id": "ep36-p10-b04",
+          "x": 4.11,
+          "y": 55.84,
+          "w": 21.41,
+          "h": 4.56,
+          "fr": "J'étais si inquiète quand j'ai su qu'ils t'avaient emprisonnée !",
+          "en": "I was so worried when I heard that they had imprisoned you!"
+        },
+        {
+          "id": "ep36-p10-b05",
+          "x": 53.13,
+          "y": 59.79,
+          "w": 13.97,
+          "h": 3.06,
+          "fr": "Torreya, c'est si bon te voir.",
+          "en": "Torreya, it's so good to see you."
+        },
+        {
+          "id": "ep36-p10-b06",
+          "x": 9.43,
+          "y": 61.25,
+          "w": 17.69,
+          "h": 1.56,
+          "fr": "Et cette bataille !",
+          "en": "And this battle!"
+        },
+        {
+          "id": "ep36-p10-b07",
+          "x": 16.86,
+          "y": 63.8,
+          "w": 11.17,
+          "h": 1.56,
+          "fr": "Quel chaos !",
+          "en": "What chaos!"
+        },
+        {
+          "id": "ep36-p10-b08",
+          "x": 5.21,
+          "y": 74.41,
+          "w": 15.96,
+          "h": 1.67,
+          "fr": "Mais ça alors...",
+          "en": "Oh, my..."
+        },
+        {
+          "id": "ep36-p10-b09",
+          "x": 82.65,
+          "y": 73.58,
+          "w": 9.24,
+          "h": 2.35,
+          "fr": "...OH !",
+          "en": "...OH!"
+        },
+        {
+          "id": "ep36-p10-b10",
+          "x": 6.7,
+          "y": 77.26,
+          "w": 28.93,
+          "h": 3.28,
+          "fr": "Cette pilote de dragon était donc la copine de Shichimi...",
+          "en": "So this dragon pilot is Shichimi's girlfriend..."
+        },
+        {
+          "id": "ep36-p10-b11",
+          "x": 7.58,
+          "y": 81.24,
+          "w": 32.92,
+          "h": 3.28,
+          "fr": "Je n'imagine pas les conséquences si je m'étais débarrassée d'elle.",
+          "en": "I can't imagine what would have happened had I gotten rid of her."
+        },
+        {
+          "id": "ep36-p10-b12",
+          "x": 14.84,
+          "y": 85.24,
+          "w": 25.94,
+          "h": 3.28,
+          "fr": "Et ces armées, elles ont certainement dû me suivre.",
+          "en": "And those armies, they must have followed me."
+        },
+        {
+          "id": "ep36-p10-b13",
+          "x": 16.65,
+          "y": 89.4,
+          "w": 17.96,
+          "h": 3.28,
+          "fr": "Sans elles, on ne serait pas libres.",
+          "en": "Without them, we would not be free."
+        },
+        {
+          "id": "ep36-p10-b14",
+          "x": 31.85,
+          "y": 92.41,
+          "w": 16.96,
+          "h": 3.28,
+          "fr": "Tout ça semble si connecté...",
+          "en": "It all seems so connected..."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P11.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P11.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p11-b01",
+          "x": 20.82,
+          "y": 3.79,
+          "w": 7.98,
+          "h": 4.88,
+          "fr": "Pepper ? Tout va bien ?",
+          "en": "Pepper? Is everything okay?"
+        },
+        {
+          "id": "ep36-p11-b02",
+          "x": 5.66,
+          "y": 4.37,
+          "w": 10.97,
+          "h": 3.28,
+          "fr": "Qu'est-ce qu'elle a ?",
+          "en": "What's up with her?"
+        },
+        {
+          "id": "ep36-p11-b03",
+          "x": 35.41,
+          "y": 4.97,
+          "w": 5.99,
+          "h": 3.28,
+          "fr": "Oui, ça va.",
+          "en": "Yes, I'm fine."
+        },
+        {
+          "id": "ep36-p11-b04",
+          "x": 35.23,
+          "y": 31.65,
+          "w": 11.97,
+          "h": 6.49,
+          "fr": "C'est juste que je viens d'avoir un déclic.",
+          "en": "I've just realized something."
+        },
+        {
+          "id": "ep36-p11-b05",
+          "x": 57.13,
+          "y": 34.04,
+          "w": 30.93,
+          "h": 4.88,
+          "fr": "Toutes ces conséquences, directes ou indirectes, ce sont mes actions, mes choix...",
+          "en": "Everything that's happened is, directly or indirectly, the result of my actions, my choices..."
+        },
+        {
+          "id": "ep36-p11-b06",
+          "x": 64.13,
+          "y": 39.79,
+          "w": 22.94,
+          "h": 3.28,
+          "fr": "...en quelque sorte : ma réaction en chaîne !",
+          "en": "...in other words, my chain reaction!"
+        },
+        {
+          "id": "ep36-p11-b07",
+          "x": 5.34,
+          "y": 46.72,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Vraiment ?",
+          "en": "Really?"
+        },
+        {
+          "id": "ep36-p11-b08",
+          "x": 7.1,
+          "y": 49.22,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Il faudra que tu m'expliques.",
+          "en": "You'll have to explain."
+        },
+        {
+          "id": "ep36-p11-b09",
+          "x": 25.36,
+          "y": 47.17,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "Trêve de bavardage, on est en plein champ de bataille.",
+          "en": "Enough chat, we're in the middle of a battlefield."
+        },
+        {
+          "id": "ep36-p11-b10",
+          "x": 26.67,
+          "y": 52.26,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "On discutera de tout ça en vol.",
+          "en": "We can talk about it once we're flying."
+        },
+        {
+          "id": "ep36-p11-b11",
+          "x": 30.79,
+          "y": 56.21,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "Monte, Pepper !",
+          "en": "Hop on, Pepper!"
+        },
+        {
+          "id": "ep36-p11-b12",
+          "x": 55.29,
+          "y": 65.7,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "Torreya a raison.",
+          "en": "Torreya is right."
+        },
+        {
+          "id": "ep36-p11-b13",
+          "x": 55.93,
+          "y": 68.06,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Dans tous les cas, on doit rejoindre Qualicity.",
+          "en": "We need to get to Qualicity, no matter what."
+        },
+        {
+          "id": "ep36-p11-b14",
+          "x": 81.62,
+          "y": 68.87,
+          "w": 8.98,
+          "h": 3.28,
+          "fr": "Non, attendez.",
+          "en": "Hold on a second."
+        },
+        {
+          "id": "ep36-p11-b15",
+          "x": 4.38,
+          "y": 78.47,
+          "w": 20.95,
+          "h": 3.28,
+          "fr": "L'armée de Wasabi s'apprête à riposter.",
+          "en": "Wasabi's army is about to counter-attack."
+        },
+        {
+          "id": "ep36-p11-b16",
+          "x": 5.12,
+          "y": 82.62,
+          "w": 18.95,
+          "h": 4.88,
+          "fr": "On ne peut pas les laisser s'entretuer comme ça.",
+          "en": "We can't let them kill each other like that."
+        },
+        {
+          "id": "ep36-p11-b17",
+          "x": 43.79,
+          "y": 77.02,
+          "w": 25.94,
+          "h": 4.88,
+          "fr": "Je sens que c'est ma responsabilité de mettre un terme à cette bataille.",
+          "en": "I feel that it's my responsibility to end this battle."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P12.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P12.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p12-b01",
+          "x": 70.55,
+          "y": 3.83,
+          "w": 24.94,
+          "h": 6.49,
+          "fr": "Tu as parfaitement raison, mais j'ai un sort en stock qui pourrait tout arranger.",
+          "en": "You're absolutely right, but there is a spell of mine that could fix everything."
+        },
+        {
+          "id": "ep36-p12-b02",
+          "x": 9.79,
+          "y": 4.44,
+          "w": 8.98,
+          "h": 3.28,
+          "fr": "Mais comment ?",
+          "en": "But how?"
+        },
+        {
+          "id": "ep36-p12-b03",
+          "x": 25.97,
+          "y": 26.38,
+          "w": 32.67,
+          "h": 3.7,
+          "fr": "Tu n'as pas récupéré beaucoup de Réa, je peux le ressentir.",
+          "en": "You haven't recovered much Rea, I can feel it."
+        },
+        {
+          "id": "ep36-p12-b04",
+          "x": 26.49,
+          "y": 20.57,
+          "w": 19.15,
+          "h": 5.51,
+          "fr": "Oui, comment comptes-tu faire, sorcière ?",
+          "en": "Yes, how do you plan to do that, witch?"
+        },
+        {
+          "id": "ep36-p12-b05",
+          "x": 69.44,
+          "y": 25.3,
+          "w": 26.93,
+          "h": 4.88,
+          "fr": "J'aurai seulement besoin de ton Réa pour pouvoir atteindre tout ce monde-là.",
+          "en": "I just need your Rea to be able to reach everyone."
+        },
+        {
+          "id": "ep36-p12-b06",
+          "x": 3.99,
+          "y": 48.29,
+          "w": 24.65,
+          "h": 4.26,
+          "fr": "Donner de l'énergie à une sorcière ?",
+          "en": "Give energy to a witch?"
+        },
+        {
+          "id": "ep36-p12-b07",
+          "x": 4.45,
+          "y": 52.66,
+          "w": 22.75,
+          "h": 2.38,
+          "fr": "C'est interdit !",
+          "en": "It's forbidden!"
+        },
+        {
+          "id": "ep36-p12-b08",
+          "x": 5.56,
+          "y": 55.7,
+          "w": 22.61,
+          "h": 2.23,
+          "fr": "OUBLIE ! JAMAIS !",
+          "en": "Most certainly not!"
+        },
+        {
+          "id": "ep36-p12-b09",
+          "x": 40.9,
+          "y": 53.95,
+          "w": 15.96,
+          "h": 4.88,
+          "fr": "Tu préfères donc laisser faire ce massacre ?",
+          "en": "Would you rather watch a carnage unfold?"
+        },
+        {
+          "id": "ep36-p12-b10",
+          "x": 2.66,
+          "y": 62.92,
+          "w": 27.93,
+          "h": 8.09,
+          "fr": "S'il te plaît, Arra. Fais une exception. Ces filles et ces dragons qui se battent, ça reste notre école, notre famille.",
+          "en": "Please, Arra. Make an exception. Those girls and dragons fighting, that's our school, our family."
+        },
+        {
+          "id": "ep36-p12-b11",
+          "x": 49.11,
+          "y": 65.31,
+          "w": 23.27,
+          "h": 4.24,
+          "fr": "Mais à ses risques et périls !",
+          "en": "But at her own risk!"
+        },
+        {
+          "id": "ep36-p12-b12",
+          "x": 51.72,
+          "y": 62.65,
+          "w": 15.51,
+          "h": 2.16,
+          "fr": "PFF ! Bien !",
+          "en": "PFF! Fine!"
+        },
+        {
+          "id": "ep36-p12-b13",
+          "x": 12.29,
+          "y": 71.68,
+          "w": 13.97,
+          "h": 1.67,
+          "fr": "Même pour toi.",
+          "en": "And yours too."
+        },
+        {
+          "id": "ep36-p12-b14",
+          "x": 22.82,
+          "y": 87.95,
+          "w": 10.89,
+          "h": 2.98,
+          "fr": "Oui, s'il te plaît, Arra.",
+          "en": "Yes, please, Arra."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P13.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P13.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p13-b01",
+          "x": 75.18,
+          "y": 5.22,
+          "w": 20.02,
+          "h": 7.24,
+          "fr": "fshhhh !!",
+          "en": "fshhhh!!"
+        },
+        {
+          "id": "ep36-p13-b02",
+          "x": 61.37,
+          "y": 29.85,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "WOOHAAAA !",
+          "en": "WOAAAH!"
+        },
+        {
+          "id": "ep36-p13-b03",
+          "x": 82.38,
+          "y": 29.03,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Pepper, vite ! Le temps presse !",
+          "en": "Pepper, quickly! The battle!"
+        },
+        {
+          "id": "ep36-p13-b04",
+          "x": 56.45,
+          "y": 59.79,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "C'est donc ça, le Réa d'un dragon !",
+          "en": "So that's what a dragon's Rea is like!"
+        },
+        {
+          "id": "ep36-p13-b05",
+          "x": 59.08,
+          "y": 74.58,
+          "w": 11.16,
+          "h": 1.88,
+          "fr": "Allus... !",
+          "en": "Allus...!"
+        },
+        {
+          "id": "ep36-p13-b06",
+          "x": 62.75,
+          "y": 77.06,
+          "w": 9.96,
+          "h": 1.8,
+          "fr": "Yous... !",
+          "en": "Yuus...!"
+        },
+        {
+          "id": "ep36-p13-b07",
+          "x": 66.73,
+          "y": 79.45,
+          "w": 12.17,
+          "h": 1.8,
+          "fr": "Needus... !",
+          "en": "Needum...!"
+        },
+        {
+          "id": "ep36-p13-b08",
+          "x": 71.96,
+          "y": 83.9,
+          "w": 22.17,
+          "h": 15.02,
+          "fr": "Dzziooo !!",
+          "en": "Dzziooo!!"
+        },
+        {
+          "id": "ep36-p13-b09",
+          "x": 73.02,
+          "y": 81.53,
+          "w": 7.75,
+          "h": 1.8,
+          "fr": "Is... !",
+          "en": "Est..."
+        },
+        {
+          "id": "ep36-p13-b10",
+          "x": 75.23,
+          "y": 84.08,
+          "w": 12.17,
+          "h": 1.8,
+          "fr": "... LOVUS !",
+          "en": "...LOVIUS!"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P14.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P14.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p14-b01",
+          "x": 50.11,
+          "y": 11.65,
+          "w": 8.38,
+          "h": 2.96,
+          "fr": "Ffhii !",
+          "en": "Hfhii!"
+        },
+        {
+          "id": "ep36-p14-b02",
+          "x": 61.66,
+          "y": 7.81,
+          "w": 11.08,
+          "h": 3.25,
+          "fr": "Dziing !",
+          "en": "Dziing!"
+        },
+        {
+          "id": "ep36-p14-b03",
+          "x": 76.14,
+          "y": 6.56,
+          "w": 14.15,
+          "h": 4.58,
+          "fr": "Fiizz !",
+          "en": "Fiizz!"
+        },
+        {
+          "id": "ep36-p14-b04",
+          "x": 31.79,
+          "y": 15.6,
+          "w": 6.6,
+          "h": 1.99,
+          "fr": "Schsss !",
+          "en": "Schsss!"
+        },
+        {
+          "id": "ep36-p14-b05",
+          "x": 39.93,
+          "y": 12.59,
+          "w": 8.53,
+          "h": 2.91,
+          "fr": "Schii !",
+          "en": "Schii!"
+        },
+        {
+          "id": "ep36-p14-b06",
+          "x": 30.67,
+          "y": 24.78,
+          "w": 11.74,
+          "h": 3.8,
+          "fr": "Fiizz !",
+          "en": "Fiizz!"
+        },
+        {
+          "id": "ep36-p14-b07",
+          "x": 50.13,
+          "y": 25.28,
+          "w": 8.38,
+          "h": 2.96,
+          "fr": "Ffhii !",
+          "en": "Hfheee!"
+        },
+        {
+          "id": "ep36-p14-b08",
+          "x": 38.71,
+          "y": 29.2,
+          "w": 13.4,
+          "h": 4.3,
+          "fr": "Dziing !",
+          "en": "Dziing!"
+        },
+        {
+          "id": "ep36-p14-b09",
+          "x": 57.0,
+          "y": 30.03,
+          "w": 8.53,
+          "h": 2.91,
+          "fr": "Schii !",
+          "en": "Schii!"
+        },
+        {
+          "id": "ep36-p14-b10",
+          "x": 65.19,
+          "y": 30.73,
+          "w": 6.6,
+          "h": 1.99,
+          "fr": "Schsss !",
+          "en": "Schsss!"
+        },
+        {
+          "id": "ep36-p14-b11",
+          "x": 3.35,
+          "y": 42.28,
+          "w": 29.93,
+          "h": 4.88,
+          "fr": "Ce sort était mon premier essai quand j'ai travaillé aux sorts anti-guerres.",
+          "en": "This spell was the first draft of my anti-war spells."
+        },
+        {
+          "id": "ep36-p14-b12",
+          "x": 71.5,
+          "y": 46.53,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Celui-ci change les ennemis en amis.",
+          "en": "It converts mortal foes into friends..."
+        },
+        {
+          "id": "ep36-p14-b13",
+          "x": 78.31,
+          "y": 52.52,
+          "w": 10.97,
+          "h": 4.88,
+          "fr": "La violence en amour et compassion.",
+          "en": "…and violence into love and compassion."
+        },
+        {
+          "id": "ep36-p14-b14",
+          "x": 13.66,
+          "y": 88.74,
+          "w": 10.42,
+          "h": 2.02,
+          "fr": "Wouahou !",
+          "en": "Wow!"
+        },
+        {
+          "id": "ep36-p14-b15",
+          "x": 22.57,
+          "y": 89.81,
+          "w": 17.96,
+          "h": 3.28,
+          "fr": "Mais... mais c'est génial Pepper !",
+          "en": "Well... that's terrific, Pepper!"
+        },
+        {
+          "id": "ep36-p14-b16",
+          "x": 84.27,
+          "y": 91.91,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Ça marche !",
+          "en": "It's working!"
+        },
+        {
+          "id": "ep36-p14-b17",
+          "x": 29.77,
+          "y": 93.55,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "Ils arrêtent de se battre !",
+          "en": "They've stopped fighting!"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E36P15.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep36_The-Surprise-Attack/low-res/en_Pepper-and-Carrot_by-David-Revoy_E36P15.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep36-p15-b01",
+          "x": 5.17,
+          "y": 32.26,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Mais qu'est-ce qu'il se passe ?",
+          "en": "But what's going on?"
+        },
+        {
+          "id": "ep36-p15-b02",
+          "x": 32.22,
+          "y": 32.36,
+          "w": 23.94,
+          "h": 3.28,
+          "fr": "Heu... ça fait un paquet de nouveaux couples ça !",
+          "en": "Uh... That's a lot of new couples!"
+        },
+        {
+          "id": "ep36-p15-b03",
+          "x": 55.72,
+          "y": 33.83,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "C'était prévu, Pepper ?",
+          "en": "Was that meant to happen, Pepper?"
+        },
+        {
+          "id": "ep36-p15-b04",
+          "x": 78.49,
+          "y": 31.78,
+          "w": 16.96,
+          "h": 9.7,
+          "fr": "Oh non ! Je crois que c'est le Réa du dragon qui a surdosé l'amour dans mon sortilège.",
+          "en": "Oh, no! I think it was the Dragon's Rea that amplified the love in my spell."
+        },
+        {
+          "id": "ep36-p15-b05",
+          "x": 4.85,
+          "y": 36.47,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "Certains commencent à s'embrasser... ?!",
+          "en": "Some of them are kissing...?!"
+        },
+        {
+          "id": "ep36-p15-b06",
+          "x": 26.96,
+          "y": 61.48,
+          "w": 23.94,
+          "h": 4.88,
+          "fr": "Haha, cette bataille va entrer directement dans les manuels d'histoire !",
+          "en": "Haha, this battle will go straight into the history books."
+        },
+        {
+          "id": "ep36-p15-b07",
+          "x": 52.06,
+          "y": 67.32,
+          "w": 13.97,
+          "h": 1.67,
+          "fr": "Certainement !",
+          "en": "definitely!"
+        },
+        {
+          "id": "ep36-p15-b08",
+          "x": 54.7,
+          "y": 65.88,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Hi, hi !",
+          "en": "Hee-hee,"
+        },
+        {
+          "id": "ep36-p15-b09",
+          "x": 40.87,
+          "y": 83.66,
+          "w": 9.31,
+          "h": 3.06,
+          "fr": "Rhôo, la honte !",
+          "en": "Ooohhh, how embarrassing!"
+        },
+        {
+          "id": "ep36-p15-b10",
+          "x": 45.19,
+          "y": 97.13,
+          "w": 9.62,
+          "h": 2.8,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

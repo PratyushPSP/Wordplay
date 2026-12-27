@@ -1,0 +1,768 @@
+{
+  "id": "ep35",
+  "number": 35,
+  "slug": "ep35_The-Reflection",
+  "titleFr": "Le Reflet",
+  "titleEn": "The Reflection",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35.jpg",
+  "pageCount": 12,
+  "bubbleCount": 72,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p01-b01",
+          "x": 30.02,
+          "y": 72.46,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Oh, tu es réveillé !",
+          "en": "Oh, you're awake!"
+        },
+        {
+          "id": "ep35-p01-b02",
+          "x": 66.24,
+          "y": 71.92,
+          "w": 14.96,
+          "h": 4.88,
+          "fr": "Désolée, je n'aurai bientôt plus de Réa,",
+          "en": "Sorry, I'm running out of Rea soon,"
+        },
+        {
+          "id": "ep35-p01-b03",
+          "x": 31.64,
+          "y": 76.47,
+          "w": 11.97,
+          "h": 3.28,
+          "fr": "Ça va ? Pas trop froid ?",
+          "en": "Are you OK? Not too cold?"
+        },
+        {
+          "id": "ep35-p01-b04",
+          "x": 76.18,
+          "y": 90.32,
+          "w": 20.95,
+          "h": 6.49,
+          "fr": "et mon aura est trop faible pour nous protéger du froid à cette altitude.",
+          "en": "and my aura is too thin to protect us from the cold up here."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p02-b01",
+          "x": 63.57,
+          "y": 3.8,
+          "w": 17.17,
+          "h": 4.34,
+          "fr": "Quelle idiote j'ai été !",
+          "en": "What an idiot I was!"
+        },
+        {
+          "id": "ep35-p02-b02",
+          "x": 33.92,
+          "y": 5.78,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "Je suis sur le point de perdre mon hypervitesse,",
+          "en": "I'm about to lose my hyperspeed,"
+        },
+        {
+          "id": "ep35-p02-b03",
+          "x": 35.32,
+          "y": 12.06,
+          "w": 22.94,
+          "h": 4.88,
+          "fr": "et ce dragon et son pilote nous poursuivent depuis des heures.",
+          "en": "and this pilot and dragon have been keeping pace with us for hours."
+        },
+        {
+          "id": "ep35-p02-b04",
+          "x": 41.68,
+          "y": 18.5,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Ils n'auront aucun mal à nous attraper dès qu'on ralentira.",
+          "en": "They'll have no trouble catching us once we slow down."
+        },
+        {
+          "id": "ep35-p02-b05",
+          "x": 75.56,
+          "y": 25.26,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "J'étais tellement sûre qu'ils abandonneraient vite la poursuite !",
+          "en": "I was certain they would have given up hours ago!"
+        },
+        {
+          "id": "ep35-p02-b06",
+          "x": 40.04,
+          "y": 34.09,
+          "w": 13.97,
+          "h": 4.88,
+          "fr": "Si seulement je pouvais les semer.",
+          "en": "If only I could get them off our tail."
+        },
+        {
+          "id": "ep35-p02-b07",
+          "x": 12.01,
+          "y": 58.57,
+          "w": 10.97,
+          "h": 6.49,
+          "fr": "NON. Je dois me débarrasser d'eux !",
+          "en": "NO. I have to get rid of them!"
+        },
+        {
+          "id": "ep35-p02-b08",
+          "x": 80.99,
+          "y": 59.27,
+          "w": 10.97,
+          "h": 4.88,
+          "fr": "Avant qu'ils nous attrapent !",
+          "en": "Before they catch us!"
+        },
+        {
+          "id": "ep35-p02-b09",
+          "x": 6.05,
+          "y": 73.85,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Mais je suis...",
+          "en": "But I am also..."
+        },
+        {
+          "id": "ep35-p02-b10",
+          "x": 40.87,
+          "y": 71.96,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "... fatiguée...",
+          "en": "...tired..."
+        },
+        {
+          "id": "ep35-p02-b11",
+          "x": 63.5,
+          "y": 73.34,
+          "w": 8.57,
+          "h": 2.39,
+          "fr": "OUPS !",
+          "en": "WHOOPS!"
+        },
+        {
+          "id": "ep35-p02-b12",
+          "x": 26.1,
+          "y": 76.66,
+          "w": 8.98,
+          "h": 1.67,
+          "fr": "... si...",
+          "en": "...very..."
+        },
+        {
+          "id": "ep35-p02-b13",
+          "x": 69.91,
+          "y": 76.35,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Reprends-toi, Pepper !",
+          "en": "Keep it together, Pepper!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p03-b01",
+          "x": 18.5,
+          "y": 46.49,
+          "w": 6.98,
+          "h": 3.28,
+          "fr": "T'as vu ça ?",
+          "en": "You saw that, right?"
+        },
+        {
+          "id": "ep35-p03-b02",
+          "x": 28.52,
+          "y": 45.43,
+          "w": 19.22,
+          "h": 5.54,
+          "fr": "Oui. Cette poursuite sera bientôt terminée.",
+          "en": "Yes. This chase will be over soon."
+        },
+        {
+          "id": "ep35-p03-b03",
+          "x": 61.64,
+          "y": 45.51,
+          "w": 18.09,
+          "h": 9.27,
+          "fr": "Il n'y en a plus pour longtemps avant que ses pouvoirs ne soient épuisés.",
+          "en": "It won't be long before her powers are exhausted."
+        },
+        {
+          "id": "ep35-p03-b04",
+          "x": 80.23,
+          "y": 45.15,
+          "w": 14.96,
+          "h": 4.88,
+          "fr": "Nous l'attaquerons à ce moment-là.",
+          "en": "We'll attack as soon as she runs out."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p04-b01",
+          "x": 78.19,
+          "y": 4.49,
+          "w": 7.83,
+          "h": 1.85,
+          "fr": "QUOI ?!",
+          "en": "WHAT?!"
+        },
+        {
+          "id": "ep35-p04-b02",
+          "x": 53.77,
+          "y": 15.03,
+          "w": 20.99,
+          "h": 10.06,
+          "fr": "BaOUM !",
+          "en": "BoOM!"
+        },
+        {
+          "id": "ep35-p04-b03",
+          "x": 78.52,
+          "y": 29.24,
+          "w": 15.96,
+          "h": 3.28,
+          "fr": "Ils ont franchi le mur du son ?!",
+          "en": "They broke the sound barrier?!"
+        },
+        {
+          "id": "ep35-p04-b04",
+          "x": 77.35,
+          "y": 51.62,
+          "w": 4.81,
+          "h": 2.48,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep35-p04-b05",
+          "x": 5.1,
+          "y": 75.83,
+          "w": 9.91,
+          "h": 10.38,
+          "fr": "WOousH !!!",
+          "en": "WOoosH!!!"
+        },
+        {
+          "id": "ep35-p04-b06",
+          "x": 65.65,
+          "y": 75.65,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "Grrr !",
+          "en": "Grrr!"
+        },
+        {
+          "id": "ep35-p04-b07",
+          "x": 72.56,
+          "y": 76.67,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Accroche-toi, Carrot !",
+          "en": "Hang on, Carrot!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p05-b01",
+          "x": 47.6,
+          "y": 82.11,
+          "w": 7.67,
+          "h": 2.38,
+          "fr": "ZUT !",
+          "en": "DRAT!"
+        },
+        {
+          "id": "ep35-p05-b02",
+          "x": 49.9,
+          "y": 86.24,
+          "w": 9.93,
+          "h": 4.08,
+          "fr": "QUE FAIRE ?!",
+          "en": "WHAT TO DO?!"
+        },
+        {
+          "id": "ep35-p05-b03",
+          "x": 88.9,
+          "y": 92.52,
+          "w": 4.97,
+          "h": 2.08,
+          "fr": "Oh !",
+          "en": "Oh!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p06-b01",
+          "x": 18.93,
+          "y": 5.31,
+          "w": 9.98,
+          "h": 4.88,
+          "fr": "La grotte du Lac des Cornes !",
+          "en": "The cave of the Lake of the Horns!"
+        },
+        {
+          "id": "ep35-p06-b02",
+          "x": 5.59,
+          "y": 41.92,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "Carrot, c'est notre chance !",
+          "en": "Carrot, this is our chance!"
+        },
+        {
+          "id": "ep35-p06-b03",
+          "x": 25.0,
+          "y": 62.61,
+          "w": 12.97,
+          "h": 3.28,
+          "fr": "Je connais cette grotte.",
+          "en": "I know this cave."
+        },
+        {
+          "id": "ep35-p06-b04",
+          "x": 0.0,
+          "y": 71.56,
+          "w": 38.91,
+          "h": 3.28,
+          "fr": "C'est un long passage sinueux qui donne sur une cavité qui s'est effondrée.",
+          "en": "It's a long winding passageway that ends in a room that has caved in."
+        },
+        {
+          "id": "ep35-p06-b05",
+          "x": 43.31,
+          "y": 77.38,
+          "w": 32.92,
+          "h": 4.88,
+          "fr": "Il y a une petite ouverture juste assez large pour qu'on puisse s'y faufiler ...",
+          "en": "There's a small opening that's just wide enough for us to squeeze through,"
+        },
+        {
+          "id": "ep35-p06-b06",
+          "x": 27.88,
+          "y": 86.13,
+          "w": 51.87,
+          "h": 3.28,
+          "fr": "Les stalactites de cet effondrement se sont empilées en un mur de pics. C'est un piège mortel !",
+          "en": "The stalactites in this collapsed section piled up into a wall of spikes. It's a death trap!"
+        },
+        {
+          "id": "ep35-p06-b07",
+          "x": 73.03,
+          "y": 90.74,
+          "w": 26.97,
+          "h": 4.88,
+          "fr": "... mais ce dragon ne pourra pas s'arrêter à temps et va se prendre le mur à pleine vitesse ! Mouhahaha !",
+          "en": "but that dragon won't be able to pull up in time and will hit the wall at full speed! Muhahaha!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p07-b01",
+          "x": 76.94,
+          "y": 8.55,
+          "w": 8.98,
+          "h": 4.88,
+          "fr": "Parfait ! Ils nous suivent !",
+          "en": "Great! They are following us!"
+        },
+        {
+          "id": "ep35-p07-b02",
+          "x": 68.84,
+          "y": 43.14,
+          "w": 18.95,
+          "h": 3.28,
+          "fr": "On va bientôt se débarrasser d'eux !",
+          "en": "We'll soon be rid of them."
+        },
+        {
+          "id": "ep35-p07-b03",
+          "x": 82.03,
+          "y": 65.17,
+          "w": 17.93,
+          "h": 11.37,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep35-p07-b04",
+          "x": 14.34,
+          "y": 91.59,
+          "w": 13.98,
+          "h": 2.13,
+          "fr": "Mouhahaha !",
+          "en": "Muhahaha!"
+        },
+        {
+          "id": "ep35-p07-b05",
+          "x": 14.66,
+          "y": 86.17,
+          "w": 13.38,
+          "h": 3.66,
+          "fr": "J'ai hâte de voir ça !",
+          "en": "I can't wait to see it!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p08-b01",
+          "x": 30.91,
+          "y": 7.72,
+          "w": 10.97,
+          "h": 6.49,
+          "fr": "Mais ! Qu'est-ce que je suis devenue ?",
+          "en": "Wait! What have I become?"
+        },
+        {
+          "id": "ep35-p08-b02",
+          "x": 56.74,
+          "y": 10.9,
+          "w": 14.9,
+          "h": 4.08,
+          "fr": "Une meurtrière ?",
+          "en": "A killer?"
+        },
+        {
+          "id": "ep35-p08-b03",
+          "x": 57.07,
+          "y": 39.64,
+          "w": 11.82,
+          "h": 5.79,
+          "fr": "Une méchante sorcière ?",
+          "en": "A mean witch?"
+        },
+        {
+          "id": "ep35-p08-b04",
+          "x": 28.12,
+          "y": 74.39,
+          "w": 6.97,
+          "h": 5.53,
+          "fr": "!!!",
+          "en": "!!!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P09.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P09.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p09-b01",
+          "x": 9.42,
+          "y": 7.2,
+          "w": 6.97,
+          "h": 2.49,
+          "fr": "NON !",
+          "en": "NO!"
+        },
+        {
+          "id": "ep35-p09-b02",
+          "x": 80.12,
+          "y": 7.33,
+          "w": 7.98,
+          "h": 4.88,
+          "fr": "Ce n'est pas moi, ça !",
+          "en": "That's not who I am!"
+        },
+        {
+          "id": "ep35-p09-b03",
+          "x": 64.08,
+          "y": 19.65,
+          "w": 23.12,
+          "h": 11.15,
+          "fr": "SWooush !",
+          "en": "SWoosh!"
+        },
+        {
+          "id": "ep35-p09-b04",
+          "x": 16.17,
+          "y": 23.17,
+          "w": 16.05,
+          "h": 3.48,
+          "fr": "STOOOOP !!!",
+          "en": "STOOOOP!!!"
+        },
+        {
+          "id": "ep35-p09-b05",
+          "x": 15.1,
+          "y": 44.4,
+          "w": 16.39,
+          "h": 2.11,
+          "fr": "JE ME RENDS !",
+          "en": "I SURRENDER!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P10.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P10.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p10-b01",
+          "x": 39.44,
+          "y": 5.77,
+          "w": 27.93,
+          "h": 4.88,
+          "fr": "Tu sais que te livrer à Maître Wasabi ne va pas bien se terminer pour toi ?",
+          "en": "You know that surrendering to Master Wasabi will not end well for you?"
+        },
+        {
+          "id": "ep35-p10-b02",
+          "x": 3.25,
+          "y": 40.29,
+          "w": 27.93,
+          "h": 6.49,
+          "fr": "Je sais, mais je sens qu'il y a encore un moyen d'ouvrir le dialogue, de lui faire comprendre.",
+          "en": "I know, but I still feel there's some way to get through to her – to make her understand."
+        },
+        {
+          "id": "ep35-p10-b03",
+          "x": 52.89,
+          "y": 41.32,
+          "w": 11.97,
+          "h": 4.88,
+          "fr": "Après tout, rien n'est irréparable.",
+          "en": "After all, nothing is irreparable."
+        },
+        {
+          "id": "ep35-p10-b04",
+          "x": 55.64,
+          "y": 47.82,
+          "w": 10.97,
+          "h": 4.88,
+          "fr": "J'ai appris ça d'une bonne amie.",
+          "en": "I learned that from an old friend."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P11.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P11.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p11-b01",
+          "x": 45.81,
+          "y": 3.91,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "De rien.",
+          "en": "My pleasure."
+        },
+        {
+          "id": "ep35-p11-b02",
+          "x": 70.22,
+          "y": 3.54,
+          "w": 27.93,
+          "h": 3.28,
+          "fr": "Mais tu sais, tu as vraiment mis Wasabi en colère.",
+          "en": "But you know, you really upset Wasabi."
+        },
+        {
+          "id": "ep35-p11-b03",
+          "x": 18.03,
+          "y": 4.07,
+          "w": 19.95,
+          "h": 6.49,
+          "fr": "Merci d'avoir laissé Carrot me chercher des vêtements de rechanges.",
+          "en": "Thank you for allowing Carrot to bring me a fresh change of clothes."
+        },
+        {
+          "id": "ep35-p11-b04",
+          "x": 47.24,
+          "y": 7.13,
+          "w": 18.95,
+          "h": 6.49,
+          "fr": "Tu m'as facilité le travail, donc c'est la moindre des choses.",
+          "en": "You made our job easier, so the least I could do is return the favor."
+        },
+        {
+          "id": "ep35-p11-b05",
+          "x": 71.26,
+          "y": 8.24,
+          "w": 24.94,
+          "h": 6.49,
+          "fr": "Elle exige la perfection. Tu as souillé ça avec ton impureté, ta tenue, et ton arrivée.",
+          "en": "She demands perfection. You disturbed that with your filth, your clothing, and your entrance."
+        },
+        {
+          "id": "ep35-p11-b06",
+          "x": 73.41,
+          "y": 16.18,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "En plus, tu l'as attaquée ! Elle ne te fera pas de cadeau.",
+          "en": "And you attacked her! She won't go easy on you."
+        },
+        {
+          "id": "ep35-p11-b07",
+          "x": 20.0,
+          "y": 39.84,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "Bon, j'ai besoin d'une petite sieste.",
+          "en": "Anyway, I need to take a short nap."
+        },
+        {
+          "id": "ep35-p11-b08",
+          "x": 27.31,
+          "y": 43.86,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "On partira dès mon réveil.",
+          "en": "We'll leave when I wake up."
+        },
+        {
+          "id": "ep35-p11-b09",
+          "x": 36.07,
+          "y": 47.66,
+          "w": 18.95,
+          "h": 4.88,
+          "fr": "Fais ce que tu veux tant que tu ne vas pas trop loin...",
+          "en": "Do what you want as long as you don't go far..."
+        },
+        {
+          "id": "ep35-p11-b10",
+          "x": 10.1,
+          "y": 59.83,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Je sais.",
+          "en": "I know."
+        },
+        {
+          "id": "ep35-p11-b11",
+          "x": 70.69,
+          "y": 66.29,
+          "w": 8.98,
+          "h": 4.88,
+          "fr": "Quelle étrange sorcière.",
+          "en": "What a curious witch."
+        },
+        {
+          "id": "ep35-p11-b12",
+          "x": 4.35,
+          "y": 91.35,
+          "w": 8.18,
+          "h": 5.4,
+          "fr": "Splash",
+          "en": "Sploosh"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E35P12.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep35_The-Reflection/low-res/en_Pepper-and-Carrot_by-David-Revoy_E35P12.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep35-p12-b01",
+          "x": 4.43,
+          "y": 25.27,
+          "w": 18.95,
+          "h": 4.88,
+          "fr": "Désormais, peu importe les risques et les dangers...",
+          "en": "Now, whatever the risks and dangers,"
+        },
+        {
+          "id": "ep35-p12-b02",
+          "x": 65.31,
+          "y": 26.42,
+          "w": 14.96,
+          "h": 1.67,
+          "fr": "Je le promets !",
+          "en": "I promise!"
+        },
+        {
+          "id": "ep35-p12-b03",
+          "x": 42.26,
+          "y": 53.01,
+          "w": 21.95,
+          "h": 3.28,
+          "fr": "... je resterai fidèle à celle que je suis.",
+          "en": "I'll stay true to who I am."
+        },
+        {
+          "id": "ep35-p12-b04",
+          "x": 85.6,
+          "y": 97.61,
+          "w": 10.66,
+          "h": 1.91,
+          "fr": "À SUIVRE...",
+          "en": "TO BE CONTINUED..."
+        }
+      ]
+    }
+  ]
+}

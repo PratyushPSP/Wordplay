@@ -1,0 +1,70 @@
+{
+  "id": "ep30",
+  "number": 30,
+  "slug": "ep30_Need-a-Hug",
+  "titleFr": "Besoin d'un Câlin",
+  "titleEn": "Need a Hug",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E30.jpg",
+  "pageCount": 6,
+  "bubbleCount": 1,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E30P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/en_Pepper-and-Carrot_by-David-Revoy_E30P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E30P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/en_Pepper-and-Carrot_by-David-Revoy_E30P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E30P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/en_Pepper-and-Carrot_by-David-Revoy_E30P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E30P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/en_Pepper-and-Carrot_by-David-Revoy_E30P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E30P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/en_Pepper-and-Carrot_by-David-Revoy_E30P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E30P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep30_Need-a-Hug/low-res/en_Pepper-and-Carrot_by-David-Revoy_E30P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep30-p06-b01",
+          "x": 43.99,
+          "y": 97.2,
+          "w": 11.95,
+          "h": 2.8,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

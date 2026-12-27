@@ -3,93 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bonjour Black Jack · Learn French with manga · Wordplay</title>
-<meta name="description" content="Read Give My Regards to Black Jack in French. Tap any speech bubble for a word-by-word English breakdown, pronunciation, and saved vocabulary.">
+<title>Wordplay · Learn French through visual stories</title>
+<meta name="description" content="Start small: read beginner French manhwa and webcomics, play two short games, then keep going with Word Player and Book Lessons.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
 <script src="js/theme-boot.js"></script>
 <link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/manga.css">
+<link rel="stylesheet" href="css/home.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="assets/blackjack-ch1/p01.webp">
-<link rel="preload" as="image" href="assets/blackjack-ch1/p02.webp">
+<link rel="preload" as="image" href="assets/original-manhwa/p01.webp">
 </head>
-<body class="mode-french read-scroll">
-<a class="skip" href="#reader">Skip to the manga</a>
+<body>
+<a class="skip" href="#library">Skip to the story library</a>
 <nav class="siteNav" aria-label="Wordplay">
 <a class="brand" href="index.html"><i aria-hidden="true"></i>Wordplay</a>
 <div class="navLinks">
-<a href="index.html" aria-current="page">Manga</a>
+<a href="index.html" aria-current="page">Home</a>
+<a href="reader.html">Reader</a>
+<a href="games.html">Games</a>
 <a href="word-player.html">Word Player</a>
 <a href="lessons.html">Book Lessons</a>
 </div>
+<div class="navTools">
+<button class="vocabPill" id="vocabBtn" type="button">My Vocab · <span id="vocabCount">0</span></button>
 <button class="themeBtn" id="themeBtn" type="button" aria-label="Toggle dark mode"></button>
+</div>
 </nav>
 
-<header class="hero">
-<div class="heroWrap">
-<p class="kicker">Interactive French manga</p>
-<h1 id="chapterTitle">Bonjour Black Jack</h1>
-<p class="sub" id="chapterSub">Chapitre 1 (Partie 1) — La nuit d'un interne · Give My Regards to Black Jack</p>
+<header class="band">
+<div class="wrap heroGrid">
+<div>
+<p class="kicker">Start small · French stories</p>
+<h1>Learn French through visual stories — start small.</h1>
+<p class="lead">Read one short picture story, tap a bubble, hear the French, and save the words you want to keep. Five minutes is enough for today.</p>
+<div class="ctaRow">
+<a class="cta" href="reader.html?series=healer">Start Episode 1 (5 min)</a>
+<a class="cta alt" href="games.html">Play a 5-question game</a>
+</div>
+<div class="progressCard" aria-live="polite">
 <div class="stats">
-<div class="stat"><b id="stPages">0 / 23</b><span>Pages read</span></div>
-<div class="stat"><b id="stBubbles">0 / 118</b><span>Bubbles studied</span></div>
-<div class="stat"><b id="stVocab">0</b><span>Saved words</span></div>
+<div class="stat"><b id="stBubbles">0</b><span>Bubbles studied</span></div>
+<div class="stat"><b id="stWords">0</b><span>Words saved</span></div>
+<div class="stat"><b id="stStreak">0</b><span>Games streak</span></div>
 </div>
 <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
-<p class="hintLine" id="progLabel">0% of bubbles studied</p>
-<div class="controls">
-<div class="seg" role="group" aria-label="Bubble overlay mode">
-<button type="button" data-overlay="french" aria-pressed="true">French</button>
-<button type="button" data-overlay="both" aria-pressed="false">FR + EN</button>
-<button type="button" data-overlay="original" aria-pressed="false">Original</button>
+<p class="hint" id="progLabel">A little practice today is enough.</p>
 </div>
-<div class="seg" role="group" aria-label="Reading mode">
-<button type="button" data-read="scroll" aria-pressed="true">Scroll</button>
-<button type="button" data-read="page" aria-pressed="false">Pages</button>
 </div>
-<button class="chip" type="button" id="vocabBtn">My Vocab · <span id="vocabCount">0</span></button>
-</div>
-<p class="hintLine">Tap a white bubble to study the French. The first bubble pulses so you know where to start.</p>
+<figure class="heroArt">
+<img src="assets/original-manhwa/p01.webp" width="900" height="1200" alt="L'Éveil du Guérisseur, first panel: a moonlit academy courtyard">
+</figure>
 </div>
 </header>
 
-<main class="readerWrap" id="reader">
-<section>
-<div class="pager" id="pager">
-<button type="button" id="prevPage" aria-label="Previous page">←</button>
-<span class="pg" id="pageLabel">1 / 23</span>
-<input type="range" id="pageRange" min="1" max="23" value="1" aria-label="Jump to page">
-<button type="button" id="nextPage" aria-label="Next page">→</button>
+<section class="band" id="library">
+<div class="wrap">
+<div class="sectionHead">
+<div>
+<p class="kicker">Your story library</p>
+<h2>Beginner first, then full series.</h2>
 </div>
-<div class="pages" id="pages"><p class="empty">Loading chapter…</p></div>
-</section>
-<aside class="study studyDesk" id="studyDesk" aria-live="polite"></aside>
-</main>
-
-<div class="sheetMask" id="sheetMask"></div>
-<section class="sheet" id="studySheet" aria-hidden="true" aria-label="Bubble study sheet">
-<div class="grab" aria-hidden="true"></div>
-<button class="chip" type="button" id="closeSheet">Close</button>
-<div id="studySheetBody"></div>
-</section>
-
-<div class="drawerMask" id="drawerMask"></div>
-<aside class="drawer" id="vocabDrawer" aria-label="My vocabulary">
-<div class="drawerHead">
-<h2>My Vocab</h2>
-<button class="chip" type="button" id="closeVocab">Close</button>
+<p>Three picture stories, ordered from a 5-minute A1 episode to a longer medical manga.</p>
 </div>
-<div class="drawerBody" id="vocabBody"></div>
-</aside>
+<div class="library">
+
+<article class="story">
+<a class="cover" href="reader.html?series=healer"><img src="assets/original-manhwa/p01.webp" width="900" height="1200" alt="Cover of L'Éveil du Guérisseur"></a>
+<div>
+<span class="level">Start Here · A1 Beginner</span>
+<h3>L'Éveil du Guérisseur</h3>
+<p>The Healer's Awakening · Episode 1: La Main de Lumière. An original full-color action, fantasy, and healing manhwa with short French bubbles.</p>
+<div class="meta"><span>8 panels</span><span>24 short bubbles</span><span>16 picture words</span></div>
+<div class="ctaRow"><a class="cta" href="reader.html?series=healer">Read Episode 1</a></div>
+</div>
+</article>
+
+<article class="story">
+<a class="cover" href="reader.html?series=peppercarrot&amp;ep=ep01"><img id="pcCover" src="https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E01.jpg" alt="Pepper&amp;Carrot episode 1 cover"></a>
+<div>
+<span class="level">Easy–Intermediate · Full Series (39 Episodes)</span>
+<h3>Pepper&amp;Carrot</h3>
+<p>By David Revoy, CC BY 4.0. A full-color fantasy comedy webcomic with official French and English pages.</p>
+<div class="meta"><span>39 episodes</span><span>285 pages</span><span>Official lettering</span></div>
+<div class="ctaRow">
+<a class="cta" href="reader.html?series=peppercarrot&amp;ep=ep01">Read Episode 1</a>
+<a class="cta alt" href="reader.html?series=peppercarrot&amp;ep=ep02">Try Episode 2</a>
+</div>
+<details class="epShelf">
+<summary>Browse all 39 episodes</summary>
+<div class="epGrid" id="epGrid"><p class="hint">Loading episodes…</p></div>
+</details>
+</div>
+</article>
+
+<article class="story">
+<a class="cover" href="reader.html?series=blackjack"><img src="assets/blackjack-ch1/p01.webp" width="900" height="1273" alt="Bonjour Black Jack, first page"></a>
+<div>
+<span class="level">Intermediate–Advanced · Medical Manga</span>
+<h3>Bonjour Black Jack</h3>
+<p>Give My Regards to Black Jack · Chapter 1, Part 1. A hospital night shift with longer French sentences.</p>
+<div class="meta"><span>23 pages</span><span>118 bubbles</span><span>Medical French</span></div>
+<div class="ctaRow"><a class="cta" href="reader.html?series=blackjack">Read Chapter 1</a></div>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="sectionHead">
+<div>
+<p class="kicker">Quick practice</p>
+<h2>Games and audio, still start small.</h2>
+</div>
+<p>Short rounds, spoken French, and the same saved-word list as the reader.</p>
+</div>
+<div class="practice">
+<a class="prac" href="games.html#match"><b>Picture Word Match</b><span>See a manhwa panel, hear a French word, tap the right meaning.</span><em>5 questions</em></a>
+<a class="prac" href="games.html#builder"><b>Bubble Builder</b><span>Fill one missing French word in a short speech bubble.</span><em>5 questions</em></a>
+<a class="prac" href="word-player.html"><b>Audio Word Player</b><span>Hands-free listening, writing pad, and sentence practice.</span><em>Open player</em></a>
+<a class="prac" href="lessons.html"><b>Book Lessons</b><span>Chapter-by-chapter companion for Complete French All-in-One.</span><em>Open lessons</em></a>
+</div>
+</div>
+</section>
 
 <footer class="attr">
-<div class="footWrap">
-<p id="licenseNote">Give My Regards to Black Jack (『ブラックジャックによろしく』) by Shuho Sato (佐藤秀峰 / Manga on Web / Sato Manga Factory) — officially released free for secondary use, including foreign-language translation and web hosting, via Densho Bato.</p>
+<div class="wrap">
+<p>L'Éveil du Guérisseur is an original Wordplay story for beginner French.</p>
+<p>Pepper&amp;Carrot by David Revoy (<a href="https://www.peppercarrot.com/">www.peppercarrot.com</a>), CC BY 4.0.</p>
+<p>Give My Regards to Black Jack (『ブラックジャックによろしく』) by Shuho Sato is officially released free for secondary use, including foreign-language translation and web hosting.</p>
 </div>
 </footer>
 
+<script src="js/core.js"></script>
 <script src="js/site.js"></script>
-<script src="js/manga.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

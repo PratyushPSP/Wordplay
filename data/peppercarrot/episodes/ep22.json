@@ -1,0 +1,1182 @@
+{
+  "id": "ep22",
+  "number": 22,
+  "slug": "ep22_The-Voting-System",
+  "titleFr": "Le système de vote",
+  "titleEn": "The Voting System",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22.jpg",
+  "pageCount": 10,
+  "bubbleCount": 120,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p01-b01",
+          "x": 5.8,
+          "y": 54.54,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "Notre grand concours de magie peut enfin commencer !",
+          "en": "Our great magic contest can finally commence!"
+        },
+        {
+          "id": "ep22-p01-b02",
+          "x": 63.92,
+          "y": 79.76,
+          "w": 13.07,
+          "h": 4.95,
+          "fr": "Concours de Magie",
+          "en": "Magic Contest"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p02-b01",
+          "x": 53.09,
+          "y": 12.72,
+          "w": 22.94,
+          "h": 6.49,
+          "fr": "Et grâce à nos brillants ingénieurs, vous allez pouvoir participer vous aussi !",
+          "en": "And thanks to our brilliant engineers, you too will be able to participate!"
+        },
+        {
+          "id": "ep22-p02-b02",
+          "x": 73.2,
+          "y": 38.92,
+          "w": 23.94,
+          "h": 3.28,
+          "fr": "« Et le jury, alors ? », me demanderez-vous.",
+          "en": "\"And the jury?\", I hear you ask."
+        },
+        {
+          "id": "ep22-p02-b03",
+          "x": 78.76,
+          "y": 43.8,
+          "w": 15.96,
+          "h": 4.88,
+          "fr": "Pas de panique, nous avons pensé à tout !",
+          "en": "Don't worry, we've thought of everything!"
+        },
+        {
+          "id": "ep22-p02-b04",
+          "x": 15.54,
+          "y": 56.08,
+          "w": 17.96,
+          "h": 9.7,
+          "fr": "En effet mes chers amis, admirez ces petites merveilles technologiques que nos hôtesses vont vous distribuer...",
+          "en": "Yes, yes, my friends, feast your eyes on these technological wonders our hosts and hostesses will provide you!"
+        },
+        {
+          "id": "ep22-p02-b05",
+          "x": 36.72,
+          "y": 58.86,
+          "w": 24.94,
+          "h": 6.49,
+          "fr": "Le bouton vert donne un point à une candidate, le bouton rouge en enlève un : à vous de choisir !",
+          "en": "The green button gives a point to a candidate, the red button removes one. It's you who decides!"
+        },
+        {
+          "id": "ep22-p02-b06",
+          "x": 4.78,
+          "y": 69.76,
+          "w": 18.95,
+          "h": 11.3,
+          "fr": "Chacun des membres du jury recevra un boîtier spécial, capable de donner ou retirer 100 points d'un seul coup !",
+          "en": "Each juror has a special remote, able to give or take a hundred points with a single press!"
+        },
+        {
+          "id": "ep22-p02-b07",
+          "x": 50.48,
+          "y": 77.33,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Waouh !",
+          "en": "Wow!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p03-b01",
+          "x": 44.82,
+          "y": 4.91,
+          "w": 13.6,
+          "h": 5.64,
+          "fr": "1337",
+          "en": "1337"
+        },
+        {
+          "id": "ep22-p03-b02",
+          "x": 66.39,
+          "y": 4.18,
+          "w": 23.94,
+          "h": 6.49,
+          "fr": "Et cerise sur le gâteau, les scores apparaîtront directement au-dessus des participantes !",
+          "en": "And the icing on the cake— the scores will appear directly above the participant's head!"
+        },
+        {
+          "id": "ep22-p03-b03",
+          "x": 11.74,
+          "y": 35.4,
+          "w": 27.93,
+          "h": 4.88,
+          "fr": "Les trois sorcières qui obtiennent le meilleur score accèdent à la finale !",
+          "en": "The three witches who obtain the best scores will proceed to the finals!"
+        },
+        {
+          "id": "ep22-p03-b04",
+          "x": 3.8,
+          "y": 54.39,
+          "w": 26.93,
+          "h": 6.49,
+          "fr": "Finale au terme de laquelle la grande gagnante remportera la coquette somme de…",
+          "en": "Don't forget, the grand prize winner will take home the amazing sum of…"
+        },
+        {
+          "id": "ep22-p03-b05",
+          "x": 74.77,
+          "y": 65.85,
+          "w": 11.97,
+          "h": 1.67,
+          "fr": "…50 000 Ko !",
+          "en": "…50,000 Ko!"
+        },
+        {
+          "id": "ep22-p03-b06",
+          "x": 0.0,
+          "y": 85.16,
+          "w": 6.64,
+          "h": 6.34,
+          "fr": "Clap",
+          "en": "Clap"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p04-b01",
+          "x": 0.0,
+          "y": 11.24,
+          "w": 6.64,
+          "h": 6.34,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep22-p04-b02",
+          "x": 51.27,
+          "y": 4.99,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "Sympa comme concept ! N'est-ce pas, Carrot ?",
+          "en": "Such a great concept, isn't it Carrot?"
+        },
+        {
+          "id": "ep22-p04-b03",
+          "x": 32.51,
+          "y": 22.02,
+          "w": 2.54,
+          "h": 2.42,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p04-b04",
+          "x": 9.7,
+          "y": 33.4,
+          "w": 8.98,
+          "h": 1.67,
+          "fr": "Innovant…",
+          "en": "Innovative…"
+        },
+        {
+          "id": "ep22-p04-b05",
+          "x": 11.54,
+          "y": 35.99,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Amusant…",
+          "en": "Amusing…"
+        },
+        {
+          "id": "ep22-p04-b06",
+          "x": 66.6,
+          "y": 35.99,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "…le système parfait, quoi !",
+          "en": "… the perfect system!"
+        },
+        {
+          "id": "ep22-p04-b07",
+          "x": 12.25,
+          "y": 38.77,
+          "w": 12.97,
+          "h": 1.67,
+          "fr": "Démocratique…",
+          "en": "Democratic…"
+        },
+        {
+          "id": "ep22-p04-b08",
+          "x": 4.12,
+          "y": 53.05,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Plus besoin d'experts pour juger la qualité !",
+          "en": "We no longer need experts to judge for quality!"
+        },
+        {
+          "id": "ep22-p04-b09",
+          "x": 42.61,
+          "y": 54.27,
+          "w": 14.96,
+          "h": 3.28,
+          "fr": "Tout le monde a son boîtier ?",
+          "en": "Everyone have their remote?"
+        },
+        {
+          "id": "ep22-p04-b10",
+          "x": 82.13,
+          "y": 73.05,
+          "w": 6.88,
+          "h": 5.02,
+          "fr": "Oui !",
+          "en": "Yeah!"
+        },
+        {
+          "id": "ep22-p04-b11",
+          "x": 87.26,
+          "y": 72.8,
+          "w": 7.92,
+          "h": 5.74,
+          "fr": "Oui !",
+          "en": "Yes!"
+        },
+        {
+          "id": "ep22-p04-b12",
+          "x": 90.43,
+          "y": 70.09,
+          "w": 5.85,
+          "h": 4.12,
+          "fr": "Oui !",
+          "en": "Yes!"
+        },
+        {
+          "id": "ep22-p04-b13",
+          "x": 54.75,
+          "y": 76.53,
+          "w": 6.96,
+          "h": 5.6,
+          "fr": "Super !",
+          "en": "Great!"
+        },
+        {
+          "id": "ep22-p04-b14",
+          "x": 61.04,
+          "y": 77.5,
+          "w": 5.67,
+          "h": 4.21,
+          "fr": "Oui !",
+          "en": "Yes!"
+        },
+        {
+          "id": "ep22-p04-b15",
+          "x": 14.31,
+          "y": 90.35,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Quel progrès ! On vit vraiment une époque fantastique !",
+          "en": "What progress! We really do live in a fantastic era!"
+        },
+        {
+          "id": "ep22-p04-b16",
+          "x": 78.25,
+          "y": 88.73,
+          "w": 15.96,
+          "h": 1.67,
+          "fr": "Que le concours…",
+          "en": "Let the contest…"
+        },
+        {
+          "id": "ep22-p04-b17",
+          "x": 79.45,
+          "y": 90.32,
+          "w": 13.05,
+          "h": 2.35,
+          "fr": "COMMENCE !!",
+          "en": "BEGIN!!"
+        },
+        {
+          "id": "ep22-p04-b18",
+          "x": 82.97,
+          "y": 84.48,
+          "w": 6.79,
+          "h": 1.9,
+          "fr": "Bien !",
+          "en": "Good!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p05-b01",
+          "x": 47.79,
+          "y": 4.05,
+          "w": 7.59,
+          "h": 5.14,
+          "fr": "Dgiiioo…",
+          "en": "Dgiiioo…"
+        },
+        {
+          "id": "ep22-p05-b02",
+          "x": 5.81,
+          "y": 20.24,
+          "w": 19.95,
+          "h": 3.28,
+          "fr": "Et c'est à Camomille d'ouvrir le bal !",
+          "en": "And with Camomile we start the event!"
+        },
+        {
+          "id": "ep22-p05-b03",
+          "x": 39.92,
+          "y": 30.07,
+          "w": 14.8,
+          "h": 2.15,
+          "fr": "SYLVESTRIS !",
+          "en": "SYLVESTRIS!"
+        },
+        {
+          "id": "ep22-p05-b04",
+          "x": 74.53,
+          "y": 49.02,
+          "w": 8.43,
+          "h": 6.21,
+          "fr": "Bam !",
+          "en": "Bam!"
+        },
+        {
+          "id": "ep22-p05-b05",
+          "x": 69.61,
+          "y": 66.17,
+          "w": 3.0,
+          "h": 2.93,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p05-b06",
+          "x": 87.49,
+          "y": 66.46,
+          "w": 3.0,
+          "h": 2.93,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p05-b07",
+          "x": 80.12,
+          "y": 74.73,
+          "w": 3.0,
+          "h": 2.93,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p05-b08",
+          "x": 74.78,
+          "y": 83.16,
+          "w": 3.0,
+          "h": 2.93,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p05-b09",
+          "x": 72.01,
+          "y": 90.8,
+          "w": 3.0,
+          "h": 2.93,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p05-b10",
+          "x": 80.72,
+          "y": 94.56,
+          "w": 3.0,
+          "h": 2.93,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p05-b11",
+          "x": 90.99,
+          "y": 93.35,
+          "w": 3.0,
+          "h": 2.93,
+          "fr": "Tap",
+          "en": "Tap"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p06-b01",
+          "x": 83.14,
+          "y": 0.0,
+          "w": 16.86,
+          "h": 19.84,
+          "fr": "Fiiiiiiizz !!",
+          "en": "Fiiiiiiizz!!"
+        },
+        {
+          "id": "ep22-p06-b02",
+          "x": 5.18,
+          "y": 4.48,
+          "w": 28.93,
+          "h": 4.88,
+          "fr": "Camomille obtient un très bon score ! C'est à présent au tour de Shichimi !",
+          "en": "Camomile obtains a very good score! It is now Shichimi's turn!"
+        },
+        {
+          "id": "ep22-p06-b03",
+          "x": 12.86,
+          "y": 10.69,
+          "w": 13.6,
+          "h": 5.64,
+          "fr": "5861",
+          "en": "5861"
+        },
+        {
+          "id": "ep22-p06-b04",
+          "x": 0.0,
+          "y": 29.83,
+          "w": 6.64,
+          "h": 6.34,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep22-p06-b05",
+          "x": 40.25,
+          "y": 35.74,
+          "w": 6.55,
+          "h": 2.74,
+          "fr": "LUX…",
+          "en": "LUX…"
+        },
+        {
+          "id": "ep22-p06-b06",
+          "x": 63.79,
+          "y": 31.79,
+          "w": 13.09,
+          "h": 2.74,
+          "fr": "MAXIMA !",
+          "en": "MAXIMA!"
+        },
+        {
+          "id": "ep22-p06-b07",
+          "x": 30.05,
+          "y": 46.57,
+          "w": 5.99,
+          "h": 1.67,
+          "fr": "Aah !!",
+          "en": "Aah!!"
+        },
+        {
+          "id": "ep22-p06-b08",
+          "x": 6.89,
+          "y": 56.46,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Hiii !!",
+          "en": "Ow!!"
+        },
+        {
+          "id": "ep22-p06-b09",
+          "x": 40.05,
+          "y": 61.08,
+          "w": 11.97,
+          "h": 1.67,
+          "fr": "Mes yeux !!!",
+          "en": "My eyes!!!"
+        },
+        {
+          "id": "ep22-p06-b10",
+          "x": 67.56,
+          "y": 66.89,
+          "w": 28.22,
+          "h": 6.49,
+          "fr": "Ah, on dirait que le public n'a pas été séduit par cette « brillante » prestation ! C'est au tour de Spiruline !",
+          "en": "Ah, it would appear the crowd was not dazzled by this \"brilliant\" display! We now turn to Spirulina!"
+        },
+        {
+          "id": "ep22-p06-b11",
+          "x": 38.91,
+          "y": 71.43,
+          "w": 19.95,
+          "h": 6.49,
+          "fr": "Carrot… Mets-lui quand même un pouce vert, c'est notre amie…",
+          "en": "Carrot… give her a green thumb anyway; she's our friend after all…"
+        },
+        {
+          "id": "ep22-p06-b12",
+          "x": 74.84,
+          "y": 73.78,
+          "w": 10.2,
+          "h": 5.64,
+          "fr": "-42",
+          "en": "-42"
+        },
+        {
+          "id": "ep22-p06-b13",
+          "x": 56.95,
+          "y": 82.64,
+          "w": 6.48,
+          "h": 4.11,
+          "fr": "Hoûû !",
+          "en": "Booo!"
+        },
+        {
+          "id": "ep22-p06-b14",
+          "x": 4.53,
+          "y": 86.21,
+          "w": 5.99,
+          "h": 3.71,
+          "fr": "Hoûû !",
+          "en": "Boo!"
+        },
+        {
+          "id": "ep22-p06-b15",
+          "x": 4.76,
+          "y": 87.79,
+          "w": 8.6,
+          "h": 4.51,
+          "fr": "Bouuh !",
+          "en": "Booo!"
+        },
+        {
+          "id": "ep22-p06-b16",
+          "x": 49.32,
+          "y": 87.45,
+          "w": 2.58,
+          "h": 2.56,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p06-b17",
+          "x": 57.18,
+          "y": 84.36,
+          "w": 7.44,
+          "h": 4.23,
+          "fr": "Bouh !",
+          "en": "Booo!"
+        },
+        {
+          "id": "ep22-p06-b18",
+          "x": 66.16,
+          "y": 89.57,
+          "w": 7.13,
+          "h": 3.98,
+          "fr": "Hoûû !",
+          "en": "Boooo!"
+        },
+        {
+          "id": "ep22-p06-b19",
+          "x": 68.76,
+          "y": 90.75,
+          "w": 7.44,
+          "h": 4.23,
+          "fr": "Bouh !",
+          "en": "Booo!"
+        },
+        {
+          "id": "ep22-p06-b20",
+          "x": 90.32,
+          "y": 89.9,
+          "w": 5.99,
+          "h": 3.71,
+          "fr": "Hoûû !",
+          "en": "Booo!"
+        },
+        {
+          "id": "ep22-p06-b21",
+          "x": 66.64,
+          "y": 93.92,
+          "w": 5.06,
+          "h": 3.46,
+          "fr": "Hoû !",
+          "en": "Boo!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p07-b01",
+          "x": 11.45,
+          "y": 9.99,
+          "w": 7.14,
+          "h": 3.82,
+          "fr": "Wwwloo !",
+          "en": "Wwwloo!"
+        },
+        {
+          "id": "ep22-p07-b02",
+          "x": 14.1,
+          "y": 5.03,
+          "w": 11.73,
+          "h": 3.85,
+          "fr": "RELEASUS KRAKENIS !",
+          "en": "RELEASUS KRAKENIS!"
+        },
+        {
+          "id": "ep22-p07-b03",
+          "x": 69.6,
+          "y": 4.48,
+          "w": 26.93,
+          "h": 4.88,
+          "fr": "Joli ! Puissant ! Spiruline mène à présent au score ! Coriandre, c'est à vous !",
+          "en": "Beautiful! Powerful! Spirulina gains the lead! Coriander, over to you!"
+        },
+        {
+          "id": "ep22-p07-b04",
+          "x": 76.07,
+          "y": 11.85,
+          "w": 13.6,
+          "h": 5.64,
+          "fr": "6225",
+          "en": "6225"
+        },
+        {
+          "id": "ep22-p07-b05",
+          "x": 50.78,
+          "y": 12.11,
+          "w": 15.42,
+          "h": 10.71,
+          "fr": "Splaashh !",
+          "en": "Splaashh!"
+        },
+        {
+          "id": "ep22-p07-b06",
+          "x": 99.0,
+          "y": 26.89,
+          "w": 2.0,
+          "h": 6.34,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep22-p07-b07",
+          "x": 87.76,
+          "y": 28.08,
+          "w": 3.0,
+          "h": 2.93,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p07-b08",
+          "x": 19.04,
+          "y": 49.46,
+          "w": 10.55,
+          "h": 3.85,
+          "fr": "MORTUS REDITUS !",
+          "en": "MORTUS REDITUS!"
+        },
+        {
+          "id": "ep22-p07-b09",
+          "x": 23.19,
+          "y": 62.56,
+          "w": 16.21,
+          "h": 3.99,
+          "fr": "Groowooo !",
+          "en": "Groowooo!"
+        },
+        {
+          "id": "ep22-p07-b10",
+          "x": 67.78,
+          "y": 61.88,
+          "w": 25.94,
+          "h": 4.88,
+          "fr": "Ah, il semblerait que les squelettes soient démodés… À notre chère Safran !",
+          "en": "Oh, it seems that skeletons are out of fashion… Now for our dear Saffron!"
+        },
+        {
+          "id": "ep22-p07-b11",
+          "x": 73.88,
+          "y": 67.3,
+          "w": 13.6,
+          "h": 5.64,
+          "fr": "2023",
+          "en": "2023"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p08-b01",
+          "x": 5.68,
+          "y": 4.17,
+          "w": 26.93,
+          "h": 6.49,
+          "fr": "Grrr ! Pas question de faire moins bien que cette Spiruline ! C'est le moment de donner le maximum !",
+          "en": "Grrr! There's no way I'll let myself do worse than Spirulina! It's time to give it my all!"
+        },
+        {
+          "id": "ep22-p08-b02",
+          "x": 48.46,
+          "y": 7.1,
+          "w": 6.22,
+          "h": 4.56,
+          "fr": "Frrrshh !",
+          "en": "Frrrshh!"
+        },
+        {
+          "id": "ep22-p08-b03",
+          "x": 77.14,
+          "y": 5.41,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Écarte-toi Truffel !",
+          "en": "Stand back, Truffel!"
+        },
+        {
+          "id": "ep22-p08-b04",
+          "x": 68.86,
+          "y": 15.14,
+          "w": 6.22,
+          "h": 4.56,
+          "fr": "Frrrshh !",
+          "en": "Frrrshh!"
+        },
+        {
+          "id": "ep22-p08-b05",
+          "x": 49.83,
+          "y": 26.71,
+          "w": 4.42,
+          "h": 1.5,
+          "fr": "Krchh !",
+          "en": "Krchh!"
+        },
+        {
+          "id": "ep22-p08-b06",
+          "x": 88.87,
+          "y": 20.61,
+          "w": 3.5,
+          "h": 2.68,
+          "fr": "Mia !",
+          "en": "Meow!"
+        },
+        {
+          "id": "ep22-p08-b07",
+          "x": 15.89,
+          "y": 41.93,
+          "w": 16.75,
+          "h": 1.88,
+          "fr": "FLAMAaaaaaaah !",
+          "en": "FLAMAaaaaaaah!"
+        },
+        {
+          "id": "ep22-p08-b08",
+          "x": 17.62,
+          "y": 39.73,
+          "w": 12.24,
+          "h": 2.92,
+          "fr": "SPIRALIS",
+          "en": "SPIRALIS"
+        },
+        {
+          "id": "ep22-p08-b09",
+          "x": 7.09,
+          "y": 44.55,
+          "w": 19.55,
+          "h": 12.94,
+          "fr": "Frrrooooshh !",
+          "en": "Fwwwooooshh!"
+        },
+        {
+          "id": "ep22-p08-b10",
+          "x": 61.26,
+          "y": 45.28,
+          "w": 6.64,
+          "h": 9.91,
+          "fr": "Swwwiiip !",
+          "en": "Swwwiiip!"
+        },
+        {
+          "id": "ep22-p08-b11",
+          "x": 28.37,
+          "y": 67.95,
+          "w": 8.82,
+          "h": 6.84,
+          "fr": "Frrrh !",
+          "en": "Fsssh!"
+        },
+        {
+          "id": "ep22-p08-b12",
+          "x": 41.76,
+          "y": 66.24,
+          "w": 7.25,
+          "h": 4.33,
+          "fr": "?!!",
+          "en": "?!!"
+        },
+        {
+          "id": "ep22-p08-b13",
+          "x": 85.57,
+          "y": 70.18,
+          "w": 8.95,
+          "h": 8.26,
+          "fr": "Frrrh !",
+          "en": "Fsssh!"
+        },
+        {
+          "id": "ep22-p08-b14",
+          "x": 22.81,
+          "y": 84.47,
+          "w": 5.95,
+          "h": 6.09,
+          "fr": "Paf !",
+          "en": "Paf!"
+        },
+        {
+          "id": "ep22-p08-b15",
+          "x": 48.72,
+          "y": 86.17,
+          "w": 10.88,
+          "h": 9.06,
+          "fr": "Frrrh !",
+          "en": "Fsssh!"
+        },
+        {
+          "id": "ep22-p08-b16",
+          "x": 73.42,
+          "y": 86.95,
+          "w": 21.75,
+          "h": 10.15,
+          "fr": "Hiiiiiiiii !!",
+          "en": "Aiiiiiee!!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P09.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P09.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p09-b01",
+          "x": 23.6,
+          "y": 4.08,
+          "w": 9.98,
+          "h": 3.28,
+          "fr": "Oh non… La honte !",
+          "en": "Oh no… How embarrassing!"
+        },
+        {
+          "id": "ep22-p09-b02",
+          "x": 57.73,
+          "y": 11.95,
+          "w": 4.34,
+          "h": 2.69,
+          "fr": "?!",
+          "en": "?!"
+        },
+        {
+          "id": "ep22-p09-b03",
+          "x": 71.42,
+          "y": 9.84,
+          "w": 7.42,
+          "h": 5.64,
+          "fr": "14",
+          "en": "14"
+        },
+        {
+          "id": "ep22-p09-b04",
+          "x": 81.12,
+          "y": 9.92,
+          "w": 10.2,
+          "h": 5.64,
+          "fr": "849",
+          "en": "849"
+        },
+        {
+          "id": "ep22-p09-b05",
+          "x": 99.0,
+          "y": 25.17,
+          "w": 2.0,
+          "h": 6.34,
+          "fr": "Clap",
+          "en": "Clap"
+        },
+        {
+          "id": "ep22-p09-b06",
+          "x": 81.74,
+          "y": 51.03,
+          "w": 2.39,
+          "h": 2.14,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p09-b07",
+          "x": 55.66,
+          "y": 55.57,
+          "w": 2.39,
+          "h": 2.14,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p09-b08",
+          "x": 79.16,
+          "y": 53.58,
+          "w": 2.85,
+          "h": 2.99,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p09-b09",
+          "x": 80.52,
+          "y": 52.27,
+          "w": 2.54,
+          "h": 2.42,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p09-b10",
+          "x": 4.28,
+          "y": 64.48,
+          "w": 25.94,
+          "h": 3.28,
+          "fr": "S'il vous plaît, s'il vous plaît ! Un peu de tenue !",
+          "en": "Please... please! A little decorum!"
+        },
+        {
+          "id": "ep22-p09-b11",
+          "x": 38.65,
+          "y": 63.85,
+          "w": 7.42,
+          "h": 5.64,
+          "fr": "18",
+          "en": "18"
+        },
+        {
+          "id": "ep22-p09-b12",
+          "x": 47.8,
+          "y": 63.86,
+          "w": 10.2,
+          "h": 5.64,
+          "fr": "231",
+          "en": "231"
+        },
+        {
+          "id": "ep22-p09-b13",
+          "x": 64.9,
+          "y": 65.66,
+          "w": 26.93,
+          "h": 4.88,
+          "fr": "Camomille, Spiruline et Safran sont donc qualifiées pour la finale !",
+          "en": "Camomile, Spirulina and Saffron have qualified for the finals!"
+        },
+        {
+          "id": "ep22-p09-b14",
+          "x": 11.21,
+          "y": 68.9,
+          "w": 20.95,
+          "h": 3.28,
+          "fr": "Shichimi et Coriandre sont éliminées !",
+          "en": "Shichimi and Coriander are eliminated!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E22P10.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep22_The-Voting-System/low-res/en_Pepper-and-Carrot_by-David-Revoy_E22P10.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep22-p10-b01",
+          "x": 19.15,
+          "y": 4.34,
+          "w": 23.94,
+          "h": 4.88,
+          "fr": "Mesdemoiselles, êtes-vous prêtes pour cette dernière épreuve ?",
+          "en": "Ladies, are you ready for one more challenge?"
+        },
+        {
+          "id": "ep22-p10-b02",
+          "x": 57.46,
+          "y": 24.89,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "À vous de jouer !",
+          "en": "Over to you!"
+        },
+        {
+          "id": "ep22-p10-b03",
+          "x": 70.02,
+          "y": 34.12,
+          "w": 5.22,
+          "h": 5.01,
+          "fr": "13",
+          "en": "13"
+        },
+        {
+          "id": "ep22-p10-b04",
+          "x": 77.14,
+          "y": 34.73,
+          "w": 7.18,
+          "h": 5.16,
+          "fr": "614",
+          "en": "614"
+        },
+        {
+          "id": "ep22-p10-b05",
+          "x": 11.23,
+          "y": 43.4,
+          "w": 4.68,
+          "h": 6.39,
+          "fr": "15",
+          "en": "15"
+        },
+        {
+          "id": "ep22-p10-b06",
+          "x": 17.91,
+          "y": 42.0,
+          "w": 6.44,
+          "h": 6.67,
+          "fr": "703",
+          "en": "703"
+        },
+        {
+          "id": "ep22-p10-b07",
+          "x": 39.92,
+          "y": 37.61,
+          "w": 8.26,
+          "h": 6.51,
+          "fr": "19",
+          "en": "19"
+        },
+        {
+          "id": "ep22-p10-b08",
+          "x": 50.22,
+          "y": 37.72,
+          "w": 11.35,
+          "h": 6.51,
+          "fr": "863",
+          "en": "863"
+        },
+        {
+          "id": "ep22-p10-b09",
+          "x": 64.4,
+          "y": 72.66,
+          "w": 4.68,
+          "h": 2.89,
+          "fr": "Poum !",
+          "en": "Plonk!"
+        },
+        {
+          "id": "ep22-p10-b10",
+          "x": 54.36,
+          "y": 77.94,
+          "w": 18.95,
+          "h": 4.88,
+          "fr": "Je retire tout ce que j'ai pu dire sur ce système…",
+          "en": "I take back everything I said about this system..."
+        },
+        {
+          "id": "ep22-p10-b11",
+          "x": 41.36,
+          "y": 91.22,
+          "w": 2.54,
+          "h": 2.26,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p10-b12",
+          "x": 41.48,
+          "y": 92.6,
+          "w": 2.54,
+          "h": 2.42,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p10-b13",
+          "x": 41.62,
+          "y": 93.83,
+          "w": 2.85,
+          "h": 2.99,
+          "fr": "Tap",
+          "en": "Tap"
+        },
+        {
+          "id": "ep22-p10-b14",
+          "x": 43.76,
+          "y": 97.09,
+          "w": 11.95,
+          "h": 2.8,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

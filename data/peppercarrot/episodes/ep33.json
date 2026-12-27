@@ -1,0 +1,1191 @@
+{
+  "id": "ep33",
+  "number": 33,
+  "slug": "ep33_Spell-of-War",
+  "titleFr": "Le Sortilège de Guerre",
+  "titleEn": "Spell of War",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E33.jpg",
+  "pageCount": 8,
+  "bubbleCount": 123,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E33P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/en_Pepper-and-Carrot_by-David-Revoy_E33P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep33-p01-b01",
+          "x": 24.5,
+          "y": 43.45,
+          "w": 28.35,
+          "h": 4.58,
+          "fr": "hôoWOUUUUUUUUUU !",
+          "en": "huUWOOOOOOOOOOO!"
+        },
+        {
+          "id": "ep33-p01-b02",
+          "x": 31.74,
+          "y": 55.27,
+          "w": 9.47,
+          "h": 5.2,
+          "fr": "Roooooar !!",
+          "en": "Rawwwr!"
+        },
+        {
+          "id": "ep33-p01-b03",
+          "x": 45.45,
+          "y": 57.72,
+          "w": 5.49,
+          "h": 3.64,
+          "fr": "Grrrr !",
+          "en": "Grrrr!"
+        },
+        {
+          "id": "ep33-p01-b04",
+          "x": 86.15,
+          "y": 55.95,
+          "w": 10.21,
+          "h": 4.38,
+          "fr": "Grroooaarr !!",
+          "en": "Grrawwr!"
+        },
+        {
+          "id": "ep33-p01-b05",
+          "x": 25.91,
+          "y": 60.29,
+          "w": 4.77,
+          "h": 3.33,
+          "fr": "Yuurrr !",
+          "en": "Yuurrr!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E33P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/en_Pepper-and-Carrot_by-David-Revoy_E33P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep33-p02-b01",
+          "x": 33.44,
+          "y": 38.27,
+          "w": 10.97,
+          "h": 1.67,
+          "fr": "Bien reçu !",
+          "en": "Got it!"
+        },
+        {
+          "id": "ep33-p02-b02",
+          "x": 34.28,
+          "y": 41.88,
+          "w": 13.97,
+          "h": 3.28,
+          "fr": "Préparez-vous à découvrir...",
+          "en": "Prepare to witness..."
+        },
+        {
+          "id": "ep33-p02-b03",
+          "x": 74.94,
+          "y": 37.32,
+          "w": 15.69,
+          "h": 3.5,
+          "fr": "... MON CHEF-D'ŒUVRE !!",
+          "en": "...MY MASTERPIECE!"
+        },
+        {
+          "id": "ep33-p02-b04",
+          "x": 4.93,
+          "y": 57.42,
+          "w": 18.95,
+          "h": 1.67,
+          "fr": "OK, jeune sorcière.",
+          "en": "OK, young witch."
+        },
+        {
+          "id": "ep33-p02-b05",
+          "x": 51.73,
+          "y": 58.57,
+          "w": 14.23,
+          "h": 7.43,
+          "fr": "Dzziii !!",
+          "en": "Dzziii !!"
+        },
+        {
+          "id": "ep33-p02-b06",
+          "x": 72.9,
+          "y": 57.04,
+          "w": 19.82,
+          "h": 10.15,
+          "fr": "Dzziiii !!",
+          "en": "Dzziiii !!"
+        },
+        {
+          "id": "ep33-p02-b07",
+          "x": 5.72,
+          "y": 60.37,
+          "w": 21.95,
+          "h": 4.88,
+          "fr": "Si tu as un sort pour nous aider, c'est maintenant ou jamais !",
+          "en": "If you have a spell that can help us, it's now or never!"
+        },
+        {
+          "id": "ep33-p02-b08",
+          "x": 61.07,
+          "y": 82.54,
+          "w": 11.16,
+          "h": 5.48,
+          "fr": "Realitas Hackeris Pepperus !",
+          "en": "Realitas Hackeris Pepperus!"
+        },
+        {
+          "id": "ep33-p02-b09",
+          "x": 69.03,
+          "y": 82.28,
+          "w": 22.17,
+          "h": 15.02,
+          "fr": "Dzziooo !!",
+          "en": "Dzziooo !!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E33P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/en_Pepper-and-Carrot_by-David-Revoy_E33P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep33-p03-b01",
+          "x": 20.05,
+          "y": 1.93,
+          "w": 17.92,
+          "h": 5.43,
+          "fr": "Fiizz !",
+          "en": "Fiizz!"
+        },
+        {
+          "id": "ep33-p03-b02",
+          "x": 41.24,
+          "y": 3.41,
+          "w": 14.04,
+          "h": 3.89,
+          "fr": "Dzii !",
+          "en": "Dzii!"
+        },
+        {
+          "id": "ep33-p03-b03",
+          "x": 55.62,
+          "y": 8.7,
+          "w": 7.98,
+          "h": 2.83,
+          "fr": "Schii !",
+          "en": "Schii!"
+        },
+        {
+          "id": "ep33-p03-b04",
+          "x": 60.05,
+          "y": 11.22,
+          "w": 6.42,
+          "h": 2.21,
+          "fr": "Ffhii !",
+          "en": "Ffhii!"
+        },
+        {
+          "id": "ep33-p03-b05",
+          "x": 25.07,
+          "y": 25.4,
+          "w": 6.98,
+          "h": 2.25,
+          "fr": "Ffhii !",
+          "en": "Ffhii!"
+        },
+        {
+          "id": "ep33-p03-b06",
+          "x": 31.81,
+          "y": 25.19,
+          "w": 8.53,
+          "h": 2.91,
+          "fr": "Schii !",
+          "en": "Schii!"
+        },
+        {
+          "id": "ep33-p03-b07",
+          "x": 45.09,
+          "y": 22.38,
+          "w": 10.82,
+          "h": 3.44,
+          "fr": "Fiizz !",
+          "en": "Fiizz!"
+        },
+        {
+          "id": "ep33-p03-b08",
+          "x": 54.59,
+          "y": 24.58,
+          "w": 18.81,
+          "h": 5.58,
+          "fr": "Dziing !",
+          "en": "Dziing!"
+        },
+        {
+          "id": "ep33-p03-b09",
+          "x": 4.31,
+          "y": 39.4,
+          "w": 23.94,
+          "h": 4.88,
+          "fr": "Serait-ce un sort pour donner plus de puissance à nos épées...",
+          "en": "So, does this spell give our swords more power..."
+        },
+        {
+          "id": "ep33-p03-b10",
+          "x": 44.91,
+          "y": 43.24,
+          "w": 21.95,
+          "h": 3.28,
+          "fr": "... et affaiblir les armes de nos ennemis ?",
+          "en": "...and weaken the enemy's weapons?"
+        },
+        {
+          "id": "ep33-p03-b11",
+          "x": 69.04,
+          "y": 39.72,
+          "w": 13.76,
+          "h": 6.74,
+          "fr": "Dzii...",
+          "en": "Dzii..."
+        },
+        {
+          "id": "ep33-p03-b12",
+          "x": 3.71,
+          "y": 75.37,
+          "w": 19.95,
+          "h": 6.49,
+          "fr": "Tout ce que je peux dire, c'est que vous n'allez perdre aucun soldat aujourd'hui.",
+          "en": "All I can say is you won't lose any soldiers today."
+        },
+        {
+          "id": "ep33-p03-b13",
+          "x": 7.41,
+          "y": 70.95,
+          "w": 12.19,
+          "h": 3.64,
+          "fr": "Vous verrez bien !",
+          "en": "You'll see!"
+        },
+        {
+          "id": "ep33-p03-b14",
+          "x": 9.95,
+          "y": 68.64,
+          "w": 7.77,
+          "h": 1.86,
+          "fr": "Hé, hé.",
+          "en": "Heh."
+        },
+        {
+          "id": "ep33-p03-b15",
+          "x": 72.12,
+          "y": 85.57,
+          "w": 15.96,
+          "h": 8.09,
+          "fr": "Mais il faudra quand même vous battre et donner le meilleur de vous-mêmes !",
+          "en": "But you will still have to fight and give it your best!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E33P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/en_Pepper-and-Carrot_by-David-Revoy_E33P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep33-p04-b01",
+          "x": 62.72,
+          "y": 6.52,
+          "w": 22.72,
+          "h": 2.02,
+          "fr": "À MON COMMANDEMENT !",
+          "en": "ON MY COMMAAAAAND!"
+        },
+        {
+          "id": "ep33-p04-b02",
+          "x": 7.27,
+          "y": 23.86,
+          "w": 17.96,
+          "h": 4.88,
+          "fr": "C'est ce pour quoi nous nous sommes entraînés !",
+          "en": "That is what we have trained to do."
+        },
+        {
+          "id": "ep33-p04-b03",
+          "x": 58.49,
+          "y": 26.91,
+          "w": 2.44,
+          "h": 1.94,
+          "fr": "Yaa !",
+          "en": "Yaahhh!"
+        },
+        {
+          "id": "ep33-p04-b04",
+          "x": 64.17,
+          "y": 25.69,
+          "w": 4.01,
+          "h": 2.68,
+          "fr": "Yahii !",
+          "en": "Yaeeh!"
+        },
+        {
+          "id": "ep33-p04-b05",
+          "x": 69.33,
+          "y": 22.19,
+          "w": 5.99,
+          "h": 4.35,
+          "fr": "Yaaa !",
+          "en": "Yaaah!"
+        },
+        {
+          "id": "ep33-p04-b06",
+          "x": 69.48,
+          "y": 24.64,
+          "w": 4.55,
+          "h": 2.85,
+          "fr": "Yihaaa !",
+          "en": "Yaeeh!"
+        },
+        {
+          "id": "ep33-p04-b07",
+          "x": 75.93,
+          "y": 24.35,
+          "w": 4.01,
+          "h": 2.68,
+          "fr": "Yaaah !",
+          "en": "Yaaah!"
+        },
+        {
+          "id": "ep33-p04-b08",
+          "x": 76.93,
+          "y": 20.94,
+          "w": 6.92,
+          "h": 4.65,
+          "fr": "Ouais !",
+          "en": "Yeaahh!"
+        },
+        {
+          "id": "ep33-p04-b09",
+          "x": 82.63,
+          "y": 23.18,
+          "w": 5.62,
+          "h": 3.2,
+          "fr": "Ouaiiiis !",
+          "en": "Yeaaah!"
+        },
+        {
+          "id": "ep33-p04-b10",
+          "x": 84.62,
+          "y": 20.25,
+          "w": 5.99,
+          "h": 4.35,
+          "fr": "Yaaa !",
+          "en": "Yahhhh!"
+        },
+        {
+          "id": "ep33-p04-b11",
+          "x": 89.69,
+          "y": 22.84,
+          "w": 3.47,
+          "h": 2.51,
+          "fr": "Yâaa !",
+          "en": "Yaawww!"
+        },
+        {
+          "id": "ep33-p04-b12",
+          "x": 49.62,
+          "y": 34.34,
+          "w": 28.64,
+          "h": 2.58,
+          "fr": "CHARGEEEEEEEEEEZ !!!",
+          "en": "CHAAAAAAAARGE!!!"
+        },
+        {
+          "id": "ep33-p04-b13",
+          "x": 43.91,
+          "y": 49.67,
+          "w": 7.72,
+          "h": 3.62,
+          "fr": "Ouaaais !",
+          "en": "Yeaahh!"
+        },
+        {
+          "id": "ep33-p04-b14",
+          "x": 46.71,
+          "y": 50.98,
+          "w": 6.12,
+          "h": 3.02,
+          "fr": "Yihaaa !",
+          "en": "Yaeeh!"
+        },
+        {
+          "id": "ep33-p04-b15",
+          "x": 36.05,
+          "y": 52.3,
+          "w": 4.67,
+          "h": 2.66,
+          "fr": "Yaaa !",
+          "en": "Yahhh!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E33P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/en_Pepper-and-Carrot_by-David-Revoy_E33P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep33-p05-b01",
+          "x": 30.47,
+          "y": 5.42,
+          "w": 8.03,
+          "h": 1.69,
+          "fr": "Yaaaa !!",
+          "en": "Yahhhh!!!"
+        },
+        {
+          "id": "ep33-p05-b02",
+          "x": 58.29,
+          "y": 5.66,
+          "w": 9.93,
+          "h": 1.69,
+          "fr": "Yuuurr !!!",
+          "en": "YUuurr!!!"
+        },
+        {
+          "id": "ep33-p05-b03",
+          "x": 76.45,
+          "y": 41.49,
+          "w": 17.69,
+          "h": 14.57,
+          "fr": "Swoutch !!",
+          "en": "Swoosh !!"
+        },
+        {
+          "id": "ep33-p05-b04",
+          "x": 5.19,
+          "y": 46.83,
+          "w": 25.73,
+          "h": 7.75,
+          "fr": "Tchiiiing !!",
+          "en": "Schwiiing !!"
+        },
+        {
+          "id": "ep33-p05-b05",
+          "x": 30.93,
+          "y": 57.49,
+          "w": 6.21,
+          "h": 5.43,
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "id": "ep33-p05-b06",
+          "x": 65.42,
+          "y": 58.07,
+          "w": 6.81,
+          "h": 4.85,
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "id": "ep33-p05-b07",
+          "x": 20.08,
+          "y": 64.72,
+          "w": 5.15,
+          "h": 3.09,
+          "fr": "?!!",
+          "en": "?!!"
+        },
+        {
+          "id": "ep33-p05-b08",
+          "x": 76.04,
+          "y": 65.76,
+          "w": 5.15,
+          "h": 3.09,
+          "fr": "?!!",
+          "en": "?!!"
+        },
+        {
+          "id": "ep33-p05-b09",
+          "x": 16.56,
+          "y": 91.36,
+          "w": 3.9,
+          "h": 2.97,
+          "fr": "Yâaa !",
+          "en": "Yaawww!"
+        },
+        {
+          "id": "ep33-p05-b10",
+          "x": 16.69,
+          "y": 91.24,
+          "w": 2.0,
+          "h": 1.55,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p05-b11",
+          "x": 21.29,
+          "y": 90.97,
+          "w": 2.72,
+          "h": 2.25,
+          "fr": "64",
+          "en": "64"
+        },
+        {
+          "id": "ep33-p05-b12",
+          "x": 82.32,
+          "y": 91.41,
+          "w": 4.03,
+          "h": 2.47,
+          "fr": "Grrr !",
+          "en": "Grrr!"
+        },
+        {
+          "id": "ep33-p05-b13",
+          "x": 84.75,
+          "y": 89.96,
+          "w": 2.91,
+          "h": 2.42,
+          "fr": "72",
+          "en": "72"
+        },
+        {
+          "id": "ep33-p05-b14",
+          "x": 85.0,
+          "y": 91.55,
+          "w": 5.6,
+          "h": 3.59,
+          "fr": "Chkilng",
+          "en": "Chkilng"
+        },
+        {
+          "id": "ep33-p05-b15",
+          "x": 91.55,
+          "y": 91.27,
+          "w": 2.49,
+          "h": 2.06,
+          "fr": "56",
+          "en": "56"
+        },
+        {
+          "id": "ep33-p05-b16",
+          "x": 92.14,
+          "y": 91.88,
+          "w": 4.12,
+          "h": 2.47,
+          "fr": "Yrrr !",
+          "en": "Yrrr!"
+        },
+        {
+          "id": "ep33-p05-b17",
+          "x": 4.53,
+          "y": 93.32,
+          "w": 3.49,
+          "h": 2.48,
+          "fr": "wiizz",
+          "en": "wiizz"
+        },
+        {
+          "id": "ep33-p05-b18",
+          "x": 4.92,
+          "y": 92.16,
+          "w": 2.13,
+          "h": 1.77,
+          "fr": "64",
+          "en": "64"
+        },
+        {
+          "id": "ep33-p05-b19",
+          "x": 8.02,
+          "y": 94.38,
+          "w": 3.9,
+          "h": 2.97,
+          "fr": "Yurr !",
+          "en": "Yurr!"
+        },
+        {
+          "id": "ep33-p05-b20",
+          "x": 12.02,
+          "y": 94.44,
+          "w": 4.13,
+          "h": 1.97,
+          "fr": "Swoosh",
+          "en": "Swoosh"
+        },
+        {
+          "id": "ep33-p05-b21",
+          "x": 13.86,
+          "y": 92.84,
+          "w": 2.0,
+          "h": 1.76,
+          "fr": "32",
+          "en": "32"
+        },
+        {
+          "id": "ep33-p05-b22",
+          "x": 18.79,
+          "y": 92.98,
+          "w": 4.77,
+          "h": 2.81,
+          "fr": "Chklong",
+          "en": "Chklong"
+        },
+        {
+          "id": "ep33-p05-b23",
+          "x": 20.24,
+          "y": 94.68,
+          "w": 5.1,
+          "h": 2.29,
+          "fr": "Ouaaais !",
+          "en": "Yeaaah!"
+        },
+        {
+          "id": "ep33-p05-b24",
+          "x": 79.33,
+          "y": 94.09,
+          "w": 4.17,
+          "h": 1.91,
+          "fr": "Fffchh",
+          "en": "Fffchh"
+        },
+        {
+          "id": "ep33-p05-b25",
+          "x": 80.95,
+          "y": 92.03,
+          "w": 2.49,
+          "h": 2.06,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p05-b26",
+          "x": 86.43,
+          "y": 93.7,
+          "w": 4.22,
+          "h": 2.94,
+          "fr": "Yaaa !",
+          "en": "Yaaah!"
+        },
+        {
+          "id": "ep33-p05-b27",
+          "x": 91.12,
+          "y": 94.22,
+          "w": 4.17,
+          "h": 1.91,
+          "fr": "Sshing",
+          "en": "Sshing"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E33P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/en_Pepper-and-Carrot_by-David-Revoy_E33P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep33-p06-b01",
+          "x": 23.26,
+          "y": 6.47,
+          "w": 4.87,
+          "h": 3.2,
+          "fr": "?!",
+          "en": "?!"
+        },
+        {
+          "id": "ep33-p06-b02",
+          "x": 22.34,
+          "y": 18.06,
+          "w": 4.27,
+          "h": 3.81,
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "id": "ep33-p06-b03",
+          "x": 32.04,
+          "y": 19.66,
+          "w": 4.25,
+          "h": 3.14,
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "id": "ep33-p06-b04",
+          "x": 57.47,
+          "y": 17.98,
+          "w": 3.16,
+          "h": 2.73,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p06-b05",
+          "x": 86.16,
+          "y": 18.4,
+          "w": 3.71,
+          "h": 3.08,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p06-b06",
+          "x": 89.56,
+          "y": 19.89,
+          "w": 4.05,
+          "h": 2.77,
+          "fr": "38",
+          "en": "38"
+        },
+        {
+          "id": "ep33-p06-b07",
+          "x": 11.73,
+          "y": 23.86,
+          "w": 7.29,
+          "h": 6.35,
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "id": "ep33-p06-b08",
+          "x": 20.72,
+          "y": 21.75,
+          "w": 2.34,
+          "h": 1.91,
+          "fr": "21",
+          "en": "21"
+        },
+        {
+          "id": "ep33-p06-b09",
+          "x": 36.63,
+          "y": 22.05,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "62",
+          "en": "62"
+        },
+        {
+          "id": "ep33-p06-b10",
+          "x": 44.86,
+          "y": 21.08,
+          "w": 2.49,
+          "h": 2.06,
+          "fr": "27",
+          "en": "27"
+        },
+        {
+          "id": "ep33-p06-b11",
+          "x": 65.65,
+          "y": 20.34,
+          "w": 3.71,
+          "h": 3.08,
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "id": "ep33-p06-b12",
+          "x": 76.09,
+          "y": 21.91,
+          "w": 2.34,
+          "h": 1.91,
+          "fr": "37",
+          "en": "37"
+        },
+        {
+          "id": "ep33-p06-b13",
+          "x": 80.66,
+          "y": 21.51,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "id": "ep33-p06-b14",
+          "x": 56.39,
+          "y": 29.83,
+          "w": 5.95,
+          "h": 4.21,
+          "fr": "24",
+          "en": "24"
+        },
+        {
+          "id": "ep33-p06-b15",
+          "x": 87.64,
+          "y": 37.25,
+          "w": 6.55,
+          "h": 8.14,
+          "fr": "!!",
+          "en": "!!"
+        },
+        {
+          "id": "ep33-p06-b16",
+          "x": 62.66,
+          "y": 61.45,
+          "w": 18.62,
+          "h": 7.16,
+          "fr": "SORCIÈÈÈÈRE ! QU'EST-CE QUE TU AS FAIT ?!",
+          "en": "WIIIIIITCH!!!! WHAT HAVE YOU DONE?!!!!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E33P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/en_Pepper-and-Carrot_by-David-Revoy_E33P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep33-p07-b01",
+          "x": 32.95,
+          "y": 5.6,
+          "w": 7.98,
+          "h": 1.67,
+          "fr": "Tadaaa !",
+          "en": "Tadaaa !"
+        },
+        {
+          "id": "ep33-p07-b02",
+          "x": 27.73,
+          "y": 30.48,
+          "w": 23.94,
+          "h": 8.09,
+          "fr": "C'est un sort complexe qui altère la réalité et montre les points de vie restant de votre adversaire.",
+          "en": "It's a complex spell that alters reality and shows your opponent's remaining life points."
+        },
+        {
+          "id": "ep33-p07-b03",
+          "x": 52.61,
+          "y": 35.33,
+          "w": 6.39,
+          "h": 4.82,
+          "fr": "33",
+          "en": "33"
+        },
+        {
+          "id": "ep33-p07-b04",
+          "x": 67.78,
+          "y": 29.44,
+          "w": 28.93,
+          "h": 6.49,
+          "fr": "Lorsque vous n'avez plus de point de vie, vous quittez le champ de bataille jusqu'à la fin du combat.",
+          "en": "When you have no more life points, you leave the field for the rest of the battle."
+        },
+        {
+          "id": "ep33-p07-b05",
+          "x": 73.21,
+          "y": 36.37,
+          "w": 20.95,
+          "h": 4.88,
+          "fr": "La première armée qui élimine tous ses opposants gagne !",
+          "en": "First army to remove all of the opposing soldiers wins!"
+        },
+        {
+          "id": "ep33-p07-b06",
+          "x": 85.41,
+          "y": 42.32,
+          "w": 6.98,
+          "h": 1.67,
+          "fr": "Facile.",
+          "en": "Simple."
+        },
+        {
+          "id": "ep33-p07-b07",
+          "x": 73.41,
+          "y": 47.86,
+          "w": 2.08,
+          "h": 1.54,
+          "fr": "?",
+          "en": "?"
+        },
+        {
+          "id": "ep33-p07-b08",
+          "x": 76.93,
+          "y": 45.08,
+          "w": 3.27,
+          "h": 2.81,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p07-b09",
+          "x": 6.58,
+          "y": 54.54,
+          "w": 10.95,
+          "h": 2.29,
+          "fr": "« Ceci »",
+          "en": "“This\""
+        },
+        {
+          "id": "ep33-p07-b10",
+          "x": 10.66,
+          "y": 57.65,
+          "w": 14.74,
+          "h": 3.46,
+          "fr": "... est mon chef-d'œuvre !",
+          "en": "...is my masterpiece!"
+        },
+        {
+          "id": "ep33-p07-b11",
+          "x": 21.67,
+          "y": 67.42,
+          "w": 10.64,
+          "h": 3.88,
+          "fr": "C'est pas génial ?",
+          "en": "Isn't it great?"
+        },
+        {
+          "id": "ep33-p07-b12",
+          "x": 52.1,
+          "y": 68.8,
+          "w": 16.96,
+          "h": 1.67,
+          "fr": "Plus aucun mort !",
+          "en": "No more death!"
+        },
+        {
+          "id": "ep33-p07-b13",
+          "x": 57.5,
+          "y": 72.05,
+          "w": 16.96,
+          "h": 3.28,
+          "fr": "Plus aucun soldat blessé !",
+          "en": "No more wounded soldiers!"
+        },
+        {
+          "id": "ep33-p07-b14",
+          "x": 63.97,
+          "y": 76.42,
+          "w": 19.95,
+          "h": 4.88,
+          "fr": "Ça va révolutionner la façon de faire la guerre !",
+          "en": "This will revolutionize war as we know it!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E33P08.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep33_Spell-of-War/low-res/en_Pepper-and-Carrot_by-David-Revoy_E33P08.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep33-p08-b01",
+          "x": 4.21,
+          "y": 26.05,
+          "w": 26.93,
+          "h": 8.09,
+          "fr": "Maintenant que vous connaissez les règles, laissez-moi remettre les compteurs à zéro pour qu'on puisse recommencer !",
+          "en": "Now that we know the rules, let me reset the scores so we can start all over again!"
+        },
+        {
+          "id": "ep33-p08-b02",
+          "x": 25.97,
+          "y": 35.37,
+          "w": 10.92,
+          "h": 2.99,
+          "fr": "Ce sera plus équitable.",
+          "en": "It will be more fair."
+        },
+        {
+          "id": "ep33-p08-b03",
+          "x": 73.22,
+          "y": 56.94,
+          "w": 15.94,
+          "h": 3.74,
+          "fr": "Cours plus vite, Carrot !",
+          "en": "Run faster, Carrot!"
+        },
+        {
+          "id": "ep33-p08-b04",
+          "x": 49.95,
+          "y": 64.5,
+          "w": 2.0,
+          "h": 2.38,
+          "fr": "64",
+          "en": "64"
+        },
+        {
+          "id": "ep33-p08-b05",
+          "x": 51.9,
+          "y": 63.44,
+          "w": 2.2,
+          "h": 3.06,
+          "fr": "45",
+          "en": "45"
+        },
+        {
+          "id": "ep33-p08-b06",
+          "x": 54.09,
+          "y": 62.84,
+          "w": 2.44,
+          "h": 3.01,
+          "fr": "6",
+          "en": "6"
+        },
+        {
+          "id": "ep33-p08-b07",
+          "x": 55.74,
+          "y": 62.3,
+          "w": 2.71,
+          "h": 3.11,
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "id": "ep33-p08-b08",
+          "x": 57.56,
+          "y": 62.55,
+          "w": 2.3,
+          "h": 2.57,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p08-b09",
+          "x": 60.1,
+          "y": 62.1,
+          "w": 2.55,
+          "h": 3.04,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p08-b10",
+          "x": 63.92,
+          "y": 61.76,
+          "w": 3.65,
+          "h": 3.83,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p08-b11",
+          "x": 69.21,
+          "y": 61.77,
+          "w": 4.7,
+          "h": 4.94,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p08-b12",
+          "x": 75.41,
+          "y": 61.49,
+          "w": 14.96,
+          "h": 4.88,
+          "fr": "Le sort ne va plus durer très longtemps !",
+          "en": "The spell won't last much longer!"
+        },
+        {
+          "id": "ep33-p08-b13",
+          "x": 45.15,
+          "y": 71.26,
+          "w": 2.29,
+          "h": 2.47,
+          "fr": "9",
+          "en": "9"
+        },
+        {
+          "id": "ep33-p08-b14",
+          "x": 46.77,
+          "y": 71.06,
+          "w": 2.27,
+          "h": 3.19,
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "id": "ep33-p08-b15",
+          "x": 48.79,
+          "y": 72.3,
+          "w": 2.04,
+          "h": 2.79,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p08-b16",
+          "x": 51.96,
+          "y": 73.85,
+          "w": 2.12,
+          "h": 2.87,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p08-b17",
+          "x": 81.02,
+          "y": 69.35,
+          "w": 7.74,
+          "h": 2.75,
+          "fr": "Sshing !",
+          "en": "Sshing!"
+        },
+        {
+          "id": "ep33-p08-b18",
+          "x": 55.3,
+          "y": 76.03,
+          "w": 3.17,
+          "h": 4.43,
+          "fr": "0",
+          "en": "0"
+        },
+        {
+          "id": "ep33-p08-b19",
+          "x": 75.04,
+          "y": 77.7,
+          "w": 6.32,
+          "h": 3.64,
+          "fr": "Zouu !",
+          "en": "Zooo!"
+        },
+        {
+          "id": "ep33-p08-b20",
+          "x": 65.85,
+          "y": 87.59,
+          "w": 3.87,
+          "h": 2.75,
+          "fr": "poc !",
+          "en": "poc!"
+        },
+        {
+          "id": "ep33-p08-b21",
+          "x": 87.94,
+          "y": 86.15,
+          "w": 4.94,
+          "h": 3.61,
+          "fr": "tchac !",
+          "en": "tchac!"
+        },
+        {
+          "id": "ep33-p08-b22",
+          "x": 45.19,
+          "y": 97.22,
+          "w": 9.62,
+          "h": 2.78,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

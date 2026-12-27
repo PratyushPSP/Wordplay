@@ -1,0 +1,533 @@
+{
+  "id": "ep12",
+  "number": 12,
+  "slug": "ep12_Autumn-Clearout",
+  "titleFr": "Rangement d'Automne",
+  "titleEn": "Autumn Clearout",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E12.jpg",
+  "pageCount": 7,
+  "bubbleCount": 51,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E12P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/en_Pepper-and-Carrot_by-David-Revoy_E12P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep12-p01-b01",
+          "x": 39.69,
+          "y": 3.83,
+          "w": 13.1,
+          "h": 1.73,
+          "fr": "Potions fou rire",
+          "en": "Laughing Potions"
+        },
+        {
+          "id": "ep12-p01-b02",
+          "x": 32.85,
+          "y": 6.34,
+          "w": 20.12,
+          "h": 3.61,
+          "fr": "Potions méga chevelure",
+          "en": "Mega-Hairgrowth Potions"
+        },
+        {
+          "id": "ep12-p01-b03",
+          "x": 32.95,
+          "y": 11.97,
+          "w": 21.16,
+          "h": 2.8,
+          "fr": "Potion la vie en rose",
+          "en": "\"Bright-Side\" Potions"
+        },
+        {
+          "id": "ep12-p01-b04",
+          "x": 38.38,
+          "y": 9.22,
+          "w": 21.16,
+          "h": 2.8,
+          "fr": "Potion boules puantes",
+          "en": "Stink-bubble Potions"
+        },
+        {
+          "id": "ep12-p01-b05",
+          "x": 39.46,
+          "y": 15.04,
+          "w": 21.16,
+          "h": 2.8,
+          "fr": "Potion fumigènes ...",
+          "en": "Smoke Potions..."
+        },
+        {
+          "id": "ep12-p01-b06",
+          "x": 37.02,
+          "y": 20.11,
+          "w": 20.35,
+          "h": 3.03,
+          "fr": "... et j'en passe !",
+          "en": "... to name just a few!"
+        },
+        {
+          "id": "ep12-p01-b07",
+          "x": 1.34,
+          "y": 59.28,
+          "w": 20.35,
+          "h": 3.03,
+          "fr": "Oui, je sais :",
+          "en": "Yeah, I know:"
+        },
+        {
+          "id": "ep12-p01-b08",
+          "x": 6.82,
+          "y": 62.27,
+          "w": 39.01,
+          "h": 5.64,
+          "fr": "\"Une-vraie-sorcière-de-Chaosah ne-doit-pas-faire-ce-genre-de-potions-là\".",
+          "en": "\"A-true-witch-of-Chaosah-wouldn't-create-these-kinds-of-potions\"."
+        },
+        {
+          "id": "ep12-p01-b09",
+          "x": 11.39,
+          "y": 64.81,
+          "w": 10.27,
+          "h": 6.28,
+          "fr": "Clang",
+          "en": "Clang"
+        },
+        {
+          "id": "ep12-p01-b10",
+          "x": 22.05,
+          "y": 63.97,
+          "w": 15.65,
+          "h": 6.3,
+          "fr": "Cling",
+          "en": "Cling"
+        },
+        {
+          "id": "ep12-p01-b11",
+          "x": 19.76,
+          "y": 70.24,
+          "w": 14.19,
+          "h": 7.21,
+          "fr": "Clong",
+          "en": "Clong"
+        },
+        {
+          "id": "ep12-p01-b12",
+          "x": 49.59,
+          "y": 79.56,
+          "w": 20.35,
+          "h": 5.23,
+          "fr": "Je dois passer au marché de Komona.",
+          "en": "I need to go to the market in Komona."
+        },
+        {
+          "id": "ep12-p01-b13",
+          "x": 5.01,
+          "y": 88.54,
+          "w": 20.35,
+          "h": 5.23,
+          "fr": "Oui. Et c'est bien mieux comme ça.",
+          "en": "Exactly. As well it should be."
+        },
+        {
+          "id": "ep12-p01-b14",
+          "x": 50.57,
+          "y": 87.87,
+          "w": 20.35,
+          "h": 7.94,
+          "fr": "Fais disparaître tout ça en mon absence ; ça serait malheureux que de petits rigolos jouent avec ça.",
+          "en": "Make all this disappear while I'm gone; it wouldn't be good for little jokers to find it and play around with it."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E12P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/en_Pepper-and-Carrot_by-David-Revoy_E12P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep12-p02-b01",
+          "x": 61.83,
+          "y": 6.95,
+          "w": 24.28,
+          "h": 5.38,
+          "fr": "Faire disparaître ? Facile ! Youpi !",
+          "en": "Make it disappear? Easy! Yipee!"
+        },
+        {
+          "id": "ep12-p02-b02",
+          "x": 35.88,
+          "y": 44.13,
+          "w": 5.93,
+          "h": 4.83,
+          "fr": "Ziooum !",
+          "en": "Ziooum!"
+        },
+        {
+          "id": "ep12-p02-b03",
+          "x": 0.0,
+          "y": 70.47,
+          "w": 28.81,
+          "h": 3.6,
+          "fr": "Flûte !",
+          "en": "Shoot!"
+        },
+        {
+          "id": "ep12-p02-b04",
+          "x": 51.45,
+          "y": 70.18,
+          "w": 24.28,
+          "h": 3.03,
+          "fr": "Tout enterrer ?!",
+          "en": "Bury everything?!"
+        },
+        {
+          "id": "ep12-p02-b05",
+          "x": 59.21,
+          "y": 73.1,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "Mais ça va prendre des heures, sans même parler des ampoules aux mains !",
+          "en": "But that'll take hours, not to mention the blisters we'll have by the end of it!"
+        },
+        {
+          "id": "ep12-p02-b06",
+          "x": 73.28,
+          "y": 90.02,
+          "w": 13.69,
+          "h": 4.48,
+          "fr": "Poum",
+          "en": "Boom"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E12P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/en_Pepper-and-Carrot_by-David-Revoy_E12P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep12-p03-b01",
+          "x": 57.12,
+          "y": 4.92,
+          "w": 37.34,
+          "h": 5.52,
+          "fr": "\"Et surtout n'utilise pas la magie ! Une vraie sorcière de Chaosah n'utilise pas la magie pour des tâches quotidiennes.\"",
+          "en": "\"And by no means use magic. A true witch of Chaosah does not use magic for daily chores.\""
+        },
+        {
+          "id": "ep12-p03-b02",
+          "x": 61.09,
+          "y": 27.96,
+          "w": 26.15,
+          "h": 3.9,
+          "fr": "CARROT !",
+          "en": "CARROT!"
+        },
+        {
+          "id": "ep12-p03-b03",
+          "x": 62.96,
+          "y": 31.05,
+          "w": 37.04,
+          "h": 5.52,
+          "fr": "Livre sept de Chaosah : \"les Champs Gravitationnels\"... ... et tout-de-suite !",
+          "en": "Book seven of Chaosah: \"Gravitational Fields\"... ...without delay!"
+        },
+        {
+          "id": "ep12-p03-b04",
+          "x": 0.0,
+          "y": 37.56,
+          "w": 32.31,
+          "h": 5.3,
+          "fr": "Grrr !",
+          "en": "Grrr!"
+        },
+        {
+          "id": "ep12-p03-b05",
+          "x": 56.53,
+          "y": 59.34,
+          "w": 28.3,
+          "h": 5.76,
+          "fr": "Je vais lui montrer ce que c'est qu'une vraie sorcière de Chaosah à cette vieille bique !",
+          "en": "I'll show that old busy-body crow what a true witch of Chaosah is!"
+        },
+        {
+          "id": "ep12-p03-b06",
+          "x": 79.55,
+          "y": 88.03,
+          "w": 9.36,
+          "h": 6.26,
+          "fr": "Tam",
+          "en": "Tam"
+        },
+        {
+          "id": "ep12-p03-b07",
+          "x": 86.77,
+          "y": 87.78,
+          "w": 10.15,
+          "h": 5.75,
+          "fr": "Tam",
+          "en": "Tam"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E12P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/en_Pepper-and-Carrot_by-David-Revoy_E12P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep12-p04-b01",
+          "x": 13.49,
+          "y": 7.85,
+          "w": 59.65,
+          "h": 37.7,
+          "fr": "VROOoooooooooo",
+          "en": "VROOoooooooooo"
+        },
+        {
+          "id": "ep12-p04-b02",
+          "x": 74.22,
+          "y": 4.48,
+          "w": 25.78,
+          "h": 3.84,
+          "fr": "GURGES ATER !",
+          "en": "GURGES ATER!"
+        },
+        {
+          "id": "ep12-p04-b03",
+          "x": 36.67,
+          "y": 66.1,
+          "w": 24.28,
+          "h": 5.38,
+          "fr": "... Un trou noir de Chaosah ?!...",
+          "en": "... A Chaosahn Black Hole?!..."
+        },
+        {
+          "id": "ep12-p04-b04",
+          "x": 22.92,
+          "y": 71.52,
+          "w": 48.34,
+          "h": 7.07,
+          "fr": "?!",
+          "en": "?!"
+        },
+        {
+          "id": "ep12-p04-b05",
+          "x": 73.89,
+          "y": 71.91,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "... C'est vraiment ce que tu comprends par : \"ne pas utiliser de la magie\" ?",
+          "en": "... That's really what you understand by: \"don't use magic\"?"
+        },
+        {
+          "id": "ep12-p04-b06",
+          "x": 1.73,
+          "y": 83.93,
+          "w": 24.28,
+          "h": 8.87,
+          "fr": "... Heu... Vous ne deviez pas être au marché ?",
+          "en": "... Hey... Weren't you supposed to be at the market?"
+        },
+        {
+          "id": "ep12-p04-b07",
+          "x": 72.85,
+          "y": 87.43,
+          "w": 24.28,
+          "h": 2.06,
+          "fr": "Bien sûr que non !",
+          "en": "Of course not!"
+        },
+        {
+          "id": "ep12-p04-b08",
+          "x": 72.91,
+          "y": 90.43,
+          "w": 25.32,
+          "h": 7.64,
+          "fr": "Et j'ai bien eu raison ; c'est impossible de te laisser sans surveillance !",
+          "en": "And I was right too; it's simply impossible to leave you without constant surveillance!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E12P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/en_Pepper-and-Carrot_by-David-Revoy_E12P05.jpg",
+      "width": 2481,
+      "height": 2753,
+      "bubbles": [
+        {
+          "id": "ep12-p05-b01",
+          "x": 15.46,
+          "y": 0.0,
+          "w": 58.86,
+          "h": 33.33,
+          "fr": "wooowoowoowoo",
+          "en": "wooowoowoowoo"
+        },
+        {
+          "id": "ep12-p05-b02",
+          "x": 29.17,
+          "y": 4.85,
+          "w": 24.28,
+          "h": 3.86,
+          "fr": "... Et regarde moi ça.",
+          "en": "... Just look at this."
+        },
+        {
+          "id": "ep12-p05-b03",
+          "x": 35.24,
+          "y": 8.64,
+          "w": 23.24,
+          "h": 2.2,
+          "fr": "Masse insuffisante !",
+          "en": "Insufficient mass!"
+        },
+        {
+          "id": "ep12-p05-b04",
+          "x": 42.23,
+          "y": 11.19,
+          "w": 27.53,
+          "h": 5.33,
+          "fr": "Faible champ gravitationnel différentiel !",
+          "en": "Weak gravitational field differential!"
+        },
+        {
+          "id": "ep12-p05-b05",
+          "x": 38.96,
+          "y": 16.93,
+          "w": 27.98,
+          "h": 6.64,
+          "fr": "Même la dernière orbite circulaire stable est trop petite !",
+          "en": "Even the closest stable circular orbit is too small!"
+        },
+        {
+          "id": "ep12-p05-b06",
+          "x": 17.82,
+          "y": 40.64,
+          "w": 52.89,
+          "h": 33.13,
+          "fr": "wooowoowoowoo",
+          "en": "wooowoowoowoo"
+        },
+        {
+          "id": "ep12-p05-b07",
+          "x": 89.13,
+          "y": 41.0,
+          "w": 8.0,
+          "h": 4.58,
+          "fr": "Bam",
+          "en": "Bam"
+        },
+        {
+          "id": "ep12-p05-b08",
+          "x": 36.55,
+          "y": 52.72,
+          "w": 27.28,
+          "h": 10.19,
+          "fr": "Et voilà : Presque tout va graviter sur l'orbite stable ou aux points de Lagrange et va continuer à flotter tout autour.",
+          "en": "And there you go: Nearly everything will gravitate to stable orbits or Lagrange points and stay floating around."
+        },
+        {
+          "id": "ep12-p05-b09",
+          "x": 42.1,
+          "y": 64.33,
+          "w": 20.19,
+          "h": 8.56,
+          "fr": "Alors qu'un horizon des évènements un poil plus grand aurait fait l'affaire !",
+          "en": "Even only a slightly larger Event Horizon would have done the trick!"
+        },
+        {
+          "id": "ep12-p05-b10",
+          "x": 86.43,
+          "y": 83.1,
+          "w": 10.23,
+          "h": 3.94,
+          "fr": "?!",
+          "en": "?!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E12P06.gif",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/en_Pepper-and-Carrot_by-David-Revoy_E12P06.gif",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": []
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E12P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/low-res/en_Pepper-and-Carrot_by-David-Revoy_E12P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep12-p07-b01",
+          "x": 21.13,
+          "y": 0.0,
+          "w": 17.49,
+          "h": 8.59,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep12-p07-b02",
+          "x": 90.26,
+          "y": 0.0,
+          "w": 9.74,
+          "h": 8.59,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep12-p07-b03",
+          "x": 18.09,
+          "y": 20.94,
+          "w": 16.36,
+          "h": 11.28,
+          "fr": "ChKlak !",
+          "en": "ShKlak!"
+        },
+        {
+          "id": "ep12-p07-b04",
+          "x": 63.2,
+          "y": 28.13,
+          "w": 32.82,
+          "h": 7.73,
+          "fr": "CURSUS ANNULATIONUS MAXIMUS !",
+          "en": "CURSUS CANCELLARE MAXIMUS!"
+        },
+        {
+          "id": "ep12-p07-b05",
+          "x": 11.19,
+          "y": 95.61,
+          "w": 51.73,
+          "h": 1.5,
+          "fr": "10/2015 - Dessin & Scénario : David Revoy",
+          "en": "10/2015 - Art & Scenario: David Revoy, English Translation: Alex Gryson"
+        },
+        {
+          "id": "ep12-p07-b06",
+          "x": 33.09,
+          "y": 96.92,
+          "w": 31.08,
+          "h": 3.08,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        }
+      ]
+    }
+  ]
+}

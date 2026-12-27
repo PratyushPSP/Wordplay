@@ -1,0 +1,597 @@
+{
+  "id": "ep02",
+  "number": 2,
+  "slug": "ep02_Rainbow-potions",
+  "titleFr": "Les potions arc-en-ciel",
+  "titleEn": "Rainbow Potions",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E02.jpg",
+  "pageCount": 5,
+  "bubbleCount": 60,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E02P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/en_Pepper-and-Carrot_by-David-Revoy_E02P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep02-p01-b01",
+          "x": 21.88,
+          "y": 43.51,
+          "w": 15.48,
+          "h": 2.47,
+          "fr": "SORCIÈRE",
+          "en": "WITCH"
+        },
+        {
+          "id": "ep02-p01-b02",
+          "x": 23.21,
+          "y": 42.6,
+          "w": 12.21,
+          "h": 2.17,
+          "fr": "DANGER",
+          "en": "WARNING"
+        },
+        {
+          "id": "ep02-p01-b03",
+          "x": 17.2,
+          "y": 50.88,
+          "w": 19.7,
+          "h": 2.3,
+          "fr": "33",
+          "en": "33"
+        },
+        {
+          "id": "ep02-p01-b04",
+          "x": 25.08,
+          "y": 44.92,
+          "w": 9.24,
+          "h": 2.6,
+          "fr": "PROPRIÉTÉ PRIVÉE",
+          "en": "PROPERTY"
+        },
+        {
+          "id": "ep02-p01-b05",
+          "x": 21.89,
+          "y": 82.24,
+          "w": 7.72,
+          "h": 3.61,
+          "fr": "Glou",
+          "en": "Glup"
+        },
+        {
+          "id": "ep02-p01-b06",
+          "x": 23.15,
+          "y": 84.87,
+          "w": 6.05,
+          "h": 3.12,
+          "fr": "Glou",
+          "en": "Glup"
+        },
+        {
+          "id": "ep02-p01-b07",
+          "x": 25.16,
+          "y": 87.06,
+          "w": 5.5,
+          "h": 2.91,
+          "fr": "Glou",
+          "en": "Glup"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E02P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/en_Pepper-and-Carrot_by-David-Revoy_E02P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep02-p02-b01",
+          "x": 1.21,
+          "y": 0.0,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "OCÉAN",
+          "en": "DEEP OCEAN"
+        },
+        {
+          "id": "ep02-p02-b02",
+          "x": 7.8,
+          "y": 0.59,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "DANSF",
+          "en": "FIRE D"
+        },
+        {
+          "id": "ep02-p02-b03",
+          "x": 19.04,
+          "y": 0.0,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "VIOLE(N)T",
+          "en": "VIOLE(N)T"
+        },
+        {
+          "id": "ep02-p02-b04",
+          "x": 19.22,
+          "y": 8.5,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "ULTRA BLEU",
+          "en": "ULTRA BLUE"
+        },
+        {
+          "id": "ep02-p02-b05",
+          "x": 92.95,
+          "y": 10.22,
+          "w": 2.0,
+          "h": 2.43,
+          "fr": "RO",
+          "en": "PIN"
+        },
+        {
+          "id": "ep02-p02-b06",
+          "x": 72.72,
+          "y": 14.21,
+          "w": 5.12,
+          "h": 3.52,
+          "fr": "tock",
+          "en": "tok"
+        },
+        {
+          "id": "ep02-p02-b07",
+          "x": 87.02,
+          "y": 22.25,
+          "w": 3.54,
+          "h": 5.49,
+          "fr": "URPRE",
+          "en": "MSON"
+        },
+        {
+          "id": "ep02-p02-b08",
+          "x": 88.57,
+          "y": 34.89,
+          "w": 2.29,
+          "h": 2.74,
+          "fr": "POURPRE",
+          "en": "CRIMSON"
+        },
+        {
+          "id": "ep02-p02-b09",
+          "x": 48.31,
+          "y": 43.82,
+          "w": 4.01,
+          "h": 1.5,
+          "fr": "DANSE DE FEU",
+          "en": "FIRE DANCE"
+        },
+        {
+          "id": "ep02-p02-b10",
+          "x": 80.34,
+          "y": 42.74,
+          "w": 2.59,
+          "h": 1.9,
+          "fr": "META ROSE",
+          "en": "META PINK"
+        },
+        {
+          "id": "ep02-p02-b11",
+          "x": 84.65,
+          "y": 37.9,
+          "w": 2.52,
+          "h": 2.92,
+          "fr": "MAGENTA X",
+          "en": "MAGENTA X"
+        },
+        {
+          "id": "ep02-p02-b12",
+          "x": 25.3,
+          "y": 45.52,
+          "w": 2.65,
+          "h": 1.5,
+          "fr": "NATUREL",
+          "en": "NATURE"
+        },
+        {
+          "id": "ep02-p02-b13",
+          "x": 32.86,
+          "y": 44.98,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "JAUNE",
+          "en": "YELLOW"
+        },
+        {
+          "id": "ep02-p02-b14",
+          "x": 39.91,
+          "y": 44.27,
+          "w": 2.12,
+          "h": 1.5,
+          "fr": "ORANGE",
+          "en": "ORANGE TOP"
+        },
+        {
+          "id": "ep02-p02-b15",
+          "x": 57.68,
+          "y": 44.69,
+          "w": 2.0,
+          "h": 1.5,
+          "fr": "OCÉAN",
+          "en": "DEEP OCEAN"
+        },
+        {
+          "id": "ep02-p02-b16",
+          "x": 63.73,
+          "y": 45.41,
+          "w": 2.94,
+          "h": 1.5,
+          "fr": "VIOLE(N)T",
+          "en": "VIOLE(N)T"
+        },
+        {
+          "id": "ep02-p02-b17",
+          "x": 72.51,
+          "y": 44.83,
+          "w": 3.38,
+          "h": 1.61,
+          "fr": "ULTRA BLEU",
+          "en": "ULTRA BLUE"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E02P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/en_Pepper-and-Carrot_by-David-Revoy_E02P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep02-p03-b01",
+          "x": 36.43,
+          "y": 18.97,
+          "w": 5.34,
+          "h": 3.39,
+          "fr": "Glou",
+          "en": "Glup"
+        },
+        {
+          "id": "ep02-p03-b02",
+          "x": 35.65,
+          "y": 23.49,
+          "w": 3.88,
+          "h": 2.23,
+          "fr": "Glou",
+          "en": "Glup"
+        },
+        {
+          "id": "ep02-p03-b03",
+          "x": 35.71,
+          "y": 21.49,
+          "w": 5.43,
+          "h": 2.71,
+          "fr": "Glou",
+          "en": "Glup"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E02P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/en_Pepper-and-Carrot_by-David-Revoy_E02P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep02-p04-b01",
+          "x": 64.79,
+          "y": 43.61,
+          "w": 5.43,
+          "h": 2.82,
+          "fr": "Glou",
+          "en": "Gulp"
+        },
+        {
+          "id": "ep02-p04-b02",
+          "x": 64.9,
+          "y": 41.37,
+          "w": 5.34,
+          "h": 3.14,
+          "fr": "Glou",
+          "en": "Gulp"
+        },
+        {
+          "id": "ep02-p04-b03",
+          "x": 79.39,
+          "y": 40.39,
+          "w": 6.94,
+          "h": 4.26,
+          "fr": "Glou",
+          "en": "Gulp"
+        },
+        {
+          "id": "ep02-p04-b04",
+          "x": 81.25,
+          "y": 43.21,
+          "w": 5.03,
+          "h": 3.28,
+          "fr": "Glou",
+          "en": "Gulp"
+        },
+        {
+          "id": "ep02-p04-b05",
+          "x": 29.29,
+          "y": 46.47,
+          "w": 6.24,
+          "h": 3.07,
+          "fr": "Glou",
+          "en": "Gulp"
+        },
+        {
+          "id": "ep02-p04-b06",
+          "x": 30.91,
+          "y": 48.6,
+          "w": 4.83,
+          "h": 2.87,
+          "fr": "Glou",
+          "en": "Gulp"
+        },
+        {
+          "id": "ep02-p04-b07",
+          "x": 82.43,
+          "y": 74.94,
+          "w": 7.15,
+          "h": 2.27,
+          "fr": "M",
+          "en": "M"
+        },
+        {
+          "id": "ep02-p04-b08",
+          "x": 85.95,
+          "y": 75.28,
+          "w": 4.4,
+          "h": 1.7,
+          "fr": "m",
+          "en": "m"
+        },
+        {
+          "id": "ep02-p04-b09",
+          "x": 87.98,
+          "y": 75.42,
+          "w": 3.59,
+          "h": 1.52,
+          "fr": "m",
+          "en": "m"
+        },
+        {
+          "id": "ep02-p04-b10",
+          "x": 26.31,
+          "y": 85.47,
+          "w": 6.73,
+          "h": 6.06,
+          "fr": "S",
+          "en": "S"
+        },
+        {
+          "id": "ep02-p04-b11",
+          "x": 28.01,
+          "y": 86.58,
+          "w": 6.91,
+          "h": 4.31,
+          "fr": "P",
+          "en": "P"
+        },
+        {
+          "id": "ep02-p04-b12",
+          "x": 29.21,
+          "y": 86.01,
+          "w": 5.8,
+          "h": 3.28,
+          "fr": "l",
+          "en": "l"
+        },
+        {
+          "id": "ep02-p04-b13",
+          "x": 31.95,
+          "y": 85.23,
+          "w": 5.82,
+          "h": 3.54,
+          "fr": "eurp !",
+          "en": "urp!"
+        },
+        {
+          "id": "ep02-p04-b14",
+          "x": 67.05,
+          "y": 91.88,
+          "w": 5.67,
+          "h": 3.28,
+          "fr": "p",
+          "en": "t"
+        },
+        {
+          "id": "ep02-p04-b15",
+          "x": 59.47,
+          "y": 92.99,
+          "w": 5.04,
+          "h": 2.21,
+          "fr": "S",
+          "en": "S"
+        },
+        {
+          "id": "ep02-p04-b16",
+          "x": 61.4,
+          "y": 92.88,
+          "w": 3.98,
+          "h": 2.36,
+          "fr": "S",
+          "en": "S"
+        },
+        {
+          "id": "ep02-p04-b17",
+          "x": 62.64,
+          "y": 93.22,
+          "w": 3.98,
+          "h": 1.96,
+          "fr": "S",
+          "en": "S"
+        },
+        {
+          "id": "ep02-p04-b18",
+          "x": 63.42,
+          "y": 93.54,
+          "w": 5.38,
+          "h": 2.4,
+          "fr": "P",
+          "en": "P"
+        },
+        {
+          "id": "ep02-p04-b19",
+          "x": 64.62,
+          "y": 93.0,
+          "w": 5.56,
+          "h": 2.82,
+          "fr": "l",
+          "en": "l"
+        },
+        {
+          "id": "ep02-p04-b20",
+          "x": 65.63,
+          "y": 92.47,
+          "w": 5.67,
+          "h": 3.28,
+          "fr": "o",
+          "en": "a"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E02P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep02_Rainbow-potions/low-res/en_Pepper-and-Carrot_by-David-Revoy_E02P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep02-p05-b01",
+          "x": 44.66,
+          "y": 34.5,
+          "w": 7.98,
+          "h": 2.66,
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "id": "ep02-p05-b02",
+          "x": 48.81,
+          "y": 34.7,
+          "w": 4.74,
+          "h": 2.19,
+          "fr": "lup",
+          "en": "lup"
+        },
+        {
+          "id": "ep02-p05-b03",
+          "x": 46.58,
+          "y": 36.6,
+          "w": 7.98,
+          "h": 2.66,
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "id": "ep02-p05-b04",
+          "x": 50.66,
+          "y": 36.86,
+          "w": 4.74,
+          "h": 2.19,
+          "fr": "lup",
+          "en": "lup"
+        },
+        {
+          "id": "ep02-p05-b05",
+          "x": 38.39,
+          "y": 81.93,
+          "w": 5.31,
+          "h": 4.77,
+          "fr": "p",
+          "en": "s"
+        },
+        {
+          "id": "ep02-p05-b06",
+          "x": 40.02,
+          "y": 81.97,
+          "w": 5.31,
+          "h": 3.7,
+          "fr": "lo",
+          "en": "pl"
+        },
+        {
+          "id": "ep02-p05-b07",
+          "x": 43.43,
+          "y": 82.59,
+          "w": 5.31,
+          "h": 3.02,
+          "fr": "utch",
+          "en": "up"
+        },
+        {
+          "id": "ep02-p05-b08",
+          "x": 49.08,
+          "y": 83.19,
+          "w": 5.31,
+          "h": 3.92,
+          "fr": "p",
+          "en": "s"
+        },
+        {
+          "id": "ep02-p05-b09",
+          "x": 54.71,
+          "y": 83.46,
+          "w": 5.31,
+          "h": 3.83,
+          "fr": "tch",
+          "en": "up"
+        },
+        {
+          "id": "ep02-p05-b10",
+          "x": 59.26,
+          "y": 83.01,
+          "w": 4.68,
+          "h": 3.44,
+          "fr": "p",
+          "en": "s"
+        },
+        {
+          "id": "ep02-p05-b11",
+          "x": 61.31,
+          "y": 82.89,
+          "w": 4.68,
+          "h": 2.67,
+          "fr": "lou",
+          "en": "pl"
+        },
+        {
+          "id": "ep02-p05-b12",
+          "x": 64.29,
+          "y": 83.25,
+          "w": 4.68,
+          "h": 1.76,
+          "fr": "tch",
+          "en": "up"
+        },
+        {
+          "id": "ep02-p05-b13",
+          "x": 51.32,
+          "y": 84.14,
+          "w": 5.31,
+          "h": 3.2,
+          "fr": "lou",
+          "en": "pl"
+        }
+      ]
+    }
+  ]
+}

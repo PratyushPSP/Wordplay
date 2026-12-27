@@ -1,0 +1,624 @@
+{
+  "id": "ep18",
+  "number": 18,
+  "slug": "ep18_The-Encounter",
+  "titleFr": "La Rencontre",
+  "titleEn": "The Encounter",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E18.jpg",
+  "pageCount": 7,
+  "bubbleCount": 61,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E18P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/en_Pepper-and-Carrot_by-David-Revoy_E18P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep18-p01-b01",
+          "x": 16.14,
+          "y": 13.18,
+          "w": 17.96,
+          "h": 3.28,
+          "fr": "C'est bon, tu peux regarder !",
+          "en": "OK, you can look now!"
+        },
+        {
+          "id": "ep18-p01-b02",
+          "x": 8.21,
+          "y": 33.89,
+          "w": 20.95,
+          "h": 3.28,
+          "fr": "Une tenue de sorcière d'Hippiah !",
+          "en": "A Hippiah witch's robes!"
+        },
+        {
+          "id": "ep18-p01-b03",
+          "x": 10.32,
+          "y": 29.84,
+          "w": 15.48,
+          "h": 2.76,
+          "fr": "TA~DAA~~A !",
+          "en": "TA~DAA~~A!"
+        },
+        {
+          "id": "ep18-p01-b04",
+          "x": 13.5,
+          "y": 38.04,
+          "w": 24.94,
+          "h": 8.09,
+          "fr": "Il n'y avait plus que ça en magasin, alors je l'ai prise le temps que mes nouveaux vêtements arrivent !",
+          "en": "It's all they had left in the shop, so I took it while I wait for my new robes to arrive!"
+        },
+        {
+          "id": "ep18-p01-b05",
+          "x": 70.81,
+          "y": 63.21,
+          "w": 4.94,
+          "h": 1.5,
+          "fr": "HIPPIAH",
+          "en": "HIPPIAH"
+        },
+        {
+          "id": "ep18-p01-b06",
+          "x": 5.6,
+          "y": 75.81,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "Alors, ça ne te rappelle rien ?...",
+          "en": "Well? Doesn't it remind you of anything?..."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E18P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/en_Pepper-and-Carrot_by-David-Revoy_E18P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep18-p02-b01",
+          "x": 9.63,
+          "y": 29.46,
+          "w": 8.19,
+          "h": 4.64,
+          "fr": "École de Sorcières Hippiah",
+          "en": "School of Hippiah Witchcraft"
+        },
+        {
+          "id": "ep18-p02-b02",
+          "x": 8.96,
+          "y": 57.13,
+          "w": 5.73,
+          "h": 2.27,
+          "fr": "Groo",
+          "en": "Groo"
+        },
+        {
+          "id": "ep18-p02-b03",
+          "x": 27.67,
+          "y": 53.96,
+          "w": 6.82,
+          "h": 1.84,
+          "fr": "CUISINES",
+          "en": "KITCHENS"
+        },
+        {
+          "id": "ep18-p02-b04",
+          "x": 5.02,
+          "y": 77.29,
+          "w": 9.58,
+          "h": 1.5,
+          "fr": "Origan, bien.",
+          "en": "Oregano, good."
+        },
+        {
+          "id": "ep18-p02-b05",
+          "x": 75.87,
+          "y": 77.75,
+          "w": 13.65,
+          "h": 1.5,
+          "fr": "Cardamome, bien.",
+          "en": "Cardamom, good."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E18P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/en_Pepper-and-Carrot_by-David-Revoy_E18P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep18-p03-b01",
+          "x": 12.92,
+          "y": 5.5,
+          "w": 19.95,
+          "h": 1.67,
+          "fr": "Cannelle, très bien.",
+          "en": "Cinnamon, very good."
+        },
+        {
+          "id": "ep18-p03-b02",
+          "x": 38.38,
+          "y": 6.88,
+          "w": 15.96,
+          "h": 1.67,
+          "fr": "Camomille, bien.",
+          "en": "Camomile, good."
+        },
+        {
+          "id": "ep18-p03-b03",
+          "x": 7.15,
+          "y": 39.57,
+          "w": 10.62,
+          "h": 2.15,
+          "fr": "Pepper ?!",
+          "en": "Pepper?!"
+        },
+        {
+          "id": "ep18-p03-b04",
+          "x": 46.07,
+          "y": 39.67,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Mais je...",
+          "en": "But I..."
+        },
+        {
+          "id": "ep18-p03-b05",
+          "x": 56.72,
+          "y": 42.29,
+          "w": 17.65,
+          "h": 2.21,
+          "fr": "Encore raté !!!",
+          "en": "Another failure!!!"
+        },
+        {
+          "id": "ep18-p03-b06",
+          "x": 61.77,
+          "y": 59.84,
+          "w": 19.72,
+          "h": 6.49,
+          "fr": "Je vous rappelle qu'Hippiah n'est pas une magie pour faire des désherbants !...",
+          "en": "I remind you that Hippiah is not a magic for making weedkillers!..."
+        },
+        {
+          "id": "ep18-p03-b07",
+          "x": 11.33,
+          "y": 71.38,
+          "w": 13.16,
+          "h": 1.93,
+          "fr": "HA HAHA HA !",
+          "en": "HA HAHA HA!"
+        },
+        {
+          "id": "ep18-p03-b08",
+          "x": 26.76,
+          "y": 72.6,
+          "w": 7.83,
+          "h": 1.93,
+          "fr": "HA HA !",
+          "en": "HA HA!"
+        },
+        {
+          "id": "ep18-p03-b09",
+          "x": 58.53,
+          "y": 74.07,
+          "w": 7.83,
+          "h": 1.93,
+          "fr": "HA HA !",
+          "en": "HA HA!"
+        },
+        {
+          "id": "ep18-p03-b10",
+          "x": 68.96,
+          "y": 72.77,
+          "w": 13.16,
+          "h": 1.93,
+          "fr": "HA HAHA HA !",
+          "en": "HA HAHA HA!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E18P04.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/en_Pepper-and-Carrot_by-David-Revoy_E18P04.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep18-p04-b01",
+          "x": 39.79,
+          "y": 3.04,
+          "w": 8.77,
+          "h": 2.06,
+          "fr": "ARRÊTEZ",
+          "en": "STOP"
+        },
+        {
+          "id": "ep18-p04-b02",
+          "x": 48.63,
+          "y": 2.83,
+          "w": 4.52,
+          "h": 2.45,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep18-p04-b03",
+          "x": 8.32,
+          "y": 5.91,
+          "w": 9.96,
+          "h": 1.93,
+          "fr": "HAHA HA !",
+          "en": "HAHA HA!"
+        },
+        {
+          "id": "ep18-p04-b04",
+          "x": 40.2,
+          "y": 4.93,
+          "w": 24.28,
+          "h": 1.9,
+          "fr": "C'est pas ma faute !!!",
+          "en": "It's not my fault!!!"
+        },
+        {
+          "id": "ep18-p04-b05",
+          "x": 43.73,
+          "y": 6.96,
+          "w": 6.75,
+          "h": 1.71,
+          "fr": "Mais...",
+          "en": "Come on..."
+        },
+        {
+          "id": "ep18-p04-b06",
+          "x": 51.41,
+          "y": 6.95,
+          "w": 8.77,
+          "h": 2.06,
+          "fr": "ARRÊTEZ",
+          "en": "STOP"
+        },
+        {
+          "id": "ep18-p04-b07",
+          "x": 60.46,
+          "y": 6.44,
+          "w": 4.65,
+          "h": 2.8,
+          "fr": "!!!",
+          "en": "!!!"
+        },
+        {
+          "id": "ep18-p04-b08",
+          "x": 69.1,
+          "y": 8.64,
+          "w": 4.38,
+          "h": 1.5,
+          "fr": "Pfff !",
+          "en": "Pfff!"
+        },
+        {
+          "id": "ep18-p04-b09",
+          "x": 76.0,
+          "y": 6.78,
+          "w": 11.38,
+          "h": 1.6,
+          "fr": "HAHA HA HA !",
+          "en": "HAHA HA HA!"
+        },
+        {
+          "id": "ep18-p04-b10",
+          "x": 18.44,
+          "y": 12.11,
+          "w": 8.41,
+          "h": 1.75,
+          "fr": "HuHu Hu !",
+          "en": "HuHu Hu!"
+        },
+        {
+          "id": "ep18-p04-b11",
+          "x": 5.08,
+          "y": 27.54,
+          "w": 13.0,
+          "h": 2.54,
+          "fr": "HuHu Hu !",
+          "en": "HuHu Hu!"
+        },
+        {
+          "id": "ep18-p04-b12",
+          "x": 15.16,
+          "y": 24.32,
+          "w": 17.19,
+          "h": 2.57,
+          "fr": "HAHA HA HA !",
+          "en": "HAHA HA HA!"
+        },
+        {
+          "id": "ep18-p04-b13",
+          "x": 76.36,
+          "y": 25.01,
+          "w": 17.19,
+          "h": 2.57,
+          "fr": "HAHA HA HA !",
+          "en": "HAHA HA HA!"
+        },
+        {
+          "id": "ep18-p04-b14",
+          "x": 34.72,
+          "y": 35.92,
+          "w": 16.0,
+          "h": 8.06,
+          "fr": "J'ai dit ...",
+          "en": "I said..."
+        },
+        {
+          "id": "ep18-p04-b15",
+          "x": 38.32,
+          "y": 34.22,
+          "w": 26.0,
+          "h": 17.76,
+          "fr": "STOP !!!",
+          "en": "STOP!!!"
+        },
+        {
+          "id": "ep18-p04-b16",
+          "x": 61.3,
+          "y": 30.4,
+          "w": 7.12,
+          "h": 3.88,
+          "fr": "Gnn... Arrêtez.. Arrê...",
+          "en": "Grr... Stop... I said..."
+        },
+        {
+          "id": "ep18-p04-b17",
+          "x": 76.13,
+          "y": 29.93,
+          "w": 13.44,
+          "h": 2.27,
+          "fr": "HAHA HA !!",
+          "en": "HAHA HA!!"
+        },
+        {
+          "id": "ep18-p04-b18",
+          "x": 65.6,
+          "y": 38.61,
+          "w": 24.18,
+          "h": 15.1,
+          "fr": "BAAAM !!!",
+          "en": "BAAAM!!!"
+        },
+        {
+          "id": "ep18-p04-b19",
+          "x": 10.0,
+          "y": 69.35,
+          "w": 19.44,
+          "h": 17.36,
+          "fr": "CRACK !!",
+          "en": "CRACK!!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E18P05.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/en_Pepper-and-Carrot_by-David-Revoy_E18P05.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep18-p05-b01",
+          "x": 5.12,
+          "y": 3.98,
+          "w": 11.19,
+          "h": 1.67,
+          "fr": "Heum Heum...",
+          "en": "Ahem..."
+        },
+        {
+          "id": "ep18-p05-b02",
+          "x": 9.48,
+          "y": 5.82,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "Si vous voulez, on peut s'occuper d'elle...",
+          "en": "If you prefer, we can take care of her..."
+        },
+        {
+          "id": "ep18-p05-b03",
+          "x": 53.92,
+          "y": 4.79,
+          "w": 18.95,
+          "h": 4.88,
+          "fr": "On recherche justement une élève à Chaosah...",
+          "en": "It just so happens that we're looking for a student of Chaosah..."
+        },
+        {
+          "id": "ep18-p05-b04",
+          "x": 35.92,
+          "y": 27.24,
+          "w": 16.96,
+          "h": 4.88,
+          "fr": "... et celle-ci semble être la candidate idéale.",
+          "en": "... and that one seems the perfect candidate."
+        },
+        {
+          "id": "ep18-p05-b05",
+          "x": 16.64,
+          "y": 43.86,
+          "w": 7.37,
+          "h": 1.5,
+          "fr": "Cayenne ?!",
+          "en": "Cayenne?!"
+        },
+        {
+          "id": "ep18-p05-b06",
+          "x": 17.88,
+          "y": 45.68,
+          "w": 11.16,
+          "h": 1.5,
+          "fr": "Thym ?! Cumin ?!",
+          "en": "Thyme?! Cumin?!"
+        },
+        {
+          "id": "ep18-p05-b07",
+          "x": 19.17,
+          "y": 47.33,
+          "w": 16.74,
+          "h": 3.41,
+          "fr": "Mais je croyais que vous étiez toutes... ... c'est impossible !",
+          "en": "But I thought that you were all... ... it's impossible!"
+        },
+        {
+          "id": "ep18-p05-b08",
+          "x": 62.69,
+          "y": 45.19,
+          "w": 6.29,
+          "h": 1.71,
+          "fr": "CUISINES",
+          "en": "KITCHENS"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E18P06.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/en_Pepper-and-Carrot_by-David-Revoy_E18P06.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep18-p06-b01",
+          "x": 42.04,
+          "y": 6.48,
+          "w": 9.53,
+          "h": 6.83,
+          "fr": "swiiip !",
+          "en": "swiiip!"
+        },
+        {
+          "id": "ep18-p06-b02",
+          "x": 76.95,
+          "y": 20.27,
+          "w": 7.11,
+          "h": 6.6,
+          "fr": "Clomp !",
+          "en": "Clomp!"
+        },
+        {
+          "id": "ep18-p06-b03",
+          "x": 29.75,
+          "y": 93.25,
+          "w": 9.98,
+          "h": 1.67,
+          "fr": "Hi hi hi !",
+          "en": "Hee hee hee!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E18P07.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep18_The-Encounter/low-res/en_Pepper-and-Carrot_by-David-Revoy_E18P07.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep18-p07-b01",
+          "x": 3.99,
+          "y": 5.24,
+          "w": 22.94,
+          "h": 4.88,
+          "fr": "Quelque chose me dit qu'on va s'entendre toi et moi !",
+          "en": "Something tells me you and I are going to get along great!"
+        },
+        {
+          "id": "ep18-p07-b02",
+          "x": 8.65,
+          "y": 10.91,
+          "w": 13.97,
+          "h": 6.49,
+          "fr": "... et j'ai déjà ma petite idée pour ton nom !",
+          "en": "... and I already have a little idea of what to call you!"
+        },
+        {
+          "id": "ep18-p07-b03",
+          "x": 49.16,
+          "y": 40.63,
+          "w": 18.95,
+          "h": 4.88,
+          "fr": "Alors, alors ! Qu'est-ce que ça te rappelle ?!",
+          "en": "Well? What does it remind you of?!"
+        },
+        {
+          "id": "ep18-p07-b04",
+          "x": 38.3,
+          "y": 71.66,
+          "w": 8.03,
+          "h": 2.34,
+          "fr": "Groo ?",
+          "en": "Groo?"
+        },
+        {
+          "id": "ep18-p07-b05",
+          "x": 70.78,
+          "y": 83.87,
+          "w": 4.94,
+          "h": 1.5,
+          "fr": "HIPPIAH",
+          "en": "HIPPIAH"
+        },
+        {
+          "id": "ep18-p07-b06",
+          "x": 45.97,
+          "y": 89.98,
+          "w": 7.83,
+          "h": 3.13,
+          "fr": "- FIN -",
+          "en": "- FIN -"
+        },
+        {
+          "id": "ep18-p07-b07",
+          "x": 3.44,
+          "y": 94.91,
+          "w": 93.27,
+          "h": 1.5,
+          "fr": "Basé sur l'univers d'Hereva créé par David Revoy avec les contributions de Craig Maloney. Corrections de Willem Sonke, Moini, Hali, CGand et Alex Gryson.",
+          "en": "Based on the Hereva universe created by David Revoy with contributions by Craig Maloney. Corrections by Willem Sonke, Moini, Hali, CGand and Alex Gryson."
+        },
+        {
+          "id": "ep18-p07-b08",
+          "x": 13.82,
+          "y": 93.84,
+          "w": 72.55,
+          "h": 1.5,
+          "fr": "Scénarios inspirés de deux scénarios proposés par Craig Maloney : \"You found me, I Choose You\" et \"Visit from Hippiah\".",
+          "en": "Scenarios inspired by two scenarios proposed by Craig Maloney: \"You found me, I Choose You\" and \"Visit from Hippiah\"."
+        },
+        {
+          "id": "ep18-p07-b09",
+          "x": 20.44,
+          "y": 95.99,
+          "w": 59.13,
+          "h": 1.5,
+          "fr": "Licence : Creative Commons Attribution 4.0, Logiciels : Krita 3.0, Inkscape 0.91 sur Manjaro XFCE",
+          "en": "Licence: Creative Commons Attribution 4.0, Software: Krita 3.0, Inkscape 0.91 on Manjaro XFCE"
+        },
+        {
+          "id": "ep18-p07-b10",
+          "x": 23.92,
+          "y": 92.49,
+          "w": 52.12,
+          "h": 1.5,
+          "fr": "08/2016 - www.peppercarrot.com - Dessin & Scénario : David Revoy",
+          "en": "08/2016 - www.peppercarrot.com - Art & Scenario: David Revoy - English Translation: Alex Gryson"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "ep01",
+  "number": 1,
+  "slug": "ep01_Potion-of-Flight",
+  "titleFr": "Potion d'envol",
+  "titleEn": "The Potion of Flight",
+  "coverUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E01.jpg",
+  "pageCount": 3,
+  "bubbleCount": 11,
+  "pages": [
+    {
+      "page": 1,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E01P01.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E01P01.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep01-p01-b01",
+          "x": 43.08,
+          "y": 10.69,
+          "w": 15.31,
+          "h": 4.01,
+          "fr": "SHH",
+          "en": "SHH"
+        },
+        {
+          "id": "ep01-p01-b02",
+          "x": 44.53,
+          "y": 6.65,
+          "w": 14.37,
+          "h": 4.27,
+          "fr": "...et la dernière touche.",
+          "en": "...and the last touch."
+        },
+        {
+          "id": "ep01-p01-b03",
+          "x": 45.9,
+          "y": 10.97,
+          "w": 12.36,
+          "h": 3.65,
+          "fr": "SHH",
+          "en": "SHH"
+        },
+        {
+          "id": "ep01-p01-b04",
+          "x": 45.66,
+          "y": 38.65,
+          "w": 13.29,
+          "h": 5.39,
+          "fr": "...mmm probablement pas assez.",
+          "en": "...mmm probably not strong enough."
+        },
+        {
+          "id": "ep01-p01-b05",
+          "x": 37.59,
+          "y": 84.14,
+          "w": 7.5,
+          "h": 3.9,
+          "fr": "PLOP",
+          "en": "PLOP"
+        },
+        {
+          "id": "ep01-p01-b06",
+          "x": 55.76,
+          "y": 84.47,
+          "w": 6.76,
+          "h": 3.9,
+          "fr": "PLOP",
+          "en": "PLOP"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E01P02.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E01P02.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep01-p02-b01",
+          "x": 67.9,
+          "y": 8.89,
+          "w": 13.29,
+          "h": 5.39,
+          "fr": "Ah... parfait !",
+          "en": "ha... perfect."
+        },
+        {
+          "id": "ep01-p02-b02",
+          "x": 48.64,
+          "y": 37.54,
+          "w": 15.51,
+          "h": 5.8,
+          "fr": "NON ! N'y pense même pas !",
+          "en": "NO! Don't even think about it."
+        },
+        {
+          "id": "ep01-p02-b03",
+          "x": 58.58,
+          "y": 83.11,
+          "w": 6.87,
+          "h": 4.97,
+          "fr": "SPLASH",
+          "en": "SPLASH"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "frImageUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E01P03.jpg",
+      "enImageUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E01P03.jpg",
+      "width": 2481,
+      "height": 3503,
+      "bubbles": [
+        {
+          "id": "ep01-p03-b01",
+          "x": 28.6,
+          "y": 40.09,
+          "w": 15.51,
+          "h": 2.83,
+          "fr": "Satisfait ?",
+          "en": "Happy?!"
+        },
+        {
+          "id": "ep01-p03-b02",
+          "x": 65.04,
+          "y": 79.59,
+          "w": 11.18,
+          "h": 3.23,
+          "fr": "WWW.PEPPERCARROT.COM 05/2014",
+          "en": "WWW.PEPPERCARROT.COM 05/2014"
+        }
+      ]
+    }
+  ]
+}

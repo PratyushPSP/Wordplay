@@ -37,11 +37,16 @@ button{cursor:pointer}
 <nav class="siteNav" aria-label="Wordplay">
 <a class="brand" href="index.html"><i aria-hidden="true"></i>Wordplay</a>
 <div class="navLinks">
-<a href="index.html">Manga</a>
+<a href="index.html">Home</a>
+<a href="reader.html">Reader</a>
+<a href="games.html">Games</a>
 <a href="word-player.html" aria-current="page">Word Player</a>
 <a href="lessons.html">Book Lessons</a>
 </div>
+<div class="navTools">
+<button class="vocabPill" id="vocabBtn" type="button">My Vocab · <span id="vocabCount">0</span></button>
 <button class="themeBtn" id="themeBtn" type="button" aria-label="Toggle dark mode"></button>
+</div>
 </nav>
 <style>
 .top p{margin:0;color:var(--mute);max-width:62ch}
@@ -4383,6 +4388,7 @@ setMode(S.mode,false);
 load();
 }
 </script>
+<script src="js/core.js"></script>
 <script src="js/site.js"></script>
 </body>
 </html>

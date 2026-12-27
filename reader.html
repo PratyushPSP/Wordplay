@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reader · Wordplay</title>
+<meta name="description" content="Read beginner French manhwa, Pepper&amp;Carrot, and Bonjour Black Jack. Tap a bubble for English, word-by-word help, and audio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+<script src="js/theme-boot.js"></script>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/manga.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body class="mode-french read-scroll">
+<a class="skip" href="#reader">Skip to the story</a>
+<nav class="siteNav" aria-label="Wordplay">
+<a class="brand" href="index.html"><i aria-hidden="true"></i>Wordplay</a>
+<div class="navLinks">
+<a href="index.html">Home</a>
+<a href="reader.html" aria-current="page">Reader</a>
+<a href="games.html">Games</a>
+<a href="word-player.html">Word Player</a>
+<a href="lessons.html">Book Lessons</a>
+</div>
+<div class="navTools">
+<button class="vocabPill" id="vocabBtn" type="button">My Vocab · <span id="vocabCount">0</span></button>
+<button class="themeBtn" id="themeBtn" type="button" aria-label="Toggle dark mode"></button>
+</div>
+</nav>
+
+<header class="hero">
+<div class="heroWrap">
+<div class="switcher">
+<div class="seg" role="group" aria-label="Choose a story">
+<button type="button" data-series="healer">Healer</button>
+<button type="button" data-series="peppercarrot">Pepper&amp;Carrot</button>
+<button type="button" data-series="blackjack">Black Jack</button>
+</div>
+<button class="epPick" type="button" id="epPick" hidden>Choose episode</button>
+</div>
+<p class="kicker" id="seriesKicker">Interactive French story</p>
+<h1 id="chapterTitle">Loading…</h1>
+<p class="sub" id="chapterSub"></p>
+<div class="stats">
+<div class="stat"><b id="stPages">0 / 0</b><span>Pages read</span></div>
+<div class="stat"><b id="stBubbles">0 / 0</b><span>Bubbles studied</span></div>
+<div class="stat"><b id="stVocab">0</b><span>Saved words</span></div>
+</div>
+<div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+<p class="hintLine" id="progLabel">0% of bubbles studied</p>
+<div class="controls">
+<div class="seg" role="group" aria-label="Bubble overlay mode" id="overlaySeg">
+<button type="button" data-overlay="french" aria-pressed="true">French</button>
+<button type="button" data-overlay="both" aria-pressed="false">FR + EN</button>
+<button type="button" data-overlay="original" aria-pressed="false" id="origBtn">Original</button>
+</div>
+<div class="seg" role="group" aria-label="Reading mode">
+<button type="button" data-read="scroll" aria-pressed="true">Scroll</button>
+<button type="button" data-read="page" aria-pressed="false">Pages</button>
+</div>
+</div>
+<p class="hintLine">Tap a bubble to study the French. The first bubble pulses so you know where to start.</p>
+</div>
+</header>
+
+<main class="readerWrap" id="reader">
+<section>
+<div class="pager" id="pager">
+<button type="button" id="prevPage" aria-label="Previous page">←</button>
+<span class="pg" id="pageLabel">1 / 1</span>
+<input type="range" id="pageRange" min="1" max="1" value="1" aria-label="Jump to page">
+<button type="button" id="nextPage" aria-label="Next page">→</button>
+</div>
+<div class="pages" id="pages"><p class="empty">Loading story…</p></div>
+<div class="epNav" id="epNav">
+<a id="prevEp" href="#">← Previous episode</a>
+<a id="nextEp" href="#">Next episode →</a>
+</div>
+</section>
+<aside class="study studyDesk" id="studyDesk" aria-live="polite"></aside>
+</main>
+
+<div class="sheetMask" id="sheetMask"></div>
+<section class="sheet" id="studySheet" aria-hidden="true" aria-label="Bubble study sheet">
+<div class="grab" aria-hidden="true"></div>
+<button class="chip" type="button" id="closeSheet">Close</button>
+<div id="studySheetBody"></div>
+</section>
+
+<div class="drawerMask" id="epMask"></div>
+<aside class="drawer epDrawer" id="epDrawer" aria-label="Pepper and Carrot episodes">
+<div class="drawerHead">
+<h2>39 episodes</h2>
+<button class="chip" type="button" id="closeEp">Close</button>
+</div>
+<div class="drawerBody" id="epBody"></div>
+</aside>
+
+<footer class="attr">
+<div class="footWrap">
+<p id="licenseNote"></p>
+</div>
+</footer>
+
+<script src="js/core.js"></script>
+<script src="js/site.js"></script>
+<script src="js/reader.js"></script>
+</body>
+</html>
