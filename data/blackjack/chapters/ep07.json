@@ -1,0 +1,1696 @@
+{
+  "id": "ep07",
+  "volume": 1,
+  "number": 7,
+  "title": "Give My Regards to Black Jack",
+  "frenchTitle": "Bonjour Black Jack",
+  "titleFr": "Le piège du sommet",
+  "titleEn": "The Top-tier Trap",
+  "chapterTitle": "Épisode 07 — Le piège du sommet",
+  "chapterTitleEn": "Episode 07 — The Top-tier Trap",
+  "attribution": "Give My Regards to Black Jack / SHUHO SATO",
+  "pageCount": 20,
+  "bubbleCount": 150,
+  "pages": [
+    {
+      "index": 1,
+      "pdfPage": 189,
+      "image": "assets/blackjack/v01_p175.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p01-b01",
+          "x": 75.65,
+          "y": 9.03,
+          "w": 10.14,
+          "h": 4.93,
+          "type": "speech",
+          "fr": "Mon rêve",
+          "en": "My dream"
+        },
+        {
+          "id": "v01-ep07-p01-b02",
+          "x": 16.77,
+          "y": 9.23,
+          "w": 16.25,
+          "h": 6.44,
+          "type": "speech",
+          "fr": "[5 Pour acheter un vélo z4-vitesse.",
+          "en": "[5 To buy a z4-speed bicycle."
+        },
+        {
+          "id": "v01-ep07-p01-b03",
+          "x": 81.04,
+          "y": 38.62,
+          "w": 6.66,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "C'est vrai.",
+          "en": "Hah"
+        },
+        {
+          "id": "v01-ep07-p01-b04",
+          "x": 30.19,
+          "y": 36.55,
+          "w": 15.11,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "L'hôpital universitaire Eiroku, a. K. A. \"Holtop\".",
+          "en": "Eiroku university hospital, a. K. A. \" Hilltop\"."
+        },
+        {
+          "id": "v01-ep07-p01-b05",
+          "x": 77.42,
+          "y": 52.78,
+          "w": 3.68,
+          "h": 3.77,
+          "type": "speech",
+          "fr": "Ah !",
+          "en": "Ah"
+        },
+        {
+          "id": "v01-ep07-p01-b06",
+          "x": 54.77,
+          "y": 58.58,
+          "w": 3.96,
+          "h": 4.32,
+          "type": "speech",
+          "fr": "Ah !",
+          "en": "Ah"
+        },
+        {
+          "id": "v01-ep07-p01-b07",
+          "x": 13.57,
+          "y": 63.36,
+          "w": 17.03,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Vous devez grimper cette longue pente pour y arriver.",
+          "en": "You have to climb this long slope to get there."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "pdfPage": 190,
+      "image": "assets/blackjack/v01_p176.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p02-b01",
+          "x": 3.27,
+          "y": 3.13,
+          "w": 44.02,
+          "h": 10.47,
+          "type": "speech",
+          "fr": "Ep.07 Le piège de premier rang",
+          "en": "Ep.07 The Top-tier Trap"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "pdfPage": 191,
+      "image": "assets/blackjack/v01_p177.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p03-b01",
+          "x": 73.3,
+          "y": 31.26,
+          "w": 16.39,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Alors, qu'est-ce que tu en penses ?",
+          "en": "So what do you think? Sweet ride, eh?"
+        },
+        {
+          "id": "v01-ep07-p03-b02",
+          "x": 38.93,
+          "y": 32.92,
+          "w": 8.51,
+          "h": 5.63,
+          "type": "speech",
+          "fr": "Je suis sexy.",
+          "en": "I'm hot."
+        },
+        {
+          "id": "v01-ep07-p03-b03",
+          "x": 74.44,
+          "y": 68.91,
+          "w": 12.77,
+          "h": 9.36,
+          "type": "speech",
+          "fr": "Ha ha ha/ a/c est inutile dans une décapotable!",
+          "en": "Ha ha ha/ a/c is useless in a convertible!"
+        },
+        {
+          "id": "v01-ep07-p03-b04",
+          "x": 42.83,
+          "y": 68.25,
+          "w": 12.06,
+          "h": 10.47,
+          "type": "speech",
+          "fr": "Arrête la litière !",
+          "en": "Quit littering!"
+        },
+        {
+          "id": "v01-ep07-p03-b05",
+          "x": 10.8,
+          "y": 74.25,
+          "w": 4.81,
+          "h": 5.48,
+          "type": "speech",
+          "fr": "H. H.",
+          "en": "Hl H"
+        },
+        {
+          "id": "v01-ep07-p03-b06",
+          "x": 55.48,
+          "y": 82.42,
+          "w": 14.54,
+          "h": 14.35,
+          "type": "narration",
+          "fr": "F zi / et monter meo emballé contre le froid d'hiver fait partie de toute l'esthétique, n aussi.",
+          "en": "F zi / and riding meo bundled against the winter cold is part of the whole aesthetic, n too. A"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "pdfPage": 192,
+      "image": "assets/blackjack/v01_p178.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p04-b01",
+          "x": 78.49,
+          "y": 6.46,
+          "w": 8.58,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Je vois...",
+          "en": "I see..."
+        },
+        {
+          "id": "v01-ep07-p04-b02",
+          "x": 10.87,
+          "y": 19.46,
+          "w": 16.32,
+          "h": 8.1,
+          "type": "speech",
+          "fr": "Alors vous avez clampé devant le patient.",
+          "en": "So you clammed up in front of the patient."
+        },
+        {
+          "id": "v01-ep07-p04-b03",
+          "x": 80.41,
+          "y": 33.78,
+          "w": 8.22,
+          "h": 5.18,
+          "type": "speech",
+          "fr": "C'est juste...",
+          "en": "It's just..."
+        },
+        {
+          "id": "v01-ep07-p04-b04",
+          "x": 47.73,
+          "y": 34.48,
+          "w": 18.17,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "M. Miyamura a vraiment besoin d'une opération.",
+          "en": "Mrz. Miyamura really needs an operation right away. I"
+        },
+        {
+          "id": "v01-ep07-p04-b05",
+          "x": 32.11,
+          "y": 33.27,
+          "w": 15.89,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Le patient n'a-t-il pas demandé si l'hôpital pouvait l'être ?",
+          "en": "Didn't the patient ask if this hospital could be. Trusted?"
+        },
+        {
+          "id": "v01-ep07-p04-b06",
+          "x": 12.79,
+          "y": 35.49,
+          "w": 14.26,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Se taire ne fera que l'inquiéter davantage.",
+          "en": "Keeping quiet will only make him worry more."
+        },
+        {
+          "id": "v01-ep07-p04-b07",
+          "x": 74.79,
+          "y": 65.83,
+          "w": 14.12,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "La fin justifie les moyens.",
+          "en": "The end justifies the means."
+        },
+        {
+          "id": "v01-ep07-p04-b08",
+          "x": 40.49,
+          "y": 65.18,
+          "w": 18.38,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "En plus, vous êtes moins susceptible d'être poursuivi si quelque chose tourne mal.",
+          "en": "Plus you're less likely to be sued if something goes wrong."
+        },
+        {
+          "id": "v01-ep07-p04-b09",
+          "x": 58.74,
+          "y": 82.47,
+          "w": 15.26,
+          "h": 11.13,
+          "type": "speech",
+          "fr": "Moins vous communiquez, mieux vous aurez l'impression,",
+          "en": "! The less ° you communicate, the better impression you'll make,"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "pdfPage": 193,
+      "image": "assets/blackjack/v01_p179.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p05-b01",
+          "x": 34.81,
+          "y": 5.45,
+          "w": 10.21,
+          "h": 8.4,
+          "type": "speech",
+          "fr": "Tu viens avec moi, tu vois.",
+          "en": "You're coming along, it see."
+        },
+        {
+          "id": "v01-ep07-p05-b02",
+          "x": 3.42,
+          "y": 3.99,
+          "w": 17.46,
+          "h": 14.91,
+          "type": "narration",
+          "fr": "Eh bien (retrouvez l'équipe de chirurgie aujourd'hui pour décider si e'. Operate..",
+          "en": "Well ( meet mh the surgery team today to decide whether e'. Operate.."
+        },
+        {
+          "id": "v01-ep07-p05-b03",
+          "x": 81.12,
+          "y": 47.08,
+          "w": 6.95,
+          "h": 3.62,
+          "type": "speech",
+          "fr": "Euh...",
+          "en": "Er..."
+        },
+        {
+          "id": "v01-ep07-p05-b04",
+          "x": 74.65,
+          "y": 51.01,
+          "w": 6.02,
+          "h": 3.41,
+          "type": "speech",
+          "fr": "Euh...",
+          "en": "Uh..."
+        },
+        {
+          "id": "v01-ep07-p05-b05",
+          "x": 11.3,
+          "y": 47.79,
+          "w": 16.96,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Désolé, je n'ai pas pu répondre hier.",
+          "en": "I'm sorry. I couldnt give 'ou an answer yesterday."
+        },
+        {
+          "id": "v01-ep07-p05-b06",
+          "x": 73.23,
+          "y": 66.89,
+          "w": 15.54,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "Mais nous faisons vraiment tout ce que nous pouvons pour » vous.",
+          "en": "But we really are doing everything we can for » you."
+        },
+        {
+          "id": "v01-ep07-p05-b07",
+          "x": 50.29,
+          "y": 68.91,
+          "w": 13.69,
+          "h": 8.05,
+          "type": "speech",
+          "fr": "Alors, s'il vous plaît, faites-nous confiance.",
+          "en": "So please... Trust us."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "pdfPage": 194,
+      "image": "assets/blackjack/v01_p180.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p06-b01",
+          "x": 67.05,
+          "y": 6.51,
+          "w": 18.95,
+          "h": 11.38,
+          "type": "speech",
+          "fr": "Dans la plupart des cas, les maladies cardiaques sont traitées dans le service de médecine interne.",
+          "en": "In most cases, heart disease is treated in the internal medicine department."
+        },
+        {
+          "id": "v01-ep07-p06-b02",
+          "x": 14.57,
+          "y": 14.02,
+          "w": 21.36,
+          "h": 14.55,
+          "type": "narration",
+          "fr": "Mais certaines maladies, comme la malformation cardiaque, la maladie valvulaire et l'angine sévère, nécessitent une chirurgie.",
+          "en": "But some illnesses, like cardiac malformation, valvular disease, and severe angina, require surgery."
+        },
+        {
+          "id": "v01-ep07-p06-b03",
+          "x": 87.58,
+          "y": 34.78,
+          "w": 12.42,
+          "h": 11.93,
+          "type": "speech",
+          "fr": "Indiqué. Nécessaire. Exigences : Conditions, comme la force, nécessaires pour subir la chirurgie.",
+          "en": "Indicated. Necessary. Requirements: Conditions, like strength, needed to undergo Surgery."
+        },
+        {
+          "id": "v01-ep07-p06-b04",
+          "x": 65.85,
+          "y": 28.89,
+          "w": 20.87,
+          "h": 16.37,
+          "type": "narration",
+          "fr": "C'est pourquoi le service cardio-vasculaire et les chirurgiens cardiaques d'Eiroku se réunissent pour une conférence conjointe tous les mois.",
+          "en": "That's why eiroku's cardiovascular department and cardiac surgeons meet for a joint conference every month."
+        },
+        {
+          "id": "v01-ep07-p06-b05",
+          "x": 13.29,
+          "y": 33.02,
+          "w": 20.72,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Ils déterminent si la chirurgie est indiquée et si le patient satisfait aux exigences.",
+          "en": "They determine if surgery is indicated and if the patient meets the requirements."
+        },
+        {
+          "id": "v01-ep07-p06-b06",
+          "x": 72.24,
+          "y": 49.35,
+          "w": 16.68,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "M. Miyamura ne me regarderait pas dans les yeux.",
+          "en": "Mr. Miyamura.. He wouldn't look me in the eye."
+        },
+        {
+          "id": "v01-ep07-p06-b07",
+          "x": 12.79,
+          "y": 53.03,
+          "w": 14.4,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "On a tous une chimie différente avec nos patients.",
+          "en": "Well, we all have different chemistry with our patients."
+        },
+        {
+          "id": "v01-ep07-p06-b08",
+          "x": 77.64,
+          "y": 68.05,
+          "w": 8.51,
+          "h": 6.64,
+          "type": "speech",
+          "fr": "Nous y voilà.",
+          "en": "Here we are."
+        },
+        {
+          "id": "v01-ep07-p06-b09",
+          "x": 31.26,
+          "y": 67.4,
+          "w": 10.21,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "Ne perds pas ton nerf...",
+          "en": "Don't lose your nerve..."
+        },
+        {
+          "id": "v01-ep07-p06-b10",
+          "x": 12.08,
+          "y": 69.06,
+          "w": 18.74,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Les gens là-dedans viennent d'un autre genre de gens.",
+          "en": "The people in there are from a whole other roughand-tumble } l woeld."
+        },
+        {
+          "id": "v01-ep07-p06-b11",
+          "x": 44.33,
+          "y": 81.91,
+          "w": 21.51,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Salle de conférence clinique",
+          "en": "Clinical conference room"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "pdfPage": 195,
+      "image": "assets/blackjack/v01_p181.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p07-b01",
+          "x": 67.83,
+          "y": 8.52,
+          "w": 18.24,
+          "h": 10.77,
+          "type": "speech",
+          "fr": "Ne parle pas en arrière et ils te laisseront sortir vivant.",
+          "en": "Just don't talk back and they'll let you get out alive."
+        },
+        {
+          "id": "v01-ep07-p07-b02",
+          "x": 74.65,
+          "y": 24.65,
+          "w": 12.7,
+          "h": 7.45,
+          "type": "speech",
+          "fr": "Cliquez sur",
+          "en": "Click"
+        },
+        {
+          "id": "v01-ep07-p07-b03",
+          "x": 75.65,
+          "y": 44.21,
+          "w": 12.63,
+          "h": 4.93,
+          "type": "speech",
+          "fr": "Co, euh, voilà.",
+          "en": "Co, uh, here are"
+        },
+        {
+          "id": "v01-ep07-p07-b04",
+          "x": 76.43,
+          "y": 49.25,
+          "w": 10.78,
+          "h": 3.31,
+          "type": "speech",
+          "fr": "Les rayons X.",
+          "en": "X-rays."
+        },
+        {
+          "id": "v01-ep07-p07-b05",
+          "x": 45.6,
+          "y": 48.39,
+          "w": 9.72,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Je ne vous entends pas !",
+          "en": "Can't heard you!"
+        },
+        {
+          "id": "v01-ep07-p07-b06",
+          "x": 29.91,
+          "y": 45.37,
+          "w": 12.84,
+          "h": 8.45,
+          "type": "speech",
+          "fr": "Assez avec la plaine, les films",
+          "en": "Enough with the plain, films"
+        },
+        {
+          "id": "v01-ep07-p07-b07",
+          "x": 5.62,
+          "y": 42.35,
+          "w": 15.75,
+          "h": 6.19,
+          "type": "speech",
+          "fr": "N«pigin fms: 'Images radiographiques Nofthechest",
+          "en": "N«pigin fms: ' Radiographic images Nofthechest"
+        },
+        {
+          "id": "v01-ep07-p07-b08",
+          "x": 3.91,
+          "y": 54.79,
+          "w": 15.75,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "Qu'en est-il des résultats de l'écho - dans l'annulaire,",
+          "en": "Iwhat about the echo findings - in the annulus, - huhip"
+        },
+        {
+          "id": "v01-ep07-p07-b09",
+          "x": 75.01,
+          "y": 68.25,
+          "w": 14.69,
+          "h": 15.01,
+          "type": "speech",
+          "fr": "Tm honte que vous les internes inutiles portent le nom d'Eiroku! 4",
+          "en": "Tm ashamed that you useless internists bear the Eiroku name! 4"
+        },
+        {
+          "id": "v01-ep07-p07-b10",
+          "x": 22.24,
+          "y": 70.47,
+          "w": 15.26,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Voici l'équipe de chirurgie cardiaque.",
+          "en": "This is the cardiac surgery team."
+        },
+        {
+          "id": "v01-ep07-p07-b11",
+          "x": 3.91,
+          "y": 71.68,
+          "w": 15.61,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "Là-bas, c'est le grand fromage, Dr Yoshiva.",
+          "en": "Over there is the big cheese, Dr. Yoshiva"
+        },
+        {
+          "id": "v01-ep07-p07-b12",
+          "x": 48.44,
+          "y": 87.56,
+          "w": 13.41,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Arrête de déconner.",
+          "en": "Quit I screwing - around' I"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "pdfPage": 196,
+      "image": "assets/blackjack/v01_p182.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p08-b01",
+          "x": 37.72,
+          "y": 46.08,
+          "w": 14.47,
+          "h": 8.4,
+          "type": "speech",
+          "fr": "Il est plus politicien que docteur.",
+          "en": "He's more politician than doctor."
+        },
+        {
+          "id": "v01-ep07-p08-b02",
+          "x": 10.45,
+          "y": 47.18,
+          "w": 17.53,
+          "h": 6.74,
+          "type": "speech",
+          "fr": "Aime l'argent, les femmes et le pouvoir.",
+          "en": "Loves money, women, and power."
+        },
+        {
+          "id": "v01-ep07-p08-b03",
+          "x": 88.15,
+          "y": 64.37,
+          "w": 11.85,
+          "h": 6.19,
+          "type": "speech",
+          "fr": "CABG: Greffon de contournement de l'artère coronaire",
+          "en": "CABG: Coronary artery bypass graft"
+        },
+        {
+          "id": "v01-ep07-p08-b04",
+          "x": 57.11,
+          "y": 69.97,
+          "w": 16.18,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "Va courir un autre cathéter et peut-être bien parler !",
+          "en": "Go run another catheter and maybe well talk!"
+        },
+        {
+          "id": "v01-ep07-p08-b05",
+          "x": 54.06,
+          "y": 58.98,
+          "w": 12.56,
+          "h": 6.94,
+          "type": "speech",
+          "fr": "T l'a vu ce matin.",
+          "en": "T saw him this morning."
+        },
+        {
+          "id": "v01-ep07-p08-b06",
+          "x": 43.69,
+          "y": 85.24,
+          "w": 13.76,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "'Mext/ = le patient du taxi du 15e interne?",
+          "en": "' Mext/ = the cabg patient from 15st internal?"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "pdfPage": 197,
+      "image": "assets/blackjack/v01_p183.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p09-b01",
+          "x": 67.05,
+          "y": 5.55,
+          "w": 21.79,
+          "h": 14.91,
+          "type": "narration",
+          "fr": "A Je suis Saito, / du 1er dept. de la médecine interne. Le patient est kazuo I miyamura, 38, magasin d'alcool / propriétaire",
+          "en": "A I'm Saito, / from the 1st dept. Of internal medicine. The patient is kazuo I miyamura, 38, liquor-store / owner"
+        },
+        {
+          "id": "v01-ep07-p09-b02",
+          "x": 74.65,
+          "y": 31.51,
+          "w": 14.9,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "Tous les deux, l'antérieur descendant",
+          "en": "Both the anterior descending"
+        },
+        {
+          "id": "v01-ep07-p09-b03",
+          "x": 32.18,
+          "y": 32.92,
+          "w": 12.49,
+          "h": 4.93,
+          "type": "speech",
+          "fr": "C'est une opération.",
+          "en": "Means surgery."
+        },
+        {
+          "id": "v01-ep07-p09-b04",
+          "x": 11.8,
+          "y": 34.33,
+          "w": 13.48,
+          "h": 3.31,
+          "type": "speech",
+          "fr": "Chirurgie !",
+          "en": "Surgery!"
+        },
+        {
+          "id": "v01-ep07-p09-b05",
+          "x": 44.18,
+          "y": 44.41,
+          "w": 20.37,
+          "h": 14.2,
+          "type": "narration",
+          "fr": "Wand the cir:. L'artère Cumelex affiche un rétrécissement important... Ve've calculé des niveaux élevés de blocage à 92 et 91% respectivement.",
+          "en": "Wand the cir:. Cumelex artery display extensive narrowing... Ve've calculated high levels of blockage at 92 and 91% respectively."
+        },
+        {
+          "id": "v01-ep07-p09-b06",
+          "x": 55.41,
+          "y": 61.04,
+          "w": 33.51,
+          "h": 18.74,
+          "type": "narration",
+          "fr": "'A y/ le patient était aussi c lui donner = de 200 avec du millisrol, 800 unités de voeu d'héparine je l'aurais à l'heure. Discutez des résultats hématologiques.",
+          "en": "'A y/ the patient were also c giving him = of 200 with millisrol, 800 units of heparin vow I'd uke to per hour. Discuss the hematological findings."
+        },
+        {
+          "id": "v01-ep07-p09-b07",
+          "x": 41.91,
+          "y": 62.3,
+          "w": 12.98,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "Il a besoin d'une opération.",
+          "en": "Never that! He needs surgery"
+        },
+        {
+          "id": "v01-ep07-p09-b08",
+          "x": 25.22,
+          "y": 62.71,
+          "w": 14.62,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "Pourquoi tu t'embêtes à venir si il est si loin ?",
+          "en": "Why'd you even bother coming if he's that far gone?"
+        },
+        {
+          "id": "v01-ep07-p09-b09",
+          "x": 14.71,
+          "y": 67.85,
+          "w": 10.07,
+          "h": 4.17,
+          "type": "speech",
+          "fr": "Oh, mon Dieu !",
+          "en": "zhoop!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "pdfPage": 198,
+      "image": "assets/blackjack/v01_p184.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p10-b01",
+          "x": 82.82,
+          "y": 9.18,
+          "w": 12.49,
+          "h": 3.72,
+          "type": "speech",
+          "fr": "Alors, ah...",
+          "en": "So, ah..."
+        },
+        {
+          "id": "v01-ep07-p10-b02",
+          "x": 42.34,
+          "y": 7.21,
+          "w": 14.05,
+          "h": 6.69,
+          "type": "speech",
+          "fr": "C'est à nous de décider.",
+          "en": "that's for us to decide."
+        },
+        {
+          "id": "v01-ep07-p10-b03",
+          "x": 57.25,
+          "y": 24.25,
+          "w": 16.82,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Quand peut-on s'attendre à ce que l'opération ait lieu ?",
+          "en": "When can we expect the surgery to take place?"
+        },
+        {
+          "id": "v01-ep07-p10-b04",
+          "x": 10.59,
+          "y": 22.84,
+          "w": 16.89,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "Retournez maintenant, et prenez soin du patient jusqu'à ce que vous ayez des nouvelles de nous.",
+          "en": "Go on backn now, and look after the patient 'til you hear from us.,"
+        },
+        {
+          "id": "v01-ep07-p10-b05",
+          "x": 65.92,
+          "y": 37.66,
+          "w": 12.84,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "- Non, mais...",
+          "en": "ge Nf BUT, OK..."
+        },
+        {
+          "id": "v01-ep07-p10-b06",
+          "x": 17.34,
+          "y": 37.91,
+          "w": 18.24,
+          "h": 10.22,
+          "type": "speech",
+          "fr": "Le patient > se plaignait à plusieurs reprises de douleurs thoraciques hier. Peut-être plus tôt serait... -",
+          "en": "The patient > repeatedly complained of chest pain yesterday. Perhaps sooner would be... -"
+        },
+        {
+          "id": "v01-ep07-p10-b07",
+          "x": 52.35,
+          "y": 74.6,
+          "w": 10.71,
+          "h": 5.13,
+          "type": "speech",
+          "fr": "Ecoute, gamin.",
+          "en": "Listen, kid."
+        },
+        {
+          "id": "v01-ep07-p10-b08",
+          "x": 46.31,
+          "y": 62.36,
+          "w": 6.24,
+          "h": 3.87,
+          "type": "speech",
+          "fr": "Loh",
+          "en": "Loh"
+        },
+        {
+          "id": "v01-ep07-p10-b09",
+          "x": 11.94,
+          "y": 72.94,
+          "w": 17.1,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "C'est nous qui nettoyons toujours après vous.",
+          "en": "We're the ones who're always cleaning up after you guys."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "pdfPage": 199,
+      "image": "assets/blackjack/v01_p185.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p11-b01",
+          "x": 70.39,
+          "y": 35.39,
+          "w": 17.24,
+          "h": 12.94,
+          "type": "speech",
+          "fr": "Nous les chirurgiens cardiaques en savons plus sur le cœur que n'importe qui.",
+          "en": "We cardiac surgeons know more about the heart than anyone."
+        },
+        {
+          "id": "v01-ep07-p11-b02",
+          "x": 5.76,
+          "y": 48.34,
+          "w": 17.1,
+          "h": 9.26,
+          "type": "speech",
+          "fr": "Pourquoi tu ne nous laisses pas gérer ça ?",
+          "en": "Why don't you let us handle it, hmm?"
+        },
+        {
+          "id": "v01-ep07-p11-b03",
+          "x": 70.39,
+          "y": 67.65,
+          "w": 15.26,
+          "h": 7.3,
+          "type": "speech",
+          "fr": "Mon propre sommet personnel...",
+          "en": "My own personal hilltop..."
+        },
+        {
+          "id": "v01-ep07-p11-b04",
+          "x": 5.97,
+          "y": 79.39,
+          "w": 20.37,
+          "h": 12.99,
+          "type": "speech",
+          "fr": "Chez Eiroku, l'impossible est encore impossible, où que vous alliez,",
+          "en": "At Eiroku, the impossible is still impossible, wherever - yougo.,"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "pdfPage": 200,
+      "image": "assets/blackjack/v01_p186.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p12-b01",
+          "x": 77.0,
+          "y": 8.73,
+          "w": 16.46,
+          "h": 11.73,
+          "type": "speech",
+          "fr": "Le département d'à côté a l'impression que c'est des océans loin.",
+          "en": "The department next door feels like it's oceans away."
+        },
+        {
+          "id": "v01-ep07-p12-b02",
+          "x": 26.78,
+          "y": 6.96,
+          "w": 12.06,
+          "h": 6.64,
+          "type": "speech",
+          "fr": "C'est YER DEAL, je suis Sarto ?",
+          "en": "i wHat's YER DEAL, I Sarto?"
+        },
+        {
+          "id": "v01-ep07-p12-b03",
+          "x": 11.73,
+          "y": 30.0,
+          "w": 16.18,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "On est partis tôt pour une fois, alors allons-y.",
+          "en": "' Wegot off early for once, so lets go have some -"
+        },
+        {
+          "id": "v01-ep07-p12-b04",
+          "x": 79.62,
+          "y": 44.92,
+          "w": 15.4,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "7 Désolé. Je vais me remettre à lire sur le coeur, la maladie,",
+          "en": "7 Sorry. I'm heading back to read up on heart, disease,"
+        },
+        {
+          "id": "v01-ep07-p12-b05",
+          "x": 50.43,
+          "y": 56.46,
+          "w": 11.7,
+          "h": 8.4,
+          "type": "speech",
+          "fr": "En plus, je suis un peu faible en liquide...",
+          "en": "Plus I'm kind of low on cash..."
+        },
+        {
+          "id": "v01-ep07-p12-b06",
+          "x": 11.02,
+          "y": 45.27,
+          "w": 39.76,
+          "h": 18.84,
+          "type": "narration",
+          "fr": "Si vous prenez le temps de prendre le temps de 7 les droits! a",
+          "en": "a LOOSEN oe vee UP, MAN! ROUGH IF to aye YOUDONT = ye TAKE TIME gg 7 THE ROSES! a"
+        },
+        {
+          "id": "v01-ep07-p12-b07",
+          "x": 29.48,
+          "y": 67.9,
+          "w": 13.98,
+          "h": 8.56,
+          "type": "speech",
+          "fr": "Je te l'ai dit, je ramène le bus à la maison !",
+          "en": "I told you, I'll take the bus home!"
+        },
+        {
+          "id": "v01-ep07-p12-b08",
+          "x": 9.74,
+          "y": 84.03,
+          "w": 14.47,
+          "h": 10.22,
+          "type": "speech",
+          "fr": "Tmwot est juste poli, honnêtement non !",
+          "en": "Tmwot just being polite, honestly 'mnot!"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "pdfPage": 201,
+      "image": "assets/blackjack/v01_p187.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p13-b01",
+          "x": 68.97,
+          "y": 5.45,
+          "w": 7.58,
+          "h": 4.22,
+          "type": "speech",
+          "fr": "Oh, c'est ça !",
+          "en": "Oh, cmon!"
+        },
+        {
+          "id": "v01-ep07-p13-b02",
+          "x": 59.52,
+          "y": 8.98,
+          "w": 6.87,
+          "h": 2.86,
+          "type": "speech",
+          "fr": "Pas ?",
+          "en": "Not?"
+        },
+        {
+          "id": "v01-ep07-p13-b03",
+          "x": 44.25,
+          "y": 8.07,
+          "w": 13.98,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Vous pouvez 60 - maintenant?!",
+          "en": "You can 60 - now?!"
+        },
+        {
+          "id": "v01-ep07-p13-b04",
+          "x": 6.26,
+          "y": 10.39,
+          "w": 12.13,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "Tu joues dur pour avoir hein ?",
+          "en": "Playing hard to get eh?"
+        },
+        {
+          "id": "v01-ep07-p13-b05",
+          "x": 44.47,
+          "y": 39.52,
+          "w": 22.36,
+          "h": 6.69,
+          "type": "speech",
+          "fr": "Rumble, je reviens !",
+          "en": "Rumble I'll be back!"
+        },
+        {
+          "id": "v01-ep07-p13-b06",
+          "x": 23.94,
+          "y": 46.83,
+          "w": 9.86,
+          "h": 3.16,
+          "type": "speech",
+          "fr": "Adios",
+          "en": "Adios"
+        },
+        {
+          "id": "v01-ep07-p13-b07",
+          "x": 80.9,
+          "y": 59.33,
+          "w": 7.8,
+          "h": 3.46,
+          "type": "speech",
+          "fr": "Bonjour.",
+          "en": "Hey.."
+        },
+        {
+          "id": "v01-ep07-p13-b08",
+          "x": 64.92,
+          "y": 57.37,
+          "w": 14.62,
+          "h": 11.73,
+          "type": "speech",
+          "fr": "Irs de fu et la punaise de ce matin,",
+          "en": "Irs de fu and the litterbug from this morning,"
+        },
+        {
+          "id": "v01-ep07-p13-b09",
+          "x": 3.27,
+          "y": 57.82,
+          "w": 8.15,
+          "h": 4.57,
+          "type": "speech",
+          "fr": "Af",
+          "en": "Af"
+        },
+        {
+          "id": "v01-ep07-p13-b10",
+          "x": 34.31,
+          "y": 69.41,
+          "w": 7.66,
+          "h": 3.97,
+          "type": "speech",
+          "fr": "Cr.",
+          "en": "Grr"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "pdfPage": 202,
+      "image": "assets/blackjack/v01_p188.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p14-b01",
+          "x": 64.07,
+          "y": 34.84,
+          "w": 10.71,
+          "h": 4.62,
+          "type": "speech",
+          "fr": "Ding ding ding",
+          "en": "Ding ding"
+        },
+        {
+          "id": "v01-ep07-p14-b02",
+          "x": 80.48,
+          "y": 56.36,
+          "w": 15.75,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "C'est assez loin pour marcher...",
+          "en": "It's, uh, pretty far to walk..."
+        },
+        {
+          "id": "v01-ep07-p14-b03",
+          "x": 58.89,
+          "y": 55.25,
+          "w": 14.83,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Ça vous prendrait au moins 4 heures et demie.",
+          "en": "It would probably take you 4a half hour at least. F"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "pdfPage": 203,
+      "image": "assets/blackjack/v01_p189.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p15-b01",
+          "x": 23.94,
+          "y": 6.05,
+          "w": 16.82,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Qui construit un hôpital au sommet d'une montagne ?",
+          "en": "Hmph! Who ' builds a hospital on top of a mountain."
+        },
+        {
+          "id": "v01-ep07-p15-b02",
+          "x": 5.83,
+          "y": 7.31,
+          "w": 13.05,
+          "h": 10.07,
+          "type": "speech",
+          "fr": "En plus, il n'y a qu'un bus par heure...",
+          "en": "Plus there's only one bus an hour..."
+        },
+        {
+          "id": "v01-ep07-p15-b03",
+          "x": 73.52,
+          "y": 37.0,
+          "w": 16.04,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "J'ai été dans tous les hôpitaux, mais cet endroit est les fosses.",
+          "en": "I've been at all knds of hospitals, but this place is the pits."
+        },
+        {
+          "id": "v01-ep07-p15-b04",
+          "x": 37.37,
+          "y": 38.41,
+          "w": 8.51,
+          "h": 3.41,
+          "type": "speech",
+          "fr": "Quoi ?",
+          "en": "Huh?"
+        },
+        {
+          "id": "v01-ep07-p15-b05",
+          "x": 10.09,
+          "y": 37.0,
+          "w": 14.47,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Vous travaillez à l'hôpital universitaire Eiroku ?",
+          "en": "You work at Eiroku university hospital? I"
+        },
+        {
+          "id": "v01-ep07-p15-b06",
+          "x": 75.5,
+          "y": 62.25,
+          "w": 12.63,
+          "h": 6.84,
+          "type": "speech",
+          "fr": "Kaori Akagi.",
+          "en": "Kaori akagi."
+        },
+        {
+          "id": "v01-ep07-p15-b07",
+          "x": 15.35,
+          "y": 79.34,
+          "w": 18.17,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "J'ai commencé ce mois-ci en tant qu'infirmière chirurgicale.",
+          "en": "I started this month asa surgical nurse."
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "pdfPage": 204,
+      "image": "assets/blackjack/v01_p190.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p16-b01",
+          "x": 38.15,
+          "y": 9.18,
+          "w": 9.01,
+          "h": 3.36,
+          "type": "speech",
+          "fr": "Wow)...",
+          "en": "Wow)..."
+        },
+        {
+          "id": "v01-ep07-p16-b02",
+          "x": 11.3,
+          "y": 27.48,
+          "w": 15.75,
+          "h": 13.14,
+          "type": "speech",
+          "fr": "Donc votre patient est en train de mourir, et il n'y a toujours pas d'opération prévue.",
+          "en": "So your patient is dying, and there's still no operation scheduled."
+        },
+        {
+          "id": "v01-ep07-p16-b03",
+          "x": 78.56,
+          "y": 42.09,
+          "w": 18.17,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "7 Qu'en est-il de la chirurgie et de la médecine interne et le mur départemental..",
+          "en": "7 What with surgery and internal medicine and the departmental wall..,"
+        },
+        {
+          "id": "v01-ep07-p16-b04",
+          "x": 71.46,
+          "y": 44.66,
+          "w": 4.96,
+          "h": 5.93,
+          "type": "speech",
+          "fr": "Aa ry",
+          "en": "rN Aa ry"
+        },
+        {
+          "id": "v01-ep07-p16-b05",
+          "x": 42.41,
+          "y": 44.66,
+          "w": 11.92,
+          "h": 6.69,
+          "type": "speech",
+          "fr": "C'est des hommes pour vous.",
+          "en": "that's men for you."
+        },
+        {
+          "id": "v01-ep07-p16-b06",
+          "x": 10.66,
+          "y": 42.5,
+          "w": 18.45,
+          "h": 13.14,
+          "type": "speech",
+          "fr": "Plein de cette sorte étrange de fierté, toujours vouloir montrer leur, autorité.",
+          "en": "Full of this ° weird kind of pride, always wanting to show off their, authority."
+        },
+        {
+          "id": "v01-ep07-p16-b07",
+          "x": 54.84,
+          "y": 56.56,
+          "w": 19.45,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Je pense qu'on doit travailler d'une manière plus patiente.",
+          "en": "I think we need to work in a way that's more patientcentric."
+        },
+        {
+          "id": "v01-ep07-p16-b08",
+          "x": 75.65,
+          "y": 71.33,
+          "w": 14.33,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Je ne suis pas très différent moi-même.",
+          "en": "I'mnot much different I myself. I"
+        },
+        {
+          "id": "v01-ep07-p16-b09",
+          "x": 47.95,
+          "y": 75.51,
+          "w": 14.9,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Tout ce que je fais, c'est me plaindre sur le côté...",
+          "en": "All I do's complain on the sidelines..."
+        },
+        {
+          "id": "v01-ep07-p16-b10",
+          "x": 51.71,
+          "y": 85.89,
+          "w": 4.32,
+          "h": 4.37,
+          "type": "speech",
+          "fr": "Rh",
+          "en": "Rh"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "pdfPage": 205,
+      "image": "assets/blackjack/v01_p191.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p17-b01",
+          "x": 72.45,
+          "y": 8.58,
+          "w": 12.56,
+          "h": 5.43,
+          "type": "speech",
+          "fr": "Bonjour, Dr Saito...",
+          "en": "Hey, Dr. Saito..."
+        },
+        {
+          "id": "v01-ep07-p17-b02",
+          "x": 13.5,
+          "y": 19.97,
+          "w": 16.75,
+          "h": 11.03,
+          "type": "speech",
+          "fr": "Où iriez-vous si vous aviez besoin d'une opération ?",
+          "en": "Where would you go if you needed surgery?"
+        },
+        {
+          "id": "v01-ep07-p17-b03",
+          "x": 79.55,
+          "y": 37.2,
+          "w": 8.51,
+          "h": 3.57,
+          "type": "speech",
+          "fr": "Quoi ?",
+          "en": "Huh?"
+        },
+        {
+          "id": "v01-ep07-p17-b04",
+          "x": 72.24,
+          "y": 58.17,
+          "w": 16.25,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Je choisirais toujours un hôpital universitaire.",
+          "en": "I guess I'd still pick a university hospital."
+        },
+        {
+          "id": "v01-ep07-p17-b05",
+          "x": 64.64,
+          "y": 57.31,
+          "w": 3.89,
+          "h": 4.17,
+          "type": "speech",
+          "fr": "hah",
+          "en": "hah"
+        },
+        {
+          "id": "v01-ep07-p17-b06",
+          "x": 35.16,
+          "y": 56.86,
+          "w": 6.8,
+          "h": 7.65,
+          "type": "speech",
+          "fr": "4 Nous vieillissons Se Spates!",
+          "en": "4 Us Age Se Spates!"
+        },
+        {
+          "id": "v01-ep07-p17-b07",
+          "x": 10.8,
+          "y": 56.96,
+          "w": 20.16,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "Parce que quand c'est l'heure de la crise, ils ont beaucoup plus de médecins qu'un hôpital ordinaire !",
+          "en": "Because when it's crunch time, they have way more doctors than a regular hospital!"
+        },
+        {
+          "id": "v01-ep07-p17-b08",
+          "x": 77.64,
+          "y": 72.84,
+          "w": 11.63,
+          "h": 7.45,
+          "type": "speech",
+          "fr": "C'est idiot.",
+          "en": "that's just dumb."
+        },
+        {
+          "id": "v01-ep07-p17-b09",
+          "x": 11.3,
+          "y": 74.2,
+          "w": 23.07,
+          "h": 12.59,
+          "type": "speech",
+          "fr": "Avoir trop de médecins ennuyeux 4 compétences de chirurgien.",
+          "en": "Having too many doctors dulls 4 surgeon's skills."
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "pdfPage": 206,
+      "image": "assets/blackjack/v01_p192.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p18-b01",
+          "x": 78.91,
+          "y": 5.75,
+          "w": 16.04,
+          "h": 11.43,
+          "type": "speech",
+          "fr": "Après tout, plus tu fais d'opérations, mieux c'est.",
+          "en": "' After all, the more operations you do, the better. You get.,"
+        },
+        {
+          "id": "v01-ep07-p18-b02",
+          "x": 46.6,
+          "y": 7.01,
+          "w": 18.81,
+          "h": 13.09,
+          "type": "speech",
+          "fr": "Les hôpitaux avec un ratio de médecin trop élevé ne publieront pas de bons résultats chirurgicaux.",
+          "en": "Hospitals with too high of a doctorpatient ratio won't post good surgical results."
+        },
+        {
+          "id": "v01-ep07-p18-b03",
+          "x": 78.77,
+          "y": 33.47,
+          "w": 14.62,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Il y a environ 18 mille chirurgies de contournement par an",
+          "en": "There are about 18 thousand bypass surgeries a year"
+        },
+        {
+          "id": "v01-ep07-p18-b04",
+          "x": 62.72,
+          "y": 35.19,
+          "w": 16.04,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Et environ 3 000 chirurgiens cardiaques au Japon,",
+          "en": "And about 3 thousand cardiac surgeons in Japan,"
+        },
+        {
+          "id": "v01-ep07-p18-b05",
+          "x": 47.38,
+          "y": 32.92,
+          "w": 16.11,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "'C'est une moyenne d'environ 6 opérations par bs uleacon",
+          "en": "' That's an average of about 6 operations per bs uleacon"
+        },
+        {
+          "id": "v01-ep07-p18-b06",
+          "x": 11.58,
+          "y": 24.7,
+          "w": 6.52,
+          "h": 3.52,
+          "type": "speech",
+          "fr": "C'est vrai.",
+          "en": "Oh."
+        },
+        {
+          "id": "v01-ep07-p18-b07",
+          "x": 74.79,
+          "y": 63.21,
+          "w": 20.08,
+          "h": 12.54,
+          "type": "speech",
+          "fr": "Mais en cardio, chaque chirurgien doit effectuer 100 opérations par an.",
+          "en": "But in cardio, each surgeon has to perform 100 operations ayear. I"
+        },
+        {
+          "id": "v01-ep07-p18-b08",
+          "x": 13.15,
+          "y": 76.47,
+          "w": 15.11,
+          "h": 8.71,
+          "type": "speech",
+          "fr": "Juste pour garder ses compétences.",
+          "en": "Just to keep up his or her skills."
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "pdfPage": 207,
+      "image": "assets/blackjack/v01_p193.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p19-b01",
+          "x": 69.96,
+          "y": 8.17,
+          "w": 17.81,
+          "h": 9.06,
+          "type": "speech",
+          "fr": "J'ai un aperçu des dossiers d'Eiroku.",
+          "en": "I got a glimpse of eiroku's or records."
+        },
+        {
+          "id": "v01-ep07-p19-b02",
+          "x": 11.73,
+          "y": 13.46,
+          "w": 23.0,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "Tous ces chirurgiens cardiaques, et seulement 12 d'entre eux ont opéré l'an dernier.",
+          "en": "All those cardiac surgeons, and only 12 of them operated last year."
+        },
+        {
+          "id": "v01-ep07-p19-b03",
+          "x": 81.97,
+          "y": 30.65,
+          "w": 7.02,
+          "h": 4.88,
+          "type": "speech",
+          "fr": "C'est vrai.",
+          "en": "Bbut"
+        },
+        {
+          "id": "v01-ep07-p19-b04",
+          "x": 35.16,
+          "y": 34.08,
+          "w": 14.69,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Le puissant Eiroku.",
+          "en": "The mighty eiroku."
+        },
+        {
+          "id": "v01-ep07-p19-b05",
+          "x": 49.79,
+          "y": 43.61,
+          "w": 16.25,
+          "h": 14.76,
+          "type": "narration",
+          "fr": "Le professeur de chirurgie a dit que s'ils ne peuvent pas le faire ici, ils ne peuvent le faire nulle part.",
+          "en": "The cardiac. Surgery professor said if they can't do it here, they can't do it anywhere. -"
+        },
+        {
+          "id": "v01-ep07-p19-b06",
+          "x": 11.02,
+          "y": 42.95,
+          "w": 17.74,
+          "h": 15.06,
+          "type": "narration",
+          "fr": "\" Ils ne peuvent même pas \" imaginer qu'il pourrait y avoir quelqu'un de plus brillant qu'ils ne le sont.",
+          "en": "\" They can't \" even imagine that there could be anyone out there more brilliant than they are.,"
+        },
+        {
+          "id": "v01-ep07-p19-b07",
+          "x": 67.41,
+          "y": 63.21,
+          "w": 21.65,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "C'est le danger d'être \"de haut niveau\".",
+          "en": "that's the danger in being \"top-tier\"."
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "pdfPage": 208,
+      "image": "assets/blackjack/v01_p194.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep07-p20-b01",
+          "x": 75.43,
+          "y": 25.76,
+          "w": 9.64,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Docteur Kume ?",
+          "en": "Dr. Kume?"
+        },
+        {
+          "id": "v01-ep07-p20-b02",
+          "x": 37.08,
+          "y": 29.19,
+          "w": 26.9,
+          "h": 3.21,
+          "type": "speech",
+          "fr": "Salle de conférence clinique",
+          "en": "Clinical conference room"
+        },
+        {
+          "id": "v01-ep07-p20-b03",
+          "x": 12.65,
+          "y": 23.44,
+          "w": 18.81,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "7 Il y a quelque chose dans les résultats de sang de M. Miyamura qui me préoccupe.",
+          "en": "7 There's something in Mr. Miyamura's bloodwork results that concerns me.,"
+        },
+        {
+          "id": "v01-ep07-p20-b04",
+          "x": 41.48,
+          "y": 38.77,
+          "w": 10.5,
+          "h": 6.69,
+          "type": "speech",
+          "fr": "C'est terrible...",
+          "en": "This is terrible..."
+        },
+        {
+          "id": "v01-ep07-p20-b05",
+          "x": 23.09,
+          "y": 47.34,
+          "w": 4.46,
+          "h": 2.51,
+          "type": "speech",
+          "fr": "- Oui.",
+          "en": "Am)"
+        },
+        {
+          "id": "v01-ep07-p20-b06",
+          "x": 72.17,
+          "y": 67.6,
+          "w": 15.47,
+          "h": 7.35,
+          "type": "speech",
+          "fr": "Le corps de M. Miyamura...",
+          "en": "Mr. Miyamura's body..."
+        },
+        {
+          "id": "v01-ep07-p20-b07",
+          "x": 13.79,
+          "y": 79.34,
+          "w": 19.45,
+          "h": 10.57,
+          "type": "speech",
+          "fr": "Ne résistera pas à l'opération...",
+          "en": "Won't withstand the operation..."
+        }
+      ]
+    }
+  ]
+}

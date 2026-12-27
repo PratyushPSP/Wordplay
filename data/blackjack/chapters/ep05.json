@@ -1,0 +1,1616 @@
+{
+  "id": "ep05",
+  "volume": 1,
+  "number": 5,
+  "title": "Give My Regards to Black Jack",
+  "frenchTitle": "Bonjour Black Jack",
+  "titleFr": "Chirurgie, internistes, services et Saito",
+  "titleEn": "Surgery, Internists, Departments, and Saito",
+  "chapterTitle": "Épisode 05 — Chirurgie, internistes, services et Saito",
+  "chapterTitleEn": "Episode 05 — Surgery, Internists, Departments, and Saito",
+  "attribution": "Give My Regards to Black Jack / SHUHO SATO",
+  "pageCount": 20,
+  "bubbleCount": 142,
+  "pages": [
+    {
+      "index": 1,
+      "pdfPage": 145,
+      "image": "assets/blackjack/v01_p135.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p01-b01",
+          "x": 74.58,
+          "y": 9.28,
+          "w": 11.14,
+          "h": 8.71,
+          "type": "speech",
+          "fr": "Les sources thermales Atami :",
+          "en": "Atami Hot Springs:"
+        },
+        {
+          "id": "v01-ep05-p01-b02",
+          "x": 76.36,
+          "y": 32.82,
+          "w": 8.58,
+          "h": 10.67,
+          "type": "speech",
+          "fr": "ae Bt A & A e. e",
+          "en": "a ae Bt A & A e. é"
+        },
+        {
+          "id": "v01-ep05-p01-b03",
+          "x": 25.29,
+          "y": 42.09,
+          "w": 4.39,
+          "h": 5.23,
+          "type": "speech",
+          "fr": "A tt. Z",
+          "en": "A tt. Z"
+        },
+        {
+          "id": "v01-ep05-p01-b04",
+          "x": 80.83,
+          "y": 49.65,
+          "w": 6.95,
+          "h": 9.36,
+          "type": "speech",
+          "fr": "L'utilisation de l'énergie",
+          "en": "ga a L"
+        },
+        {
+          "id": "v01-ep05-p01-b05",
+          "x": 33.25,
+          "y": 51.62,
+          "w": 17.39,
+          "h": 15.16,
+          "type": "speech",
+          "fr": "On fait la queue avec ces « bustes », de toute façon ?",
+          "en": "Why are. We lining up these « - busts, anyway?"
+        },
+        {
+          "id": "v01-ep05-p01-b06",
+          "x": 57.25,
+          "y": 87.3,
+          "w": 28.11,
+          "h": 4.62,
+          "type": "speech",
+          "fr": "11e président de département Dr. Ichiro kasukabe",
+          "en": "11Th department chair Dr. Ichiro kasukabe"
+        },
+        {
+          "id": "v01-ep05-p01-b07",
+          "x": 5.12,
+          "y": 84.08,
+          "w": 15.97,
+          "h": 7.8,
+          "type": "speech",
+          "fr": "Cette histoire d'eizoku, c'est aujourd'hui.",
+          "en": "Remember? That whole eizoku thing. Is today. I"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "pdfPage": 146,
+      "image": "assets/blackjack/v01_p136.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p02-b01",
+          "x": 71.6,
+          "y": 13.92,
+          "w": 22.07,
+          "h": 14.7,
+          "type": "speech",
+          "fr": "S'il vous plaît, moi !",
+          "en": "Please. Me! I"
+        },
+        {
+          "id": "v01-ep05-p02-b02",
+          "x": 1.36,
+          "y": 1.17,
+          "w": 58.37,
+          "h": 13.85,
+          "type": "speech",
+          "fr": "Chirurgie, Internistes, Départements et Saito",
+          "en": "Surgery, Internists, Departments, And Saito"
+        },
+        {
+          "id": "v01-ep05-p02-b03",
+          "x": 12.29,
+          "y": 26.42,
+          "w": 28.47,
+          "h": 24.28,
+          "type": "speech",
+          "fr": "Dis bonjour à notre professeur bien-aimé, ou.",
+          "en": "Say hello to our beloved teacher, or."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "pdfPage": 147,
+      "image": "assets/blackjack/v01_p137.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p03-b01",
+          "x": 23.09,
+          "y": 15.48,
+          "w": 55.31,
+          "h": 3.11,
+          "type": "speech",
+          "fr": "L'université de Sister Eiroku 1er dep. de chirurgie rencontre",
+          "en": "The sist Eiroku university 1st dept. Of surgery meet-up"
+        },
+        {
+          "id": "v01-ep05-p03-b02",
+          "x": 70.89,
+          "y": 27.38,
+          "w": 17.95,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "C'est mon 4e voyage de chirurgie.",
+          "en": "This is my 4st surgery department trip."
+        },
+        {
+          "id": "v01-ep05-p03-b03",
+          "x": 11.23,
+          "y": 35.54,
+          "w": 19.8,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "C'est grâce à votre travail acharné que le ministère est devenu ce qu'il est aujourd'hui.",
+          "en": "Its all thanks to your hard work that the department has become what it is today."
+        },
+        {
+          "id": "v01-ep05-p03-b04",
+          "x": 73.37,
+          "y": 53.18,
+          "w": 15.97,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Relaxez-vous avec la source chaude, prenez un verre ou trois...",
+          "en": "Relax ww the hot spring, have a drink or three--"
+        },
+        {
+          "id": "v01-ep05-p03-b05",
+          "x": 11.3,
+          "y": 56.0,
+          "w": 17.03,
+          "h": 9.66,
+          "type": "speech",
+          "fr": "Oubliez le travail aujourd'hui et amusez-vous.",
+          "en": "Forget about work today and just enjoy yourselves."
+        },
+        {
+          "id": "v01-ep05-p03-b06",
+          "x": 76.92,
+          "y": 71.73,
+          "w": 12.56,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "Regarde cette foule.",
+          "en": "Check out this crowd."
+        },
+        {
+          "id": "v01-ep05-p03-b07",
+          "x": 50.43,
+          "y": 71.33,
+          "w": 18.17,
+          "h": 9.71,
+          "type": "speech",
+          "fr": "Tous ces gens viennent sérieusement de notre département ?",
+          "en": "Are all these people seriously from our department? J"
+        },
+        {
+          "id": "v01-ep05-p03-b08",
+          "x": 35.38,
+          "y": 69.81,
+          "w": 14.9,
+          "h": 13.19,
+          "type": "speech",
+          "fr": "Je ne veux pas te laisser trop longtemps, alors je te laisserai » avec ça...",
+          "en": "I don't want to keep you too long, so I'll leave you » with this..."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "pdfPage": 148,
+      "image": "assets/blackjack/v01_p138.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p04-b01",
+          "x": 70.39,
+          "y": 9.38,
+          "w": 16.39,
+          "h": 10.22,
+          "type": "speech",
+          "fr": "Si tu cherches à te saouler,",
+          "en": "If youre looking to get drunk,,"
+        },
+        {
+          "id": "v01-ep05-p04-b02",
+          "x": 11.51,
+          "y": 24.45,
+          "w": 19.94,
+          "h": 13.95,
+          "type": "speech",
+          "fr": "L'alcool livre vraiment!",
+          "en": "Alcohol really delivers!"
+        },
+        {
+          "id": "v01-ep05-p04-b03",
+          "x": 80.69,
+          "y": 93.96,
+          "w": 8.01,
+          "h": 3.57,
+          "type": "speech",
+          "fr": "Plaquette publicitaire",
+          "en": "Clap ad"
+        },
+        {
+          "id": "v01-ep05-p04-b04",
+          "x": 11.3,
+          "y": 92.65,
+          "w": 11.06,
+          "h": 5.73,
+          "type": "speech",
+          "fr": "Clape de clap",
+          "en": "Clap clap"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "pdfPage": 149,
+      "image": "assets/blackjack/v01_p139.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p05-b01",
+          "x": 35.02,
+          "y": 37.86,
+          "w": 8.08,
+          "h": 3.52,
+          "type": "speech",
+          "fr": "Coucou...",
+          "en": "Hey-"
+        },
+        {
+          "id": "v01-ep05-p05-b02",
+          "x": 4.2,
+          "y": 48.9,
+          "w": 19.94,
+          "h": 11.08,
+          "type": "speech",
+          "fr": "Que faites-vous, de shiratoriz",
+          "en": "What are you doing, de shiratoriz"
+        },
+        {
+          "id": "v01-ep05-p05-b03",
+          "x": 77.35,
+          "y": 68.61,
+          "w": 12.06,
+          "h": 6.74,
+          "type": "speech",
+          "fr": "Enlève tes chemises, les gars !",
+          "en": "Shirts off, you, guys!"
+        },
+        {
+          "id": "v01-ep05-p05-b04",
+          "x": 54.06,
+          "y": 68.4,
+          "w": 16.68,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "C'est le 1er dep. de l'opération de décollement de la longe !",
+          "en": "It's the 1st dept. Of surgery loincloth liftoff!"
+        },
+        {
+          "id": "v01-ep05-p05-b05",
+          "x": 45.18,
+          "y": 68.81,
+          "w": 7.8,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Kar sukabel",
+          "en": "Kar sukabel"
+        },
+        {
+          "id": "v01-ep05-p05-b06",
+          "x": 9.38,
+          "y": 73.7,
+          "w": 12.84,
+          "h": 5.63,
+          "type": "speech",
+          "fr": "Poignée, hanche, hooray.",
+          "en": ")Hip, hip, hooray."
+        },
+        {
+          "id": "v01-ep05-p05-b07",
+          "x": 3.56,
+          "y": 81.05,
+          "w": 12.41,
+          "h": 9.06,
+          "type": "speech",
+          "fr": "J'ai la hanche, la hanche,",
+          "en": "Ka-su-! Ka-be! I hip, hip,"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "pdfPage": 150,
+      "image": "assets/blackjack/v01_p140.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p06-b01",
+          "x": 43.76,
+          "y": 41.19,
+          "w": 13.76,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "C'est un monde de docteur, saito.",
+          "en": "This is a doctor's world, saito."
+        },
+        {
+          "id": "v01-ep05-p06-b02",
+          "x": 84.45,
+          "y": 59.28,
+          "w": 10.14,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "Regarde bien, de près...",
+          "en": "Take a good, close look..."
+        },
+        {
+          "id": "v01-ep05-p06-b03",
+          "x": 51.57,
+          "y": 59.89,
+          "w": 16.53,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "Tu n'auras nulle part où tu seras ici.",
+          "en": "Sheer skill alone won't get you anywhere here"
+        },
+        {
+          "id": "v01-ep05-p06-b04",
+          "x": 25.86,
+          "y": 58.68,
+          "w": 7.44,
+          "h": 3.46,
+          "type": "speech",
+          "fr": "'Héh",
+          "en": "'Heh"
+        },
+        {
+          "id": "v01-ep05-p06-b05",
+          "x": 22.59,
+          "y": 62.3,
+          "w": 7.37,
+          "h": 3.46,
+          "type": "speech",
+          "fr": "Héh !",
+          "en": "Heh"
+        },
+        {
+          "id": "v01-ep05-p06-b06",
+          "x": 65.42,
+          "y": 85.99,
+          "w": 18.74,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Les médecins ne sont pas différents des employés de la société.",
+          "en": "Doctors are no different from company employees."
+        },
+        {
+          "id": "v01-ep05-p06-b07",
+          "x": 35.59,
+          "y": 81.71,
+          "w": 18.95,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Mais assez de roues et de transactions dans cette \"entreprise\" et vous irez loin.",
+          "en": "But enough ° wheeling and dealing in this \"company\" and you'll go far."
+        },
+        {
+          "id": "v01-ep05-p06-b08",
+          "x": 11.87,
+          "y": 83.07,
+          "w": 8.22,
+          "h": 3.41,
+          "type": "speech",
+          "fr": "C'est...",
+          "en": "Heh..."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "pdfPage": 151,
+      "image": "assets/blackjack/v01_p141.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p07-b01",
+          "x": 66.91,
+          "y": 7.42,
+          "w": 18.17,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "La plupart des gens connaissent probablement l'expression « département clinique ».",
+          "en": "Most people are probably familiar with the phrase \"clinical department\"."
+        },
+        {
+          "id": "v01-ep05-p07-b02",
+          "x": 15.21,
+          "y": 22.03,
+          "w": 23.56,
+          "h": 21.21,
+          "type": "narration",
+          "fr": "Dans les hôpitaux universitaires, chaque spécialité médicale crée une communauté connue sous le nom de « département » : l'ist. de chirurgie, l'ist. de médecine interne, lept. d'ophtalmologie.",
+          "en": "In university hospitals, each medical specialty creates a community known as a \" department\": the ist dept. Of surgery, the ist dept. Of internal medicine, the dept. Of ophthalmology."
+        },
+        {
+          "id": "v01-ep05-p07-b03",
+          "x": 65.35,
+          "y": 44.76,
+          "w": 22.36,
+          "h": 13.19,
+          "type": "narration",
+          "fr": "En effet, à peu près tous les médecins, qu'il s'agisse d'un hôpital universitaire, d'un hôpital public ou d'un hôpital privé,",
+          "en": "Indeed, just about every doctor, whether in a university hospital, public hospital, private hospital,"
+        },
+        {
+          "id": "v01-ep05-p07-b04",
+          "x": 13.08,
+          "y": 53.48,
+          "w": 21.22,
+          "h": 12.79,
+          "type": "speech",
+          "fr": "Ou une pratique familiale locale est un ancien du département clinique d'un hôpital universitaire.",
+          "en": "Or a local family practice is an alum of some university hospital's clinical department."
+        },
+        {
+          "id": "v01-ep05-p07-b05",
+          "x": 77.64,
+          "y": 71.08,
+          "w": 11.7,
+          "h": 3.16,
+          "type": "speech",
+          "fr": "Docteur !",
+          "en": "Doctor!"
+        },
+        {
+          "id": "v01-ep05-p07-b06",
+          "x": 60.73,
+          "y": 68.15,
+          "w": 14.69,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "Nous pourrions > vraiment utiliser plus de médecins vétérans à notre hôpital..",
+          "en": "We could > really use more veteran doctors at our hospital.."
+        },
+        {
+          "id": "v01-ep05-p07-b07",
+          "x": 52.42,
+          "y": 68.05,
+          "w": 8.44,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Allez, Dr Kagukabe !",
+          "en": "On, Dr. Kagukabe!"
+        },
+        {
+          "id": "v01-ep05-p07-b08",
+          "x": 37.93,
+          "y": 71.38,
+          "w": 13.98,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "S'il vous plaît laissez-moi être votre assistante",
+          "en": "Please let me be your assistant"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "pdfPage": 152,
+      "image": "assets/blackjack/v01_p142.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p08-b01",
+          "x": 71.67,
+          "y": 7.82,
+          "w": 21.93,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "S50 si vous n'êtes pas à un hôpital universitaire, pourquoi prendre des directives d'un département clinique?",
+          "en": "S50 if you're not at a university hospital, why take directions from a clinical department?"
+        },
+        {
+          "id": "v01-ep05-p08-b02",
+          "x": 27.64,
+          "y": 8.22,
+          "w": 12.2,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Vive le kasukabe et la 7ème opération !",
+          "en": "Long live kasukabe and 7st surgery!"
+        },
+        {
+          "id": "v01-ep05-p08-b03",
+          "x": 74.51,
+          "y": 36.2,
+          "w": 19.09,
+          "h": 14.86,
+          "type": "narration",
+          "fr": "Les hôpitaux japonais sont presque tous affiliés à un hôpital universitaire ou à un autre.",
+          "en": "Japanese hospitals are almost all affiliated with some university hospital or other."
+        },
+        {
+          "id": "v01-ep05-p08-b04",
+          "x": 43.4,
+          "y": 40.88,
+          "w": 5.45,
+          "h": 2.66,
+          "type": "speech",
+          "fr": "Ouais !",
+          "en": "Yah!"
+        },
+        {
+          "id": "v01-ep05-p08-b05",
+          "x": 14.71,
+          "y": 47.39,
+          "w": 19.3,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "L'hôpital a est affilié à Tokyo u., l'hôpital b avec keio u., et ainsi de suite.",
+          "en": "Hospital a is affiliated with Tokyo u., Hospital b with keio u., And so on."
+        },
+        {
+          "id": "v01-ep05-p08-b06",
+          "x": 86.09,
+          "y": 66.24,
+          "w": 11.56,
+          "h": 3.31,
+          "type": "speech",
+          "fr": "Docteur !",
+          "en": "Doctor!"
+        },
+        {
+          "id": "v01-ep05-p08-b07",
+          "x": 67.27,
+          "y": 67.6,
+          "w": 15.4,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Nous avons changé notre appartenance à l'unversité..",
+          "en": "Changed our affiliation toy unversity..,"
+        },
+        {
+          "id": "v01-ep05-p08-b08",
+          "x": 67.41,
+          "y": 62.51,
+          "w": 14.83,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Le chef de cabinet de mon",
+          "en": "The chief of staff at my"
+        },
+        {
+          "id": "v01-ep05-p08-b09",
+          "x": 49.08,
+          "y": 61.85,
+          "w": 16.18,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Ces affiliations ne sont pas financières, bien sûr.",
+          "en": "These affiliations aren't financial ones, of course."
+        },
+        {
+          "id": "v01-ep05-p08-b10",
+          "x": 12.93,
+          "y": 79.79,
+          "w": 20.72,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "Mais les départements cliniques universitaires ont autorité sur le personnel de leurs hôpitaux affiliés.",
+          "en": "But university clinical departments have authority over personnel in their affiliate hospitals."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "pdfPage": 153,
+      "image": "assets/blackjack/v01_p143.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p09-b01",
+          "x": 71.24,
+          "y": 6.91,
+          "w": 16.25,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Si un hôpital privé a besoin d'un nouveau médecin,",
+          "en": "If a private hospital needs a new doctor,"
+        },
+        {
+          "id": "v01-ep05-p09-b02",
+          "x": 52.56,
+          "y": 8.42,
+          "w": 16.82,
+          "h": 14.76,
+          "type": "narration",
+          "fr": "Ils en discuteront avec le service clinique de l'université, qui en enverra un.",
+          "en": "They'll discuss it with the university's clinical department, who'll send one over."
+        },
+        {
+          "id": "v01-ep05-p09-b03",
+          "x": 31.04,
+          "y": 4.9,
+          "w": 18.02,
+          "h": 14.86,
+          "type": "narration",
+          "fr": "En d'autres termes, les hôpitaux privés doivent demander à l'université de trouver un médecin,",
+          "en": "In other words, private hospitals have to ask the university to find them a doctor,"
+        },
+        {
+          "id": "v01-ep05-p09-b04",
+          "x": 5.33,
+          "y": 22.34,
+          "w": 16.89,
+          "h": 16.22,
+          "type": "narration",
+          "fr": "Et si un médecin n'appartient à aucun département, bonne chance de trouver un endroit où travailler.",
+          "en": "And if a doctor doesn't belong to any department, good luck finding a place to work."
+        },
+        {
+          "id": "v01-ep05-p09-b05",
+          "x": 69.54,
+          "y": 39.67,
+          "w": 18.02,
+          "h": 8.45,
+          "type": "speech",
+          "fr": "Il n'y a pas de fuite de cette organisation,",
+          "en": "There's no escaping from this organization,"
+        },
+        {
+          "id": "v01-ep05-p09-b06",
+          "x": 4.77,
+          "y": 50.86,
+          "w": 17.39,
+          "h": 13.39,
+          "type": "speech",
+          "fr": "C'est pourquoi certains appellent même ça la \"mafia médicale\" !",
+          "en": "Which is why some people even call it the \"medical mafia\"!"
+        },
+        {
+          "id": "v01-ep05-p09-b07",
+          "x": 71.03,
+          "y": 65.53,
+          "w": 18.31,
+          "h": 13.6,
+          "type": "speech",
+          "fr": "Et qui exerce le pouvoir du département sur l'heure et tout le reste ?",
+          "en": "And who wields the department's power over hr and everything else?"
+        },
+        {
+          "id": "v01-ep05-p09-b08",
+          "x": 21.74,
+          "y": 66.89,
+          "w": 15.97,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "Dans un département clinique, les professeurs ont karé les dieux.",
+          "en": "In a clinical department, the teachers kare gods."
+        },
+        {
+          "id": "v01-ep05-p09-b09",
+          "x": 37.51,
+          "y": 81.86,
+          "w": 18.38,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Les profs idiots du département, c'est qui.",
+          "en": "The department's idiot teachers, that's who."
+        },
+        {
+          "id": "v01-ep05-p09-b10",
+          "x": 3.91,
+          "y": 81.66,
+          "w": 15.68,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "Que vous montez haut ou planez et brûlez est entièrement à eux,",
+          "en": "Whether you soar high or crash and burn is entirely up to them,"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "pdfPage": 154,
+      "image": "assets/blackjack/v01_p144.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p10-b01",
+          "x": 67.41,
+          "y": 62.2,
+          "w": 29.53,
+          "h": 15.81,
+          "type": "narration",
+          "fr": "De graves pri lpi autour de la nous allons, à partir de l'adhésion ex à;.. Theroot. I / )",
+          "en": "Severe pri lpi round the we'll it, starting from the ex adhesion at;( ).. Theroot. I / )"
+        },
+        {
+          "id": "v01-ep05-p10-b02",
+          "x": 53.63,
+          "y": 64.07,
+          "w": 10.57,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Oui, docteur !",
+          "en": "Yes, dotor!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "pdfPage": 155,
+      "image": "assets/blackjack/v01_p145.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p11-b01",
+          "x": 68.62,
+          "y": 12.36,
+          "w": 10.57,
+          "h": 6.19,
+          "type": "speech",
+          "fr": "La salle des médecins",
+          "en": "I Doctors' CHANGING: Room"
+        },
+        {
+          "id": "v01-ep05-p11-b02",
+          "x": 53.56,
+          "y": 8.73,
+          "w": 13.98,
+          "h": 8.91,
+          "type": "speech",
+          "fr": "Peut-être que je ne suis pas faite pour l'opération.",
+          "en": "Maybe I'm not cut out for surgery."
+        },
+        {
+          "id": "v01-ep05-p11-b03",
+          "x": 15.42,
+          "y": 18.3,
+          "w": 8.01,
+          "h": 3.41,
+          "type": "speech",
+          "fr": "Quoi ?",
+          "en": "Huh?"
+        },
+        {
+          "id": "v01-ep05-p11-b04",
+          "x": 27.07,
+          "y": 28.03,
+          "w": 19.37,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Peu importe que tu sois bien, tu ne feras jamais grand si tu ne peux pas travailler.",
+          "en": "No matter hou good you are, you'll never make it big if you can't work. The system,"
+        },
+        {
+          "id": "v01-ep05-p11-b05",
+          "x": 11.8,
+          "y": 52.78,
+          "w": 14.19,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Et je ne peux pas m'habituer à ça.",
+          "en": "And t can't get used to that."
+        },
+        {
+          "id": "v01-ep05-p11-b06",
+          "x": 63.64,
+          "y": 64.52,
+          "w": 25.77,
+          "h": 21.41,
+          "type": "narration",
+          "fr": "Je n'ai rien à voir avec la chirurgie, en particulier la chirurgie 3 interne, c'est la même chose où que vous alliez.",
+          "en": "I nothin' to do with surgery, particularly. Surgery internal 3 medicine-- it's the same wherever you go."
+        },
+        {
+          "id": "v01-ep05-p11-b07",
+          "x": 47.45,
+          "y": 64.12,
+          "w": 16.46,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Mais l'opération n'est peut-être pas l'endroit pour vous.",
+          "en": "But, hell, surgery might not be the place for you after all."
+        },
+        {
+          "id": "v01-ep05-p11-b08",
+          "x": 26.5,
+          "y": 66.19,
+          "w": 16.68,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "C'est un monde plus rude et plus physique.",
+          "en": "Its more a rough-andtumble, phys-ed kinda world."
+        },
+        {
+          "id": "v01-ep05-p11-b09",
+          "x": 15.28,
+          "y": 65.98,
+          "w": 10.0,
+          "h": 5.99,
+          "type": "speech",
+          "fr": "Oublie tout ça !",
+          "en": "Look, forget all that!"
+        },
+        {
+          "id": "v01-ep05-p11-b10",
+          "x": 9.81,
+          "y": 72.13,
+          "w": 10.14,
+          "h": 4.83,
+          "type": "speech",
+          "fr": "C'est le soir du rencard !",
+          "en": "It's date night!"
+        },
+        {
+          "id": "v01-ep05-p11-b11",
+          "x": 3.84,
+          "y": 79.39,
+          "w": 7.87,
+          "h": 4.78,
+          "type": "speech",
+          "fr": "Pas encore...",
+          "en": "Not again..."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "pdfPage": 156,
+      "image": "assets/blackjack/v01_p146.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p12-b01",
+          "x": 73.8,
+          "y": 5.4,
+          "w": 25.27,
+          "h": 3.41,
+          "type": "speech",
+          "fr": "Salle de pause des infirmières",
+          "en": "Nurses' Break Room"
+        },
+        {
+          "id": "v01-ep05-p12-b02",
+          "x": 52.64,
+          "y": 7.47,
+          "w": 13.34,
+          "h": 5.88,
+          "type": "speech",
+          "fr": "Bonjour, mesdames !",
+          "en": "Hello, ladies!"
+        },
+        {
+          "id": "v01-ep05-p12-b03",
+          "x": 18.05,
+          "y": 9.13,
+          "w": 13.83,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "Tu veux sortir ce soir ?",
+          "en": "Feel like going out tonight?"
+        },
+        {
+          "id": "v01-ep05-p12-b04",
+          "x": 48.44,
+          "y": 21.28,
+          "w": 8.22,
+          "h": 3.52,
+          "type": "speech",
+          "fr": "6naP SnaP",
+          "en": "6naP SnaP"
+        },
+        {
+          "id": "v01-ep05-p12-b05",
+          "x": 71.17,
+          "y": 45.27,
+          "w": 18.38,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Les femmes veulent toujours se marier avec des médecins ?",
+          "en": "Women always wanna marry doctors, amirite?"
+        },
+        {
+          "id": "v01-ep05-p12-b06",
+          "x": 12.51,
+          "y": 50.81,
+          "w": 8.65,
+          "h": 4.57,
+          "type": "speech",
+          "fr": "C'est vrai.",
+          "en": "Aw,"
+        },
+        {
+          "id": "v01-ep05-p12-b07",
+          "x": 49.51,
+          "y": 64.47,
+          "w": 14.9,
+          "h": 6.64,
+          "type": "speech",
+          "fr": "Le salaire d'un stagiaire est la fosse.",
+          "en": "An intern's salary is the pits."
+        },
+        {
+          "id": "v01-ep05-p12-b08",
+          "x": 29.06,
+          "y": 62.25,
+          "w": 18.31,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Pas d'argent, pas de temps, mais beaucoup de fierté. Pas un mari idéal, si vous me le demandez.)",
+          "en": "No money, no time--but plenty of pride. Not an ideal husband, if you ask me.)"
+        },
+        {
+          "id": "v01-ep05-p12-b09",
+          "x": 12.86,
+          "y": 62.46,
+          "w": 16.32,
+          "h": 16.32,
+          "type": "narration",
+          "fr": "C'est vrai ! Autant que ça ! Tant pour l'ange en blanc...",
+          "en": "That does it! Might as ) well off myself! So much for the cw angel in f white..."
+        },
+        {
+          "id": "v01-ep05-p12-b10",
+          "x": 12.86,
+          "y": 82.82,
+          "w": 6.66,
+          "h": 3.52,
+          "type": "speech",
+          "fr": "le",
+          "en": "on"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "pdfPage": 157,
+      "image": "assets/blackjack/v01_p147.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p13-b01",
+          "x": 23.66,
+          "y": 8.12,
+          "w": 13.55,
+          "h": 4.57,
+          "type": "speech",
+          "fr": "Docteur !",
+          "en": "DocTor!"
+        },
+        {
+          "id": "v01-ep05-p13-b02",
+          "x": 2.85,
+          "y": 26.67,
+          "w": 16.11,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "La femme en 509 (s vomit du sang! -",
+          "en": "The woman in 509 (s vomiting blood! -"
+        },
+        {
+          "id": "v01-ep05-p13-b03",
+          "x": 74.23,
+          "y": 66.09,
+          "w": 13.27,
+          "h": 8.4,
+          "type": "speech",
+          "fr": "Quel est le but de la médecine ?",
+          "en": "What's the point of medicine?"
+        },
+        {
+          "id": "v01-ep05-p13-b04",
+          "x": 52.28,
+          "y": 66.64,
+          "w": 16.96,
+          "h": 8.51,
+          "type": "speech",
+          "fr": "Pour protéger les gens contre la maladie et les blessures?",
+          "en": "To protect people from illness and injury?"
+        },
+        {
+          "id": "v01-ep05-p13-b05",
+          "x": 29.55,
+          "y": 66.59,
+          "w": 18.17,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "Alors pourquoi tous les départements... et les tyrans en eux ?",
+          "en": "Then why all the departments... And the tyrants in them?"
+        },
+        {
+          "id": "v01-ep05-p13-b06",
+          "x": 5.26,
+          "y": 69.36,
+          "w": 13.83,
+          "h": 6.99,
+          "type": "speech",
+          "fr": "Qu'est-ce qu'un point de, de toute façon...",
+          "en": "What /s a doct of, anyway..."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "pdfPage": 158,
+      "image": "assets/blackjack/v01_p148.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p14-b01",
+          "x": 83.67,
+          "y": 62.0,
+          "w": 10.0,
+          "h": 4.57,
+          "type": "speech",
+          "fr": "Guse",
+          "en": "Guse"
+        },
+        {
+          "id": "v01-ep05-p14-b02",
+          "x": 57.46,
+          "y": 65.48,
+          "w": 7.66,
+          "h": 3.46,
+          "type": "speech",
+          "fr": "C'est vrai.",
+          "en": "Ahh.."
+        },
+        {
+          "id": "v01-ep05-p14-b03",
+          "x": 10.94,
+          "y": 62.2,
+          "w": 17.46,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "Rien ne vaut la bière que vous sortez boire après votre service. 4",
+          "en": "Nothing beats the beer you sneak out to drink after your shift. 4"
+        },
+        {
+          "id": "v01-ep05-p14-b04",
+          "x": 86.87,
+          "y": 94.46,
+          "w": 13.13,
+          "h": 5.54,
+          "type": "speech",
+          "fr": "Gua",
+          "en": "Gua"
+        },
+        {
+          "id": "v01-ep05-p14-b05",
+          "x": 72.24,
+          "y": 94.81,
+          "w": 9.22,
+          "h": 4.22,
+          "type": "speech",
+          "fr": "Gus",
+          "en": "Gus"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "pdfPage": 159,
+      "image": "assets/blackjack/v01_p149.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p15-b01",
+          "x": 73.73,
+          "y": 8.07,
+          "w": 14.33,
+          "h": 4.88,
+          "type": "speech",
+          "fr": "Bon sang, Dr Shiratori..",
+          "en": "Geez, Dr. Shiratori.."
+        },
+        {
+          "id": "v01-ep05-p15-b02",
+          "x": 54.69,
+          "y": 12.86,
+          "w": 15.54,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Cette femme est morte.",
+          "en": "That woman ended up dead."
+        },
+        {
+          "id": "v01-ep05-p15-b03",
+          "x": 36.87,
+          "y": 7.26,
+          "w": 14.83,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "Arrête d'être si conscient de toi.",
+          "en": "Stop being so selfconscious."
+        },
+        {
+          "id": "v01-ep05-p15-b04",
+          "x": 25.01,
+          "y": 25.91,
+          "w": 16.25,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Comment peux-tu travailler si tu laisses tout t'atteindre ?",
+          "en": "How can you work if you let everything get to you? I"
+        },
+        {
+          "id": "v01-ep05-p15-b05",
+          "x": 10.09,
+          "y": 33.12,
+          "w": 6.16,
+          "h": 3.26,
+          "type": "speech",
+          "fr": "d'une teneur en poids de matières grasses n'excédant pas 5 % en poids",
+          "en": "eae Am or"
+        },
+        {
+          "id": "v01-ep05-p15-b06",
+          "x": 76.78,
+          "y": 39.37,
+          "w": 12.41,
+          "h": 8.1,
+          "type": "speech",
+          "fr": "Presque en septembre déjà.",
+          "en": "Almost september already."
+        },
+        {
+          "id": "v01-ep05-p15-b07",
+          "x": 12.08,
+          "y": 48.95,
+          "w": 17.03,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Votre stage avec la 1ère chirurgie est presque terminé.",
+          "en": "Your internship with 1st surgery is nearly over."
+        },
+        {
+          "id": "v01-ep05-p15-b08",
+          "x": 69.33,
+          "y": 65.38,
+          "w": 18.52,
+          "h": 12.89,
+          "type": "speech",
+          "fr": "Fj vous stagiaires / passeront du temps avec toutes sortes de spécialités - d'ici, - onout.",
+          "en": "Fj you interns / will be spending time with all kinds of specialties - fromhere, - onout. A"
+        },
+        {
+          "id": "v01-ep05-p15-b09",
+          "x": 47.31,
+          "y": 65.08,
+          "w": 14.26,
+          "h": 6.64,
+          "type": "speech",
+          "fr": "Mais écoutez, Dr. I saito...",
+          "en": "But listen, Dr. I saito..."
+        },
+        {
+          "id": "v01-ep05-p15-b10",
+          "x": 28.91,
+          "y": 63.36,
+          "w": 17.31,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Je m'attends à ce que tu reviennes à la 1ère opération quand c'est fini.",
+          "en": "I expect you to come back to 1st surgery when it's all over."
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "pdfPage": 160,
+      "image": "assets/blackjack/v01_p150.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p16-b01",
+          "x": 79.06,
+          "y": 8.27,
+          "w": 16.53,
+          "h": 5.23,
+          "type": "speech",
+          "fr": "Dr Shiratori ?",
+          "en": "Dr. Shiratori?"
+        },
+        {
+          "id": "v01-ep05-p16-b02",
+          "x": 11.94,
+          "y": 20.87,
+          "w": 22.07,
+          "h": 12.89,
+          "type": "speech",
+          "fr": "Pourquoi devons-nous faire partie d'un département, de toute façon ?",
+          "en": "Why do we have to be part of a department, anyway?"
+        },
+        {
+          "id": "v01-ep05-p16-b03",
+          "x": 52.42,
+          "y": 39.47,
+          "w": 15.26,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Ce n'est pas obligatoire, bien sûr.",
+          "en": "Well, it's not mandatory, of course."
+        },
+        {
+          "id": "v01-ep05-p16-b04",
+          "x": 11.44,
+          "y": 50.06,
+          "w": 19.37,
+          "h": 11.43,
+          "type": "speech",
+          "fr": "Mais sans un, tu es seul avec ta chasse au travail post-interne.",
+          "en": "But without one, you're on your own with your postinternship job hunt."
+        },
+        {
+          "id": "v01-ep05-p16-b05",
+          "x": 79.34,
+          "y": 64.67,
+          "w": 15.89,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "Et même si vous trouvez un poste dans un hôpital, 4",
+          "en": "And even if you do happen to find a position at some hospital, 4"
+        },
+        {
+          "id": "v01-ep05-p16-b06",
+          "x": 54.48,
+          "y": 65.43,
+          "w": 21.01,
+          "h": 14.7,
+          "type": "narration",
+          "fr": "Le chef et les chefs de département sauveront les meilleurs emplois pour ceux du département clinique de l'université.",
+          "en": "The chief and the department heads will save the best jobs for those in the university's clinical department."
+        },
+        {
+          "id": "v01-ep05-p16-b07",
+          "x": 37.22,
+          "y": 67.14,
+          "w": 14.83,
+          "h": 6.54,
+          "type": "speech",
+          "fr": "La piste rapide est désespérée.",
+          "en": "The fast track is hopeless."
+        },
+        {
+          "id": "v01-ep05-p16-b08",
+          "x": 12.58,
+          "y": 66.74,
+          "w": 20.16,
+          "h": 14.76,
+          "type": "narration",
+          "fr": "Vous pouvez à peine écrire une thèse si vous ne pouvez pas faire de recherche fondamentale-- et oublier d'obtenir un diplôme. 4",
+          "en": "You can % barely write a thesis if you can't do basic research-- and forget about getting a degree. 4"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "pdfPage": 161,
+      "image": "assets/blackjack/v01_p151.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p17-b01",
+          "x": 71.46,
+          "y": 6.76,
+          "w": 15.61,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Alors vous avez laissé une existence !",
+          "en": "Then youre left eking out an existence!"
+        },
+        {
+          "id": "v01-ep05-p17-b02",
+          "x": 12.58,
+          "y": 14.52,
+          "w": 19.45,
+          "h": 11.78,
+          "type": "speech",
+          "fr": "Dans un petit hôpital en tant que \"médecin rogue\".",
+          "en": "At a tiny prnate hospital as a \"rogue doctor\"."
+        },
+        {
+          "id": "v01-ep05-p17-b03",
+          "x": 72.45,
+          "y": 31.51,
+          "w": 17.24,
+          "h": 11.73,
+          "type": "speech",
+          "fr": "Je ne sais pas ce que vous faites avec le département.",
+          "en": "I don't know what your beef is with the department. System,"
+        },
+        {
+          "id": "v01-ep05-p17-b04",
+          "x": 11.16,
+          "y": 36.2,
+          "w": 22.29,
+          "h": 10.47,
+          "type": "speech",
+          "fr": "Mais c'est à vous de prendre en charge et de réparer.",
+          "en": "But it's up to you to take charge and fix it."
+        },
+        {
+          "id": "v01-ep05-p17-b05",
+          "x": 75.22,
+          "y": 72.69,
+          "w": 11.06,
+          "h": 8.45,
+          "type": "speech",
+          "fr": "Et avec ces mots,",
+          "en": "And with those words,"
+        },
+        {
+          "id": "v01-ep05-p17-b06",
+          "x": 15.92,
+          "y": 83.52,
+          "w": 18.02,
+          "h": 9.56,
+          "type": "speech",
+          "fr": "Mon stage au département de l'Etat était terminé.",
+          "en": "My internship at the ist dept. Of surgery was over."
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "pdfPage": 162,
+      "image": "assets/blackjack/v01_p152.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p18-b01",
+          "x": 70.75,
+          "y": 12.15,
+          "w": 15.54,
+          "h": 3.52,
+          "type": "speech",
+          "fr": "Septembre.",
+          "en": "September."
+        },
+        {
+          "id": "v01-ep05-p18-b02",
+          "x": 15.99,
+          "y": 9.38,
+          "w": 18.31,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Nos nouveaux stages... nos nouvelles vies... ne faisaient que commencer.",
+          "en": "Our new internships-- our new lives--were just beginning."
+        },
+        {
+          "id": "v01-ep05-p18-b03",
+          "x": 74.23,
+          "y": 47.64,
+          "w": 12.98,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Ipt. de médecine interne",
+          "en": "Ist dept. Of internal medicine"
+        },
+        {
+          "id": "v01-ep05-p18-b04",
+          "x": 12.86,
+          "y": 47.94,
+          "w": 22.07,
+          "h": 19.64,
+          "type": "narration",
+          "fr": "Chez Eiroku, les maladies cardiovasculaires -- des choses comme l'hypertension et l'angine qui affectent principalement le coeur sont également appelées médecine cardiovasculaire.",
+          "en": "At Eiroku, cardiovascular disease-- things like hypertension and angina that chiefly affect the heartis also called cardiovascular medicine."
+        },
+        {
+          "id": "v01-ep05-p18-b05",
+          "x": 74.3,
+          "y": 68.81,
+          "w": 10.85,
+          "h": 10.22,
+          "type": "speech",
+          "fr": "Clatter des poubelles",
+          "en": "Clatter trashkid's"
+        },
+        {
+          "id": "v01-ep05-p18-b06",
+          "x": 56.54,
+          "y": 69.06,
+          "w": 11.35,
+          "h": 8.4,
+          "type": "speech",
+          "fr": "Mesdames et gentilles...",
+          "en": "Ladies and gentle-. Men,"
+        },
+        {
+          "id": "v01-ep05-p18-b07",
+          "x": 44.33,
+          "y": 72.28,
+          "w": 3.82,
+          "h": 5.63,
+          "type": "speech",
+          "fr": "Pour A ii",
+          "en": "fo A ii"
+        },
+        {
+          "id": "v01-ep05-p18-b08",
+          "x": 11.44,
+          "y": 71.63,
+          "w": 16.82,
+          "h": 6.69,
+          "type": "speech",
+          "fr": "Tu sais ce qu'il y a dans cette boîte ?",
+          "en": "Do you know what's in this box?"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "pdfPage": 163,
+      "image": "assets/blackjack/v01_p153.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p19-b01",
+          "x": 71.39,
+          "y": 9.18,
+          "w": 13.83,
+          "h": 8.91,
+          "type": "speech",
+          "fr": "Quand il est temps de le découvrir,",
+          "en": "When it comes time to find out,"
+        },
+        {
+          "id": "v01-ep05-p19-b02",
+          "x": 12.15,
+          "y": 27.58,
+          "w": 19.59,
+          "h": 10.57,
+          "type": "speech",
+          "fr": "Tous ces chirurgiens peuvent ouvrir la boîte et regarder à l'intérieur.",
+          "en": "All those surgeons can do is open the box and look inside."
+        },
+        {
+          "id": "v01-ep05-p19-b03",
+          "x": 68.69,
+          "y": 43.91,
+          "w": 18.88,
+          "h": 13.09,
+          "type": "speech",
+          "fr": "Mais nous le gardons fermé et de Frequency ce qui est à l'intérieur en fonction de son poids ou le son qu'il fait.",
+          "en": "But we keep it closed and guess what's inside based on its weight or the sound it makes."
+        },
+        {
+          "id": "v01-ep05-p19-b04",
+          "x": 12.22,
+          "y": 57.16,
+          "w": 18.59,
+          "h": 9.46,
+          "type": "speech",
+          "fr": "C'est de la médecine interne.",
+          "en": "That's internal medicine."
+        },
+        {
+          "id": "v01-ep05-p19-b05",
+          "x": 76.14,
+          "y": 72.13,
+          "w": 13.55,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Je suis Kume, je serai votre assistante.",
+          "en": "I'm kume. I'll be your attending."
+        },
+        {
+          "id": "v01-ep05-p19-b06",
+          "x": 42.05,
+          "y": 74.4,
+          "w": 14.54,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "Allons voir votre patient.",
+          "en": "Lets go meet your patient."
+        },
+        {
+          "id": "v01-ep05-p19-b07",
+          "x": 31.9,
+          "y": 73.65,
+          "w": 8.86,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Ici.",
+          "en": "In here."
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "pdfPage": 164,
+      "image": "assets/blackjack/v01_p154.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep05-p20-b01",
+          "x": 73.37,
+          "y": 43.25,
+          "w": 12.84,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Kazuo miyamura,",
+          "en": "Kazuo miyamura,"
+        },
+        {
+          "id": "v01-ep05-p20-b02",
+          "x": 16.27,
+          "y": 55.5,
+          "w": 9.72,
+          "h": 6.74,
+          "type": "speech",
+          "fr": "38 ans.",
+          "en": "38 Years old."
+        },
+        {
+          "id": "v01-ep05-p20-b03",
+          "x": 76.64,
+          "y": 70.12,
+          "w": 10.07,
+          "h": 6.54,
+          "type": "speech",
+          "fr": "Je ne savais pas.",
+          "en": "Little did I know"
+        },
+        {
+          "id": "v01-ep05-p20-b04",
+          "x": 12.72,
+          "y": 79.59,
+          "w": 22.57,
+          "h": 12.99,
+          "type": "narration",
+          "fr": "Je me battrais très bientôt avec courage contre la \"mafia médicale\" sur ce patient.",
+          "en": "I would soon be bravely battling the \"medical mafia\" over this very patient."
+        }
+      ]
+    }
+  ]
+}
