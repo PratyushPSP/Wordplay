@@ -2,21 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Wordplay · Learn French through visual stories</title>
 <meta name="description" content="Start small: read beginner French manhwa and webcomics, play two short games, then keep going with Word Player and Book Lessons.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
 <script src="js/theme-boot.js"></script>
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/home.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="assets/original-manhwa/p01.webp">
 </head>
-<body>
+<body class="page-home">
 <a class="skip" href="#library">Skip to the story library</a>
 <nav class="siteNav" aria-label="Wordplay">
 <a class="brand" href="index.html"><i aria-hidden="true"></i>Wordplay</a>
+<p class="pageTitle">Launchpad</p>
 <div class="navLinks">
 <a href="index.html" aria-current="page">Home</a>
 <a href="reader.html">Reader</a>
@@ -31,14 +33,23 @@
 </nav>
 
 <header class="band">
-<div class="wrap heroGrid">
+<div class="wrap">
+<section class="mission" aria-labelledby="missionTitle">
+<div class="missionGrid">
+<div class="ringWrap" aria-hidden="true">
+<svg viewBox="0 0 92 92">
+<circle class="track" cx="46" cy="46" r="38"></circle>
+<circle class="meter" id="dailyRing" cx="46" cy="46" r="38" stroke-dasharray="238.76" stroke-dashoffset="238.76"></circle>
+</svg>
+<div class="ringLabel" id="dailyCount">0/12</div>
+</div>
 <div>
-<p class="kicker">Start small · French stories</p>
-<h1>Learn French through visual stories — start small.</h1>
-<p class="lead">Read one short picture story, tap a bubble, hear the French, and save the words you want to keep. Five minutes is enough for today.</p>
+<p class="kicker">Start small mission</p>
+<h1 id="missionTitle">Five minutes of French, then stop.</h1>
+<p class="lead">Tap a bubble, hear the French, save a word. Today’s ring fills as you study.</p>
 <div class="ctaRow">
-<a class="cta" href="reader.html?series=healer">Start Episode 1 (5 min)</a>
-<a class="cta alt" href="games.html">Play a 5-question game</a>
+<a class="cta" id="startSession" href="reader.html?series=healer">Start 5-Min Session →</a>
+<a class="cta ghost" href="games.html">Quick 5-Q Game</a>
 </div>
 <div class="progressCard" aria-live="polite">
 <div class="stats">
@@ -54,37 +65,40 @@
 <img src="assets/original-manhwa/p01.webp" width="900" height="1200" alt="L'Éveil du Guérisseur, first panel: a moonlit academy courtyard">
 </figure>
 </div>
+</section>
+</div>
 </header>
 
 <section class="band" id="library">
 <div class="wrap">
 <div class="sectionHead">
 <div>
-<p class="kicker">Your story library</p>
-<h2>Beginner first, then full series.</h2>
+<p class="kicker">Cinematic library</p>
+<h2>Artwork first. Then the French.</h2>
 </div>
-<p>Three picture stories, ordered from a 5-minute A1 episode to a longer medical manga.</p>
+<p>Three picture stories, plus a locked signal for the next world.</p>
 </div>
 <div class="library">
 
-<article class="story">
+<article class="story healer">
 <a class="cover" href="reader.html?series=healer"><img src="assets/original-manhwa/p01.webp" width="900" height="1200" alt="Cover of L'Éveil du Guérisseur"></a>
-<div>
+<div class="scrim">
 <span class="level">Start Here · A1 Beginner</span>
 <h3>L'Éveil du Guérisseur</h3>
-<p>The Healer's Awakening · Episode 1: La Main de Lumière. An original full-color action, fantasy, and healing manhwa with short French bubbles.</p>
-<div class="meta"><span>8 panels</span><span>24 short bubbles</span><span>16 picture words</span></div>
+<p>The Healer's Awakening · Episode 1: La Main de Lumière. Short French bubbles over original manhwa art.</p>
+<div class="meta"><span>8 panels</span><span>24 bubbles</span><span>Ch. 1</span></div>
 <div class="ctaRow"><a class="cta" href="reader.html?series=healer">Read Episode 1</a></div>
 </div>
+<div class="hair" aria-hidden="true"><i id="hairHealer"></i></div>
 </article>
 
-<article class="story">
+<article class="story pc">
 <a class="cover" href="reader.html?series=peppercarrot&amp;ep=ep01"><img id="pcCover" src="https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/fr_Pepper-and-Carrot_by-David-Revoy_E01.jpg" alt="Pepper&amp;Carrot episode 1 cover"></a>
-<div>
-<span class="level">Easy–Intermediate · Full Series (39 Episodes)</span>
+<div class="scrim">
+<span class="level">Easy–Intermediate · 39 Eps</span>
 <h3>Pepper&amp;Carrot</h3>
-<p>By David Revoy, CC BY 4.0. A full-color fantasy comedy webcomic with official French and English pages.</p>
-<div class="meta"><span>39 episodes</span><span>285 pages</span><span>Official lettering</span></div>
+<p>By David Revoy, CC BY 4.0. Official French and English pages.</p>
+<div class="meta"><span>39 episodes</span><span>285 pages</span></div>
 <div class="ctaRow">
 <a class="cta" href="reader.html?series=peppercarrot&amp;ep=ep01">Read Episode 1</a>
 <a class="cta alt" href="reader.html?series=peppercarrot&amp;ep=ep02">Try Episode 2</a>
@@ -94,16 +108,28 @@
 <div class="epGrid" id="epGrid"><p class="hint">Loading episodes…</p></div>
 </details>
 </div>
+<div class="hair" aria-hidden="true"><i id="hairPc"></i></div>
 </article>
 
-<article class="story">
+<article class="story bj">
 <a class="cover" href="reader.html?series=blackjack"><img src="assets/blackjack-ch1/p01.webp" width="900" height="1273" alt="Bonjour Black Jack, first page"></a>
-<div>
-<span class="level">Intermediate–Advanced · Medical Manga</span>
+<div class="scrim">
+<span class="level">Intermediate–Advanced</span>
 <h3>Bonjour Black Jack</h3>
-<p>Give My Regards to Black Jack · Chapter 1, Part 1. A hospital night shift with longer French sentences.</p>
-<div class="meta"><span>23 pages</span><span>118 bubbles</span><span>Medical French</span></div>
+<p>Give My Regards to Black Jack · Chapter 1. Hospital night shift, longer French.</p>
+<div class="meta"><span>23 pages</span><span>118 bubbles</span></div>
 <div class="ctaRow"><a class="cta" href="reader.html?series=blackjack">Read Chapter 1</a></div>
+</div>
+<div class="hair" aria-hidden="true"><i id="hairBj"></i></div>
+</article>
+
+<article class="story teaser" aria-label="Erfworld incoming">
+<div class="lock">
+<div>
+<span class="badge">INCOMING · SIGNAL LOCKED</span>
+<h3>Erfworld</h3>
+<p>A fourth world is tuning in. The reader stays locked until the signal clears.</p>
+</div>
 </div>
 </article>
 
@@ -115,15 +141,13 @@
 <div class="wrap">
 <div class="sectionHead">
 <div>
-<p class="kicker">Quick practice</p>
-<h2>Games and audio, still start small.</h2>
+<p class="kicker">Lab tools</p>
+<h2>Games, audio, lessons.</h2>
 </div>
-<p>Short rounds, spoken French, and the same saved-word list as the reader.</p>
 </div>
-<div class="practice">
-<a class="prac" href="games.html#match"><b>Picture Word Match</b><span>See a manhwa panel, hear a French word, tap the right meaning.</span><em>5 questions</em></a>
-<a class="prac" href="games.html#builder"><b>Bubble Builder</b><span>Fill one missing French word in a short speech bubble.</span><em>5 questions</em></a>
-<a class="prac" href="word-player.html"><b>Audio Word Player</b><span>Hands-free listening, writing pad, and sentence practice.</span><em>Open player</em></a>
+<div class="lab practice">
+<a class="prac" href="games.html"><b>Games</b><span>Picture Word Match and Bubble Builder in 5-question rounds.</span><em>Open lab</em></a>
+<a class="prac" href="word-player.html"><b>Word Player</b><span>Hands-free listening, writing pad, and sentence practice.</span><em>Open player</em></a>
 <a class="prac" href="lessons.html"><b>Book Lessons</b><span>Chapter-by-chapter companion for Complete French All-in-One.</span><em>Open lessons</em></a>
 </div>
 </div>

@@ -4,6 +4,9 @@
   const HEALER_KEY = 'wordplay-healer-ch1';
   const BJ_KEY = 'wordplay-manga-ch1';
   const PC_KEY = 'wordplay-peppercarrot';
+  const DAILY_KEY = 'wordplay-daily';
+  const LAST_KEY = 'wordplay-last';
+  const DAILY_GOAL = 12;
 
   function loadJSON(key, fallback) {
     try {
@@ -30,6 +33,8 @@
     const voices = speechSynthesis.getVoices();
     const fr = voices.find(v => /^fr(-|_)/i.test(v.lang)) || voices.find(v => /french/i.test(v.name));
     if (fr) u.voice = fr;
+    u.onstart = function(){ global.dispatchEvent(new CustomEvent('wordplay-speak', { detail: { speaking: true, rate: u.rate } })); };
+    u.onend = u.onerror = function(){ global.dispatchEvent(new CustomEvent('wordplay-speak', { detail: { speaking: false } })); };
     speechSynthesis.speak(u);
   }
   function loadVocab() {
@@ -58,6 +63,36 @@
     const d = new Date();
     d.setDate(d.getDate() - 1);
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function loadDaily() {
+    const today = todayStamp();
+    const d = loadJSON(DAILY_KEY, {});
+    if (d.date !== today) return { date: today, bubbles: 0, goal: DAILY_GOAL };
+    return { date: today, bubbles: d.bubbles || 0, goal: d.goal || DAILY_GOAL };
+  }
+  function noteBubbleStudy() {
+    const d = loadDaily();
+    d.bubbles += 1;
+    saveJSON(DAILY_KEY, d);
+    return d;
+  }
+  function saveLast(info) {
+    saveJSON(LAST_KEY, Object.assign({ at: Date.now() }, info || {}));
+  }
+  function loadLast() {
+    return loadJSON(LAST_KEY, null);
+  }
+  function resumeHref() {
+    const last = loadLast();
+    if (last && last.series === 'peppercarrot') {
+      const ep = /^ep\d{2}$/.test(last.ep || '') ? last.ep : 'ep01';
+      return 'reader.html?series=peppercarrot&ep=' + ep;
+    }
+    if (last && last.series === 'blackjack') return 'reader.html?series=blackjack';
+    if (last && last.series === 'healer') return 'reader.html?series=healer';
+    const healer = loadJSON(HEALER_KEY, {});
+    if (healer && healer.page) return 'reader.html?series=healer';
+    return 'reader.html?series=healer';
   }
   function loadGames() {
     const g = loadJSON(GAMES_KEY, {});
@@ -89,6 +124,23 @@
     if (Array.isArray(progress.bubbles)) return progress.bubbles.length;
     return 0;
   }
+  function seriesProgress(kind) {
+    if (kind === 'healer') {
+      const n = bubbleCount(loadJSON(HEALER_KEY, {}));
+      return Math.min(100, Math.round(100 * n / 24));
+    }
+    if (kind === 'blackjack') {
+      const n = bubbleCount(loadJSON(BJ_KEY, {}));
+      return Math.min(100, Math.round(100 * n / 118));
+    }
+    if (kind === 'peppercarrot') {
+      const pc = loadJSON(PC_KEY, {});
+      let n = 0;
+      Object.keys(pc || {}).forEach(ep => { n += bubbleCount(pc[ep]); });
+      return Math.min(100, Math.round(100 * n / 2423));
+    }
+    return 0;
+  }
   function studyStats() {
     const healer = loadJSON(HEALER_KEY, {});
     const bj = loadJSON(BJ_KEY, {});
@@ -96,12 +148,15 @@
     let bubbles = bubbleCount(healer) + bubbleCount(bj);
     Object.keys(pc || {}).forEach(ep => { bubbles += bubbleCount(pc[ep]); });
     const games = loadGames();
+    const daily = loadDaily();
     return {
       bubbles,
       words: loadVocab().length,
       streak: games.streak || 0,
       healer: bubbleCount(healer),
-      blackjack: bubbleCount(bj)
+      blackjack: bubbleCount(bj),
+      daily: daily.bubbles,
+      goal: daily.goal
     };
   }
 
@@ -172,10 +227,11 @@
   }
 
   global.Wordplay = {
-    VOCAB_KEY, GAMES_KEY, HEALER_KEY, BJ_KEY, PC_KEY,
+    VOCAB_KEY, GAMES_KEY, HEALER_KEY, BJ_KEY, PC_KEY, DAILY_KEY, LAST_KEY,
     loadJSON, saveJSON, escapeHTML, speak,
     loadVocab, saveVocab, hasWord, addWord,
     loadGames, recordGameRound, studyStats,
+    loadDaily, noteBubbleStudy, saveLast, loadLast, resumeHref, seriesProgress,
     tokenizeFrench, lookupVocab, wordsFromFrench, wordCount, isSfx
   };
 })(window);

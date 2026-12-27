@@ -94,13 +94,18 @@
   }
 
   function headerBits(){
+    const pips = Array.from({length: ROUND}, (_, n) => {
+      const cls = n < state.i ? 'ok' : n === state.i ? 'on' : '';
+      return `<i class="${cls}"></i>`;
+    }).join('');
     return `<div class="boardHead">
       <div class="scoreline">
         <span class="pill">Question ${Math.min(state.i+1, ROUND)} / ${ROUND}</span>
         <span class="pill">Score ${state.score}</span>
         <span class="pill">Streak ${state.streak}</span>
       </div>
-    </div>`;
+    </div>
+    <div class="pips" aria-hidden="true">${pips}</div>`;
   }
 
   function renderMatch(){
@@ -138,9 +143,9 @@
         <p class="en">${WP.escapeHTML(q.bubble.en)}</p>
       </div>
       <p class="prompt"><small>Tap the missing French word.</small></p>
-      <div class="choices">${q.choices.map(c =>
+      <div class="chipTray"><div class="choices">${q.choices.map(c =>
         `<button type="button" data-choice="${WP.escapeHTML(c)}" lang="fr">${WP.escapeHTML(c)}</button>`
-      ).join('')}</div>
+      ).join('')}</div></div>
       <div class="feedback" id="feedback" hidden></div>`;
   }
 

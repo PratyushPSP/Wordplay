@@ -1,0 +1,53 @@
+/* Kinetic Ink overrides for Word Player */
+:root, :root[data-theme="dark"]{
+  --bg:#06070B;--ink:#F1F5FF;--mute:#8E9BB8;--line:rgba(255,255,255,.10);
+  --card:#0D1018;--blue:#22D3EE;--m:#22D3EE;--f:#FF5C77;--red:#FF5C77;--soft:#151A28;
+}
+:root[data-theme="light"]{
+  --bg:#F3F5FA;--ink:#0B1020;--mute:#52607A;--line:rgba(15,23,42,.10);
+  --card:#FFFFFF;--blue:#0284C7;--m:#0284C7;--f:#DC2626;--red:#DC2626;--soft:#E9EEF7;
+}
+body.page-player{
+  background:
+    radial-gradient(900px 420px at 10% -8%, color-mix(in srgb,var(--cyan) 16%, transparent), transparent 55%),
+    var(--bg) !important;
+  color:var(--ink) !important;
+  font-family:var(--font-body) !important;
+}
+body.page-player h1, body.page-player .word, body.page-player .bwWord, body.page-player .wword, body.page-player .gs, body.page-player .hw b{
+  font-family:var(--font-display) !important;
+  letter-spacing:-.025em;
+}
+body.page-player .player{background:transparent !important;padding-top:8px}
+body.page-player .card, body.page-player .panel{
+  background:var(--glass) !important;
+  border:1px solid var(--hairline);
+  backdrop-filter:blur(16px) saturate(160%);
+  box-shadow:var(--shadow);
+}
+body.page-player .modes button{
+  border-color:var(--hairline) !important;
+  color:var(--ink) !important;
+  background:var(--surface-1) !important;
+}
+body.page-player .modes button[aria-pressed=true]{
+  background:var(--cyan) !important;
+  color:var(--on-accent) !important;
+  border-color:var(--cyan) !important;
+}
+body.page-player .modes button[aria-pressed=true] small{color:var(--on-accent) !important;opacity:.85}
+body.page-player .ctrl #play{background:var(--cyan) !important;color:var(--on-accent) !important}
+body.page-player .rail i{background:var(--lime) !important}
+body.page-player .toBook{background:var(--cyan) !important;color:var(--on-accent) !important}
+body.page-player .toBook:hover{background:var(--violet) !important}
+body.page-player .word.m{color:var(--cyan) !important}
+body.page-player .word.f{color:var(--coral) !important}
+body.page-player :focus-visible{outline-color:var(--cyan) !important}
+body.page-player #pk{z-index:90}
+@media (max-width:767px){
+  body.page-player{padding-bottom:calc(108px + env(safe-area-inset-bottom,0px))}
+  body.page-player header.top{padding-top:12px;padding-bottom:8px}
+  body.page-player header.top p{display:none}
+  body.page-player .modes button{min-height:48px;padding:8px 12px}
+  body.page-player .ctrl{margin-bottom:12px}
+}
