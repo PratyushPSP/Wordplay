@@ -1,0 +1,1546 @@
+{
+  "id": "ep06",
+  "volume": 1,
+  "number": 6,
+  "title": "Give My Regards to Black Jack",
+  "frenchTitle": "Bonjour Black Jack",
+  "titleFr": "Le premier mensonge",
+  "titleEn": "The First Lie",
+  "chapterTitle": "Épisode 06 — Le premier mensonge",
+  "chapterTitleEn": "Episode 06 — The First Lie",
+  "attribution": "Give My Regards to Black Jack / SHUHO SATO",
+  "pageCount": 20,
+  "bubbleCount": 135,
+  "pages": [
+    {
+      "index": 1,
+      "pdfPage": 167,
+      "image": "assets/blackjack/v01_p155.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p01-b01",
+          "x": 70.75,
+          "y": 9.38,
+          "w": 16.18,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "Kazuo miyamura, 38 ans.",
+          "en": "Kazuo miyamura, 38 years old."
+        },
+        {
+          "id": "v01-ep06-p01-b02",
+          "x": 11.8,
+          "y": 19.66,
+          "w": 20.16,
+          "h": 8.1,
+          "type": "speech",
+          "fr": "Il semble qu'il dirige un petit magasin d'alcool à Shinanomachi.",
+          "en": "Seems he runs a little liquor store in shinanomachi."
+        },
+        {
+          "id": "v01-ep06-p01-b03",
+          "x": 71.88,
+          "y": 56.41,
+          "w": 17.17,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Il est venu à l'hôpital général de fiom toyoku hier soir.",
+          "en": "He came in fiom toyoku general hospital last night."
+        },
+        {
+          "id": "v01-ep06-p01-b04",
+          "x": 11.23,
+          "y": 63.21,
+          "w": 17.88,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Ses symptômes et son ekg indiquent un diagnostic d'angine instable.",
+          "en": "His symptoms and his ekg point to a diagnosis of unstable angina."
+        },
+        {
+          "id": "v01-ep06-p01-b05",
+          "x": 71.6,
+          "y": 78.48,
+          "w": 17.17,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "En fonction de ses résultats d'examen, nous pourrions avoir à effectuer - abypass.",
+          "en": "Depending on his test results, we might have to perform - abypass. -"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "pdfPage": 168,
+      "image": "assets/blackjack/v01_p156.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p02-b01",
+          "x": 4.98,
+          "y": 3.08,
+          "w": 31.73,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Fp.06 Le premier mensonge",
+          "en": "Fp.06 The First Lie"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "pdfPage": 169,
+      "image": "assets/blackjack/v01_p157.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p03-b01",
+          "x": 74.72,
+          "y": 30.8,
+          "w": 15.04,
+          "h": 10.07,
+          "type": "speech",
+          "fr": "Nous aurons vos résultats d'ici ce soir.",
+          "en": "'We'll have your test results by this evening."
+        },
+        {
+          "id": "v01-ep06-p03-b02",
+          "x": 41.98,
+          "y": 52.27,
+          "w": 16.46,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Je vous le ferai savoir dès qu'ils seront là.",
+          "en": "I'll let you know as soon as they're in."
+        },
+        {
+          "id": "v01-ep06-p03-b03",
+          "x": 70.46,
+          "y": 66.74,
+          "w": 18.52,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Je me rends compte que vous pourriez Frequency avec un si jeune », docteur,",
+          "en": "Er.. I realize you might be 4 little uneasy dealing with such a young », doctor,,"
+        },
+        {
+          "id": "v01-ep06-p03-b04",
+          "x": 50.65,
+          "y": 70.87,
+          "w": 16.89,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Mais je suis avec vous pour la longue salle.",
+          "en": "But I'm with you for the long hall."
+        },
+        {
+          "id": "v01-ep06-p03-b05",
+          "x": 32.61,
+          "y": 66.84,
+          "w": 15.11,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "Donc, si vous avez des problèmes...",
+          "en": "So, uh, if you have any problems..."
+        },
+        {
+          "id": "v01-ep06-p03-b06",
+          "x": 12.93,
+          "y": 83.83,
+          "w": 16.04,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Sachez que vous pouvez tout me dire.",
+          "en": "Just know that you can tell me anything."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "pdfPage": 170,
+      "image": "assets/blackjack/v01_p158.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p04-b01",
+          "x": 69.4,
+          "y": 5.65,
+          "w": 17.95,
+          "h": 13.09,
+          "type": "speech",
+          "fr": "Ça fait des jours que je suis parti Frequency et que j'ai commencé mon stage interne.",
+          "en": "It's been z days since I left ist surgery and started my internship at ist internal."
+        },
+        {
+          "id": "v01-ep06-p04-b02",
+          "x": 14.21,
+          "y": 15.28,
+          "w": 18.95,
+          "h": 13.09,
+          "type": "speech",
+          "fr": "Une fois de plus, je suis à Frequency dans un travail inconnu, sans temps pour des repas appropriés.",
+          "en": "Once again, I'm up to my neck in unfamiliar work, with no time for proper meals."
+        },
+        {
+          "id": "v01-ep06-p04-b03",
+          "x": 76.78,
+          "y": 32.72,
+          "w": 11.7,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "Salut, Saito !",
+          "en": "Hey, Saito! Dekune"
+        },
+        {
+          "id": "v01-ep06-p04-b04",
+          "x": 45.82,
+          "y": 34.28,
+          "w": 25.77,
+          "h": 12.03,
+          "type": "narration",
+          "fr": "Vo ') l'heure pour quand Frequency! c'est fait, vérifier les résultats de test co.",
+          "en": "Vo ' ) time for when rounds! that's done, check on those test co results. I"
+        },
+        {
+          "id": "v01-ep06-p04-b05",
+          "x": 76.92,
+          "y": 57.92,
+          "w": 19.94,
+          "h": 14.6,
+          "type": "narration",
+          "fr": "De la médecine interne traite surtout les patients Frequency, comme l'angine ou les crises cardiaques.",
+          "en": "The ist dept. Of internal medicine mostly treats patients with heart issues, like angina or heart attacks."
+        },
+        {
+          "id": "v01-ep06-p04-b06",
+          "x": 66.77,
+          "y": 69.61,
+          "w": 10.28,
+          "h": 3.31,
+          "type": "speech",
+          "fr": "Bonjour !",
+          "en": "Hello!"
+        },
+        {
+          "id": "v01-ep06-p04-b07",
+          "x": 51.29,
+          "y": 60.24,
+          "w": 13.62,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Et cela explique aussi pourquoi",
+          "en": "And that also explains why"
+        },
+        {
+          "id": "v01-ep06-p04-b08",
+          "x": 43.9,
+          "y": 51.72,
+          "w": 11.28,
+          "h": 3.31,
+          "type": "speech",
+          "fr": "Oui !",
+          "en": "Yessir!"
+        },
+        {
+          "id": "v01-ep06-p04-b09",
+          "x": 67.76,
+          "y": 84.38,
+          "w": 16.11,
+          "h": 8.45,
+          "type": "speech",
+          "fr": "C'est pourquoi beaucoup de gens l'appellent \"cardio\".",
+          "en": "That's why lots of people call it \"cardio\"."
+        },
+        {
+          "id": "v01-ep06-p04-b10",
+          "x": 13.93,
+          "y": 80.8,
+          "w": 15.89,
+          "h": 11.33,
+          "type": "speech",
+          "fr": "La grande majorité des gens ici sont des patients cardiaques.",
+          "en": "The vast majority of the people here are heart patients."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "pdfPage": 171,
+      "image": "assets/blackjack/v01_p159.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p05-b01",
+          "x": 75.43,
+          "y": 5.35,
+          "w": 12.98,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "[Comment allez-vous, M. Tamura?",
+          "en": "[How are you doing, Mr. Tamura? I"
+        },
+        {
+          "id": "v01-ep06-p05-b02",
+          "x": 45.04,
+          "y": 6.0,
+          "w": 13.76,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Encore des palpitations ce matin ?",
+          "en": "' Any palpitations again this morning? I"
+        },
+        {
+          "id": "v01-ep06-p05-b03",
+          "x": 30.76,
+          "y": 9.94,
+          "w": 13.69,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Non, aujourd'hui je vais bien.",
+          "en": "No, today I'm okay."
+        },
+        {
+          "id": "v01-ep06-p05-b04",
+          "x": 58.6,
+          "y": 24.15,
+          "w": 15.89,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "On devait mettre votre endoprothèse demain.",
+          "en": "Were scheduled to put in your stent tomorrow."
+        },
+        {
+          "id": "v01-ep06-p05-b05",
+          "x": 71.03,
+          "y": 39.37,
+          "w": 18.38,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Notre présence semble assez agréable cette fois.",
+          "en": "Our attending seems pretty nice this time."
+        },
+        {
+          "id": "v01-ep06-p05-b06",
+          "x": 38.71,
+          "y": 37.15,
+          "w": 13.27,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "Une lueur dans les mocassins, si vous > me demandez.",
+          "en": "A uttles light in the loafers, if you > ask me."
+        },
+        {
+          "id": "v01-ep06-p05-b07",
+          "x": 16.63,
+          "y": 47.13,
+          "w": 14.54,
+          "h": 6.94,
+          "type": "speech",
+          "fr": "Ast-dept-of interne... Médecine:",
+          "en": "Ast dept-of internal... Medicine:"
+        },
+        {
+          "id": "v01-ep06-p05-b08",
+          "x": 39.78,
+          "y": 60.24,
+          "w": 8.58,
+          "h": 3.72,
+          "type": "speech",
+          "fr": "Rae",
+          "en": "Rae"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "pdfPage": 172,
+      "image": "assets/blackjack/v01_p160.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p06-b01",
+          "x": 83.6,
+          "y": 7.57,
+          "w": 11.28,
+          "h": 6.64,
+          "type": "speech",
+          "fr": "Comment sont-ils ?",
+          "en": "How do they look?"
+        },
+        {
+          "id": "v01-ep06-p06-b02",
+          "x": 44.82,
+          "y": 27.68,
+          "w": 14.26,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Les résultats de M. Miyamura, c'est ça ?",
+          "en": "Mr. Miyamura's results, right?"
+        },
+        {
+          "id": "v01-ep06-p06-b03",
+          "x": 79.34,
+          "y": 40.63,
+          "w": 16.96,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "7 La base j de l'artère coronaire circumflex gauche est 1 % bloquée, I",
+          "en": "7 The base j of the left circumflex coronary artery is 1% blocked, I"
+        },
+        {
+          "id": "v01-ep06-p06-b04",
+          "x": 54.91,
+          "y": 41.29,
+          "w": 17.95,
+          "h": 10.07,
+          "type": "speech",
+          "fr": "Et l'artère descendante antérieure est bloquée à 93%.",
+          "en": "And the anterior descending artery is 93% blocked."
+        },
+        {
+          "id": "v01-ep06-p06-b05",
+          "x": 38.15,
+          "y": 41.69,
+          "w": 16.32,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "Ils vont probablement fermer complètement un de ces davs,",
+          "en": ") They'll ' probably close up completely one of kthese davs,"
+        },
+        {
+          "id": "v01-ep06-p06-b06",
+          "x": 64.35,
+          "y": 59.53,
+          "w": 8.01,
+          "h": 3.72,
+          "type": "speech",
+          "fr": "CEe",
+          "en": "CEe"
+        },
+        {
+          "id": "v01-ep06-p06-b07",
+          "x": 11.44,
+          "y": 56.0,
+          "w": 14.33,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Quand ça arrivera, il mourra instantanément.",
+          "en": "When that happens, he'll die instantly."
+        },
+        {
+          "id": "v01-ep06-p06-b08",
+          "x": 79.84,
+          "y": 72.94,
+          "w": 14.97,
+          "h": 3.26,
+          "type": "speech",
+          "fr": "Immédiatement ?",
+          "en": "Instantly?"
+        },
+        {
+          "id": "v01-ep06-p06-b09",
+          "x": 35.94,
+          "y": 68.55,
+          "w": 15.18,
+          "h": 10.07,
+          "type": "speech",
+          "fr": "7 Regardez bien les patients.",
+          "en": "7 Take a good look at the patients n here..."
+        },
+        {
+          "id": "v01-ep06-p06-b10",
+          "x": 11.58,
+          "y": 68.86,
+          "w": 15.11,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Ne pensez pas que la maladie cardiaque est un problème de vieillesse.",
+          "en": "Don't go thinking heart disease is an old-age problem."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "pdfPage": 173,
+      "image": "assets/blackjack/v01_p161.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p07-b01",
+          "x": 60.66,
+          "y": 8.07,
+          "w": 25.91,
+          "h": 15.86,
+          "type": "narration",
+          "fr": "L'infarctus du m Frequencyocarde est la 3ème cause de décès au Japon après le cancer et les accidents vasculaires cérébraux, touchant 6,42 millions de personnes par an.",
+          "en": "Myocardial infarction is the 3rd leading cause of death in Japan after cancer and stroke, striking 6.42 million people annually. I"
+        },
+        {
+          "id": "v01-ep06-p07-b02",
+          "x": 5.9,
+          "y": 25.71,
+          "w": 20.65,
+          "h": 17.43,
+          "type": "speech",
+          "fr": "Un Japonais sur 20 a souffert d'un cœur à bout.",
+          "en": "One in 20 Japanese have suffered a heart at tack."
+        },
+        {
+          "id": "v01-ep06-p07-b03",
+          "x": 78.49,
+          "y": 67.24,
+          "w": 9.57,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Un sur 20...",
+          "en": "One in 20..."
+        },
+        {
+          "id": "v01-ep06-p07-b04",
+          "x": 55.55,
+          "y": 66.59,
+          "w": 16.32,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Dans tous les cas, cela signifie qu'il faut bien agir immédiatement.",
+          "en": "In any case, this means well have to operate right away."
+        },
+        {
+          "id": "v01-ep06-p07-b05",
+          "x": 21.88,
+          "y": 64.42,
+          "w": 32.66,
+          "h": 16.52,
+          "type": "narration",
+          "fr": "I / no, no-fir Frequency » / eh bien avoir à discuter du I e coeur e cardiologie = département de chirurgie, lors de la prochaine - articulaire clinique ». Conférence. 4",
+          "en": "I / no, no-first » / well have to discuss the I th the cardiac e cardiac ue = surgery departworks, ment at the next - joint clinical ». Conference. 4"
+        },
+        {
+          "id": "v01-ep06-p07-b06",
+          "x": 7.61,
+          "y": 69.71,
+          "w": 8.65,
+          "h": 5.18,
+          "type": "speech",
+          "fr": "C'est vrai ?",
+          "en": "It is, huh?"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "pdfPage": 174,
+      "image": "assets/blackjack/v01_p162.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p08-b01",
+          "x": 79.34,
+          "y": 7.92,
+          "w": 17.17,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "C'est arrivé ici il y a quelques années...",
+          "en": "This actually happened here some years back...,"
+        },
+        {
+          "id": "v01-ep06-p08-b02",
+          "x": 44.82,
+          "y": 7.92,
+          "w": 10.71,
+          "h": 3.36,
+          "type": "speech",
+          "fr": "Qu'est-ce que",
+          "en": "What's"
+        },
+        {
+          "id": "v01-ep06-p08-b03",
+          "x": 12.37,
+          "y": 7.47,
+          "w": 26.12,
+          "h": 17.53,
+          "type": "narration",
+          "fr": "Vous insérez une cathéter art Frequency pour obtenir un angiographe, entre autres",
+          "en": "What we just did. You insert a catheter nto artery toget an angiograph, among other"
+        },
+        {
+          "id": "v01-ep06-p08-b04",
+          "x": 56.33,
+          "y": 26.62,
+          "w": 19.73,
+          "h": 13.14,
+          "type": "speech",
+          "fr": "L'artère coronaire d Frequency un patient s'est rompue au milieu de 4 cathéterisations,",
+          "en": "A patient's coronary artery ruptured right in the middle of 4 catheterization,"
+        },
+        {
+          "id": "v01-ep06-p08-b05",
+          "x": 80.05,
+          "y": 41.84,
+          "w": 14.26,
+          "h": 16.57,
+          "type": "narration",
+          "fr": "La pression artérielle du patient a soudainement baissé, les envoyant en état de choc...)",
+          "en": "The patient's blood pressure suddenly dropped, sending them into shock...)"
+        },
+        {
+          "id": "v01-ep06-p08-b06",
+          "x": 11.02,
+          "y": 47.94,
+          "w": 23.42,
+          "h": 13.04,
+          "type": "narration",
+          "fr": "C'était si soudain, la chirurgie était la seule façon de sauver le patient.",
+          "en": "We called ina heart surgeon right away. It was all so sudden, surgery was the only way to save the patient."
+        },
+        {
+          "id": "v01-ep06-p08-b07",
+          "x": 81.04,
+          "y": 65.08,
+          "w": 12.91,
+          "h": 9.71,
+          "type": "speech",
+          "fr": "Le docteur est sorti pour le moment.",
+          "en": "The doctor is out at the moment."
+        },
+        {
+          "id": "v01-ep06-p08-b08",
+          "x": 59.24,
+          "y": 66.59,
+          "w": 15.54,
+          "h": 9.56,
+          "type": "speech",
+          "fr": "Veuillez attendre la conférence clinique de ce soir.",
+          "en": "Please wait until tonight's clinical conference."
+        },
+        {
+          "id": "v01-ep06-p08-b09",
+          "x": 37.01,
+          "y": 67.65,
+          "w": 23.07,
+          "h": 16.07,
+          "type": "narration",
+          "fr": "La nuit? Je ne peux pas attendre si longtemps / matin! - 3... 225 Je sais = 222555 vous avez 9 se un ouvert ou!",
+          "en": "Night? I can't wait that long/ morning! - 3... 225 I know = 222555 youve got 9 se an open or! Ae"
+        },
+        {
+          "id": "v01-ep06-p08-b10",
+          "x": 10.23,
+          "y": 66.44,
+          "w": 25.62,
+          "h": 13.8,
+          "type": "speech",
+          "fr": "J opération essayer agan mo une mission de tonght.",
+          "en": "J operate try agan mo a tonght's mission. Clinica a"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "pdfPage": 175,
+      "image": "assets/blackjack/v01_p163.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p09-b01",
+          "x": 67.91,
+          "y": 9.03,
+          "w": 18.17,
+          "h": 7.25,
+          "type": "speech",
+          "fr": "Le patient est mort.",
+          "en": "The patient wound up dead.. I"
+        },
+        {
+          "id": "v01-ep06-p09-b02",
+          "x": 72.73,
+          "y": 29.44,
+          "w": 16.75,
+          "h": 14.76,
+          "type": "narration",
+          "fr": "Il ne voulait pas avoir d'ennuis en doublant l'opération derrière le bm du prof.",
+          "en": "He didn't want to get in trouble by dong the surgery behind the I teacher's bm. Back."
+        },
+        {
+          "id": "v01-ep06-p09-b03",
+          "x": 29.27,
+          "y": 32.06,
+          "w": 15.75,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "C'est la vérité noire derrière la chirurgie cardiaque...",
+          "en": "that's the dark truth behind cardiac surgery..."
+        },
+        {
+          "id": "v01-ep06-p09-b04",
+          "x": 46.24,
+          "y": 46.88,
+          "w": 14.26,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "Personne n'ose nettoyer après l'erreur d'un autre médecin.",
+          "en": "No one dares to clean up after another doctor's screw-up."
+        },
+        {
+          "id": "v01-ep06-p09-b05",
+          "x": 64.92,
+          "y": 63.36,
+          "w": 16.53,
+          "h": 11.78,
+          "type": "speech",
+          "fr": "Le département d'à côté se sent comme ses océans...",
+          "en": "The department next door feels like its oceans away..."
+        },
+        {
+          "id": "v01-ep06-p09-b06",
+          "x": 8.25,
+          "y": 81.61,
+          "w": 15.47,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "C'est la vie dans un hôpital universitaire.",
+          "en": "That's life in a university hospital."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "pdfPage": 176,
+      "image": "assets/blackjack/v01_p164.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p10-b01",
+          "x": 87.65,
+          "y": 7.26,
+          "w": 6.95,
+          "h": 3.57,
+          "type": "speech",
+          "fr": "Euh...",
+          "en": "Um..."
+        },
+        {
+          "id": "v01-ep06-p10-b02",
+          "x": 48.87,
+          "y": 26.27,
+          "w": 15.04,
+          "h": 6.44,
+          "type": "speech",
+          "fr": "Nous avons les résultats de vos tests.",
+          "en": "We have your test results."
+        },
+        {
+          "id": "v01-ep06-p10-b03",
+          "x": 66.06,
+          "y": 39.62,
+          "w": 23.64,
+          "h": 14.0,
+          "type": "speech",
+          "fr": "Le sang de votre cœur, l'empoisonnement dans tout votre corps,",
+          "en": "Your heart's jobistopump blood throughout your body,"
+        },
+        {
+          "id": "v01-ep06-p10-b04",
+          "x": 12.93,
+          "y": 48.6,
+          "w": 16.75,
+          "h": 3.26,
+          "type": "speech",
+          "fr": "Mais le cœur",
+          "en": "But the heart"
+        },
+        {
+          "id": "v01-ep06-p10-b05",
+          "x": 13.43,
+          "y": 52.07,
+          "w": 15.68,
+          "h": 4.78,
+          "type": "speech",
+          "fr": "Sa part de sang aussi.",
+          "en": "Its share of blood, too."
+        },
+        {
+          "id": "v01-ep06-p10-b06",
+          "x": 80.69,
+          "y": 63.26,
+          "w": 13.91,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "T s'appelle l'artère coronaire.",
+          "en": "T's called the coronary artery."
+        },
+        {
+          "id": "v01-ep06-p10-b07",
+          "x": 30.62,
+          "y": 62.15,
+          "w": 12.63,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "Dans votre cas, M. Miyamura, ici...",
+          "en": "In'your case, Mr. Miyamura, this area here..."
+        },
+        {
+          "id": "v01-ep06-p10-b08",
+          "x": 46.46,
+          "y": 78.64,
+          "w": 17.67,
+          "h": 15.01,
+          "type": "narration",
+          "fr": "Les vaisseaux de la surface du cœur circulent le sang nécessaire dans tout le cœur.",
+          "en": "The vessels on the heart's surface circulate the necessary blood throughout. The heart.,"
+        },
+        {
+          "id": "v01-ep06-p10-b09",
+          "x": 12.86,
+          "y": 82.16,
+          "w": 16.96,
+          "h": 4.78,
+          "type": "speech",
+          "fr": "7 La base du sang",
+          "en": "7 Thebase of the blood"
+        },
+        {
+          "id": "v01-ep06-p10-b10",
+          "x": 12.65,
+          "y": 87.15,
+          "w": 17.17,
+          "h": 6.54,
+          "type": "speech",
+          "fr": "J'ai bouché pour une raison.",
+          "en": "Left ig I clogged for some reason."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "pdfPage": 177,
+      "image": "assets/blackjack/v01_p165.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p11-b01",
+          "x": 64.28,
+          "y": 38.97,
+          "w": 23.07,
+          "h": 13.9,
+          "type": "speech",
+          "fr": "Nous allons utiliser un et, la drogue tohin yh. Votre sang et un autre",
+          "en": "We'll use one and, drug tothin yh. Your blood and another"
+        },
+        {
+          "id": "v01-ep06-p11-b02",
+          "x": 12.79,
+          "y": 43.66,
+          "w": 16.82,
+          "h": 9.21,
+          "type": "speech",
+          "fr": "Pour qu'ils ne soient pas complètement arrêtés !",
+          "en": "So they won't get completely stopped up!"
+        },
+        {
+          "id": "v01-ep06-p11-b03",
+          "x": 71.46,
+          "y": 70.42,
+          "w": 18.03,
+          "h": 13.09,
+          "type": "speech",
+          "fr": "On va travailler sur les détails dans une conférence clinique conjointe avec l'équipe de chirurgie.",
+          "en": "We'll work out the details in a joint clinical conference with the surgery team."
+        },
+        {
+          "id": "v01-ep06-p11-b04",
+          "x": 43.76,
+          "y": 59.89,
+          "w": 9.86,
+          "h": 3.92,
+          "type": "speech",
+          "fr": "Des mensonges.",
+          "en": "Lies."
+        },
+        {
+          "id": "v01-ep06-p11-b05",
+          "x": 38.22,
+          "y": 72.34,
+          "w": 15.33,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Ils peuvent éventuellement décider d'opérer après tout",
+          "en": "They may eventually decide to operate after all"
+        },
+        {
+          "id": "v01-ep06-p11-b06",
+          "x": 16.63,
+          "y": 71.78,
+          "w": 18.88,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "En fait, s'ils n'opèrent pas tout de suite, vous pourriez mourir.",
+          "en": "Fact is, if they don't operate right away, you might die."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "pdfPage": 178,
+      "image": "assets/blackjack/v01_p166.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p12-b01",
+          "x": 45.89,
+          "y": 7.57,
+          "w": 12.63,
+          "h": 6.54,
+          "type": "speech",
+          "fr": "La conscience coupable ?",
+          "en": "Guilty conscience?"
+        },
+        {
+          "id": "v01-ep06-p12-b02",
+          "x": 74.87,
+          "y": 39.17,
+          "w": 19.37,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "Les problèmes dans le système hospitalier universitaire ne sont pas votre responsabilité",
+          "en": "The y problems in the university hospital system aren't your responsibility"
+        },
+        {
+          "id": "v01-ep06-p12-b03",
+          "x": 11.23,
+          "y": 50.51,
+          "w": 19.52,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Tout ce que vous pouvez faire, c'est confronter vos patients, non ?",
+          "en": "All you can do is confront your patients head on, right?"
+        },
+        {
+          "id": "v01-ep06-p12-b04",
+          "x": 79.27,
+          "y": 65.93,
+          "w": 14.9,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Les médecins ne traitent pas les maladies.",
+          "en": "Doctors don't treat illnesses."
+        },
+        {
+          "id": "v01-ep06-p12-b05",
+          "x": 66.56,
+          "y": 70.02,
+          "w": 11.56,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Ils traitent les gens.",
+          "en": "They treat people."
+        },
+        {
+          "id": "v01-ep06-p12-b06",
+          "x": 44.61,
+          "y": 67.9,
+          "w": 15.04,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Les médecins peuvent seulement aider leurs patients à se rétablir.",
+          "en": "Doctors can only help their patients recover."
+        },
+        {
+          "id": "v01-ep06-p12-b07",
+          "x": 13.64,
+          "y": 82.97,
+          "w": 18.24,
+          "h": 8.05,
+          "type": "speech",
+          "fr": "Les patients sont ceux qui se rétablissent.",
+          "en": "The patients are the ones doing the recovering."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "pdfPage": 179,
+      "image": "assets/blackjack/v01_p167.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p13-b01",
+          "x": 70.67,
+          "y": 10.64,
+          "w": 8.79,
+          "h": 3.36,
+          "type": "speech",
+          "fr": "Chir Chirp",
+          "en": "Chir chirp"
+        },
+        {
+          "id": "v01-ep06-p13-b02",
+          "x": 71.46,
+          "y": 32.42,
+          "w": 17.81,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Si vous avez des inquiétudes, n'hésitez pas à vous exprimer.",
+          "en": "If you have any concerns, please, feel free to speak up."
+        },
+        {
+          "id": "v01-ep06-p13-b03",
+          "x": 38.22,
+          "y": 55.35,
+          "w": 14.26,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "Je ferai de mon mieux pour m'adresser à eux.",
+          "en": "It'll do my best to address them."
+        },
+        {
+          "id": "v01-ep06-p13-b04",
+          "x": 41.77,
+          "y": 67.75,
+          "w": 20.94,
+          "h": 12.24,
+          "type": "speech",
+          "fr": "4 Miyamura... je suis peut-être encore un stagiaire inexpérimenté.",
+          "en": "4 Miyamura... I may still be an inexperienced intern."
+        },
+        {
+          "id": "v01-ep06-p13-b05",
+          "x": 8.74,
+          "y": 67.85,
+          "w": 20.44,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Après tout, il n'y a pas si longtemps, nous étions des gens réguliers sans soins médicaux, Lucenses..",
+          "en": "After all, not too long ago we were regular people without medical,. Lucenses.."
+        },
+        {
+          "id": "v01-ep06-p13-b06",
+          "x": 30.83,
+          "y": 83.07,
+          "w": 15.04,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Mais je pense que les stagiaires existent aussi pour une raison.",
+          "en": "But I think interns exist for a reason, too."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "pdfPage": 180,
+      "image": "assets/blackjack/v01_p168.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p14-b01",
+          "x": 66.2,
+          "y": 8.47,
+          "w": 20.44,
+          "h": 9.46,
+          "type": "speech",
+          "fr": "Alors qui comprend les sentiments d'un patient",
+          "en": "So who understands a patient's feelings"
+        },
+        {
+          "id": "v01-ep06-p14-b02",
+          "x": 12.93,
+          "y": 21.33,
+          "w": 18.66,
+          "h": 10.37,
+          "type": "speech",
+          "fr": "Mieux qu'un stagiaire ?",
+          "en": "Better than an intern?"
+        },
+        {
+          "id": "v01-ep06-p14-b03",
+          "x": 86.23,
+          "y": 69.56,
+          "w": 9.5,
+          "h": 10.67,
+          "type": "speech",
+          "fr": "A partir de",
+          "en": "Prr"
+        },
+        {
+          "id": "v01-ep06-p14-b04",
+          "x": 54.91,
+          "y": 63.26,
+          "w": 12.56,
+          "h": 6.69,
+          "type": "speech",
+          "fr": "Je ne suis pas très convaincant.",
+          "en": "Guess I'm not very convincing"
+        },
+        {
+          "id": "v01-ep06-p14-b05",
+          "x": 39.43,
+          "y": 64.77,
+          "w": 13.34,
+          "h": 5.18,
+          "type": "speech",
+          "fr": "C'est pas vrai.",
+          "en": "Dammit"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "pdfPage": 181,
+      "image": "assets/blackjack/v01_p169.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p15-b01",
+          "x": 11.66,
+          "y": 26.06,
+          "w": 17.1,
+          "h": 9.66,
+          "type": "speech",
+          "fr": "Je ne sais même pas pourquoi je suis devenu médecin.",
+          "en": "I don't even know why I became a doctor."
+        },
+        {
+          "id": "v01-ep06-p15-b02",
+          "x": 39.71,
+          "y": 41.89,
+          "w": 12.34,
+          "h": 7.25,
+          "type": "speech",
+          "fr": "M. s'appelle Ewiro Saito.",
+          "en": "Mr name is ewiro saito."
+        },
+        {
+          "id": "v01-ep06-p15-b03",
+          "x": 10.8,
+          "y": 41.03,
+          "w": 17.81,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "'M le deuxième fils des professeurs d'anglais de l'école primaire.",
+          "en": "'M the second son of elementary school english teachers. Hence \"ewiro\". I"
+        },
+        {
+          "id": "v01-ep06-p15-b04",
+          "x": 0.0,
+          "y": 54.04,
+          "w": 12.34,
+          "h": 10.22,
+          "type": "speech",
+          "fr": "Fl vient d'Eigo, japonais pour \"la langue anglaise\", et JIRO signifie \"le deuxième fils\".",
+          "en": "Fl comes from Eigo, Japanese for \"the English language,\" and JIRO means \"the second son'."
+        },
+        {
+          "id": "v01-ep06-p15-b05",
+          "x": 73.87,
+          "y": 67.5,
+          "w": 15.68,
+          "h": 6.54,
+          "type": "speech",
+          "fr": "Mon nom de famille est aussi commun.",
+          "en": "My last name is ust as common."
+        },
+        {
+          "id": "v01-ep06-p15-b06",
+          "x": 40.99,
+          "y": 67.75,
+          "w": 14.47,
+          "h": 5.58,
+          "type": "speech",
+          "fr": "Appelez-moi enfantine...",
+          "en": "Call me childish..."
+        },
+        {
+          "id": "v01-ep06-p15-b07",
+          "x": 57.89,
+          "y": 84.94,
+          "w": 15.68,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Je détestais ça, et j'ai donc étudié comme un fou.",
+          "en": "I hated that, and so I studied like crazy."
+        },
+        {
+          "id": "v01-ep06-p15-b08",
+          "x": 7.75,
+          "y": 82.31,
+          "w": 18.52,
+          "h": 8.96,
+          "type": "speech",
+          "fr": "Mais j'ai été raccroché à l'idée d'être \"ordinaire\".",
+          "en": "But I got hung up on the idea of being \"ordinary\"."
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "pdfPage": 182,
+      "image": "assets/blackjack/v01_p170.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p16-b01",
+          "x": 83.03,
+          "y": 4.74,
+          "w": 13.91,
+          "h": 11.18,
+          "type": "speech",
+          "fr": "Y mon objectif de vie % était d'entrer dans l'école de médecine d'Eiroku. 4",
+          "en": "Y my life's % goal was to get into eiroku's medical school. 4"
+        },
+        {
+          "id": "v01-ep06-p16-b02",
+          "x": 52.49,
+          "y": 9.18,
+          "w": 15.47,
+          "h": 9.66,
+          "type": "speech",
+          "fr": "Je n'ai jamais beaucoup réfléchi à ce qu'était ou ce qu'était un médecin...",
+          "en": "I never gave much thought to what a doctor was or did..."
+        },
+        {
+          "id": "v01-ep06-p16-b03",
+          "x": 31.12,
+          "y": 6.96,
+          "w": 18.31,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "Une fois entré, j'ai trouvé que j'étais entouré d'enfants des meilleures familles.",
+          "en": "Once I got in, I found I wag surrounded by kids from the best families."
+        },
+        {
+          "id": "v01-ep06-p16-b04",
+          "x": 10.73,
+          "y": 22.69,
+          "w": 18.17,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "J'ai commencé à obtenir complexe d'infériorité aréale sur la façon ordinaire [était.",
+          "en": "I started to get areal inferiority complex about how ordinary [was."
+        },
+        {
+          "id": "v01-ep06-p16-b05",
+          "x": 77.92,
+          "y": 37.2,
+          "w": 16.75,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Mes parents ont emprunté des centaines de milliers de dollars.",
+          "en": "Still... My parents borrowed hundreds of thousands of dollars"
+        },
+        {
+          "id": "v01-ep06-p16-b06",
+          "x": 32.61,
+          "y": 35.59,
+          "w": 8.93,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "oF se f",
+          "en": "oF se f"
+        },
+        {
+          "id": "v01-ep06-p16-b07",
+          "x": 41.98,
+          "y": 53.18,
+          "w": 13.41,
+          "h": 6.64,
+          "type": "speech",
+          "fr": "Pour que je puisse être médecin.",
+          "en": "So I could be a doctor."
+        },
+        {
+          "id": "v01-ep06-p16-b08",
+          "x": 79.84,
+          "y": 69.31,
+          "w": 11.56,
+          "h": 3.92,
+          "type": "speech",
+          "fr": "Et je...",
+          "en": "And i..."
+        },
+        {
+          "id": "v01-ep06-p16-b09",
+          "x": 11.44,
+          "y": 69.26,
+          "w": 20.58,
+          "h": 11.33,
+          "type": "speech",
+          "fr": "Ça va être génial !",
+          "en": "Ill be a great one!"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "pdfPage": 183,
+      "image": "assets/blackjack/v01_p171.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p17-b01",
+          "x": 71.74,
+          "y": 37.46,
+          "w": 8.72,
+          "h": 5.08,
+          "type": "speech",
+          "fr": "Hé, docteur ?",
+          "en": "Hey, doc?"
+        },
+        {
+          "id": "v01-ep06-p17-b02",
+          "x": 77.07,
+          "y": 71.13,
+          "w": 11.78,
+          "h": 4.32,
+          "type": "speech",
+          "fr": "C'est...",
+          "en": "T, uh..."
+        },
+        {
+          "id": "v01-ep06-p17-b03",
+          "x": 12.72,
+          "y": 70.27,
+          "w": 16.18,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "Je ne sais pas vraiment pourquoi je suis là.",
+          "en": "I don't really know why I'm here."
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "pdfPage": 184,
+      "image": "assets/blackjack/v01_p172.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p18-b01",
+          "x": 42.05,
+          "y": 5.5,
+          "w": 20.3,
+          "h": 14.35,
+          "type": "narration",
+          "fr": "7 Mlertt n épaule a commencé à faire du mal il y a 6 mois. Ils sont allés à une clinique et ils ont dit qu'ils avaient tiré un muscle.",
+          "en": "7 Mlertt n shoulder started hurting 'bout 6 months back. Went to a clinic and they said t pulled a muscle."
+        },
+        {
+          "id": "v01-ep06-p18-b02",
+          "x": 11.09,
+          "y": 27.12,
+          "w": 19.59,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Mais quand ça fait encore mal après 4 mois, je suis allé dans un endroit un peu plus grand.",
+          "en": "But when it still hurt after 4 few months, I went to someplace a little bigger."
+        },
+        {
+          "id": "v01-ep06-p18-b03",
+          "x": 75.01,
+          "y": 46.18,
+          "w": 18.31,
+          "h": 8.05,
+          "type": "speech",
+          "fr": "Ils ont fait des tests, je n'ai pas été mieux.",
+          "en": "They just did some tests. I didn't get any better."
+        },
+        {
+          "id": "v01-ep06-p18-b04",
+          "x": 10.38,
+          "y": 49.45,
+          "w": 20.65,
+          "h": 11.38,
+          "type": "speech",
+          "fr": "Les médecins m'ont dit que les tests prenaient du temps, alors je me suis dit que je devais être patient...",
+          "en": "The doctors told me the tests take time, so I figured t just had to be patient..."
+        },
+        {
+          "id": "v01-ep06-p18-b05",
+          "x": 79.2,
+          "y": 64.62,
+          "w": 16.18,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Et je me suis effondré au milieu de ma boutique.",
+          "en": "And I was ti collapsed right in the middle of my shop. I"
+        },
+        {
+          "id": "v01-ep06-p18-b06",
+          "x": 43.05,
+          "y": 67.5,
+          "w": 15.11,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "L'ambulance m'a emmené à mon hôpital habituel.",
+          "en": "'The ambulance took me to my usual hospital.,"
+        },
+        {
+          "id": "v01-ep06-p18-b07",
+          "x": 81.83,
+          "y": 80.8,
+          "w": 7.94,
+          "h": 3.41,
+          "type": "speech",
+          "fr": "Uminay",
+          "en": "Uminay"
+        },
+        {
+          "id": "v01-ep06-p18-b08",
+          "x": 12.01,
+          "y": 81.91,
+          "w": 18.17,
+          "h": 9.71,
+          "type": "speech",
+          "fr": "Ils ont dit que j'étais trop pour qu'ils m'envoient ici.",
+          "en": "They said I was too much for them to handle and sent me here."
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "pdfPage": 185,
+      "image": "assets/blackjack/v01_p173.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p19-b01",
+          "x": 72.38,
+          "y": 6.56,
+          "w": 14.97,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "Mais je vis à Shinano-Machi, tu vois.",
+          "en": "But I live out in shinano- 'machi, see."
+        },
+        {
+          "id": "v01-ep06-p19-b02",
+          "x": 26.07,
+          "y": 9.08,
+          "w": 17.74,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Pourquoi m'amener jusqu'ici ?",
+          "en": "So why bring me all the way out here?"
+        },
+        {
+          "id": "v01-ep06-p19-b03",
+          "x": 46.03,
+          "y": 23.95,
+          "w": 16.82,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "Je n'ai pas besoin de sortir si loin, il y a un hôpital universitaire en route.",
+          "en": "I don't need to come out this far. There's a university hospital on the way."
+        },
+        {
+          "id": "v01-ep06-p19-b04",
+          "x": 77.71,
+          "y": 43.1,
+          "w": 11.63,
+          "h": 3.31,
+          "type": "speech",
+          "fr": "La chose est...",
+          "en": "Thing is..."
+        },
+        {
+          "id": "v01-ep06-p19-b05",
+          "x": 43.97,
+          "y": 41.39,
+          "w": 13.98,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "L'hôpital général Toyoku est affilié à l'université Eiroku,",
+          "en": "Toyoku general hospital is affiliated with Eiroku university,"
+        },
+        {
+          "id": "v01-ep06-p19-b06",
+          "x": 33.39,
+          "y": 53.03,
+          "w": 17.46,
+          "h": 11.43,
+          "type": "speech",
+          "fr": "Et comme notre médecin est venu d'ici, ça aurait été plus facile de vous y faire entrer.",
+          "en": "And since our doctor came from here, it would have been easier to get you in."
+        },
+        {
+          "id": "v01-ep06-p19-b07",
+          "x": 75.08,
+          "y": 67.75,
+          "w": 13.55,
+          "h": 10.12,
+          "type": "speech",
+          "fr": "Donc c'est juste pour l'amour de la vache ?",
+          "en": "So it's just for cowenience's sake?"
+        },
+        {
+          "id": "v01-ep06-p19-b08",
+          "x": 42.48,
+          "y": 69.31,
+          "w": 11.42,
+          "h": 5.38,
+          "type": "speech",
+          "fr": "Ecoutez, docteur...",
+          "en": "Listen, doc..."
+        },
+        {
+          "id": "v01-ep06-p19-b09",
+          "x": 5.33,
+          "y": 71.08,
+          "w": 17.17,
+          "h": 6.94,
+          "type": "speech",
+          "fr": "Ma vie est entre tes mains, non ?",
+          "en": "My life is in your hands, right?"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "pdfPage": 186,
+      "image": "assets/blackjack/v01_p174.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep06-p20-b01",
+          "x": 69.04,
+          "y": 9.78,
+          "w": 17.6,
+          "h": 12.13,
+          "type": "speech",
+          "fr": "Mais pourquoi devrais-je te faire confiance ?",
+          "en": "But why should I trust you, I"
+        },
+        {
+          "id": "v01-ep06-p20-b02",
+          "x": 12.79,
+          "y": 30.1,
+          "w": 22.71,
+          "h": 10.92,
+          "type": "speech",
+          "fr": "Pour la seconde ?",
+          "en": "For second?"
+        }
+      ]
+    }
+  ]
+}

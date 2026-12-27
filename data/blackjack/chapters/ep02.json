@@ -1,0 +1,1702 @@
+{
+  "id": "ep02",
+  "volume": 1,
+  "number": 2,
+  "title": "Give My Regards to Black Jack",
+  "frenchTitle": "Bonjour Black Jack",
+  "titleFr": "Anguilles et mains de Dieu",
+  "titleEn": "Eels and Godhands",
+  "chapterTitle": "Épisode 02 — Anguilles et mains de Dieu",
+  "chapterTitleEn": "Episode 02 — Eels and Godhands",
+  "attribution": "Give My Regards to Black Jack / SHUHO SATO",
+  "pageCount": 24,
+  "bubbleCount": 147,
+  "pages": [
+    {
+      "index": 1,
+      "pdfPage": 61,
+      "image": "assets/blackjack/v01_p057.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p01-b01",
+          "x": 24.87,
+          "y": 7.97,
+          "w": 54.1,
+          "h": 7.35,
+          "type": "speech",
+          "fr": "Qu'est-ce que ça veut dire d'être médecin... ?",
+          "en": "What does it mean to be a doctor...?"
+        },
+        {
+          "id": "v01-ep02-p01-b02",
+          "x": 76.92,
+          "y": 42.6,
+          "w": 10.43,
+          "h": 12.03,
+          "type": "speech",
+          "fr": "C'était une semaine depuis ce mois..",
+          "en": "Its been a week since that mght.."
+        },
+        {
+          "id": "v01-ep02-p01-b03",
+          "x": 14.14,
+          "y": 46.33,
+          "w": 12.34,
+          "h": 10.12,
+          "type": "speech",
+          "fr": "Et je n'ai toujours pas de réponse...",
+          "en": "And I still don't have an answer..."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "pdfPage": 62,
+      "image": "assets/blackjack/v01_p058.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p02-b01",
+          "x": 14.14,
+          "y": 2.38,
+          "w": 45.79,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "yoeanaciesciac: port d'aide CRE pour l'imer gunmetal",
+          "en": "yoeanaciiesciac: imer gunmetal CRE aid Port"
+        },
+        {
+          "id": "v01-ep02-p02-b02",
+          "x": 70.75,
+          "y": 25.21,
+          "w": 21.15,
+          "h": 8.76,
+          "type": "speech",
+          "fr": "Je ne suis pas à la maison.",
+          "en": "I'm not home right now."
+        },
+        {
+          "id": "v01-ep02-p02-b03",
+          "x": 16.06,
+          "y": 73.65,
+          "w": 18.03,
+          "h": 12.79,
+          "type": "speech",
+          "fr": "Veuillez laisser un message après le bip",
+          "en": "Please leave a message after the beep"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "pdfPage": 63,
+      "image": "assets/blackjack/v01_p059.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p03-b01",
+          "x": 72.45,
+          "y": 8.02,
+          "w": 14.33,
+          "h": 7.75,
+          "type": "speech",
+          "fr": "C'est Ushida de l'hôpital Seido.",
+          "en": "'Uh... This is Ushida from seido hospital."
+        },
+        {
+          "id": "v01-ep02-p03-b02",
+          "x": 11.16,
+          "y": 12.66,
+          "w": 19.52,
+          "h": 12.49,
+          "type": "speech",
+          "fr": "Le réalisateur disait qu'il aimerait que vous soyez de nouveau en équipe si vous êtes prêts pour",
+          "en": "The director was saying that he'd like to have you back on shift if you're up for"
+        },
+        {
+          "id": "v01-ep02-p03-b03",
+          "x": 76.0,
+          "y": 27.93,
+          "w": 13.41,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "Quand vous aurez ce message, appelez-moi.",
+          "en": "When you get this message, please give me a call."
+        },
+        {
+          "id": "v01-ep02-p03-b04",
+          "x": 52.35,
+          "y": 28.18,
+          "w": 13.41,
+          "h": 10.17,
+          "type": "speech",
+          "fr": "Et je rappellerai plus tard.",
+          "en": "And I'll I call back again later too."
+        },
+        {
+          "id": "v01-ep02-p03-b05",
+          "x": 62.51,
+          "y": 57.52,
+          "w": 24.77,
+          "h": 12.44,
+          "type": "narration",
+          "fr": "Ll a abandonné une semaine de dyng patient 402- quand t était le seul médecin en service.",
+          "en": "Ll abandoned a week dyng patient 402- when t was the only doctor on duty.."
+        },
+        {
+          "id": "v01-ep02-p03-b06",
+          "x": 14.85,
+          "y": 56.16,
+          "w": 15.47,
+          "h": 14.91,
+          "type": "speech",
+          "fr": "Si le réalisateur n'était pas venu, cet homme serait certainement mort...",
+          "en": "If the director hadmw't come, that man would have certainly died..."
+        },
+        {
+          "id": "v01-ep02-p03-b07",
+          "x": 72.88,
+          "y": 73.44,
+          "w": 16.6,
+          "h": 8.4,
+          "type": "speech",
+          "fr": "Si tu l'ignores, il va mourir.",
+          "en": "If you just ignore him, he's gonna, die"
+        },
+        {
+          "id": "v01-ep02-p03-b08",
+          "x": 54.41,
+          "y": 72.28,
+          "w": 16.75,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "Et s'il doit mourir, autant lui ouvrir l'abdomen.",
+          "en": "And if he's got to die, you might as well cut his abdomen open.. A"
+        },
+        {
+          "id": "v01-ep02-p03-b09",
+          "x": 13.57,
+          "y": 88.82,
+          "w": 15.04,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Depuis que je suis...",
+          "en": "Since that mght..."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "pdfPage": 64,
+      "image": "assets/blackjack/v01_p060.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p04-b01",
+          "x": 63.0,
+          "y": 13.21,
+          "w": 28.47,
+          "h": 26.5,
+          "type": "speech",
+          "fr": "C'est moi qui fais ça.",
+          "en": "Wana go I bae"
+        },
+        {
+          "id": "v01-ep02-p04-b02",
+          "x": 53.27,
+          "y": 42.24,
+          "w": 6.73,
+          "h": 6.89,
+          "type": "speech",
+          "fr": "Ht oO} N Ka",
+          "en": "Ht oO} N Ka"
+        },
+        {
+          "id": "v01-ep02-p04-b03",
+          "x": 57.25,
+          "y": 60.94,
+          "w": 19.66,
+          "h": 5.63,
+          "type": "speech",
+          "fr": "oom",
+          "en": "oom"
+        },
+        {
+          "id": "v01-ep02-p04-b04",
+          "x": 28.2,
+          "y": 58.98,
+          "w": 8.72,
+          "h": 3.72,
+          "type": "speech",
+          "fr": "Juillet.",
+          "en": "July."
+        },
+        {
+          "id": "v01-ep02-p04-b05",
+          "x": 12.22,
+          "y": 81.51,
+          "w": 16.96,
+          "h": 16.47,
+          "type": "narration",
+          "fr": "Indépendamment de mes émotions, Ive a continué à travailler à l'hôpital de l'Uversity.",
+          "en": "Regardless of my emotions, ive continued to work at the umversity hospital."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "pdfPage": 65,
+      "image": "assets/blackjack/v01_p061.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p05-b01",
+          "x": 75.72,
+          "y": 38.92,
+          "w": 13.27,
+          "h": 12.99,
+          "type": "speech",
+          "fr": "Comme aujourd'hui est le premier de juillet...",
+          "en": "{ Alright. Since today is the first of july... That means, a"
+        },
+        {
+          "id": "v01-ep02-p05-b02",
+          "x": 49.51,
+          "y": 43.15,
+          "w": 20.16,
+          "h": 18.38,
+          "type": "narration",
+          "fr": "Vous les stagiaires ont terminé votre formation de base de 3 j mois. Alors maintenant: tstme tostart. Votre formation de base.",
+          "en": "You interns have finished your 3 j month basic training. So now: tstme tostart. Your core training."
+        },
+        {
+          "id": "v01-ep02-p05-b03",
+          "x": 33.74,
+          "y": 38.92,
+          "w": 15.97,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "Sept d'entre vous seront internés ici à \"nourriture primaire\". Zl",
+          "en": "Seven of you will be interning here at \"primary ourgery.\" Zl"
+        },
+        {
+          "id": "v01-ep02-p05-b04",
+          "x": 74.87,
+          "y": 66.14,
+          "w": 14.26,
+          "h": 5.93,
+          "type": "speech",
+          "fr": "Kuniya dekune.",
+          "en": "Kuniya dekune."
+        },
+        {
+          "id": "v01-ep02-p05-b05",
+          "x": 11.09,
+          "y": 83.17,
+          "w": 12.13,
+          "h": 5.93,
+          "type": "speech",
+          "fr": "Eljiro saito.",
+          "en": "Eljiro saito."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "pdfPage": 66,
+      "image": "assets/blackjack/v01_p062.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p06-b01",
+          "x": 83.18,
+          "y": 7.82,
+          "w": 12.2,
+          "h": 4.88,
+          "type": "speech",
+          "fr": "Bonjour !",
+          "en": "Good morning!"
+        },
+        {
+          "id": "v01-ep02-p06-b02",
+          "x": 36.44,
+          "y": 5.2,
+          "w": 7.8,
+          "h": 12.34,
+          "type": "speech",
+          "fr": "Tt Ge",
+          "en": "tt Ge"
+        },
+        {
+          "id": "v01-ep02-p06-b03",
+          "x": 46.67,
+          "y": 27.68,
+          "w": 11.06,
+          "h": 8.45,
+          "type": "speech",
+          "fr": "C'est l'heure de tirer du sang !",
+          "en": "Its time to draw blood!"
+        },
+        {
+          "id": "v01-ep02-p06-b04",
+          "x": 74.23,
+          "y": 40.38,
+          "w": 14.76,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "Vous gagnez beaucoup d'argent, non ?",
+          "en": "Hey, doc. You guys make a lot o' money, right?"
+        },
+        {
+          "id": "v01-ep02-p06-b05",
+          "x": 11.66,
+          "y": 44.66,
+          "w": 15.4,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Que diriez-vous de rencontrer ma fille la prochaine fois ?",
+          "en": "How about meeting my daughter next time?"
+        },
+        {
+          "id": "v01-ep02-p06-b06",
+          "x": 73.16,
+          "y": 69.06,
+          "w": 14.26,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Pourquoi tout le monde pense-t-il que nous les médecins sommes riches ?",
+          "en": "Why does everyone think us doctors are rich?,"
+        },
+        {
+          "id": "v01-ep02-p06-b07",
+          "x": 58.96,
+          "y": 57.06,
+          "w": 16.46,
+          "h": 6.34,
+          "type": "speech",
+          "fr": "RR reek es yas EE Pak adel - chez ene Cad as",
+          "en": "RR reek es yas EE Pak adel - at ene Cad as"
+        },
+        {
+          "id": "v01-ep02-p06-b08",
+          "x": 61.51,
+          "y": 60.49,
+          "w": 4.96,
+          "h": 2.15,
+          "type": "speech",
+          "fr": "Ilnterta)",
+          "en": "ilnterta)"
+        },
+        {
+          "id": "v01-ep02-p06-b09",
+          "x": 40.63,
+          "y": 66.03,
+          "w": 12.56,
+          "h": 11.88,
+          "type": "speech",
+          "fr": "Je suis si pauvre,",
+          "en": "( T make a measly s59 a month! I'm so » poor,,"
+        },
+        {
+          "id": "v01-ep02-p06-b10",
+          "x": 34.38,
+          "y": 58.63,
+          "w": 4.25,
+          "h": 3.67,
+          "type": "speech",
+          "fr": "30) es",
+          "en": "30) es"
+        },
+        {
+          "id": "v01-ep02-p06-b11",
+          "x": 27.0,
+          "y": 65.83,
+          "w": 13.05,
+          "h": 15.11,
+          "type": "speech",
+          "fr": "Si je ne faisais pas mon service de nuit, je ne pourrais pas manger.",
+          "en": "That ifs I wasn't doing my night shift, I wouldn't be able to eatil"
+        },
+        {
+          "id": "v01-ep02-p06-b12",
+          "x": 12.01,
+          "y": 70.32,
+          "w": 14.33,
+          "h": 9.31,
+          "type": "speech",
+          "fr": "Arrête de me l'enlever, saito.",
+          "en": "Igetit Okay? Stop taking it out on me, saito."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "pdfPage": 67,
+      "image": "assets/blackjack/v01_p063.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p07-b01",
+          "x": 63.36,
+          "y": 1.97,
+          "w": 7.66,
+          "h": 10.82,
+          "type": "speech",
+          "fr": "Vex",
+          "en": "Vex s"
+        },
+        {
+          "id": "v01-ep02-p07-b02",
+          "x": 19.54,
+          "y": 2.88,
+          "w": 14.62,
+          "h": 14.91,
+          "type": "speech",
+          "fr": "Une fois que vous avez fini de vous préparer, allez à l'opération, chambre.",
+          "en": "Once youve finished getting ready, go to the operation,. Room."
+        },
+        {
+          "id": "v01-ep02-p07-b03",
+          "x": 39.28,
+          "y": 27.78,
+          "w": 7.37,
+          "h": 10.72,
+          "type": "speech",
+          "fr": "- - - Oui.",
+          "en": "rr -"
+        },
+        {
+          "id": "v01-ep02-p07-b04",
+          "x": 3.49,
+          "y": 27.93,
+          "w": 16.39,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "Commence l'explication quand tout le monde est",
+          "en": "Tll start the explanation when everyone's"
+        },
+        {
+          "id": "v01-ep02-p07-b05",
+          "x": 64.92,
+          "y": 41.24,
+          "w": 22.85,
+          "h": 18.28,
+          "type": "narration",
+          "fr": "Vous le savez peut-être déjà, mais les hôpitaux d'unversité ont trois objectifs spécifiques : l'éducation, la recherche et les soins médicaux.",
+          "en": "You may already know this, but unversity hospitals are umque in that they have 3 specific goals: education, research, and medical care"
+        },
+        {
+          "id": "v01-ep02-p07-b06",
+          "x": 13.22,
+          "y": 45.47,
+          "w": 18.66,
+          "h": 16.62,
+          "type": "narration",
+          "fr": "Normalement, le service médical attaché à une umversity... en d'autres termes, l'hôpital de l'umversity...",
+          "en": "Normally the medical department attached to a umversity-- in other words, the umversity hospital..."
+        },
+        {
+          "id": "v01-ep02-p07-b07",
+          "x": 69.47,
+          "y": 62.71,
+          "w": 17.24,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "1S n'y est pas uniquement destiné à fournir des soins médicaux.",
+          "en": "1S not there with only the purpose of providing medical care."
+        },
+        {
+          "id": "v01-ep02-p07-b08",
+          "x": 40.63,
+          "y": 64.02,
+          "w": 13.91,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Le patient d'aujourd'hui est un homme de 75 ans.",
+          "en": "Today's patient is a 75 year old male."
+        },
+        {
+          "id": "v01-ep02-p07-b09",
+          "x": 13.93,
+          "y": 79.9,
+          "w": 16.96,
+          "h": 18.18,
+          "type": "narration",
+          "fr": "Il a rompu les varices oesophagiennes dues à une cirrhose hépatique, compliquée par un coma hépatique,",
+          "en": "Hehas ruptured esophageal varices due to hepatic cirrhosis, further complicated by a hepatic - coma,"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "pdfPage": 68,
+      "image": "assets/blackjack/v01_p064.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p08-b01",
+          "x": 78.77,
+          "y": 70.92,
+          "w": 16.89,
+          "h": 13.95,
+          "type": "speech",
+          "fr": "Le département de l'hôpital où je suis s'appelle \"chirurgie primaire\".",
+          "en": "The department of the hospital where I am is called \"primary surgery.\""
+        },
+        {
+          "id": "v01-ep02-p08-b02",
+          "x": 60.16,
+          "y": 71.48,
+          "w": 16.18,
+          "h": 14.91,
+          "type": "narration",
+          "fr": "Il s'occupe mal des chirurgies sur l'oesophage, l'estomac, les intestins et le foie",
+          "en": "It mawly handles I surgeries on the esophagus, stomach, intestines, and liver"
+        },
+        {
+          "id": "v01-ep02-p08-b03",
+          "x": 40.99,
+          "y": 71.93,
+          "w": 16.68,
+          "h": 14.86,
+          "type": "narration",
+          "fr": "Il y a essentiellement 2 types de styles de résidence pour les stagiaires dans un hôpital d'Uversity.",
+          "en": "There are basically 2 kinds of residency styles for interns at a umversity hospital."
+        },
+        {
+          "id": "v01-ep02-p08-b04",
+          "x": 11.44,
+          "y": 80.4,
+          "w": 20.72,
+          "h": 19.6,
+          "type": "narration",
+          "fr": "Le premier est un style direct où un stagiaire se joint à un seul ministère et se concentre tout son temps sur ce ministère.",
+          "en": "The first is a straight forward style where an intern joins a single department and focuses all of their time on that department."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "pdfPage": 69,
+      "image": "assets/blackjack/v01_p065.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p09-b01",
+          "x": 67.69,
+          "y": 0.96,
+          "w": 20.08,
+          "h": 18.28,
+          "type": "narration",
+          "fr": "Le deuxième est un style fortement tournant où un stagiaire déménage de département en département pendant environ 2 ans.",
+          "en": "The second is a heavily rotating style where an intern moves from department to department for about 2 years."
+        },
+        {
+          "id": "v01-ep02-p09-b02",
+          "x": 33.25,
+          "y": 5.2,
+          "w": 16.39,
+          "h": 13.44,
+          "type": "speech",
+          "fr": "L'hôpital d'Eiroku unversity suit le style de rotation lourd",
+          "en": "Eiroku unversity's hospital follows the heavy rotation style"
+        },
+        {
+          "id": "v01-ep02-p09-b03",
+          "x": 5.9,
+          "y": 19.66,
+          "w": 17.31,
+          "h": 13.34,
+          "type": "speech",
+          "fr": "Nous passons de 2 à 3 mois dans chaque département, le plus possible.",
+          "en": "We spend 2 to 3 months at each department, learmng as much as we can."
+        },
+        {
+          "id": "v01-ep02-p09-b04",
+          "x": 74.94,
+          "y": 37.51,
+          "w": 11.85,
+          "h": 6.89,
+          "type": "speech",
+          "fr": "Et, après 2 ans...",
+          "en": "And, after 2 years..."
+        },
+        {
+          "id": "v01-ep02-p09-b05",
+          "x": 13.71,
+          "y": 47.64,
+          "w": 16.46,
+          "h": 13.39,
+          "type": "speech",
+          "fr": "Nous décidons dans quel département nous souhaitons continuer à travailler.",
+          "en": "We decide which department we would like to continue working in."
+        },
+        {
+          "id": "v01-ep02-p09-b06",
+          "x": 21.81,
+          "y": 64.42,
+          "w": 16.32,
+          "h": 11.38,
+          "type": "speech",
+          "fr": "Le professeur Kasukabe sera là dans quelques instants.",
+          "en": "'Professor kasukabe will be here in a few, moments."
+        },
+        {
+          "id": "v01-ep02-p09-b07",
+          "x": 3.98,
+          "y": 64.83,
+          "w": 16.39,
+          "h": 15.01,
+          "type": "speech",
+          "fr": "F ronson lui-même va opérer patient aujourd'hui a",
+          "en": "F ronson himself will be operating patient today a"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "pdfPage": 70,
+      "image": "assets/blackjack/v01_p066.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p10-b01",
+          "x": 14.99,
+          "y": 41.34,
+          "w": 5.53,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "ze mM a",
+          "en": "ze mM a"
+        },
+        {
+          "id": "v01-ep02-p10-b02",
+          "x": 67.76,
+          "y": 55.6,
+          "w": 19.3,
+          "h": 7.7,
+          "type": "speech",
+          "fr": "Professeur kasukabé \"mains-d'œuvre\"",
+          "en": "Professor kasukabe \"godhands\""
+        },
+        {
+          "id": "v01-ep02-p10-b03",
+          "x": 13.0,
+          "y": 76.06,
+          "w": 19.52,
+          "h": 18.38,
+          "type": "narration",
+          "fr": "Le médecin miracle d'Eiroku unversity qui a fait une erreur en 30 ans d'opération sur des patients.",
+          "en": "I Eiroku unversity's very own miracle doctor who's mever made a mistake in 30 years of operating on patients."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "pdfPage": 71,
+      "image": "assets/blackjack/v01_p067.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p11-b01",
+          "x": 73.66,
+          "y": 10.99,
+          "w": 12.49,
+          "h": 3.16,
+          "type": "speech",
+          "fr": "Des scalpels.",
+          "en": "Scalpel."
+        },
+        {
+          "id": "v01-ep02-p11-b02",
+          "x": 11.51,
+          "y": 48.14,
+          "w": 9.29,
+          "h": 3.52,
+          "type": "speech",
+          "fr": "Ficelle",
+          "en": "Twinkle"
+        },
+        {
+          "id": "v01-ep02-p11-b03",
+          "x": 76.71,
+          "y": 75.26,
+          "w": 4.74,
+          "h": 2.1,
+          "type": "speech",
+          "fr": "Maternité",
+          "en": "Maid"
+        },
+        {
+          "id": "v01-ep02-p11-b04",
+          "x": 58.67,
+          "y": 73.65,
+          "w": 6.02,
+          "h": 9.61,
+          "type": "speech",
+          "fr": "aa vA Zz 0 4",
+          "en": "aa vA Zz 0 4"
+        },
+        {
+          "id": "v01-ep02-p11-b05",
+          "x": 33.81,
+          "y": 78.08,
+          "w": 4.74,
+          "h": 5.48,
+          "type": "speech",
+          "fr": "Bumble",
+          "en": "Bumble"
+        },
+        {
+          "id": "v01-ep02-p11-b06",
+          "x": 11.44,
+          "y": 87.56,
+          "w": 5.31,
+          "h": 7.09,
+          "type": "speech",
+          "fr": "V. BH L",
+          "en": "Ve Bh L"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "pdfPage": 72,
+      "image": "assets/blackjack/v01_p068.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p12-b01",
+          "x": 70.18,
+          "y": 45.42,
+          "w": 9.08,
+          "h": 2.96,
+          "type": "speech",
+          "fr": "C'est pas vrai.",
+          "en": "Mmm"
+        },
+        {
+          "id": "v01-ep02-p12-b02",
+          "x": 34.31,
+          "y": 61.75,
+          "w": 13.98,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "C'est certainement différent de l'anguille, n'est-ce pas ?",
+          "en": "This certainly is different froman eel, isn't it?"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "pdfPage": 73,
+      "image": "assets/blackjack/v01_p069.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p13-b01",
+          "x": 71.39,
+          "y": 7.01,
+          "w": 16.18,
+          "h": 8.1,
+          "type": "speech",
+          "fr": "C'était une excellente incision, professeur !",
+          "en": "That was an excellent incision, professor!"
+        },
+        {
+          "id": "v01-ep02-p13-b02",
+          "x": 36.23,
+          "y": 15.23,
+          "w": 6.09,
+          "h": 3.36,
+          "type": "speech",
+          "fr": "- Oui.",
+          "en": "Mm."
+        },
+        {
+          "id": "v01-ep02-p13-b03",
+          "x": 19.11,
+          "y": 5.1,
+          "w": 13.12,
+          "h": 11.28,
+          "type": "speech",
+          "fr": "\"Alors, je vous laisse le reste.",
+          "en": "\"Well, then, I'll leave the rest up to \"you."
+        },
+        {
+          "id": "v01-ep02-p13-b04",
+          "x": 4.34,
+          "y": 29.85,
+          "w": 13.76,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Je reviendrai à mes recherches.",
+          "en": "I'll be returning to my research."
+        },
+        {
+          "id": "v01-ep02-p13-b05",
+          "x": 74.01,
+          "y": 67.04,
+          "w": 13.76,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Pour revenir à l'opération,",
+          "en": "Getting back to the operation,"
+        },
+        {
+          "id": "v01-ep02-p13-b06",
+          "x": 42.76,
+          "y": 67.24,
+          "w": 9.57,
+          "h": 6.74,
+          "type": "speech",
+          "fr": "Qu'est-ce que...",
+          "en": "What the hell..."
+        },
+        {
+          "id": "v01-ep02-p13-b07",
+          "x": 25.43,
+          "y": 56.36,
+          "w": 13.55,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Clamer",
+          "en": "Slam"
+        },
+        {
+          "id": "v01-ep02-p13-b08",
+          "x": 54.91,
+          "y": 82.06,
+          "w": 14.47,
+          "h": 13.29,
+          "type": "speech",
+          "fr": "4 Retournez à la table de peeatw o g n.",
+          "en": "4 Hy you back there. Return to peeatw o g n table."
+        },
+        {
+          "id": "v01-ep02-p13-b09",
+          "x": 12.15,
+          "y": 89.42,
+          "w": 11.06,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "C'est arrivé ?",
+          "en": "Just happened?"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "pdfPage": 74,
+      "image": "assets/blackjack/v01_p070.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p14-b01",
+          "x": 53.77,
+          "y": 72.64,
+          "w": 8.37,
+          "h": 6.94,
+          "type": "speech",
+          "fr": "Ce docteur...",
+          "en": "This doctor..."
+        },
+        {
+          "id": "v01-ep02-p14-b02",
+          "x": 35.59,
+          "y": 70.42,
+          "w": 18.74,
+          "h": 11.78,
+          "type": "speech",
+          "fr": "Il n'est pas très rapide, mais il fait son travail soigneusement et soigneusement.",
+          "en": "He's not very fast, but he sure does his job carefully and thoroughly."
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "pdfPage": 75,
+      "image": "assets/blackjack/v01_p071.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p15-b01",
+          "x": 69.82,
+          "y": 7.52,
+          "w": 16.6,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Si jamais je ne tombe malade, je ne viendrai jamais à un hôpital universitaire...",
+          "en": "' If tever get sick, I'm never coming to a university hospital...,"
+        },
+        {
+          "id": "v01-ep02-p15-b02",
+          "x": 4.34,
+          "y": 15.53,
+          "w": 4.89,
+          "h": 6.39,
+          "type": "speech",
+          "fr": "C'est ce qu'il a dit.",
+          "en": "Cc ye p."
+        },
+        {
+          "id": "v01-ep02-p15-b03",
+          "x": 30.33,
+          "y": 30.05,
+          "w": 10.64,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "Mets le fric nu sur la table...",
+          "en": "Put on the table buck naked..."
+        },
+        {
+          "id": "v01-ep02-p15-b04",
+          "x": 1.5,
+          "y": 35.94,
+          "w": 17.31,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "( Cela veut dire que ma bite est regardée par des stagiaires comme nous, hein?,",
+          "en": "( That means having my dick stared at by interns ike us, huh?,"
+        },
+        {
+          "id": "v01-ep02-p15-b05",
+          "x": 78.56,
+          "y": 51.06,
+          "w": 9.22,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Bonjour, Saito.",
+          "en": "Hey, saito."
+        },
+        {
+          "id": "v01-ep02-p15-b06",
+          "x": 78.7,
+          "y": 68.2,
+          "w": 10.28,
+          "h": 3.77,
+          "type": "speech",
+          "fr": "Je ne peux pas...",
+          "en": "Can't..."
+        },
+        {
+          "id": "v01-ep02-p15-b07",
+          "x": 39.21,
+          "y": 72.39,
+          "w": 12.56,
+          "h": 3.11,
+          "type": "speech",
+          "fr": "Travail dans le temps.",
+          "en": "Time job."
+        },
+        {
+          "id": "v01-ep02-p15-b08",
+          "x": 39.21,
+          "y": 65.68,
+          "w": 12.41,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "Alors faites quelques autres",
+          "en": "Then do some more of"
+        },
+        {
+          "id": "v01-ep02-p15-b09",
+          "x": 25.65,
+          "y": 69.16,
+          "w": 12.91,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "Vous gagnez 9700 $ en une seule nuit, non ?",
+          "en": "You make $9700 in a single night, right?"
+        },
+        {
+          "id": "v01-ep02-p15-b10",
+          "x": 52.56,
+          "y": 84.08,
+          "w": 13.12,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "Je n'ai ni le temps ni l'argent.",
+          "en": "'T don't have the time or the money."
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "pdfPage": 76,
+      "image": "assets/blackjack/v01_p072.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p16-b01",
+          "x": 80.83,
+          "y": 8.93,
+          "w": 11.06,
+          "h": 6.09,
+          "type": "speech",
+          "fr": "Je ne peux pas...",
+          "en": "I can't..."
+        },
+        {
+          "id": "v01-ep02-p16-b02",
+          "x": 83.1,
+          "y": 40.23,
+          "w": 11.21,
+          "h": 4.93,
+          "type": "speech",
+          "fr": "Bonjour, Dekune.",
+          "en": "Hey, dekune."
+        },
+        {
+          "id": "v01-ep02-p16-b03",
+          "x": 31.83,
+          "y": 35.84,
+          "w": 19.59,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "Tve a entendu des rumeurs selon lesquelles les opérations du prof ne sont que des incisions épidermiques.",
+          "en": "Tve heard rumors that the prof's operations are always just epidermal incisions."
+        },
+        {
+          "id": "v01-ep02-p16-b04",
+          "x": 10.94,
+          "y": 36.8,
+          "w": 17.1,
+          "h": 11.43,
+          "type": "speech",
+          "fr": "Apparemment, il ne fait normalement que des expériences dans la dissection de l'anguille...",
+          "en": "Supposedly he normally does nothin' but experiments in eel dissection..."
+        },
+        {
+          "id": "v01-ep02-p16-b05",
+          "x": 50.93,
+          "y": 50.61,
+          "w": 15.54,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "Quel était l'intérêt de ce professeur qui opérait là-bas ?",
+          "en": "What was the point of that professor operating back there..?"
+        },
+        {
+          "id": "v01-ep02-p16-b06",
+          "x": 80.05,
+          "y": 67.09,
+          "w": 16.04,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Mais il n'a jamais fait d'erreur en 30 ans d'exploitation, non ?",
+          "en": "But he's never made a mistake in 30 years of operating, right.? I"
+        },
+        {
+          "id": "v01-ep02-p16-b07",
+          "x": 52.71,
+          "y": 65.63,
+          "w": 15.33,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "30 ans d'incisions épidermiques...",
+          "en": "30 Years of nothing but epidermal incisions..."
+        },
+        {
+          "id": "v01-ep02-p16-b08",
+          "x": 34.74,
+          "y": 84.58,
+          "w": 16.11,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "Supposons qu'il ne fasse pas d'erreurs, n'est-ce pas ?",
+          "en": "' Suppose ° he wouldn't make mistakes, now would he?"
+        },
+        {
+          "id": "v01-ep02-p16-b09",
+          "x": 37.79,
+          "y": 79.49,
+          "w": 5.1,
+          "h": 2.1,
+          "type": "speech",
+          "fr": "Voir RETCER",
+          "en": "see RETCER"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "pdfPage": 77,
+      "image": "assets/blackjack/v01_p073.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p17-b01",
+          "x": 68.76,
+          "y": 9.78,
+          "w": 17.53,
+          "h": 10.77,
+          "type": "speech",
+          "fr": "Le fait qu'il soit professeur,",
+          "en": "The fact that he's a professor,"
+        },
+        {
+          "id": "v01-ep02-p17-b02",
+          "x": 6.97,
+          "y": 21.73,
+          "w": 21.08,
+          "h": 15.06,
+          "type": "speech",
+          "fr": "Cela ne veut pas nécessairement dire qu'il est un médecin qualifié.",
+          "en": "Does not necessarily mean that he's a skilled physician."
+        },
+        {
+          "id": "v01-ep02-p17-b03",
+          "x": 46.53,
+          "y": 43.76,
+          "w": 16.75,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Écrire une thèse expérimentale pour obtenir son doctorat...",
+          "en": "Writing an experimental thesis to get his doctorate..."
+        },
+        {
+          "id": "v01-ep02-p17-b04",
+          "x": 2.64,
+          "y": 50.26,
+          "w": 21.93,
+          "h": 16.22,
+          "type": "narration",
+          "fr": "Puis faire - / rien que de la recherche après cela... Il continue à épuiser les documents de recherche et éventuellement. Devient un y. Professeur,",
+          "en": "Then doing - / nothing but research after that... He keeps churning out research papers and eventually. Becomes a y. Professor,"
+        },
+        {
+          "id": "v01-ep02-p17-b05",
+          "x": 73.52,
+          "y": 67.4,
+          "w": 14.9,
+          "h": 14.86,
+          "type": "narration",
+          "fr": "Un médecin qualifié faisant les rondes à l'hôpital pour les patients, saké...4",
+          "en": "A skilled doctor doing the rounds at a hospital for the patients' b, sakes...4"
+        },
+        {
+          "id": "v01-ep02-p17-b06",
+          "x": 36.58,
+          "y": 72.03,
+          "w": 18.02,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Je ne pourrais jamais devenir professeur.",
+          "en": "Could never become a professor."
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "pdfPage": 78,
+      "image": "assets/blackjack/v01_p074.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p18-b01",
+          "x": 86.87,
+          "y": 8.22,
+          "w": 8.01,
+          "h": 3.41,
+          "type": "speech",
+          "fr": "Mais...",
+          "en": "But..."
+        },
+        {
+          "id": "v01-ep02-p18-b02",
+          "x": 42.55,
+          "y": 5.9,
+          "w": 13.12,
+          "h": 8.56,
+          "type": "speech",
+          "fr": "C'est un prof.",
+          "en": "I mean, he's a \"profes-. S0r\""
+        },
+        {
+          "id": "v01-ep02-p18-b03",
+          "x": 56.54,
+          "y": 21.93,
+          "w": 15.97,
+          "h": 13.34,
+          "type": "speech",
+          "fr": "S'il n'est pas confiant dans sa capacité d'opérer, alors pourquoi fait-il ça ?",
+          "en": "If he's not' confident in his ability to operate, then why does he doit? I"
+        },
+        {
+          "id": "v01-ep02-p18-b04",
+          "x": 29.27,
+          "y": 25.06,
+          "w": 12.84,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Il doit y avoir une raison pour ça.",
+          "en": "There's gotta be a reason for this."
+        },
+        {
+          "id": "v01-ep02-p18-b05",
+          "x": 48.3,
+          "y": 42.09,
+          "w": 12.2,
+          "h": 9.31,
+          "type": "speech",
+          "fr": "Dans ce cas, son argent.",
+          "en": "In this case, its money."
+        },
+        {
+          "id": "v01-ep02-p18-b06",
+          "x": 56.54,
+          "y": 60.84,
+          "w": 16.25,
+          "h": 16.42,
+          "type": "narration",
+          "fr": "Le professeur a reçu environ 10 mille dollars de la famille des patients sx.",
+          "en": "The professor received about 10 thousand dollars from the patients sx family."
+        },
+        {
+          "id": "v01-ep02-p18-b07",
+          "x": 37.08,
+          "y": 61.75,
+          "w": 17.74,
+          "h": 19.8,
+          "type": "narration",
+          "fr": "Du point de vue de la famille, ils se sentent en sécurité en demandant au légendaire professeur d'université Eiroku de faire l'opération. J",
+          "en": "From the family's perspective, they feel safe asking the legendary Eiroku university professor to do the operation. J"
+        },
+        {
+          "id": "v01-ep02-p18-b08",
+          "x": 29.41,
+          "y": 63.21,
+          "w": 7.23,
+          "h": 3.67,
+          "type": "speech",
+          "fr": "Ah...",
+          "en": "Ah..."
+        },
+        {
+          "id": "v01-ep02-p18-b09",
+          "x": 11.8,
+          "y": 82.57,
+          "w": 13.34,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "F/ vous étiez le médecin de retour dans le \"ou\"...",
+          "en": "F/ you were the doctor back in the \"or\"..."
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "pdfPage": 79,
+      "image": "assets/blackjack/v01_p075.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p19-b01",
+          "x": 70.46,
+          "y": 8.68,
+          "w": 16.46,
+          "h": 11.93,
+          "type": "speech",
+          "fr": "Takahisa Shiratori de la chirurgie primaire.",
+          "en": "Takahisa Shiratori from primary surgery."
+        },
+        {
+          "id": "v01-ep02-p19-b02",
+          "x": 11.87,
+          "y": 28.59,
+          "w": 20.51,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "Je suis le médecin surveillant pour vous deux.",
+          "en": "I'm the supervising doctor for both of you."
+        },
+        {
+          "id": "v01-ep02-p19-b03",
+          "x": 73.94,
+          "y": 65.43,
+          "w": 15.54,
+          "h": 8.1,
+          "type": "speech",
+          "fr": "Quand tu auras fini de manger, viens avec moi.",
+          "en": "When you're done eating, come with me."
+        },
+        {
+          "id": "v01-ep02-p19-b04",
+          "x": 59.67,
+          "y": 83.83,
+          "w": 15.04,
+          "h": 11.43,
+          "type": "speech",
+          "fr": "J'ai du travail pour vous.",
+          "en": "Ive got some work for you guys to do this afterxx noon."
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "pdfPage": 80,
+      "image": "assets/blackjack/v01_p076.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p20-b01",
+          "x": 80.76,
+          "y": 50.01,
+          "w": 7.8,
+          "h": 5.13,
+          "type": "speech",
+          "fr": "C'est...",
+          "en": "This is..."
+        },
+        {
+          "id": "v01-ep02-p20-b02",
+          "x": 58.67,
+          "y": 48.44,
+          "w": 13.62,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Le vieux sur qui on opérait, n'est-ce pas ?",
+          "en": "The old man we were operating on, right?"
+        },
+        {
+          "id": "v01-ep02-p20-b03",
+          "x": 44.11,
+          "y": 49.45,
+          "w": 15.68,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Son état est stable maintenant.",
+          "en": "His condition's stable 4 now."
+        },
+        {
+          "id": "v01-ep02-p20-b04",
+          "x": 11.02,
+          "y": 48.34,
+          "w": 19.09,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "L'opération a été un succès, mais la chance qu'il retrouve conscience est assez faible.",
+          "en": "The operation was a success, but the chance of him regaining consciousness is. Pretty low."
+        },
+        {
+          "id": "v01-ep02-p20-b05",
+          "x": 70.46,
+          "y": 76.42,
+          "w": 16.53,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "'Insuffisance hépatique grave avec 4 comatoses.",
+          "en": "' Serious ° liver failure compounded with 4 comatose state."
+        },
+        {
+          "id": "v01-ep02-p20-b06",
+          "x": 11.8,
+          "y": 79.79,
+          "w": 20.3,
+          "h": 16.47,
+          "type": "narration",
+          "fr": "Et en plus de cela, il a une défaillance de location en raison d'une hémorragie massive causée par sa rupture, ésophage / varices.",
+          "en": "And on top of that, he has rental failure due to massive hemorrhaging caused by his ruptured, esophageal / varices."
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "pdfPage": 81,
+      "image": "assets/blackjack/v01_p077.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p21-b01",
+          "x": 78.7,
+          "y": 7.87,
+          "w": 9.43,
+          "h": 4.93,
+          "type": "speech",
+          "fr": "Dr Saito.",
+          "en": "Dr. Saito."
+        },
+        {
+          "id": "v01-ep02-p21-b02",
+          "x": 30.69,
+          "y": 4.39,
+          "w": 19.59,
+          "h": 16.37,
+          "type": "narration",
+          "fr": "Utilisez le 'diurétique lasix ° pour sécuriser le débit d'urine du patient et ensuite écrire un enregistrement i. de son / opération.",
+          "en": "Use the 'diuretic lasix ° to secure the patient's urine output and then write up a record i. Of his / operation."
+        },
+        {
+          "id": "v01-ep02-p21-b03",
+          "x": 50.43,
+          "y": 22.74,
+          "w": 14.69,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "Je vais vous demander de prendre soin de ce patient.",
+          "en": "I'm going to ask you to take care of this patient."
+        },
+        {
+          "id": "v01-ep02-p21-b04",
+          "x": 4.34,
+          "y": 21.38,
+          "w": 14.83,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Pour le moment, c'est tout ce que je veux de toi.",
+          "en": "' For the moment that's all I want you. Todo. I}"
+        },
+        {
+          "id": "v01-ep02-p21-b05",
+          "x": 79.2,
+          "y": 38.67,
+          "w": 10.71,
+          "h": 4.88,
+          "type": "speech",
+          "fr": "Dr Dekune",
+          "en": "Dr. Dekune"
+        },
+        {
+          "id": "v01-ep02-p21-b06",
+          "x": 49.72,
+          "y": 38.82,
+          "w": 8.37,
+          "h": 3.41,
+          "type": "speech",
+          "fr": "Quoi ?",
+          "en": "Huh?"
+        },
+        {
+          "id": "v01-ep02-p21-b07",
+          "x": 29.13,
+          "y": 36.45,
+          "w": 13.12,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Il ne va pas travailler avec moi..?,",
+          "en": "He's not going to be working with me..?,"
+        },
+        {
+          "id": "v01-ep02-p21-b08",
+          "x": 59.03,
+          "y": 53.28,
+          "w": 12.41,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "J'ai un autre patient pour toi.",
+          "en": "I have another patient for you."
+        },
+        {
+          "id": "v01-ep02-p21-b09",
+          "x": 74.3,
+          "y": 66.99,
+          "w": 15.18,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "Qu'est-ce que tu racontes ?",
+          "en": "What the hell are you talking about?"
+        },
+        {
+          "id": "v01-ep02-p21-b10",
+          "x": 13.5,
+          "y": 78.08,
+          "w": 17.31,
+          "h": 14.86,
+          "type": "narration",
+          "fr": "C'est normal qu'un stagiaire de n'importe quel hôpital fasse ce genre de travail par lui-même.",
+          "en": "It's common' sense that an intern at any hospital would do this kind of work by n himself. A"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "pdfPage": 82,
+      "image": "assets/blackjack/v01_p078.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p22-b01",
+          "x": 65.99,
+          "y": 7.21,
+          "w": 21.15,
+          "h": 15.86,
+          "type": "speech",
+          "fr": "(Le docteur en charge de ce patient...",
+          "en": "(The doctor in charge of this patient..."
+        },
+        {
+          "id": "v01-ep02-p22-b02",
+          "x": 10.87,
+          "y": 29.24,
+          "w": 20.3,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "C'est toi !",
+          "en": "Is you!"
+        },
+        {
+          "id": "v01-ep02-p22-b03",
+          "x": 83.96,
+          "y": 68.81,
+          "w": 10.21,
+          "h": 3.67,
+          "type": "speech",
+          "fr": "Aujourd'hui,",
+          "en": "Today,"
+        },
+        {
+          "id": "v01-ep02-p22-b04",
+          "x": 23.59,
+          "y": 66.14,
+          "w": 16.25,
+          "h": 8.4,
+          "type": "speech",
+          "fr": "Ma tâche est de protéger la vie de cette vieille maman...",
+          "en": "My task is to protect this old mam's life..."
+        },
+        {
+          "id": "v01-ep02-p22-b05",
+          "x": 43.62,
+          "y": 80.45,
+          "w": 17.1,
+          "h": 13.5,
+          "type": "speech",
+          "fr": "C'est le premier jour où l'on a confié la responsabilité d'un patient hospitalisé.",
+          "en": "Is the first day ive ever been put in charge of a hospitalized patient."
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "pdfPage": 83,
+      "image": "assets/blackjack/v01_p079.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p23-b01",
+          "x": 72.66,
+          "y": 7.87,
+          "w": 13.48,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Tosho Kaneko, 75 ans...",
+          "en": "Tosho Kaneko, 75 years old.."
+        },
+        {
+          "id": "v01-ep02-p23-b02",
+          "x": 13.64,
+          "y": 20.82,
+          "w": 18.95,
+          "h": 13.39,
+          "type": "speech",
+          "fr": "Hier, il s'est effondré chez lui et a été amené inconscient 70 l'hôpital.",
+          "en": "Yesterday he collapsed at his home and was brought unconscious 70 the hospital."
+        },
+        {
+          "id": "v01-ep02-p23-b03",
+          "x": 75.08,
+          "y": 38.16,
+          "w": 11.14,
+          "h": 8.61,
+          "type": "speech",
+          "fr": "Je tiens la vie de cet homme...",
+          "en": "I hold this man's life..."
+        },
+        {
+          "id": "v01-ep02-p23-b04",
+          "x": 15.14,
+          "y": 43.2,
+          "w": 10.85,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Dans mes mains...",
+          "en": "In my hands..."
+        },
+        {
+          "id": "v01-ep02-p23-b05",
+          "x": 75.15,
+          "y": 56.31,
+          "w": 12.63,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Vous êtes médecin...",
+          "en": "You're a doctor..."
+        },
+        {
+          "id": "v01-ep02-p23-b06",
+          "x": 10.87,
+          "y": 54.19,
+          "w": 19.45,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Que vous soyez nouveau ou inexpérimenté, pour le patient, vous êtes toujours médecin.",
+          "en": "Whether you're new or inexperienced, to the patient, you're still a doctor. I"
+        },
+        {
+          "id": "v01-ep02-p23-b07",
+          "x": 75.15,
+          "y": 75.21,
+          "w": 10.85,
+          "h": 6.89,
+          "type": "speech",
+          "fr": "C'est un test...",
+          "en": "This is test..."
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "pdfPage": 84,
+      "image": "assets/blackjack/v01_p080.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep02-p24-b01",
+          "x": 28.2,
+          "y": 9.38,
+          "w": 42.67,
+          "h": 4.93,
+          "type": "speech",
+          "fr": "Je suis testé.",
+          "en": "I'm being tested."
+        },
+        {
+          "id": "v01-ep02-p24-b02",
+          "x": 17.91,
+          "y": 16.09,
+          "w": 62.84,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Pour savoir si je peux devenir un vrai médecin ou pas !",
+          "en": "On whether I can become a real doctor or not!"
+        }
+      ]
+    }
+  ]
+}

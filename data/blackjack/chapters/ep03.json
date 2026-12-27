@@ -1,0 +1,1474 @@
+{
+  "id": "ep03",
+  "volume": 1,
+  "number": 3,
+  "title": "Give My Regards to Black Jack",
+  "frenchTitle": "Bonjour Black Jack",
+  "titleFr": "Le prix d'avoir 75 ans",
+  "titleEn": "The Price of Being 75",
+  "chapterTitle": "Épisode 03 — Le prix d'avoir 75 ans",
+  "chapterTitleEn": "Episode 03 — The Price of Being 75",
+  "attribution": "Give My Regards to Black Jack / SHUHO SATO",
+  "pageCount": 22,
+  "bubbleCount": 126,
+  "pages": [
+    {
+      "index": 1,
+      "pdfPage": 87,
+      "image": "assets/blackjack/v01_p081.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p01-b01",
+          "x": 41.13,
+          "y": 41.03,
+          "w": 6.16,
+          "h": 7.14,
+          "type": "speech",
+          "fr": "LU",
+          "en": "Lu"
+        },
+        {
+          "id": "v01-ep03-p01-b02",
+          "x": 66.7,
+          "y": 55.7,
+          "w": 9.22,
+          "h": 3.26,
+          "type": "speech",
+          "fr": "5F Stote Ruse",
+          "en": "5F Ruse Stote"
+        },
+        {
+          "id": "v01-ep03-p01-b03",
+          "x": 33.1,
+          "y": 53.13,
+          "w": 11.63,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Vous êtes toujours là ?",
+          "en": "Dotor? You're still here? I"
+        },
+        {
+          "id": "v01-ep03-p01-b04",
+          "x": 11.09,
+          "y": 65.68,
+          "w": 12.63,
+          "h": 8.4,
+          "type": "speech",
+          "fr": "Oui, j'étais... un peu inquiète...",
+          "en": "Yes, I ' was... A little worried..."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "pdfPage": 88,
+      "image": "assets/blackjack/v01_p082.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p02-b01",
+          "x": 58.1,
+          "y": 1.92,
+          "w": 30.81,
+          "h": 14.35,
+          "type": "speech",
+          "fr": "Le prix de l'être 75",
+          "en": "The Price of Being 75"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "pdfPage": 89,
+      "image": "assets/blackjack/v01_p083.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p03-b01",
+          "x": 74.01,
+          "y": 7.37,
+          "w": 12.13,
+          "h": 4.83,
+          "type": "speech",
+          "fr": "Bonjour !",
+          "en": "Good morning!"
+        },
+        {
+          "id": "v01-ep03-p03-b02",
+          "x": 30.26,
+          "y": 10.54,
+          "w": 12.13,
+          "h": 4.83,
+          "type": "speech",
+          "fr": "Bonjour.",
+          "en": "Good morning"
+        },
+        {
+          "id": "v01-ep03-p03-b03",
+          "x": 77.42,
+          "y": 39.83,
+          "w": 11.28,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "Qu'est-ce qui te prend, Saito ?",
+          "en": "What's up with you, Saito?"
+        },
+        {
+          "id": "v01-ep03-p03-b04",
+          "x": 35.23,
+          "y": 40.68,
+          "w": 14.26,
+          "h": 4.22,
+          "type": "speech",
+          "fr": "Ly 7 -",
+          "en": "Ly 7 -"
+        },
+        {
+          "id": "v01-ep03-p03-b05",
+          "x": 11.09,
+          "y": 46.63,
+          "w": 15.68,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "Tu es bien pompée aujourd'hui.",
+          "en": "You sure are pumped up today."
+        },
+        {
+          "id": "v01-ep03-p03-b06",
+          "x": 61.73,
+          "y": 58.27,
+          "w": 25.84,
+          "h": 3.36,
+          "type": "speech",
+          "fr": "Chirurgie primaire",
+          "en": "Primary surgery"
+        },
+        {
+          "id": "v01-ep03-p03-b07",
+          "x": 77.14,
+          "y": 69.36,
+          "w": 12.41,
+          "h": 8.1,
+          "type": "speech",
+          "fr": "60 Unités de plaquettes sanguines.",
+          "en": "60 Units of blood platelets."
+        },
+        {
+          "id": "v01-ep03-p03-b08",
+          "x": 49.87,
+          "y": 70.92,
+          "w": 16.89,
+          "h": 13.39,
+          "type": "speech",
+          "fr": "1/6Viales / manate s5sgrams arn el",
+          "en": "1 /6Vials / manate s5sgrams arn el"
+        },
+        {
+          "id": "v01-ep03-p03-b09",
+          "x": 34.52,
+          "y": 69.61,
+          "w": 13.62,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "Tu as utilisé tout ça sur ce vieux ?",
+          "en": "You used all of these on that old man?"
+        },
+        {
+          "id": "v01-ep03-p03-b10",
+          "x": 10.66,
+          "y": 70.67,
+          "w": 10.43,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Dr Saito ?",
+          "en": "Dr. Saito?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "pdfPage": 90,
+      "image": "assets/blackjack/v01_p084.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p04-b01",
+          "x": 74.37,
+          "y": 11.3,
+          "w": 12.91,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Oui, Siz !",
+          "en": "YES, Siz!!"
+        },
+        {
+          "id": "v01-ep03-p04-b02",
+          "x": 11.37,
+          "y": 22.39,
+          "w": 21.65,
+          "h": 17.28,
+          "type": "speech",
+          "fr": "En conséquence, il est dans le meilleur état aujourd'hui!",
+          "en": "Asa result, he is in the best of shape today!"
+        },
+        {
+          "id": "v01-ep03-p04-b03",
+          "x": 38.5,
+          "y": 44.51,
+          "w": 12.84,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "Ne t'en va pas trop.",
+          "en": "Don't go overboard."
+        },
+        {
+          "id": "v01-ep03-p04-b04",
+          "x": 24.58,
+          "y": 57.92,
+          "w": 14.83,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "Je vais te dire tout ce que tu dois faire.",
+          "en": "Twill y tell you everything you need todo. I"
+        },
+        {
+          "id": "v01-ep03-p04-b05",
+          "x": 75.01,
+          "y": 76.37,
+          "w": 9.22,
+          "h": 5.13,
+          "type": "speech",
+          "fr": "Je vous remercie,",
+          "en": "Thank you,"
+        },
+        {
+          "id": "v01-ep03-p04-b06",
+          "x": 65.99,
+          "y": 82.47,
+          "w": 12.7,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Professeur !",
+          "en": "Professor!"
+        },
+        {
+          "id": "v01-ep03-p04-b07",
+          "x": 42.12,
+          "y": 77.12,
+          "w": 11.78,
+          "h": 4.93,
+          "type": "speech",
+          "fr": "51si",
+          "en": "51if"
+        },
+        {
+          "id": "v01-ep03-p04-b08",
+          "x": 12.01,
+          "y": 81.76,
+          "w": 19.02,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "Je suis sûr qu'il est heureux d'avoir été opéré par un tel que j'ai estimé -",
+          "en": "'I'm sure he's I happy to have been operated on by such an I esteemed -"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "pdfPage": 91,
+      "image": "assets/blackjack/v01_p085.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p05-b01",
+          "x": 0.86,
+          "y": 3.59,
+          "w": 34.72,
+          "h": 15.51,
+          "type": "narration",
+          "fr": "Condition l'opération elle-même a été assez bonne 100% de succès depuis le plein, mais depuis l'opération complications y à son cœur...:",
+          "en": "Condition the operation las been itself was pretty good 100% successsince the ful, but since operation complications y to his heart...:"
+        },
+        {
+          "id": "v01-ep03-p05-b02",
+          "x": 72.45,
+          "y": 40.53,
+          "w": 16.89,
+          "h": 12.74,
+          "type": "speech",
+          "fr": "Pour être honnête, la façon dont ça va de là dépendra vraiment de sa capacité à rester en vie.",
+          "en": "To be honest, how it goes from here will really depend on his ability to stay alive."
+        },
+        {
+          "id": "v01-ep03-p05-b03",
+          "x": 41.77,
+          "y": 52.63,
+          "w": 19.23,
+          "h": 12.84,
+          "type": "speech",
+          "fr": "Je ne sais pas s'il peut se rétablir sans une embolie pulmonaire... ou une insuffisance cardiaque.",
+          "en": "I'm not sure if he can recover without suffering a pulmonary embolism... Or heart failure."
+        },
+        {
+          "id": "v01-ep03-p05-b04",
+          "x": 27.07,
+          "y": 39.12,
+          "w": 15.54,
+          "h": 13.19,
+          "type": "speech",
+          "fr": "C'est l'homme qui m'a aidé à l'opération, Dr Shiratori.",
+          "en": "This is the man who assisted me on the operation, Dr. Shiratori."
+        },
+        {
+          "id": "v01-ep03-p05-b05",
+          "x": 4.48,
+          "y": 53.08,
+          "w": 14.97,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Et le stagiaire en charge de M. Kaneko, Dr, euh...",
+          "en": "And the resident intern in charge of Mr. Kaneko, Dr, uhm..."
+        },
+        {
+          "id": "v01-ep03-p05-b06",
+          "x": 75.22,
+          "y": 73.44,
+          "w": 13.69,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Saito, Sie !",
+          "en": "Saito, sie!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "pdfPage": 92,
+      "image": "assets/blackjack/v01_p086.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p06-b01",
+          "x": 79.91,
+          "y": 8.12,
+          "w": 14.05,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Tu t'es certainement amélioré.",
+          "en": "Well, you certainly have gotten better.."
+        },
+        {
+          "id": "v01-ep03-p06-b02",
+          "x": 12.79,
+          "y": 19.71,
+          "w": 19.87,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Jusqu'à ce que tu travailles sur la paperasse pour te faire libérer de l'hôpital cet après-midi.",
+          "en": "Till work on the paperwork to have you released from the hospital this afternoon."
+        },
+        {
+          "id": "v01-ep03-p06-b03",
+          "x": 36.23,
+          "y": 37.36,
+          "w": 8.37,
+          "h": 5.43,
+          "type": "speech",
+          "fr": "Docteur.",
+          "en": "Hey, doc."
+        },
+        {
+          "id": "v01-ep03-p06-b04",
+          "x": 10.59,
+          "y": 54.04,
+          "w": 16.46,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Puisque je suis là de toute façon, pourquoi Doncha me donne-t-il une IV de plus ?",
+          "en": "Since I'm here anyway, why doncha give me one more IV?"
+        },
+        {
+          "id": "v01-ep03-p06-b05",
+          "x": 81.12,
+          "y": 69.06,
+          "w": 14.62,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Après l'un d'eux, j'en ai marre d'y aller !",
+          "en": "After one of those, I'm raring to go! I"
+        },
+        {
+          "id": "v01-ep03-p06-b06",
+          "x": 52.78,
+          "y": 67.5,
+          "w": 16.39,
+          "h": 11.43,
+          "type": "speech",
+          "fr": "Je vais toujours à la clinique à proximité et je leur donne du sens iv.",
+          "en": "I always go to the nearby clinic and have them give mean iv."
+        },
+        {
+          "id": "v01-ep03-p06-b07",
+          "x": 42.98,
+          "y": 69.87,
+          "w": 7.66,
+          "h": 3.77,
+          "type": "speech",
+          "fr": "C'est...",
+          "en": "Hm..."
+        },
+        {
+          "id": "v01-ep03-p06-b08",
+          "x": 14.71,
+          "y": 86.04,
+          "w": 10.28,
+          "h": 5.38,
+          "type": "speech",
+          "fr": "Une IV, hein ?",
+          "en": "An IV, huh...?"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "pdfPage": 93,
+      "image": "assets/blackjack/v01_p087.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p07-b01",
+          "x": 72.17,
+          "y": 8.02,
+          "w": 13.98,
+          "h": 8.81,
+          "type": "speech",
+          "fr": "Tu sais ce qu'il y a dans une IV ?",
+          "en": "Do you know what's in an IV?"
+        },
+        {
+          "id": "v01-ep03-p07-b02",
+          "x": 41.63,
+          "y": 30.25,
+          "w": 14.54,
+          "h": 5.08,
+          "type": "speech",
+          "fr": "M. Kuwazawa.",
+          "en": "Mr. Kuwazawa."
+        },
+        {
+          "id": "v01-ep03-p07-b03",
+          "x": 71.88,
+          "y": 42.55,
+          "w": 16.96,
+          "h": 10.32,
+          "type": "speech",
+          "fr": "Un sococc IV ne contient pas plus de 25 grammes de glucose.",
+          "en": "A soocc IV contains no more than 25 grams of glucose."
+        },
+        {
+          "id": "v01-ep03-p07-b04",
+          "x": 7.32,
+          "y": 47.49,
+          "w": 19.3,
+          "h": 12.13,
+          "type": "speech",
+          "fr": "Ce n'est qu'une centaine de calories de nutrition, à peu près la même que la moitié d'une tasse de lait.",
+          "en": "That's a mere 100 calories of nutrition, about the same as half a cup of milk."
+        },
+        {
+          "id": "v01-ep03-p07-b05",
+          "x": 77.21,
+          "y": 66.39,
+          "w": 10.99,
+          "h": 3.16,
+          "type": "speech",
+          "fr": "Signification",
+          "en": "Meaning"
+        },
+        {
+          "id": "v01-ep03-p07-b06",
+          "x": 54.34,
+          "y": 66.44,
+          "w": 14.97,
+          "h": 6.54,
+          "type": "speech",
+          "fr": "Il n'y a aucune raison de faire une IV ?",
+          "en": "There s no reason to do an IV?"
+        },
+        {
+          "id": "v01-ep03-p07-b07",
+          "x": 46.31,
+          "y": 66.69,
+          "w": 8.51,
+          "h": 3.36,
+          "type": "speech",
+          "fr": "Oui...",
+          "en": "Yes..."
+        },
+        {
+          "id": "v01-ep03-p07-b08",
+          "x": 28.84,
+          "y": 66.29,
+          "w": 12.7,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Aï PLACEBO.",
+          "en": "a ai PLACEBO."
+        },
+        {
+          "id": "v01-ep03-p07-b09",
+          "x": 8.74,
+          "y": 65.48,
+          "w": 18.52,
+          "h": 14.4,
+          "type": "narration",
+          "fr": "Le Japon est le seul endroit au monde qui donne en fait une IV à I ehy- / drated.",
+          "en": "Japan is the only place in the world that actually gives an IV to I ehy- / drated."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "pdfPage": 94,
+      "image": "assets/blackjack/v01_p088.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p08-b01",
+          "x": 28.84,
+          "y": 6.81,
+          "w": 11.63,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "Je ne m'attendais pas à...",
+          "en": "I didn't expect that..."
+        },
+        {
+          "id": "v01-ep03-p08-b02",
+          "x": 12.22,
+          "y": 16.29,
+          "w": 17.1,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "Le Dr Shiratori peut en fait sourire devant 4 pateints.",
+          "en": "Dr. Shiratori can actually smile in front of 4 pateint."
+        },
+        {
+          "id": "v01-ep03-p08-b03",
+          "x": 72.31,
+          "y": 50.26,
+          "w": 16.96,
+          "h": 11.73,
+          "type": "speech",
+          "fr": "Mais un médecin qui ne recommande pas de faire une IV est rare, hein ?",
+          "en": "But a doctor that doesnt recommend doing an IV sure is rare, huh?"
+        },
+        {
+          "id": "v01-ep03-p08-b04",
+          "x": 69.82,
+          "y": 69.81,
+          "w": 19.45,
+          "h": 14.81,
+          "type": "narration",
+          "fr": "Il ne plaisantait pas sur ce qu'il y a dans une IV, et quand vous ajoutez dans les frais d'injection, ça peut coûter plus de 10 $.",
+          "en": "' Well, he wasn't joking about what's in an IV, and when you add in the injection fee, it can cost over $10.,"
+        },
+        {
+          "id": "v01-ep03-p08-b05",
+          "x": 49.87,
+          "y": 71.38,
+          "w": 16.32,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "Le patient ne doit payer que 10% de ça, environ un dollar ou j - 80a.",
+          "en": "The patient only has to pay 10% of that, about a buck or j - 80a."
+        },
+        {
+          "id": "v01-ep03-p08-b06",
+          "x": 34.74,
+          "y": 73.04,
+          "w": 13.34,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "L'hôpital en fait 310.",
+          "en": "The hospital makes 310 though."
+        },
+        {
+          "id": "v01-ep03-p08-b07",
+          "x": 12.29,
+          "y": 78.94,
+          "w": 17.53,
+          "h": 15.96,
+          "type": "narration",
+          "fr": "'Ces 4 choses inutiles continuent de s'accumuler jusqu'à ce qu'elles menacent les finances médicales du pays...",
+          "en": "' Those 4 unnecessary things just keep building up until they threaten the nation's medical finances..."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "pdfPage": 95,
+      "image": "assets/blackjack/v01_p089.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p09-b01",
+          "x": 70.11,
+          "y": 6.26,
+          "w": 18.95,
+          "h": 11.28,
+          "type": "speech",
+          "fr": "Le Dr Shiratori s'est énervé contre moi ce matin pour avoir fait un traitement inutile...",
+          "en": "Dr. Shiratori ' got mad at me this morning for doing unnecessary treatment..."
+        },
+        {
+          "id": "v01-ep03-p09-b02",
+          "x": 29.62,
+          "y": 6.21,
+          "w": 13.41,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Tu n'as pas à sortir de ton chemin et essayer si fort...",
+          "en": "'You don't have to go outta your way and try so hard...,"
+        },
+        {
+          "id": "v01-ep03-p09-b03",
+          "x": 44.18,
+          "y": 21.28,
+          "w": 18.95,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "Je me demande s'il me disait d'arrêter de gaspiller des frais médicaux pour des choses qui n'avaient pas d'importance.",
+          "en": "I wonder if he was telling me to stop wasting medical fees on things that didn't matter."
+        },
+        {
+          "id": "v01-ep03-p09-b04",
+          "x": 4.77,
+          "y": 22.18,
+          "w": 15.47,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "(Hell, on gagne seulement 450 $ par mois, de toute façon...",
+          "en": "(Hell, we're only making $450 a month,. Anyway... I"
+        },
+        {
+          "id": "v01-ep03-p09-b05",
+          "x": 74.16,
+          "y": 56.86,
+          "w": 16.68,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "C'est pas vrai !",
+          "en": "No!"
+        },
+        {
+          "id": "v01-ep03-p09-b06",
+          "x": 26.71,
+          "y": 55.5,
+          "w": 25.2,
+          "h": 20.7,
+          "type": "narration",
+          "fr": "Cette fois, je veux vraiment surmonter ces erreurs que j'ai faites sur mon poste !! Ff",
+          "en": "This time I really want to get over those mistakes I made on my I shift!! Ff"
+        },
+        {
+          "id": "v01-ep03-p09-b07",
+          "x": 13.71,
+          "y": 61.2,
+          "w": 12.77,
+          "h": 9.26,
+          "type": "speech",
+          "fr": "[Puis retourne à ce travail à temps partiel.",
+          "en": "[Then go ' back to that part-time job."
+        },
+        {
+          "id": "v01-ep03-p09-b08",
+          "x": 12.37,
+          "y": 73.29,
+          "w": 8.29,
+          "h": 6.24,
+          "type": "speech",
+          "fr": "C'est juste...",
+          "en": "Uh. Its. Just..."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "pdfPage": 96,
+      "image": "assets/blackjack/v01_p090.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p10-b01",
+          "x": 71.74,
+          "y": 78.94,
+          "w": 13.83,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Vous rentrez chez vous, docteur ?",
+          "en": "Are you going home now, doctor?"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "pdfPage": 97,
+      "image": "assets/blackjack/v01_p091.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p11-b01",
+          "x": 71.39,
+          "y": 5.4,
+          "w": 16.46,
+          "h": 13.5,
+          "type": "speech",
+          "fr": "Quand je suis rentré chez moi, il y avait une carte postale dans ma boîte aux lettres.",
+          "en": "When I got back to my apartment, there was a postcard in my mail box."
+        },
+        {
+          "id": "v01-ep03-p11-b02",
+          "x": 15.7,
+          "y": 6.76,
+          "w": 21.79,
+          "h": 13.55,
+          "type": "speech",
+          "fr": "«De l'avait travaillé avec y à mon oye à temps partiel ox - travail",
+          "en": "«From the had worked y with at my oye part-time ox - job"
+        },
+        {
+          "id": "v01-ep03-p11-b03",
+          "x": 67.19,
+          "y": 49.55,
+          "w": 9.5,
+          "h": 6.24,
+          "type": "speech",
+          "fr": "Lien",
+          "en": "Blink"
+        },
+        {
+          "id": "v01-ep03-p11-b04",
+          "x": 72.73,
+          "y": 62.51,
+          "w": 10.0,
+          "h": 6.94,
+          "type": "speech",
+          "fr": "Py ? - Oui.",
+          "en": "Py?"
+        },
+        {
+          "id": "v01-ep03-p11-b05",
+          "x": 60.59,
+          "y": 63.97,
+          "w": 12.98,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "Vous avez 1 message",
+          "en": "You have 1 message"
+        },
+        {
+          "id": "v01-ep03-p11-b06",
+          "x": 27.42,
+          "y": 64.32,
+          "w": 14.47,
+          "h": 6.69,
+          "type": "speech",
+          "fr": "Comment ça va, Eijiro ?",
+          "en": "How are you doing, Eijiro?"
+        },
+        {
+          "id": "v01-ep03-p11-b07",
+          "x": 44.61,
+          "y": 85.29,
+          "w": 14.62,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Sa mère...",
+          "en": "Hellooo? Its mom"
+        },
+        {
+          "id": "v01-ep03-p11-b08",
+          "x": 1.93,
+          "y": 80.9,
+          "w": 19.87,
+          "h": 13.29,
+          "type": "speech",
+          "fr": "Ce sera bientôt le bon festival, on a hâte de te voir, chérie !",
+          "en": "Itll be then bon festival pretty soon we're looking forward to seeing you, honey!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "pdfPage": 98,
+      "image": "assets/blackjack/v01_p092.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p12-b01",
+          "x": 66.27,
+          "y": 36.75,
+          "w": 23.56,
+          "h": 13.7,
+          "type": "narration",
+          "fr": "De.?: Shiratori. L'anurie de M. Kaneko a continué hier,",
+          "en": "Uhm.. De.?: Shiratori. Mr. Kaneko's anuria has continued yesterday,"
+        },
+        {
+          "id": "v01-ep03-p12-b02",
+          "x": 41.84,
+          "y": 34.38,
+          "w": 16.04,
+          "h": 13.19,
+          "type": "speech",
+          "fr": "Et son pain est élevé jusqu'à 110.50 J'aimerais effectuer une dialyse péritonéale,",
+          "en": "And his bun is elevated up to 110.50 I'd like to perform a peritoneal dialysis,"
+        },
+        {
+          "id": "v01-ep03-p12-b03",
+          "x": 27.56,
+          "y": 38.41,
+          "w": 13.2,
+          "h": 4.88,
+          "type": "speech",
+          "fr": "Vous n'avez pas",
+          "en": "You don't have"
+        },
+        {
+          "id": "v01-ep03-p12-b04",
+          "x": 27.64,
+          "y": 43.4,
+          "w": 12.63,
+          "h": 3.16,
+          "type": "speech",
+          "fr": "N'importe quoi...",
+          "en": "Anything..."
+        },
+        {
+          "id": "v01-ep03-p12-b05",
+          "x": 82.32,
+          "y": 71.33,
+          "w": 12.13,
+          "h": 5.13,
+          "type": "speech",
+          "fr": "Mais, docteur,",
+          "en": "But, doctor,"
+        },
+        {
+          "id": "v01-ep03-p12-b06",
+          "x": 60.73,
+          "y": 70.12,
+          "w": 14.47,
+          "h": 11.83,
+          "type": "speech",
+          "fr": "Si nous ne faisons rien, moi. Kaneko va 10 J.",
+          "en": "If we don't do anything, me. Kaneko is going 10. J"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "pdfPage": 99,
+      "image": "assets/blackjack/v01_p093.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p13-b01",
+          "x": 73.02,
+          "y": 8.37,
+          "w": 14.4,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Tu ne comprends toujours pas, n'est-ce pas ?",
+          "en": "You still don't get it, do you?"
+        },
+        {
+          "id": "v01-ep03-p13-b02",
+          "x": 25.72,
+          "y": 8.12,
+          "w": 9.64,
+          "h": 3.62,
+          "type": "speech",
+          "fr": "Quoi ?",
+          "en": "Huh...?"
+        },
+        {
+          "id": "v01-ep03-p13-b03",
+          "x": 38.15,
+          "y": 24.65,
+          "w": 14.26,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Qu'est-ce que cette opération...",
+          "en": "What that surgery was all about..."
+        },
+        {
+          "id": "v01-ep03-p13-b04",
+          "x": 71.17,
+          "y": 38.92,
+          "w": 18.02,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "Le patient a été amené ici inconscient après s'être effondré.",
+          "en": "The patient was brought here unconscious after collapsing."
+        },
+        {
+          "id": "v01-ep03-p13-b05",
+          "x": 10.8,
+          "y": 47.13,
+          "w": 18.95,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Malgré cela, nous avons effectué l'opération une journée plus tard.",
+          "en": "Despite that, we performed the surgery an entire day later."
+        },
+        {
+          "id": "v01-ep03-p13-b06",
+          "x": 71.03,
+          "y": 60.54,
+          "w": 18.59,
+          "h": 13.19,
+          "type": "speech",
+          "fr": "Avez-vous une idée de pourquoi nous n'avons pas immédiatement opéré 4 homme qui était sur le point de mourir ?",
+          "en": "Do you have any idea why we didn't immediately operate on 4 man who was. About to die?"
+        },
+        {
+          "id": "v01-ep03-p13-b07",
+          "x": 22.1,
+          "y": 61.45,
+          "w": 19.3,
+          "h": 13.55,
+          "type": "speech",
+          "fr": "C'était parce qu'il était déjà trop tard depuis le début.",
+          "en": "It was because it was already too late from the beginning."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "pdfPage": 100,
+      "image": "assets/blackjack/v01_p094.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p14-b01",
+          "x": 86.09,
+          "y": 8.58,
+          "w": 7.94,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Mais...",
+          "en": "B... But..."
+        },
+        {
+          "id": "v01-ep03-p14-b02",
+          "x": 56.75,
+          "y": 12.36,
+          "w": 15.75,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Mais nous avons fait l'opération, n'est-ce pas ?",
+          "en": "But we did the operation, didn't we...?"
+        },
+        {
+          "id": "v01-ep03-p14-b03",
+          "x": 19.96,
+          "y": 8.68,
+          "w": 16.82,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "Selon les instructions du professeur",
+          "en": "Under instructions from the professor"
+        },
+        {
+          "id": "v01-ep03-p14-b04",
+          "x": 75.72,
+          "y": 44.01,
+          "w": 18.24,
+          "h": 13.09,
+          "type": "speech",
+          "fr": "Je croyais t'avoir dit que le professeur avait retiré 510000 de la famille du patient.",
+          "en": "I thought I told you the professor recened 510000 from the patient's family."
+        },
+        {
+          "id": "v01-ep03-p14-b05",
+          "x": 10.73,
+          "y": 54.29,
+          "w": 20.94,
+          "h": 11.38,
+          "type": "speech",
+          "fr": "Nous avons ouvert le corps de ce vieil homme pour rien d'autre que les 10000 qu'ils lui ont donnés.",
+          "en": "We opened up that old man's body for no other reason than the 10000 they gave him."
+        },
+        {
+          "id": "v01-ep03-p14-b06",
+          "x": 80.26,
+          "y": 71.63,
+          "w": 12.91,
+          "h": 7.55,
+          "type": "speech",
+          "fr": "En d'autres termes...",
+          "en": "In other words.."
+        },
+        {
+          "id": "v01-ep03-p14-b07",
+          "x": 13.93,
+          "y": 79.64,
+          "w": 19.3,
+          "h": 13.19,
+          "type": "speech",
+          "fr": "Ce qu'on fait pour lui, c'est vouloir dire... moins.",
+          "en": "Whatever we do for him now is meaning-. Less."
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "pdfPage": 101,
+      "image": "assets/blackjack/v01_p095.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p15-b01",
+          "x": 68.9,
+          "y": 39.37,
+          "w": 20.65,
+          "h": 16.37,
+          "type": "narration",
+          "fr": "Grâce au système d'assurance, les frais payés par le patient ne sont que dans les dizaines de milliers, de dollars 2. Chaque mois..",
+          "en": "Thanks to the insurance system, the fees paid by the patient are only in the tens of thousands, of dollars 2. Each month.."
+        },
+        {
+          "id": "v01-ep03-p15-b02",
+          "x": 12.15,
+          "y": 46.58,
+          "w": 18.45,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Mais en réalité, ce genre de soins terminaux coûte environ 100 000 dollars.",
+          "en": "But in reality, this kind of terminal care costs about 100 thousand dollars."
+        },
+        {
+          "id": "v01-ep03-p15-b03",
+          "x": 68.05,
+          "y": 61.45,
+          "w": 20.08,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "Ces coûts sont prélevés sur le stock d'argent médical que tous les citoyens du Japon ont versé.",
+          "en": "Those costs are taken from the stock of medical money all of japan's citizens have contributed."
+        },
+        {
+          "id": "v01-ep03-p15-b04",
+          "x": 10.59,
+          "y": 63.16,
+          "w": 22.57,
+          "h": 14.7,
+          "type": "narration",
+          "fr": "Vous voulez vraiment dépenser des dizaines de millions d'argent pour garder un vieil homme sans aucune chance de guérison ?",
+          "en": "' Do you really want to spend tens of millions of cinzens' money just to keep an old man with virtually no chance of recovery?,"
+        },
+        {
+          "id": "v01-ep03-p15-b05",
+          "x": 70.39,
+          "y": 80.95,
+          "w": 18.66,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "Les coûts médicaux actuels au Japon sont d'environ 500 millions de dollars...",
+          "en": "The current medical costs in Japan are around 500 million dollars..."
+        },
+        {
+          "id": "v01-ep03-p15-b06",
+          "x": 11.02,
+          "y": 79.39,
+          "w": 20.94,
+          "h": 14.91,
+          "type": "narration",
+          "fr": "Il est dit qu'ils vont augmenter à 800 millions de dollars 15 ans à partir de maintenant.. Où allez-vous obtenir cet argent?",
+          "en": "It's said that they will increase to 800 million dollars 15 years from now.. Where are you gonna get that money?"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "pdfPage": 102,
+      "image": "assets/blackjack/v01_p096.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p16-b01",
+          "x": 74.01,
+          "y": 9.73,
+          "w": 21.08,
+          "h": 10.72,
+          "type": "speech",
+          "fr": "Si les choses vont comme ça, l'économie médicale de Jaran va s'effondrer...",
+          "en": "If things go that way, japan's medical economy will collapse..."
+        },
+        {
+          "id": "v01-ep03-p16-b02",
+          "x": 12.51,
+          "y": 23.44,
+          "w": 19.73,
+          "h": 14.76,
+          "type": "speech",
+          "fr": "Un traitement de longue durée de vie inutile est un mal social!!",
+          "en": "Unnecessary lifeprolonging treatment is a social evil!!"
+        },
+        {
+          "id": "v01-ep03-p16-b03",
+          "x": 46.6,
+          "y": 43.1,
+          "w": 14.05,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Alors pourquoi avons-nous fait l'opération ?",
+          "en": "Then why did we do the surgery?"
+        },
+        {
+          "id": "v01-ep03-p16-b04",
+          "x": 21.95,
+          "y": 45.57,
+          "w": 16.89,
+          "h": 10.22,
+          "type": "speech",
+          "fr": "Si vous pouvez appeler le traitement qui prolonge la vie un « mal social »...",
+          "en": "If you can call lifeprolonging treatment a \"social evil\"..."
+        },
+        {
+          "id": "v01-ep03-p16-b05",
+          "x": 13.57,
+          "y": 80.1,
+          "w": 14.26,
+          "h": 13.34,
+          "type": "speech",
+          "fr": "Alors pourquoi ne vous êtes-vous pas opposé aux instructions du professeur ?",
+          "en": "Then why didm't you oppose the professor's instructions?"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "pdfPage": 103,
+      "image": "assets/blackjack/v01_p097.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p17-b01",
+          "x": 68.19,
+          "y": 51.52,
+          "w": 10.99,
+          "h": 5.08,
+          "type": "speech",
+          "fr": "Je suis la même.",
+          "en": "I'm the same."
+        },
+        {
+          "id": "v01-ep03-p17-b02",
+          "x": 41.7,
+          "y": 82.37,
+          "w": 16.82,
+          "h": 8.45,
+          "type": "speech",
+          "fr": "Je n'ai pas dit un seul mot au Dr Shirat ori...",
+          "en": "I didn't say a single word to Dr. Shirat ori..."
+        },
+        {
+          "id": "v01-ep03-p17-b03",
+          "x": 23.59,
+          "y": 71.98,
+          "w": 14.83,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "Je ne pensais pas du tout au patient que je lui-même.",
+          "en": "I wasn't thinking at all about the patient I himself."
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "pdfPage": 104,
+      "image": "assets/blackjack/v01_p098.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p18-b01",
+          "x": 74.08,
+          "y": 9.08,
+          "w": 22.0,
+          "h": 15.06,
+          "type": "speech",
+          "fr": "3 Un test.\" \"Si je peux sauver cet homme, je suis un vrai docteur.\" 3\" 1",
+          "en": "3 A test.\" \"If I can save this ' man, then I'm a real: doctor.\" 3\" 1"
+        },
+        {
+          "id": "v01-ep03-p18-b02",
+          "x": 46.46,
+          "y": 27.48,
+          "w": 15.54,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "Je ne pensais qu'à moi.",
+          "en": "I was only thinking about myself."
+        },
+        {
+          "id": "v01-ep03-p18-b03",
+          "x": 39.0,
+          "y": 29.59,
+          "w": 5.38,
+          "h": 2.91,
+          "type": "speech",
+          "fr": "Hévd !",
+          "en": "Hevd!"
+        },
+        {
+          "id": "v01-ep03-p18-b04",
+          "x": 29.2,
+          "y": 5.5,
+          "w": 16.11,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Je ne pouvais pas m'empêcher de penser à mes propres erreurs.",
+          "en": "T couldnt ' help but think about anything but my own mistakes."
+        },
+        {
+          "id": "v01-ep03-p18-b05",
+          "x": 15.14,
+          "y": 15.18,
+          "w": 33.01,
+          "h": 15.51,
+          "type": "speech",
+          "fr": "IOSTCARD Mi CAME. A» e an AML Yr WOU hy HL wy Aoene whet aN I",
+          "en": "IOSTCARD Mi CAME. A» e an AML Yr WOU hy HL wy Aoene whet aN I"
+        },
+        {
+          "id": "v01-ep03-p18-b06",
+          "x": 13.5,
+          "y": 6.71,
+          "w": 14.54,
+          "h": 17.33,
+          "type": "speech",
+          "fr": "Thad a oublié le patient jusqu'à l'arrivée de la carte postale.",
+          "en": "Thad forgot about the patient until that postcard came. Aww"
+        },
+        {
+          "id": "v01-ep03-p18-b07",
+          "x": 77.07,
+          "y": 41.84,
+          "w": 16.75,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "7 Quel genre de sentiments la famille de cet homme a donné à quelqu'un",
+          "en": "7 What kind of feelings made this man's family give someone"
+        },
+        {
+          "id": "v01-ep03-p18-b08",
+          "x": 80.41,
+          "y": 75.76,
+          "w": 11.85,
+          "h": 4.88,
+          "type": "speech",
+          "fr": "M. Kaneko...",
+          "en": "Mr. Kaneko..."
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "pdfPage": 105,
+      "image": "assets/blackjack/v01_p099.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p19-b01",
+          "x": 4.77,
+          "y": 6.71,
+          "w": 73.78,
+          "h": 14.15,
+          "type": "speech",
+          "fr": "Jeune... verrue pour vivre...",
+          "en": "Do YOULL... wart to live..."
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "pdfPage": 106,
+      "image": "assets/blackjack/v01_p100.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p20-b01",
+          "x": 53.2,
+          "y": 21.48,
+          "w": 5.74,
+          "h": 9.21,
+          "type": "speech",
+          "fr": "Sy & 3",
+          "en": "Sy & 3"
+        },
+        {
+          "id": "v01-ep03-p20-b02",
+          "x": 68.76,
+          "y": 40.58,
+          "w": 14.76,
+          "h": 10.17,
+          "type": "speech",
+          "fr": "La mort passe à travers les hôpitaux...",
+          "en": "Death strides through hospitals at mght..."
+        },
+        {
+          "id": "v01-ep03-p20-b03",
+          "x": 69.33,
+          "y": 61.9,
+          "w": 16.68,
+          "h": 10.12,
+          "type": "speech",
+          "fr": "Des - 1100 lits dans l'hôpital de l'inversité d'Elroku...",
+          "en": "From the - 1100 beds in elroku unversity's hospital..."
+        },
+        {
+          "id": "v01-ep03-p20-b04",
+          "x": 16.2,
+          "y": 81.31,
+          "w": 13.83,
+          "h": 10.37,
+          "type": "speech",
+          "fr": "Combien de patients meurent en un seul mois.7",
+          "en": "How many patients die in a single mght..7"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "pdfPage": 107,
+      "image": "assets/blackjack/v01_p101.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p21-b01",
+          "x": 74.94,
+          "y": 8.47,
+          "w": 12.06,
+          "h": 7.04,
+          "type": "speech",
+          "fr": "Docteur; (c'est un 'je...",
+          "en": "Doctor; (ts an' I emer-"
+        },
+        {
+          "id": "v01-ep03-p21-b02",
+          "x": 41.06,
+          "y": 9.08,
+          "w": 14.62,
+          "h": 7.09,
+          "type": "speech",
+          "fr": "ι e ae ae ae A",
+          "en": "ee aed A"
+        },
+        {
+          "id": "v01-ep03-p21-b03",
+          "x": 23.59,
+          "y": 6.66,
+          "w": 18.17,
+          "h": 12.13,
+          "type": "speech",
+          "fr": "L'état de M. Kaneko a pris un tour soudain) pour la mère pire!",
+          "en": "Mr. Kaneko's - condition has taken a sudden turn ) forthe ma worse! I"
+        },
+        {
+          "id": "v01-ep03-p21-b04",
+          "x": 8.39,
+          "y": 0.0,
+          "w": 14.05,
+          "h": 6.74,
+          "type": "speech",
+          "fr": "C'est un rat.",
+          "en": "Rat-a., Tat"
+        },
+        {
+          "id": "v01-ep03-p21-b05",
+          "x": 73.94,
+          "y": 23.95,
+          "w": 14.76,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "5 PORES Ris REIS etic 5 bgpsogts Re EERE i 4 ee BSeapses envied an! nous LR Ear Orrin",
+          "en": "5 PORES Ris REIS etic 5 bgpsogts Re EERE i 4 ee BSeapses envied an! we LR Ear Orrin"
+        },
+        {
+          "id": "v01-ep03-p21-b06",
+          "x": 43.76,
+          "y": 28.64,
+          "w": 12.06,
+          "h": 9.36,
+          "type": "speech",
+          "fr": "\"Docteur: s'il vous plaît\". Réveillez-vous.",
+          "en": "'Doctor: please'. Wake -. Upll"
+        },
+        {
+          "id": "v01-ep03-p21-b07",
+          "x": 3.06,
+          "y": 28.64,
+          "w": 27.54,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "Réveillez-vous !",
+          "en": "Please wake up!! Rat-a -tat"
+        },
+        {
+          "id": "v01-ep03-p21-b08",
+          "x": 43.33,
+          "y": 42.6,
+          "w": 8.72,
+          "h": 3.82,
+          "type": "speech",
+          "fr": "Conformément à l'article 1er, paragraphe 1, du règlement (UE) no 1308/2013",
+          "en": "Ols"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "pdfPage": 108,
+      "image": "assets/blackjack/v01_p102.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep03-p22-b01",
+          "x": 70.18,
+          "y": 12.3,
+          "w": 16.68,
+          "h": 10.37,
+          "type": "speech",
+          "fr": "Il n'a pas de pouls.",
+          "en": "He has no pulse. I"
+        }
+      ]
+    }
+  ]
+}

@@ -35,11 +35,19 @@
   function params(){
     const q = new URLSearchParams(location.search);
     const series = q.get('series') || 'healer';
-    const ep = q.get('ep') || 'ep01';
-    return {
-      series: ['healer','peppercarrot','blackjack'].includes(series) ? series : 'healer',
-      ep: /^ep\d{2}$/.test(ep) ? ep : 'ep01'
-    };
+    const rawEp = q.get('ep');
+    const seriesOk = ['healer','peppercarrot','blackjack'].includes(series) ? series : 'healer';
+    let ep = /^ep\d{2}$/.test(rawEp || '') ? rawEp : '';
+    if (!ep && seriesOk === 'blackjack') {
+      const last = WP.loadLast();
+      const stored = WP.loadBlackjackProgress();
+      if (last && last.series === 'blackjack' && /^ep0[1-7]$/.test(last.ep || '')) ep = last.ep;
+      else if (stored && /^ep0[1-7]$/.test(stored.lastEp || '')) ep = stored.lastEp;
+      else ep = 'ep01';
+    }
+    if (!ep) ep = 'ep01';
+    if (seriesOk === 'blackjack' && !/^ep0[1-7]$/.test(ep)) ep = 'ep01';
+    return { series: seriesOk, ep, explicitEp: !!rawEp };
   }
   function progressKey(){
     if (state.series === 'blackjack') return WP.BJ_KEY;
@@ -49,6 +57,14 @@
   function loadProgress(){
     if (state.series === 'peppercarrot') {
       const all = WP.loadJSON(WP.PC_KEY, {});
+      const p = all[state.ep] || {};
+      state.pagesRead = new Set(p.pages || []);
+      state.bubblesStudied = new Set(p.bubbles || []);
+      state.page = p.page || 1;
+      return;
+    }
+    if (state.series === 'blackjack') {
+      const all = WP.loadBlackjackProgress();
       const p = all[state.ep] || {};
       state.pagesRead = new Set(p.pages || []);
       state.bubblesStudied = new Set(p.bubbles || []);
@@ -71,6 +87,11 @@
       const all = WP.loadJSON(WP.PC_KEY, {});
       all[state.ep] = payload;
       WP.saveJSON(WP.PC_KEY, all);
+    } else if (state.series === 'blackjack') {
+      const all = WP.loadBlackjackProgress();
+      all[state.ep] = payload;
+      all.lastEp = state.ep;
+      WP.saveJSON(WP.BJ_KEY, all);
     } else {
       WP.saveJSON(progressKey(), payload);
     }
@@ -425,7 +446,7 @@
     document.querySelectorAll('.page').forEach(p => io.observe(p));
   }
 
-  function normalizePages(rawPages, lettered){
+  function normalizePages(rawPages, lettered, useVocab){
     return rawPages.map(p => ({
       index: p.index || p.page,
       image: p.image,
@@ -434,45 +455,71 @@
       width: p.width,
       height: p.height,
       bubbles: (p.bubbles || []).map(b => {
-        const words = b.words && b.words.length ? b.words : (lettered ? WP.wordsFromFrench(b.fr, state.vocab) : []);
+        const words = b.words && b.words.length
+          ? b.words
+          : ((lettered || useVocab) ? WP.wordsFromFrench(b.fr, state.vocab) : []);
         return Object.assign({}, b, { words, type: b.type || 'speech' });
       })
     }));
   }
 
+  function multiChapter(){
+    return state.series === 'peppercarrot' || state.series === 'blackjack';
+  }
+  function chapterList(){
+    if (!state.index) return [];
+    return state.series === 'blackjack' ? (state.index.chapters || []) : (state.index.episodes || []);
+  }
+  function chapterHref(ep){
+    return 'reader.html?series=' + state.series + '&ep=' + ep;
+  }
   function paintChrome(){
     document.querySelectorAll('[data-series]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.series === state.series)));
     const orig = $('origBtn');
     if (state.kind === 'lettered') {
       orig.dataset.overlay = 'english';
       orig.textContent = 'EN';
-      $('epPick').hidden = false;
-      $('epNav').classList.add('show');
     } else {
       orig.dataset.overlay = 'original';
       orig.textContent = 'ORIG';
+    }
+    if (multiChapter()) {
+      $('epPick').hidden = false;
+      $('epNav').classList.add('show');
+    } else {
       $('epPick').hidden = true;
       $('epNav').classList.remove('show');
     }
   }
   function paintEpisodeNav(){
-    if (state.series !== 'peppercarrot' || !state.index) return;
+    if (!multiChapter() || !state.index) return;
+    const list = chapterList();
     const n = parseInt(state.ep.slice(2), 10);
+    const last = list.length || (state.series === 'blackjack' ? 7 : 39);
+    const noun = state.series === 'blackjack' ? 'chapter' : 'episode';
     const prev = $('prevEp'), next = $('nextEp');
-    if (n > 1) { prev.href = 'reader.html?series=peppercarrot&ep=ep' + String(n-1).padStart(2,'0'); prev.hidden = false; }
+    prev.textContent = '← Previous ' + noun;
+    next.textContent = 'Next ' + noun + ' →';
+    if (n > 1) { prev.href = chapterHref('ep' + String(n-1).padStart(2,'0')); prev.hidden = false; }
     else { prev.hidden = true; }
-    if (n < 39) { next.href = 'reader.html?series=peppercarrot&ep=ep' + String(n+1).padStart(2,'0'); next.hidden = false; }
+    if (n < last) { next.href = chapterHref('ep' + String(n+1).padStart(2,'0')); next.hidden = false; }
     else { next.hidden = true; }
   }
   function renderEpisodeDrawer(){
     if (!state.index) return;
-    $('epBody').innerHTML = '<div class="epGrid">' + state.index.episodes.map(ep =>
-      `<a class="epCard${ep.id===state.ep?' on':''}" href="reader.html?series=peppercarrot&ep=${ep.id}">
-        <img src="${WP.escapeHTML(ep.coverUrl)}" alt="" loading="lazy">
-        <b>Ep. ${ep.number} · ${WP.escapeHTML(ep.titleFr)}</b>
+    const list = chapterList();
+    const heading = document.querySelector('#epDrawer .drawerHead h2');
+    if (heading) heading.textContent = state.series === 'blackjack' ? (list.length + ' chapters') : (list.length + ' episodes');
+    $('epDrawer').setAttribute('aria-label', state.series === 'blackjack' ? 'Black Jack chapters' : 'Pepper and Carrot episodes');
+    $('epBody').innerHTML = '<div class="epGrid">' + list.map(ep => {
+      const cover = ep.coverUrl || ep.coverImage || '';
+      const label = state.series === 'blackjack' ? 'Ch. ' : 'Ep. ';
+      return `<a class="epCard${ep.id===state.ep?' on':''}" href="${chapterHref(ep.id)}">
+        <img src="${WP.escapeHTML(cover)}" alt="" loading="lazy">
+        <b>${label}${ep.number} · ${WP.escapeHTML(ep.titleFr)}</b>
         <span>${WP.escapeHTML(ep.titleEn)}</span>
-      </a>`
-    ).join('') + '</div>';
+      </a>`;
+    }).join('') + '</div>';
   }
   function openEp(){ $('epMask').classList.add('open'); $('epDrawer').classList.add('open'); }
   function closeEp(){ $('epMask').classList.remove('open'); $('epDrawer').classList.remove('open'); }
@@ -505,19 +552,37 @@
       $('licenseNote').textContent = raw.license + ' Pepper&Carrot by David Revoy (www.peppercarrot.com), CC BY 4.0. Give My Regards to Black Jack by Shuho Sato is free for secondary use.';
       document.title = raw.title + ' · Wordplay';
     } else if (state.series === 'blackjack') {
-      const res = await fetch('data/blackjack-ch1.json');
-      if (!res.ok) throw new Error('Could not load Black Jack (' + res.status + ')');
-      const raw = await res.json();
+      const [manRes, vocRes] = await Promise.all([
+        fetch('data/blackjack/manifest.json'),
+        fetch('data/blackjack/vocab.json')
+      ]);
+      if (!manRes.ok || !vocRes.ok) throw new Error('Could not load Black Jack');
+      state.index = await manRes.json();
+      state.vocab = await vocRes.json();
+      const known = (state.index.chapters || []).map(ch => ch.id);
+      if (known.length && known.indexOf(state.ep) === -1) state.ep = known[0];
+      const epRes = await fetch('data/blackjack/chapters/' + state.ep + '.json');
+      if (!epRes.ok) throw new Error('Could not load Black Jack (' + epRes.status + ')');
+      const raw = await epRes.json();
       state.data = {
         title: raw.title,
         frenchTitle: raw.frenchTitle,
-        pages: normalizePages(raw.pages, false)
+        pages: normalizePages(raw.pages, false, true)
       };
-      $('seriesKicker').textContent = 'Intermediate–Advanced · Medical Manga';
+      $('seriesKicker').textContent = 'Intermediate–Advanced · Vol. 1 · Chapter ' + raw.number + ' of ' + (state.index.chapterCount || 7);
       $('chapterTitle').textContent = raw.frenchTitle;
-      $('chapterSub').textContent = raw.chapterTitle + ' · ' + raw.title;
-      $('licenseNote').textContent = raw.licenseNote;
-      document.title = raw.frenchTitle + ' · Wordplay';
+      $('chapterSub').textContent = raw.chapterTitle + ' · ' + raw.titleEn;
+      $('licenseNote').textContent = raw.attribution || state.index.attribution || 'Give My Regards to Black Jack / SHUHO SATO';
+      $('epPick').textContent = 'Chapter ' + raw.number + ' · ' + raw.titleFr;
+      document.title = raw.frenchTitle + ' · Chapter ' + raw.number + ' · Wordplay';
+      if (!p.explicitEp) {
+        const url = new URL(location.href);
+        url.searchParams.set('series', 'blackjack');
+        url.searchParams.set('ep', state.ep);
+        history.replaceState(null, '', url.pathname + url.search);
+      }
+      renderEpisodeDrawer();
+      paintEpisodeNav();
     } else {
       const [idxRes, vocRes, epRes] = await Promise.all([
         fetch('data/peppercarrot/peppercarrot-index.json'),
@@ -625,7 +690,12 @@
     const sw = e.target.closest('[data-series]');
     if (sw) {
       const s = sw.dataset.series;
-      location.href = s === 'peppercarrot' ? 'reader.html?series=peppercarrot&ep=' + state.ep : 'reader.html?series=' + s;
+      if (s === 'peppercarrot' || s === 'blackjack') {
+        const ep = s === state.series ? state.ep : 'ep01';
+        location.href = 'reader.html?series=' + s + '&ep=' + ep;
+      } else {
+        location.href = 'reader.html?series=' + s;
+      }
       return;
     }
     if (e.target.closest('#epPick')) { openEp(); return; }

@@ -1,0 +1,8066 @@
+{
+  "a": {
+    "m": "has",
+    "n": "avoir, pres."
+  },
+  "aa": {
+    "m": "aa",
+    "n": "word"
+  },
+  "abandonné": {
+    "m": "given up, abandoned",
+    "n": "adj."
+  },
+  "abdomen": {
+    "m": "abdomen",
+    "n": "word"
+  },
+  "abypass": {
+    "m": "abypass",
+    "n": "word"
+  },
+  "accepter": {
+    "m": "accept",
+    "n": "word"
+  },
+  "acceptons": {
+    "m": "accept",
+    "n": "word"
+  },
+  "accident": {
+    "m": "accident",
+    "n": "word"
+  },
+  "accidents": {
+    "m": "accidents",
+    "n": "word"
+  },
+  "accumuler": {
+    "m": "accumulate",
+    "n": "word"
+  },
+  "acharné": {
+    "m": "fierce; relentless",
+    "n": "adj."
+  },
+  "acheter": {
+    "m": "buy",
+    "n": "word"
+  },
+  "actes": {
+    "m": "acts",
+    "n": "word"
+  },
+  "actuelle": {
+    "m": "current",
+    "n": "word"
+  },
+  "actuellement": {
+    "m": "current",
+    "n": "word"
+  },
+  "actuels": {
+    "m": "current",
+    "n": "word"
+  },
+  "adel": {
+    "m": "adel",
+    "n": "word"
+  },
+  "adhésion": {
+    "m": "accession",
+    "n": "word"
+  },
+  "adieu": {
+    "m": "farewell",
+    "n": "word"
+  },
+  "adios": {
+    "m": "adios",
+    "n": "word"
+  },
+  "admets": {
+    "m": "allowed",
+    "n": "word"
+  },
+  "adresser": {
+    "m": "address",
+    "n": "word"
+  },
+  "ae": {
+    "m": "ae",
+    "n": "word"
+  },
+  "af": {
+    "m": "af",
+    "n": "word"
+  },
+  "affaires": {
+    "m": "belongings",
+    "n": "f."
+  },
+  "affectent": {
+    "m": "affect",
+    "n": "word"
+  },
+  "affiche": {
+    "m": "display",
+    "n": "word"
+  },
+  "affiliations": {
+    "m": "affiliations",
+    "n": "word"
+  },
+  "affilié": {
+    "m": "affiliated",
+    "n": "word"
+  },
+  "affiliés": {
+    "m": "affiliates",
+    "n": "word"
+  },
+  "agan": {
+    "m": "agan",
+    "n": "word"
+  },
+  "aged": {
+    "m": "aged",
+    "n": "word"
+  },
+  "agir": {
+    "m": "take action",
+    "n": "word"
+  },
+  "agisse": {
+    "m": "act",
+    "n": "word"
+  },
+  "agit": {
+    "m": "to act, to do (something)",
+    "n": "v. (agir)"
+  },
+  "agréable": {
+    "m": "nice",
+    "n": "word"
+  },
+  "ah": {
+    "m": "oh",
+    "n": "interj."
+  },
+  "ai": {
+    "m": "have (je)",
+    "n": "avoir, pres."
+  },
+  "aide": {
+    "m": "help, support",
+    "n": "f."
+  },
+  "aider": {
+    "m": "to help; to aid",
+    "n": "v."
+  },
+  "aidez-moi": {
+    "m": "help me",
+    "n": "word"
+  },
+  "aidé": {
+    "m": "assisted",
+    "n": "word"
+  },
+  "aime": {
+    "m": "likes",
+    "n": "word"
+  },
+  "aimerais": {
+    "m": "to love (usually of a person, otherwise the meaning is closer to...",
+    "n": "v. (aimer)"
+  },
+  "aimerait": {
+    "m": "would you like to?",
+    "n": "word"
+  },
+  "ainsi": {
+    "m": "in this way, thus",
+    "n": "adv."
+  },
+  "aintcha": {
+    "m": "aintcha",
+    "n": "word"
+  },
+  "aise": {
+    "m": "satisfaction",
+    "n": "f."
+  },
+  "ait": {
+    "m": "to have; to own; to possess; to get",
+    "n": "v. (avoir)"
+  },
+  "ajoutez": {
+    "m": "add",
+    "n": "word"
+  },
+  "akagi": {
+    "m": "akagi",
+    "n": "word"
+  },
+  "al": {
+    "m": "a/",
+    "n": "word"
+  },
+  "alcool": {
+    "m": "alcohol",
+    "n": "word"
+  },
+  "allais": {
+    "m": "went",
+    "n": "word"
+  },
+  "allait": {
+    "m": "to go",
+    "n": "v. (aller)"
+  },
+  "aller": {
+    "m": "to go",
+    "n": "v."
+  },
+  "allez": {
+    "m": "come on",
+    "n": "aller, imp."
+  },
+  "alliez": {
+    "m": "come on, come on",
+    "n": "word"
+  },
+  "allons": {
+    "m": "to go",
+    "n": "v. (aller)"
+  },
+  "allé": {
+    "m": "gone",
+    "n": "word"
+  },
+  "allés": {
+    "m": "gone",
+    "n": "word"
+  },
+  "allô": {
+    "m": "hello (on phone)",
+    "n": "interj."
+  },
+  "alors": {
+    "m": "then / so",
+    "n": "adv."
+  },
+  "amateur": {
+    "m": "amateur",
+    "n": "word"
+  },
+  "ambulance": {
+    "m": "ambulance",
+    "n": "word"
+  },
+  "ambulances": {
+    "m": "ambulances",
+    "n": "f. pl."
+  },
+  "amener": {
+    "m": "bring in",
+    "n": "word"
+  },
+  "amenez-le": {
+    "m": "bring him/them in",
+    "n": "amener, imp."
+  },
+  "amené": {
+    "m": "brought in",
+    "n": "word"
+  },
+  "aml": {
+    "m": "aml",
+    "n": "word"
+  },
+  "amour": {
+    "m": "love",
+    "n": "n."
+  },
+  "amusez-vous": {
+    "m": "have fun",
+    "n": "word"
+  },
+  "amélioré": {
+    "m": "improved",
+    "n": "word"
+  },
+  "an": {
+    "m": "year",
+    "n": "word"
+  },
+  "ancien": {
+    "m": "old",
+    "n": "word"
+  },
+  "ange": {
+    "m": "angel",
+    "n": "word"
+  },
+  "angine": {
+    "m": "angina",
+    "n": "word"
+  },
+  "angiographe": {
+    "m": "angiograph",
+    "n": "word"
+  },
+  "anglais": {
+    "m": "english",
+    "n": "word"
+  },
+  "anglaise": {
+    "m": "english",
+    "n": "word"
+  },
+  "anguille": {
+    "m": "eel",
+    "n": "word"
+  },
+  "annulaire": {
+    "m": "ring finger",
+    "n": "word"
+  },
+  "année": {
+    "m": "year",
+    "n": "f."
+  },
+  "années": {
+    "m": "year (period)",
+    "n": "f. pl. (année)"
+  },
+  "ans": {
+    "m": "years old",
+    "n": "m. pl."
+  },
+  "antérieur": {
+    "m": "previous",
+    "n": "word"
+  },
+  "antérieure": {
+    "m": "previous",
+    "n": "word"
+  },
+  "anurie": {
+    "m": "anuria",
+    "n": "word"
+  },
+  "aoene": {
+    "m": "aoene",
+    "n": "word"
+  },
+  "aperçu": {
+    "m": "glance, glimpse",
+    "n": "m."
+  },
+  "apparemment": {
+    "m": "apparently",
+    "n": "word"
+  },
+  "appartenance": {
+    "m": "membership",
+    "n": "word"
+  },
+  "appartient": {
+    "m": "belongs",
+    "n": "word"
+  },
+  "appel": {
+    "m": "call",
+    "n": "word"
+  },
+  "appeler": {
+    "m": "call",
+    "n": "word"
+  },
+  "appelez-moi": {
+    "m": "call me",
+    "n": "word"
+  },
+  "appelle": {
+    "m": "to call (out)",
+    "n": "v. (appeler)"
+  },
+  "appellent": {
+    "m": "call",
+    "n": "word"
+  },
+  "appelées": {
+    "m": "called",
+    "n": "word"
+  },
+  "apprenti": {
+    "m": "apprentice",
+    "n": "m."
+  },
+  "appropriés": {
+    "m": "appropriate",
+    "n": "word"
+  },
+  "appétit": {
+    "m": "appetite",
+    "n": "word"
+  },
+  "après": {
+    "m": "after",
+    "n": "prep. / adv."
+  },
+  "après-midi": {
+    "m": "afternoon",
+    "n": "n."
+  },
+  "ar": {
+    "m": "ar",
+    "n": "word"
+  },
+  "argent": {
+    "m": "money",
+    "n": "word"
+  },
+  "arguments": {
+    "m": "arguments",
+    "n": "word"
+  },
+  "arn": {
+    "m": "arn",
+    "n": "word"
+  },
+  "arrive": {
+    "m": "to arrive (often followed by a location)",
+    "n": "v. (arriver)"
+  },
+  "arrivent": {
+    "m": "are arriving",
+    "n": "arriver, pres."
+  },
+  "arriver": {
+    "m": "to arrive (often followed by a location)",
+    "n": "v."
+  },
+  "arrivera": {
+    "m": "to arrive (often followed by a location)",
+    "n": "v. (arriver)"
+  },
+  "arrivé": {
+    "m": "arrived",
+    "n": "word"
+  },
+  "arrivée": {
+    "m": "arrival",
+    "n": "f."
+  },
+  "arrière": {
+    "m": "rear",
+    "n": "word"
+  },
+  "arrête": {
+    "m": "stop",
+    "n": "arrêter, imp."
+  },
+  "arrêter": {
+    "m": "to stop, to come to a standstill; to halt, to stop from moving",
+    "n": "v."
+  },
+  "arrêté": {
+    "m": "arrested",
+    "n": "word"
+  },
+  "arrêtés": {
+    "m": "arrested",
+    "n": "word"
+  },
+  "art": {
+    "m": "art",
+    "n": "m."
+  },
+  "article": {
+    "m": "article",
+    "n": "word"
+  },
+  "articulaire": {
+    "m": "joint",
+    "n": "word"
+  },
+  "artère": {
+    "m": "artery",
+    "n": "word"
+  },
+  "artérielle": {
+    "m": "arterial",
+    "n": "word"
+  },
+  "aréale": {
+    "m": "real",
+    "n": "word"
+  },
+  "as": {
+    "m": "have (tu)",
+    "n": "avoir, pres."
+  },
+  "as-tu": {
+    "m": "have you / do you have",
+    "n": "v. (avoir)"
+  },
+  "asim": {
+    "m": "asim",
+    "n": "word"
+  },
+  "assez": {
+    "m": "to a sufficient or moderate degree; enough; sufficiently",
+    "n": "adv."
+  },
+  "assistante": {
+    "m": "assistant",
+    "n": "word"
+  },
+  "association": {
+    "m": "association",
+    "n": "word"
+  },
+  "assurance": {
+    "m": "insurance",
+    "n": "word"
+  },
+  "ast-dept-of": {
+    "m": "ast-dept-of",
+    "n": "word"
+  },
+  "atami": {
+    "m": "atami",
+    "n": "word"
+  },
+  "attaché": {
+    "m": "attached",
+    "n": "word"
+  },
+  "atteindre": {
+    "m": "to attain",
+    "n": "v."
+  },
+  "attendais": {
+    "m": "waited",
+    "n": "word"
+  },
+  "attendre": {
+    "m": "to wait for, to await",
+    "n": "v."
+  },
+  "attends": {
+    "m": "to wait for, to await",
+    "n": "v. (attendre)"
+  },
+  "au": {
+    "m": "to the / at the",
+    "n": "à + le"
+  },
+  "aucun": {
+    "m": "no, none, not any",
+    "n": "det."
+  },
+  "aucune": {
+    "m": "any / no",
+    "n": "det. f."
+  },
+  "augmentent": {
+    "m": "increase",
+    "n": "word"
+  },
+  "augmenter": {
+    "m": "increase",
+    "n": "word"
+  },
+  "aujourd'hui": {
+    "m": "today",
+    "n": "adv."
+  },
+  "auprès": {
+    "m": "to the",
+    "n": "word"
+  },
+  "aura": {
+    "m": "aura",
+    "n": "f."
+  },
+  "aurais": {
+    "m": "to have; to own; to possess; to get",
+    "n": "v. (avoir)"
+  },
+  "aurait": {
+    "m": "to have; to own; to possess; to get",
+    "n": "v. (avoir)"
+  },
+  "auras": {
+    "m": "to have; to own; to possess; to get",
+    "n": "v. (avoir)"
+  },
+  "aurez": {
+    "m": "a)",
+    "n": "word"
+  },
+  "aurons": {
+    "m": "will have",
+    "n": "word"
+  },
+  "aussi": {
+    "m": "also / too / as",
+    "n": "adv."
+  },
+  "autant": {
+    "m": "so much",
+    "n": "adv."
+  },
+  "autorité": {
+    "m": "authority",
+    "n": "word"
+  },
+  "autour": {
+    "m": "around",
+    "n": "adv."
+  },
+  "autre": {
+    "m": "other",
+    "n": "adj."
+  },
+  "autres": {
+    "m": "other",
+    "n": "pl. (autre)"
+  },
+  "aux": {
+    "m": "to the / at the (pl.)",
+    "n": "à + les"
+  },
+  "avaient": {
+    "m": "to have; to own; to possess; to get",
+    "n": "v. (avoir)"
+  },
+  "avais": {
+    "m": "to have; to own; to possess; to get",
+    "n": "v. (avoir)"
+  },
+  "avait": {
+    "m": "to have; to own; to possess; to get",
+    "n": "v. (avoir)"
+  },
+  "avec": {
+    "m": "with",
+    "n": "prep."
+  },
+  "avez": {
+    "m": "have (vous)",
+    "n": "avoir, pres."
+  },
+  "avez-vous": {
+    "m": "have you / do you have",
+    "n": "v. (avoir)"
+  },
+  "aviez": {
+    "m": "had",
+    "n": "word"
+  },
+  "avoir": {
+    "m": "to have",
+    "n": "v."
+  },
+  "avons": {
+    "m": "have (nous)",
+    "n": "avoir, pres."
+  },
+  "awd": {
+    "m": "awd",
+    "n": "word"
+  },
+  "ayant": {
+    "m": "of which",
+    "n": "word"
+  },
+  "ayez": {
+    "m": "have",
+    "n": "word"
+  },
+  "aï": {
+    "m": "ai",
+    "n": "word"
+  },
+  "b": {
+    "m": "The second letter of the French alphabet, written in the Latin script",
+    "n": "character."
+  },
+  "ba": {
+    "m": "ba",
+    "n": "n."
+  },
+  "baie": {
+    "m": "bay",
+    "n": "word"
+  },
+  "baissé": {
+    "m": "decreased",
+    "n": "word"
+  },
+  "barbe": {
+    "m": "beard",
+    "n": "word"
+  },
+  "base": {
+    "m": "base (bottom part of something)",
+    "n": "f."
+  },
+  "battrais": {
+    "m": "fighting",
+    "n": "word"
+  },
+  "battu": {
+    "m": "beaten",
+    "n": "word"
+  },
+  "be": {
+    "m": "be",
+    "n": "word"
+  },
+  "beaucoup": {
+    "m": "much, very much, a lot",
+    "n": "adv."
+  },
+  "bee": {
+    "m": "bee",
+    "n": "word"
+  },
+  "besoin": {
+    "m": "need",
+    "n": "m."
+  },
+  "bgpsogts": {
+    "m": "bgpsogts",
+    "n": "word"
+  },
+  "bh": {
+    "m": "bh",
+    "n": "word"
+  },
+  "bien": {
+    "m": "well / good",
+    "n": "adv. / m."
+  },
+  "bien-aimé": {
+    "m": "beloved",
+    "n": "word"
+  },
+  "bientôt": {
+    "m": "soon",
+    "n": "adv."
+  },
+  "biochimie": {
+    "m": "biochemistry panel",
+    "n": "f."
+  },
+  "bip": {
+    "m": "beep (short, electronically-produced sound)",
+    "n": "m."
+  },
+  "bite": {
+    "m": "cock",
+    "n": "word"
+  },
+  "bière": {
+    "m": "beer",
+    "n": "f."
+  },
+  "blanc": {
+    "m": "white",
+    "n": "word"
+  },
+  "blessures": {
+    "m": "wound",
+    "n": "f. pl. (blessure)"
+  },
+  "blocage": {
+    "m": "blockage",
+    "n": "word"
+  },
+  "bloquée": {
+    "m": "blocked",
+    "n": "word"
+  },
+  "bm": {
+    "m": "bm",
+    "n": "word"
+  },
+  "boire": {
+    "m": "drink",
+    "n": "word"
+  },
+  "bon": {
+    "m": "good",
+    "n": "adj. m."
+  },
+  "bonjour": {
+    "m": "greetings; hello (general salutation)",
+    "n": "m."
+  },
+  "bonne": {
+    "m": "maid",
+    "n": "f."
+  },
+  "bons": {
+    "m": "good",
+    "n": "pl. (bon)"
+  },
+  "bor": {
+    "m": "bor",
+    "n": "word"
+  },
+  "bordel": {
+    "m": "goddamn it",
+    "n": "word"
+  },
+  "boucan": {
+    "m": "racket / loud noise",
+    "n": "m. colloq."
+  },
+  "bouche": {
+    "m": "mouth",
+    "n": "f."
+  },
+  "bouché": {
+    "m": "clogged",
+    "n": "word"
+  },
+  "bouder": {
+    "m": "stir",
+    "n": "word"
+  },
+  "bouger": {
+    "m": "to move (in general)",
+    "n": "v."
+  },
+  "bout": {
+    "m": "end, extremity, tip (of a physical object)",
+    "n": "m."
+  },
+  "boutique": {
+    "m": "shop",
+    "n": "word"
+  },
+  "boîte": {
+    "m": "box",
+    "n": "word"
+  },
+  "brillant": {
+    "m": "brilliant",
+    "n": "word"
+  },
+  "brrr": {
+    "m": "brr; brrr",
+    "n": "interj."
+  },
+  "brûlez": {
+    "m": "burn",
+    "n": "word"
+  },
+  "bs": {
+    "m": "bs",
+    "n": "word"
+  },
+  "bseapses": {
+    "m": "bseapses",
+    "n": "word"
+  },
+  "bt": {
+    "m": "bt",
+    "n": "word"
+  },
+  "bumble": {
+    "m": "bumble",
+    "n": "word"
+  },
+  "bus": {
+    "m": "bus",
+    "n": "word"
+  },
+  "bustes": {
+    "m": "busts",
+    "n": "word"
+  },
+  "but": {
+    "m": "aim",
+    "n": "m."
+  },
+  "c'": {
+    "m": "it / this",
+    "n": "pron. (ce)"
+  },
+  "c'est": {
+    "m": "it is",
+    "n": "ce + est"
+  },
+  "c'est bien": {
+    "m": "this is indeed",
+    "n": "idiom"
+  },
+  "c'est parti": {
+    "m": "here we go / let's go",
+    "n": "idiom"
+  },
+  "c'est pourquoi": {
+    "m": "that is why / therefore",
+    "n": "idiom"
+  },
+  "c'est quoi": {
+    "m": "what is",
+    "n": "colloq."
+  },
+  "cabg": {
+    "m": "cabg",
+    "n": "word"
+  },
+  "cabinet": {
+    "m": "firm",
+    "n": "word"
+  },
+  "cad": {
+    "m": "cad",
+    "n": "word"
+  },
+  "cadeau": {
+    "m": "present, gift",
+    "n": "m."
+  },
+  "calculé": {
+    "m": "calculated",
+    "n": "word"
+  },
+  "calories": {
+    "m": "calories",
+    "n": "word"
+  },
+  "came": {
+    "m": "cam",
+    "n": "word"
+  },
+  "cancer": {
+    "m": "cancer",
+    "n": "word"
+  },
+  "capacité": {
+    "m": "capacity",
+    "n": "word"
+  },
+  "cardiaque": {
+    "m": "heart rate",
+    "n": "word"
+  },
+  "cardiaques": {
+    "m": "heart rate",
+    "n": "word"
+  },
+  "cardio": {
+    "m": "cardio",
+    "n": "word"
+  },
+  "cardio-vasculaire": {
+    "m": "cardiovascular",
+    "n": "word"
+  },
+  "cardiologie": {
+    "m": "cardiology",
+    "n": "word"
+  },
+  "cardiovasculaire": {
+    "m": "cardiovascular",
+    "n": "word"
+  },
+  "cardiovasculaires": {
+    "m": "cardiovascular",
+    "n": "word"
+  },
+  "carrefour": {
+    "m": "intersection",
+    "n": "word"
+  },
+  "carte": {
+    "m": "card",
+    "n": "f."
+  },
+  "cas": {
+    "m": "case, situation",
+    "n": "m."
+  },
+  "cassée": {
+    "m": "broken",
+    "n": "adj. f."
+  },
+  "cathéter": {
+    "m": "catheter",
+    "n": "word"
+  },
+  "cathéterisations": {
+    "m": "catheterizations",
+    "n": "word"
+  },
+  "cause": {
+    "m": "cause",
+    "n": "word"
+  },
+  "causé": {
+    "m": "to cause (be the cause of)",
+    "n": "v. (causer)"
+  },
+  "causée": {
+    "m": "caused",
+    "n": "word"
+  },
+  "ce": {
+    "m": "this / that / it",
+    "n": "det. / pron."
+  },
+  "ceci": {
+    "m": "this",
+    "n": "pron."
+  },
+  "cee": {
+    "m": "cee",
+    "n": "word"
+  },
+  "cela": {
+    "m": "that",
+    "n": "pron."
+  },
+  "cellules": {
+    "m": "cells",
+    "n": "word"
+  },
+  "celui-ci": {
+    "m": "this one",
+    "n": "pron."
+  },
+  "centaine": {
+    "m": "a hundred or so, about a hundred",
+    "n": "f."
+  },
+  "centaines": {
+    "m": "a hundred or so, about a hundred",
+    "n": "f. pl. (centaine)"
+  },
+  "certainement": {
+    "m": "certainly (with certainty, without doubt)",
+    "n": "adv."
+  },
+  "certaines": {
+    "m": "certain, guaranteed (sure, positive)",
+    "n": "adj. f. pl. (certain)"
+  },
+  "certains": {
+    "m": "certain, guaranteed (sure, positive)",
+    "n": "pl. (certain)"
+  },
+  "ces": {
+    "m": "these / those",
+    "n": "det. pl."
+  },
+  "cessé": {
+    "m": "discontinued",
+    "n": "word"
+  },
+  "cet": {
+    "m": "this / that (m.)",
+    "n": "det."
+  },
+  "cette": {
+    "m": "this / that (f.)",
+    "n": "det."
+  },
+  "ceux": {
+    "m": "the one",
+    "n": "pl. (celui)"
+  },
+  "chambre": {
+    "m": "chamber",
+    "n": "word"
+  },
+  "champ": {
+    "m": "field",
+    "n": "m."
+  },
+  "chance": {
+    "m": "chance",
+    "n": "f."
+  },
+  "chances": {
+    "m": "odds",
+    "n": "word"
+  },
+  "changement": {
+    "m": "change",
+    "n": "m."
+  },
+  "changera": {
+    "m": "change",
+    "n": "word"
+  },
+  "changerai": {
+    "m": "change",
+    "n": "word"
+  },
+  "changé": {
+    "m": "changed",
+    "n": "word"
+  },
+  "chapitre": {
+    "m": "chapter",
+    "n": "m."
+  },
+  "chaque": {
+    "m": "each / every",
+    "n": "det."
+  },
+  "charge": {
+    "m": "load, burden",
+    "n": "f."
+  },
+  "charité": {
+    "m": "charity",
+    "n": "f."
+  },
+  "chasse": {
+    "m": "hunt, hunting",
+    "n": "f."
+  },
+  "chaude": {
+    "m": "hot",
+    "n": "word"
+  },
+  "chef": {
+    "m": "head",
+    "n": "m."
+  },
+  "chefs": {
+    "m": "chiefs",
+    "n": "word"
+  },
+  "chemin": {
+    "m": "path",
+    "n": "word"
+  },
+  "chemises": {
+    "m": "shirts",
+    "n": "word"
+  },
+  "cherches": {
+    "m": "research",
+    "n": "word"
+  },
+  "chez": {
+    "m": "at / among / with",
+    "n": "prep."
+  },
+  "chimie": {
+    "m": "chemistry",
+    "n": "word"
+  },
+  "chir": {
+    "m": "chir",
+    "n": "word"
+  },
+  "chirp": {
+    "m": "chirp",
+    "n": "word"
+  },
+  "chirurgicale": {
+    "m": "surgical",
+    "n": "word"
+  },
+  "chirurgicaux": {
+    "m": "surgical",
+    "n": "word"
+  },
+  "chirurgie": {
+    "m": "surgery",
+    "n": "word"
+  },
+  "chirurgien": {
+    "m": "surgeon",
+    "n": "word"
+  },
+  "chirurgiens": {
+    "m": "surgeons",
+    "n": "word"
+  },
+  "chirurgies": {
+    "m": "surgeries",
+    "n": "word"
+  },
+  "choc": {
+    "m": "shock",
+    "n": "word"
+  },
+  "choisirais": {
+    "m": "choose",
+    "n": "word"
+  },
+  "chose": {
+    "m": "thing",
+    "n": "f."
+  },
+  "choses": {
+    "m": "thing",
+    "n": "f. pl. (chose)"
+  },
+  "chute": {
+    "m": "fall / crash",
+    "n": "f."
+  },
+  "chérie": {
+    "m": "honey",
+    "n": "word"
+  },
+  "ci": {
+    "m": "see -ci",
+    "n": "adv."
+  },
+  "cir": {
+    "m": "cir",
+    "n": "word"
+  },
+  "circulation": {
+    "m": "traffic",
+    "n": "word"
+  },
+  "circulent": {
+    "m": "traffic",
+    "n": "word"
+  },
+  "circumflex": {
+    "m": "circumflex",
+    "n": "word"
+  },
+  "cirrhose": {
+    "m": "cirrhosis",
+    "n": "word"
+  },
+  "citoyens": {
+    "m": "citizens",
+    "n": "word"
+  },
+  "clamer": {
+    "m": "clam",
+    "n": "word"
+  },
+  "clampé": {
+    "m": "clamped",
+    "n": "word"
+  },
+  "clap": {
+    "m": "clapperboard",
+    "n": "m."
+  },
+  "clape": {
+    "m": "clasp",
+    "n": "word"
+  },
+  "clatter": {
+    "m": "clatter",
+    "n": "word"
+  },
+  "clinique": {
+    "m": "clinical",
+    "n": "word"
+  },
+  "cliniques": {
+    "m": "clinical",
+    "n": "word"
+  },
+  "cliquez": {
+    "m": "click",
+    "n": "word"
+  },
+  "co": {
+    "m": "co",
+    "n": "word"
+  },
+  "coe": {
+    "m": "coe",
+    "n": "word"
+  },
+  "coeur": {
+    "m": "heart",
+    "n": "word"
+  },
+  "collision": {
+    "m": "collision",
+    "n": "word"
+  },
+  "coma": {
+    "m": "coma",
+    "n": "word"
+  },
+  "comateux": {
+    "m": "comatose",
+    "n": "word"
+  },
+  "comatoses": {
+    "m": "comatoses",
+    "n": "word"
+  },
+  "combien": {
+    "m": "how much (for uncountable nouns and portions)",
+    "n": "adv."
+  },
+  "comme": {
+    "m": "like / as / how",
+    "n": "conj. / adv."
+  },
+  "commence": {
+    "m": "to begin, commence",
+    "n": "v. (commencer)"
+  },
+  "commencer": {
+    "m": "to begin",
+    "n": "inf."
+  },
+  "commencé": {
+    "m": "to begin, commence",
+    "n": "v. (commencer)"
+  },
+  "comment": {
+    "m": "how",
+    "n": "adv."
+  },
+  "commun": {
+    "m": "common",
+    "n": "word"
+  },
+  "communauté": {
+    "m": "community",
+    "n": "word"
+  },
+  "communiquez": {
+    "m": "communicate",
+    "n": "word"
+  },
+  "compagnie": {
+    "m": "company",
+    "n": "word"
+  },
+  "compatibilité": {
+    "m": "compatibility",
+    "n": "word"
+  },
+  "complaisance": {
+    "m": "complacency",
+    "n": "word"
+  },
+  "complexe": {
+    "m": "complex, not simple",
+    "n": "adj."
+  },
+  "complications": {
+    "m": "complications",
+    "n": "word"
+  },
+  "compliquée": {
+    "m": "complicated",
+    "n": "word"
+  },
+  "complètement": {
+    "m": "completely",
+    "n": "adv."
+  },
+  "comporte": {
+    "m": "includes:",
+    "n": "word"
+  },
+  "comprend": {
+    "m": "includes",
+    "n": "word"
+  },
+  "comprends": {
+    "m": "to understand, comprehend",
+    "n": "v. (comprendre)"
+  },
+  "comprenez": {
+    "m": "understand",
+    "n": "word"
+  },
+  "compte": {
+    "m": "account (bank or user account)",
+    "n": "m."
+  },
+  "compétences": {
+    "m": "skills",
+    "n": "word"
+  },
+  "concentre": {
+    "m": "focus",
+    "n": "word"
+  },
+  "concentré": {
+    "m": "concentrated",
+    "n": "word"
+  },
+  "condition": {
+    "m": "condition",
+    "n": "word"
+  },
+  "conditions": {
+    "m": "conditions",
+    "n": "word"
+  },
+  "confiance": {
+    "m": "confidence",
+    "n": "f."
+  },
+  "confiant": {
+    "m": "trusted",
+    "n": "word"
+  },
+  "confie": {
+    "m": "entrust",
+    "n": "confier, pres."
+  },
+  "confié": {
+    "m": "entrusted",
+    "n": "word"
+  },
+  "conformément": {
+    "m": "in accordance",
+    "n": "word"
+  },
+  "confronter": {
+    "m": "confront",
+    "n": "word"
+  },
+  "conférence": {
+    "m": "room",
+    "n": "word"
+  },
+  "conjointe": {
+    "m": "joint",
+    "n": "word"
+  },
+  "connaissances": {
+    "m": "knowledge",
+    "n": "f. pl."
+  },
+  "connaissent": {
+    "m": "to know (of), to be familiar with (a person, place, fact, event)",
+    "n": "v. (connaître)"
+  },
+  "connaît": {
+    "m": "to know (of), to be familiar with (a person, place, fact, event)",
+    "n": "v. (connaître)"
+  },
+  "connu": {
+    "m": "known",
+    "n": "word"
+  },
+  "connue": {
+    "m": "known",
+    "n": "word"
+  },
+  "conscience": {
+    "m": "consciousness",
+    "n": "word"
+  },
+  "consciences": {
+    "m": "consciences",
+    "n": "word"
+  },
+  "conscient": {
+    "m": "conscious",
+    "n": "word"
+  },
+  "construit": {
+    "m": "built",
+    "n": "word"
+  },
+  "conséquence": {
+    "m": "consequence",
+    "n": "word"
+  },
+  "contient": {
+    "m": "to contain",
+    "n": "v. (contenir)"
+  },
+  "continue": {
+    "m": "continued",
+    "n": "word"
+  },
+  "continuent": {
+    "m": "continue",
+    "n": "word"
+  },
+  "continuer": {
+    "m": "to continue",
+    "n": "v."
+  },
+  "continué": {
+    "m": "continued",
+    "n": "word"
+  },
+  "contournement": {
+    "m": "circumvention",
+    "n": "word"
+  },
+  "contre": {
+    "m": "against",
+    "n": "prep."
+  },
+  "contusions": {
+    "m": "contusions",
+    "n": "word"
+  },
+  "convaincant": {
+    "m": "coercive",
+    "n": "word"
+  },
+  "convaincre": {
+    "m": "convincing",
+    "n": "word"
+  },
+  "convention": {
+    "m": "convention",
+    "n": "word"
+  },
+  "coronaire": {
+    "m": "coronary",
+    "n": "word"
+  },
+  "corps": {
+    "m": "body",
+    "n": "m."
+  },
+  "corrompu": {
+    "m": "corrupt",
+    "n": "word"
+  },
+  "coucou": {
+    "m": "hello",
+    "n": "word"
+  },
+  "coup": {
+    "m": "blow, hit, strike",
+    "n": "m."
+  },
+  "coupable": {
+    "m": "guilty",
+    "n": "word"
+  },
+  "coupables": {
+    "m": "culpable",
+    "n": "word"
+  },
+  "couper": {
+    "m": "cut",
+    "n": "word"
+  },
+  "courage": {
+    "m": "luck / courage",
+    "n": "m."
+  },
+  "courir": {
+    "m": "run",
+    "n": "word"
+  },
+  "couvrir": {
+    "m": "cover",
+    "n": "word"
+  },
+  "coûte": {
+    "m": "costs",
+    "n": "coûter, pres."
+  },
+  "coûter": {
+    "m": "to cost",
+    "n": "v."
+  },
+  "coûts": {
+    "m": "costs",
+    "n": "word"
+  },
+  "cr": {
+    "m": "cr",
+    "n": "word"
+  },
+  "cre": {
+    "m": "cre",
+    "n": "word"
+  },
+  "cress": {
+    "m": "cress",
+    "n": "word"
+  },
+  "crevé": {
+    "m": "exhausted / dead tired",
+    "n": "colloq. adj."
+  },
+  "crime": {
+    "m": "crime",
+    "n": "word"
+  },
+  "crise": {
+    "m": "crisis",
+    "n": "word"
+  },
+  "crises": {
+    "m": "crisis",
+    "n": "word"
+  },
+  "croissance": {
+    "m": "growth",
+    "n": "word"
+  },
+  "croyais": {
+    "m": "to believe (someone)",
+    "n": "v. (croire)"
+  },
+  "crée": {
+    "m": "to create",
+    "n": "v. (créer)"
+  },
+  "cumelex": {
+    "m": "cumelex",
+    "n": "word"
+  },
+  "cérébrales": {
+    "m": "brain",
+    "n": "word"
+  },
+  "cérébraux": {
+    "m": "cerebral",
+    "n": "word"
+  },
+  "cônes": {
+    "m": "cones",
+    "n": "word"
+  },
+  "côté": {
+    "m": "side",
+    "n": "m."
+  },
+  "cœur": {
+    "m": "heart",
+    "n": "word"
+  },
+  "d": {
+    "m": "The fourth letter of the French alphabet, written in the Latin script",
+    "n": "character."
+  },
+  "d'": {
+    "m": "of / from",
+    "n": "prep. (before vowel)"
+  },
+  "d'accident": {
+    "m": "of accident",
+    "n": "m."
+  },
+  "d'accidents": {
+    "m": "of accidents",
+    "n": "m. pl."
+  },
+  "d'accueillir": {
+    "m": "to accept / take in",
+    "n": "accueillir, inf."
+  },
+  "d'années": {
+    "m": "years",
+    "n": "f. pl."
+  },
+  "d'argent": {
+    "m": "of money",
+    "n": "m."
+  },
+  "d'arnaquer": {
+    "m": "ripping off / scamming",
+    "n": "colloq. inf."
+  },
+  "d'eiroku": {
+    "m": "of Eiroku",
+    "n": "name"
+  },
+  "d'hydrocortisone": {
+    "m": "of hydrocortisone",
+    "n": "f."
+  },
+  "d'internat": {
+    "m": "of internship / residency",
+    "n": "m."
+  },
+  "d'interne": {
+    "m": "as an intern",
+    "n": "m."
+  },
+  "d'un": {
+    "m": "of a / an",
+    "n": "de + un"
+  },
+  "d'un accident": {
+    "m": "of an accident",
+    "n": "m."
+  },
+  "d'une soixantaine": {
+    "m": "of about sixty",
+    "n": "f."
+  },
+  "danger": {
+    "m": "danger",
+    "n": "m."
+  },
+  "dans": {
+    "m": "in / inside",
+    "n": "prep."
+  },
+  "davantage": {
+    "m": "more / further",
+    "n": "adv."
+  },
+  "davs": {
+    "m": "davs",
+    "n": "word"
+  },
+  "de": {
+    "m": "of / from / to",
+    "n": "prep."
+  },
+  "de l'élite": {
+    "m": "of the elite",
+    "n": "f."
+  },
+  "deal": {
+    "m": "deal",
+    "n": "word"
+  },
+  "dekune": {
+    "m": "dekune",
+    "n": "word"
+  },
+  "demain": {
+    "m": "tomorrow",
+    "n": "adv."
+  },
+  "demandais": {
+    "m": "asked",
+    "n": "word"
+  },
+  "demandant": {
+    "m": "requesting",
+    "n": "word"
+  },
+  "demande": {
+    "m": "request (act of requesting)",
+    "n": "f."
+  },
+  "demande-lui": {
+    "m": "ask him",
+    "n": "demander, imp."
+  },
+  "demander": {
+    "m": "to ask",
+    "n": "v."
+  },
+  "demandez": {
+    "m": "ask",
+    "n": "word"
+  },
+  "demandé": {
+    "m": "in demand",
+    "n": "adj."
+  },
+  "demie": {
+    "m": "half",
+    "n": "word"
+  },
+  "dep": {
+    "m": "dep",
+    "n": "word"
+  },
+  "dept": {
+    "m": "dept",
+    "n": "word"
+  },
+  "depuis": {
+    "m": "since / for",
+    "n": "prep."
+  },
+  "dernier": {
+    "m": "last",
+    "n": "word"
+  },
+  "dernière": {
+    "m": "last",
+    "n": "adj. f. (dernier)"
+  },
+  "derrière": {
+    "m": "behind",
+    "n": "prep."
+  },
+  "des": {
+    "m": "some / of the",
+    "n": "art. pl. / de+les"
+  },
+  "descendant": {
+    "m": "descending",
+    "n": "word"
+  },
+  "descendante": {
+    "m": "descending",
+    "n": "word"
+  },
+  "destiné": {
+    "m": "intended",
+    "n": "word"
+  },
+  "deux": {
+    "m": "two",
+    "n": "num."
+  },
+  "deuxième": {
+    "m": "second",
+    "n": "word"
+  },
+  "devais": {
+    "m": "duty",
+    "n": "v. (devoir)"
+  },
+  "devait": {
+    "m": "had to",
+    "n": "word"
+  },
+  "devant": {
+    "m": "confronted with, faced with",
+    "n": "prep."
+  },
+  "devenais": {
+    "m": "become",
+    "n": "word"
+  },
+  "devenir": {
+    "m": "to become",
+    "n": "inf."
+  },
+  "devenu": {
+    "m": "become",
+    "n": "word"
+  },
+  "devez": {
+    "m": "must",
+    "n": "word"
+  },
+  "deviennent": {
+    "m": "become",
+    "n": "word"
+  },
+  "devient": {
+    "m": "becomes",
+    "n": "word"
+  },
+  "devoir": {
+    "m": "duty",
+    "n": "m."
+  },
+  "devons": {
+    "m": "devon",
+    "n": "m. pl. (devon)"
+  },
+  "devrais": {
+    "m": "duty",
+    "n": "v. (devoir)"
+  },
+  "devrait": {
+    "m": "duty",
+    "n": "v. (devoir)"
+  },
+  "devriez": {
+    "m": "duty",
+    "n": "v. (devoir)"
+  },
+  "devrons": {
+    "m": "will have to",
+    "n": "word"
+  },
+  "diagnostic": {
+    "m": "diagnosis",
+    "n": "word"
+  },
+  "dialyse": {
+    "m": "dialysis",
+    "n": "word"
+  },
+  "dieu": {
+    "m": "god",
+    "n": "word"
+  },
+  "dieux": {
+    "m": "gods",
+    "n": "word"
+  },
+  "différent": {
+    "m": "different",
+    "n": "adj. m."
+  },
+  "différente": {
+    "m": "different",
+    "n": "word"
+  },
+  "différents": {
+    "m": "different",
+    "n": "word"
+  },
+  "ding": {
+    "m": "ding",
+    "n": "word"
+  },
+  "diplôme": {
+    "m": "degree / graduation",
+    "n": "m."
+  },
+  "diplômé": {
+    "m": "graduate / graduated",
+    "n": "m."
+  },
+  "diplômés": {
+    "m": "graduated / with a degree",
+    "n": "adj. m. pl."
+  },
+  "dirait": {
+    "m": "to say, to tell (to express through speech)",
+    "n": "v. (dire)"
+  },
+  "dire": {
+    "m": "to say, to tell (to express through speech)",
+    "n": "v."
+  },
+  "direct": {
+    "m": "direct",
+    "n": "word"
+  },
+  "directeur": {
+    "m": "director",
+    "n": "word"
+  },
+  "directives": {
+    "m": "directives",
+    "n": "word"
+  },
+  "diriez-vous": {
+    "m": "would you say",
+    "n": "word"
+  },
+  "dirige": {
+    "m": "head",
+    "n": "word"
+  },
+  "dis": {
+    "m": "say / hey",
+    "n": "dire, imp."
+  },
+  "disait": {
+    "m": "says",
+    "n": "word"
+  },
+  "discuter": {
+    "m": "to argue, to debate",
+    "n": "v."
+  },
+  "discuteront": {
+    "m": "will discuss",
+    "n": "word"
+  },
+  "discutez": {
+    "m": "discuss",
+    "n": "word"
+  },
+  "disputé": {
+    "m": "dispute",
+    "n": "word"
+  },
+  "dissection": {
+    "m": "dissection",
+    "n": "word"
+  },
+  "dit": {
+    "m": "a sentence, saying or maxim",
+    "n": "m."
+  },
+  "dites": {
+    "m": "to say, to tell (to express through speech)",
+    "n": "v. (dire)"
+  },
+  "diurétique": {
+    "m": "diuretic",
+    "n": "word"
+  },
+  "dizaines": {
+    "m": "a set of ten",
+    "n": "f. pl. (dizaine)"
+  },
+  "docteur": {
+    "m": "doctor",
+    "n": "m."
+  },
+  "docteurs": {
+    "m": "doctors",
+    "n": "word"
+  },
+  "doctorat": {
+    "m": "doctorate",
+    "n": "word"
+  },
+  "documents": {
+    "m": "documents",
+    "n": "word"
+  },
+  "dois": {
+    "m": "duty",
+    "n": "v. (devoir)"
+  },
+  "doit": {
+    "m": "duty",
+    "n": "v. (devoir)"
+  },
+  "doivent": {
+    "m": "must",
+    "n": "word"
+  },
+  "dollar": {
+    "m": "united states dollar",
+    "n": "word"
+  },
+  "dollars": {
+    "m": "united states dollars",
+    "n": "word"
+  },
+  "donc": {
+    "m": "so / therefore",
+    "n": "conj."
+  },
+  "doncha": {
+    "m": "souha",
+    "n": "word"
+  },
+  "donne": {
+    "m": "distribution of cards",
+    "n": "f."
+  },
+  "donner": {
+    "m": "to give, to transfer the possession/holding of something to...",
+    "n": "v."
+  },
+  "donnez": {
+    "m": "give",
+    "n": "word"
+  },
+  "donné": {
+    "m": "given",
+    "n": "word"
+  },
+  "données": {
+    "m": "data",
+    "n": "word"
+  },
+  "donnés": {
+    "m": "given",
+    "n": "word"
+  },
+  "dont": {
+    "m": "whose / of which",
+    "n": "pron."
+  },
+  "dormi": {
+    "m": "sleep",
+    "n": "word"
+  },
+  "dossiers": {
+    "m": "folders",
+    "n": "word"
+  },
+  "doublant": {
+    "m": "doubling",
+    "n": "word"
+  },
+  "double": {
+    "m": "double",
+    "n": "word"
+  },
+  "douleurs": {
+    "m": "pain",
+    "n": "word"
+  },
+  "dr": {
+    "m": "Doctor (Dr.)",
+    "n": "abbr."
+  },
+  "drap": {
+    "m": "sheet",
+    "n": "word"
+  },
+  "drated": {
+    "m": "drated",
+    "n": "word"
+  },
+  "drogue": {
+    "m": "drugs",
+    "n": "word"
+  },
+  "droit": {
+    "m": "right",
+    "n": "word"
+  },
+  "droits": {
+    "m": "rights",
+    "n": "word"
+  },
+  "du": {
+    "m": "some / of the",
+    "n": "de + le"
+  },
+  "dues": {
+    "m": "due",
+    "n": "word"
+  },
+  "dur": {
+    "m": "hard, tough (difficult to penetrate)",
+    "n": "adj."
+  },
+  "durée": {
+    "m": "duration",
+    "n": "word"
+  },
+  "dyng": {
+    "m": "dyng",
+    "n": "word"
+  },
+  "dès": {
+    "m": "Audio (France (Vosges)): (file)",
+    "n": "prep."
+  },
+  "débattre": {
+    "m": "debate",
+    "n": "word"
+  },
+  "débit": {
+    "m": "flow rate",
+    "n": "word"
+  },
+  "début": {
+    "m": "start",
+    "n": "word"
+  },
+  "décapotable": {
+    "m": "convertible",
+    "n": "word"
+  },
+  "décider": {
+    "m": "decide",
+    "n": "word"
+  },
+  "décidons": {
+    "m": "let's decide",
+    "n": "word"
+  },
+  "décidé": {
+    "m": "to decide",
+    "n": "v. (décider)"
+  },
+  "décollement": {
+    "m": "detachment",
+    "n": "word"
+  },
+  "déconner": {
+    "m": "fuck it",
+    "n": "word"
+  },
+  "découvrir": {
+    "m": "to discover",
+    "n": "v."
+  },
+  "décès": {
+    "m": "deaths",
+    "n": "word"
+  },
+  "défaillance": {
+    "m": "failure",
+    "n": "word"
+  },
+  "dégoûte": {
+    "m": "disgust",
+    "n": "word"
+  },
+  "déjà": {
+    "m": "already",
+    "n": "adv."
+  },
+  "déménage": {
+    "m": "move",
+    "n": "word"
+  },
+  "département": {
+    "m": "department",
+    "n": "word"
+  },
+  "départemental": {
+    "m": "departmental",
+    "n": "word"
+  },
+  "départements": {
+    "m": "departments",
+    "n": "word"
+  },
+  "dépendra": {
+    "m": "depends",
+    "n": "word"
+  },
+  "dépenser": {
+    "m": "to spend (money)",
+    "n": "v."
+  },
+  "déplace": {
+    "m": "moves",
+    "n": "word"
+  },
+  "déplacé": {
+    "m": "moved",
+    "n": "word"
+  },
+  "déprimer": {
+    "m": "to be depressed / mope",
+    "n": "inf."
+  },
+  "déprimé": {
+    "m": "depressed",
+    "n": "word"
+  },
+  "dépêchez-vous": {
+    "m": "hurry up",
+    "n": "word"
+  },
+  "dérivation": {
+    "m": "by-pass",
+    "n": "word"
+  },
+  "désespérée": {
+    "m": "hopeless",
+    "n": "word"
+  },
+  "désolé": {
+    "m": "sorry",
+    "n": "adj. m."
+  },
+  "désolée": {
+    "m": "sorry",
+    "n": "adj. f."
+  },
+  "détails": {
+    "m": "details",
+    "n": "word"
+  },
+  "déterminent": {
+    "m": "determine",
+    "n": "word"
+  },
+  "détestais": {
+    "m": "detested",
+    "n": "word"
+  },
+  "e": {
+    "m": "The fifth letter of the French alphabet, written in the Latin script",
+    "n": "character."
+  },
+  "ear": {
+    "m": "ear",
+    "n": "word"
+  },
+  "ecoute": {
+    "m": "listen",
+    "n": "word"
+  },
+  "ecoutez": {
+    "m": "listen",
+    "n": "word"
+  },
+  "ee": {
+    "m": "ee",
+    "n": "word"
+  },
+  "eee": {
+    "m": "eee",
+    "n": "word"
+  },
+  "eere": {
+    "m": "eere",
+    "n": "word"
+  },
+  "ees": {
+    "m": "ees",
+    "n": "word"
+  },
+  "effectuer": {
+    "m": "perform",
+    "n": "word"
+  },
+  "effectué": {
+    "m": "completed",
+    "n": "word"
+  },
+  "effet": {
+    "m": "effect",
+    "n": "m."
+  },
+  "effondrer": {
+    "m": "collapse",
+    "n": "word"
+  },
+  "effondré": {
+    "m": "collapsed",
+    "n": "word"
+  },
+  "eh": {
+    "m": "signifying indifference or surprise",
+    "n": "interj."
+  },
+  "ehy": {
+    "m": "ehy",
+    "n": "word"
+  },
+  "eigo": {
+    "m": "eigo",
+    "n": "word"
+  },
+  "eijir": {
+    "m": "eijir",
+    "n": "word"
+  },
+  "eijiro": {
+    "m": "Eijiro (Saito's given name)",
+    "n": "name"
+  },
+  "eiroku": {
+    "m": "Eiroku (University Hospital)",
+    "n": "name"
+  },
+  "eizoku": {
+    "m": "eizoku",
+    "n": "word"
+  },
+  "ekg": {
+    "m": "ekg",
+    "n": "word"
+  },
+  "el": {
+    "m": "and",
+    "n": "word"
+  },
+  "eljiro": {
+    "m": "eljiro",
+    "n": "word"
+  },
+  "elle-même": {
+    "m": "herself, itself",
+    "n": "pron."
+  },
+  "elles": {
+    "m": "they (f.)",
+    "n": "pron."
+  },
+  "elroku": {
+    "m": "elroku",
+    "n": "word"
+  },
+  "emballé": {
+    "m": "packaged",
+    "n": "word"
+  },
+  "embolie": {
+    "m": "embolised",
+    "n": "word"
+  },
+  "embêtes": {
+    "m": "embryos",
+    "n": "word"
+  },
+  "emmenez": {
+    "m": "take",
+    "n": "word"
+  },
+  "emmené": {
+    "m": "taken",
+    "n": "word"
+  },
+  "emploi": {
+    "m": "employment",
+    "n": "word"
+  },
+  "emplois": {
+    "m": "jobs",
+    "n": "word"
+  },
+  "employés": {
+    "m": "employees",
+    "n": "word"
+  },
+  "empoisonnement": {
+    "m": "poisoning",
+    "n": "word"
+  },
+  "emprunté": {
+    "m": "borrowed",
+    "n": "word"
+  },
+  "empêcher": {
+    "m": "to stop; to prevent; to hinder",
+    "n": "v."
+  },
+  "en": {
+    "m": "in / by / of it",
+    "n": "prep. / pron."
+  },
+  "enchanté": {
+    "m": "pleased to meet you",
+    "n": "adj. m."
+  },
+  "encore": {
+    "m": "still / again / yet",
+    "n": "adv."
+  },
+  "endommagé": {
+    "m": "damaged",
+    "n": "word"
+  },
+  "endoprothèse": {
+    "m": "endoprosthesis",
+    "n": "word"
+  },
+  "endroit": {
+    "m": "place, spot (specified area)",
+    "n": "m."
+  },
+  "ene": {
+    "m": "ne",
+    "n": "word"
+  },
+  "enfantine": {
+    "m": "child",
+    "n": "word"
+  },
+  "enfants": {
+    "m": "children",
+    "n": "word"
+  },
+  "enfer": {
+    "m": "hell",
+    "n": "word"
+  },
+  "enlever": {
+    "m": "remove",
+    "n": "word"
+  },
+  "enlève": {
+    "m": "to remove, take off, take away, clear",
+    "n": "v. (enlever)"
+  },
+  "enlèvera": {
+    "m": "remove",
+    "n": "word"
+  },
+  "enlèverais": {
+    "m": "remove",
+    "n": "word"
+  },
+  "ennuis": {
+    "m": "trouble",
+    "n": "word"
+  },
+  "ennuyeux": {
+    "m": "boring",
+    "n": "word"
+  },
+  "enquête": {
+    "m": "investigation",
+    "n": "word"
+  },
+  "enregistrement": {
+    "m": "registration",
+    "n": "word"
+  },
+  "ensuite": {
+    "m": "then / afterwards",
+    "n": "adv."
+  },
+  "entendre": {
+    "m": "to hear",
+    "n": "v."
+  },
+  "entends": {
+    "m": "heard",
+    "n": "word"
+  },
+  "entendu": {
+    "m": "understood",
+    "n": "adj."
+  },
+  "entièrement": {
+    "m": "total",
+    "n": "word"
+  },
+  "entouré": {
+    "m": "surrounded",
+    "n": "word"
+  },
+  "entre": {
+    "m": "between / among",
+    "n": "prep."
+  },
+  "entreprise": {
+    "m": "enterprise",
+    "n": "word"
+  },
+  "entrer": {
+    "m": "to enter",
+    "n": "v."
+  },
+  "entré": {
+    "m": "enter",
+    "n": "word"
+  },
+  "entrée": {
+    "m": "entry, act of entering",
+    "n": "f."
+  },
+  "enverra": {
+    "m": "will send",
+    "n": "word"
+  },
+  "envied": {
+    "m": "envied",
+    "n": "word"
+  },
+  "environ": {
+    "m": "about / approximately",
+    "n": "adv."
+  },
+  "envoient": {
+    "m": "send",
+    "n": "word"
+  },
+  "envoyant": {
+    "m": "send",
+    "n": "word"
+  },
+  "ep": {
+    "m": "ep",
+    "n": "word"
+  },
+  "er": {
+    "m": "1st",
+    "n": "word"
+  },
+  "erreur": {
+    "m": "error (a faulty process of thought that leads to conclusions out...",
+    "n": "f."
+  },
+  "erreurs": {
+    "m": "errors",
+    "n": "word"
+  },
+  "es": {
+    "m": "are (tu)",
+    "n": "être, pres."
+  },
+  "escalator": {
+    "m": "escalator",
+    "n": "word"
+  },
+  "essayant": {
+    "m": "trying",
+    "n": "word"
+  },
+  "essayer": {
+    "m": "to test, to try on",
+    "n": "v."
+  },
+  "essayons": {
+    "m": "let's try",
+    "n": "word"
+  },
+  "essentiellement": {
+    "m": "essentially",
+    "n": "adv."
+  },
+  "est": {
+    "m": "is",
+    "n": "être, pres."
+  },
+  "est-ce": {
+    "m": "is it (question marker: est-ce que)",
+    "n": "expr."
+  },
+  "esthétique": {
+    "m": "aesthetics",
+    "n": "word"
+  },
+  "estimé": {
+    "m": "estimated",
+    "n": "word"
+  },
+  "estomac": {
+    "m": "stomach",
+    "n": "word"
+  },
+  "et": {
+    "m": "and",
+    "n": "conj."
+  },
+  "etat": {
+    "m": "state",
+    "n": "word"
+  },
+  "etic": {
+    "m": "etic",
+    "n": "word"
+  },
+  "eu": {
+    "m": "United States (a country in North America)",
+    "n": "prop. n. (états-unis)"
+  },
+  "euh": {
+    "m": "um / uh",
+    "n": "interj."
+  },
+  "eux": {
+    "m": "them (m.)",
+    "n": "pron."
+  },
+  "ewiro": {
+    "m": "ewiro",
+    "n": "word"
+  },
+  "ex": {
+    "m": "ex (former partner)",
+    "n": "n."
+  },
+  "exactement": {
+    "m": "exactly, quite",
+    "n": "adv."
+  },
+  "examen": {
+    "m": "exam",
+    "n": "m."
+  },
+  "excellente": {
+    "m": "excellent",
+    "n": "word"
+  },
+  "exception": {
+    "m": "exception",
+    "n": "f."
+  },
+  "excusez-moi": {
+    "m": "excuse me",
+    "n": "excuser, imp."
+  },
+  "excédant": {
+    "m": "exceeding",
+    "n": "word"
+  },
+  "exerce": {
+    "m": "exercise",
+    "n": "word"
+  },
+  "exigences": {
+    "m": "requirements",
+    "n": "word"
+  },
+  "existence": {
+    "m": "existence",
+    "n": "f."
+  },
+  "existent": {
+    "m": "exist",
+    "n": "word"
+  },
+  "explication": {
+    "m": "explanation",
+    "n": "f."
+  },
+  "explique": {
+    "m": "to explain",
+    "n": "v. (expliquer)"
+  },
+  "exploitation": {
+    "m": "holding",
+    "n": "word"
+  },
+  "expression": {
+    "m": "expression",
+    "n": "word"
+  },
+  "exprimer": {
+    "m": "express",
+    "n": "word"
+  },
+  "expérience": {
+    "m": "experiment",
+    "n": "f."
+  },
+  "expériences": {
+    "m": "experiences",
+    "n": "word"
+  },
+  "expérimentale": {
+    "m": "experimental",
+    "n": "word"
+  },
+  "expérimenté": {
+    "m": "experienced",
+    "n": "word"
+  },
+  "extrêmement": {
+    "m": "extremely",
+    "n": "word"
+  },
+  "f": {
+    "m": "f",
+    "n": "word"
+  },
+  "fa": {
+    "m": "fa",
+    "n": "word"
+  },
+  "facile": {
+    "m": "easy, simple",
+    "n": "adj."
+  },
+  "facturant": {
+    "m": "billing",
+    "n": "word"
+  },
+  "facturer": {
+    "m": "to bill / charge",
+    "n": "inf."
+  },
+  "faculté": {
+    "m": "faculty / school",
+    "n": "f."
+  },
+  "facultés": {
+    "m": "faculties / schools",
+    "n": "f. pl."
+  },
+  "faible": {
+    "m": "weak",
+    "n": "adj."
+  },
+  "faire": {
+    "m": "to make",
+    "n": "inf."
+  },
+  "fais": {
+    "m": "give / do",
+    "n": "faire, pres."
+  },
+  "faisaient": {
+    "m": "did",
+    "n": "word"
+  },
+  "faisais": {
+    "m": "made",
+    "n": "word"
+  },
+  "faisait": {
+    "m": "did",
+    "n": "word"
+  },
+  "faisant": {
+    "m": "making",
+    "n": "word"
+  },
+  "faisons": {
+    "m": "to do",
+    "n": "v. (faire)"
+  },
+  "fait": {
+    "m": "fact",
+    "n": "m."
+  },
+  "faite": {
+    "m": "made",
+    "n": "word"
+  },
+  "faites": {
+    "m": "to do",
+    "n": "v. (faire)"
+  },
+  "familiale": {
+    "m": "family",
+    "n": "word"
+  },
+  "famille": {
+    "m": "family (group of related people)",
+    "n": "f."
+  },
+  "familles": {
+    "m": "families",
+    "n": "word"
+  },
+  "fas": {
+    "m": "fas",
+    "n": "word"
+  },
+  "fasse": {
+    "m": "to do",
+    "n": "v. (faire)"
+  },
+  "faut": {
+    "m": "to need, have to, to be necessary (that)",
+    "n": "v. (falloir)"
+  },
+  "faute": {
+    "m": "error, mistake",
+    "n": "f."
+  },
+  "faux": {
+    "m": "false",
+    "n": "word"
+  },
+  "façon": {
+    "m": "way; manner; fashion",
+    "n": "f."
+  },
+  "femme": {
+    "m": "female",
+    "n": "word"
+  },
+  "femmes": {
+    "m": "women",
+    "n": "word"
+  },
+  "fera": {
+    "m": "to do",
+    "n": "v. (faire)"
+  },
+  "ferai": {
+    "m": "do",
+    "n": "word"
+  },
+  "feras": {
+    "m": "will do",
+    "n": "word"
+  },
+  "fermer": {
+    "m": "to shut",
+    "n": "v."
+  },
+  "fermé": {
+    "m": "closed",
+    "n": "adj."
+  },
+  "fers": {
+    "m": "irons",
+    "n": "word"
+  },
+  "festival": {
+    "m": "festival",
+    "n": "word"
+  },
+  "ff": {
+    "m": "ff",
+    "n": "word"
+  },
+  "fi": {
+    "m": "fi",
+    "n": "word"
+  },
+  "ficelle": {
+    "m": "twine",
+    "n": "word"
+  },
+  "fier": {
+    "m": "proud",
+    "n": "word"
+  },
+  "fierté": {
+    "m": "pride",
+    "n": "word"
+  },
+  "fille": {
+    "m": "girl",
+    "n": "f."
+  },
+  "films": {
+    "m": "films",
+    "n": "word"
+  },
+  "fils": {
+    "m": "yarn",
+    "n": "word"
+  },
+  "fin": {
+    "m": "end, close, finish",
+    "n": "f."
+  },
+  "finances": {
+    "m": "finance",
+    "n": "word"
+  },
+  "financières": {
+    "m": "financial",
+    "n": "word"
+  },
+  "fini": {
+    "m": "aspect or texture of what has been completed",
+    "n": "m."
+  },
+  "finir": {
+    "m": "to finish",
+    "n": "inf."
+  },
+  "fiom": {
+    "m": "fiom",
+    "n": "word"
+  },
+  "fixe": {
+    "m": "fixed",
+    "n": "word"
+  },
+  "fixer": {
+    "m": "to set / fix",
+    "n": "inf."
+  },
+  "fj": {
+    "m": "fj",
+    "n": "word"
+  },
+  "fl": {
+    "m": "fl",
+    "n": "word"
+  },
+  "flic-out": {
+    "m": "cop-out",
+    "n": "word"
+  },
+  "fms": {
+    "m": "fms",
+    "n": "word"
+  },
+  "foie": {
+    "m": "liver",
+    "n": "word"
+  },
+  "foire": {
+    "m": "fair",
+    "n": "word"
+  },
+  "foirez": {
+    "m": "screw it",
+    "n": "word"
+  },
+  "fois": {
+    "m": "time (an instance or repetition of something happening)",
+    "n": "f."
+  },
+  "fonction": {
+    "m": "function",
+    "n": "word"
+  },
+  "fonctionnent": {
+    "m": "work / operate",
+    "n": "fonctionner, pres."
+  },
+  "fond": {
+    "m": "back",
+    "n": "m."
+  },
+  "fondamentale": {
+    "m": "fundamental",
+    "n": "word"
+  },
+  "fonds": {
+    "m": "fund, funds",
+    "n": "m."
+  },
+  "font": {
+    "m": "do",
+    "n": "faire, pres."
+  },
+  "force": {
+    "m": "strength",
+    "n": "word"
+  },
+  "formation": {
+    "m": "training",
+    "n": "word"
+  },
+  "formidable": {
+    "m": "wonderful / amazing",
+    "n": "adj."
+  },
+  "formé": {
+    "m": "formed",
+    "n": "word"
+  },
+  "fort": {
+    "m": "strong; powerful",
+    "n": "adj."
+  },
+  "fortement": {
+    "m": "strong",
+    "n": "word"
+  },
+  "fosse": {
+    "m": "pit",
+    "n": "word"
+  },
+  "fosses": {
+    "m": "pits",
+    "n": "word"
+  },
+  "fou": {
+    "m": "mad, crazy",
+    "n": "adj."
+  },
+  "foule": {
+    "m": "crowd",
+    "n": "word"
+  },
+  "fournir": {
+    "m": "provide",
+    "n": "word"
+  },
+  "fournis": {
+    "m": "provided",
+    "n": "fournir, p.p."
+  },
+  "fp": {
+    "m": "fp",
+    "n": "word"
+  },
+  "fractures": {
+    "m": "fractures",
+    "n": "word"
+  },
+  "frais": {
+    "m": "fresh",
+    "n": "word"
+  },
+  "franchement": {
+    "m": "honestly / frankly",
+    "n": "adv."
+  },
+  "frequency": {
+    "m": "frequency",
+    "n": "word"
+  },
+  "frequencyocarde": {
+    "m": "frequencyocardium",
+    "n": "word"
+  },
+  "fric": {
+    "m": "money",
+    "n": "word"
+  },
+  "froid": {
+    "m": "cold (temperature)",
+    "n": "adj."
+  },
+  "fromage": {
+    "m": "cheese",
+    "n": "word"
+  },
+  "frontale": {
+    "m": "frontal",
+    "n": "word"
+  },
+  "fu": {
+    "m": "fu",
+    "n": "word"
+  },
+  "fuite": {
+    "m": "leak",
+    "n": "word"
+  },
+  "g": {
+    "m": "The seventh letter of the French alphabet, written in the Latin script",
+    "n": "character."
+  },
+  "gagne": {
+    "m": "wins",
+    "n": "gagner, pres."
+  },
+  "gagnez": {
+    "m": "win",
+    "n": "word"
+  },
+  "gamin": {
+    "m": "kid",
+    "n": "word"
+  },
+  "garde": {
+    "m": "hospital shift / night duty",
+    "n": "f."
+  },
+  "garder": {
+    "m": "keep",
+    "n": "word"
+  },
+  "gardons": {
+    "m": "keep",
+    "n": "word"
+  },
+  "gars": {
+    "m": "lad, guy",
+    "n": "m."
+  },
+  "gaspillages": {
+    "m": "waste",
+    "n": "word"
+  },
+  "gaspiller": {
+    "m": "waste",
+    "n": "word"
+  },
+  "gauche": {
+    "m": "left",
+    "n": "adj."
+  },
+  "ge": {
+    "m": "ge",
+    "n": "word"
+  },
+  "genre": {
+    "m": "kind",
+    "n": "m."
+  },
+  "gens": {
+    "m": "set of people",
+    "n": "m."
+  },
+  "gentilles": {
+    "m": "nice",
+    "n": "word"
+  },
+  "globules": {
+    "m": "blood cells",
+    "n": "word"
+  },
+  "glucose": {
+    "m": "glucose",
+    "n": "word"
+  },
+  "gradué": {
+    "m": "graduated",
+    "n": "word"
+  },
+  "grammes": {
+    "m": "grams",
+    "n": "word"
+  },
+  "grand": {
+    "m": "big",
+    "n": "adj."
+  },
+  "grande": {
+    "m": "big",
+    "n": "adj. f. (grand)"
+  },
+  "grandit": {
+    "m": "grows",
+    "n": "word"
+  },
+  "gras": {
+    "m": "fat",
+    "n": "word"
+  },
+  "grasses": {
+    "m": "fat",
+    "n": "word"
+  },
+  "grave": {
+    "m": "serious",
+    "n": "word"
+  },
+  "graves": {
+    "m": "serious",
+    "n": "word"
+  },
+  "greffon": {
+    "m": "plugin",
+    "n": "word"
+  },
+  "grimper": {
+    "m": "climb",
+    "n": "word"
+  },
+  "groupage": {
+    "m": "blood typing",
+    "n": "m."
+  },
+  "grâce": {
+    "m": "grace, charm",
+    "n": "f."
+  },
+  "gua": {
+    "m": "gua",
+    "n": "word"
+  },
+  "guerre": {
+    "m": "war",
+    "n": "f."
+  },
+  "gunmetal": {
+    "m": "gunmetal",
+    "n": "word"
+  },
+  "gus": {
+    "m": "gus",
+    "n": "word"
+  },
+  "guse": {
+    "m": "guse",
+    "n": "word"
+  },
+  "guérison": {
+    "m": "healing",
+    "n": "word"
+  },
+  "génial": {
+    "m": "ingenious, characteristic of a genius",
+    "n": "adj."
+  },
+  "général": {
+    "m": "general",
+    "n": "word"
+  },
+  "gérer": {
+    "m": "to manage",
+    "n": "v."
+  },
+  "h": {
+    "m": "The eighth letter of the French alphabet, written in the Latin script",
+    "n": "character."
+  },
+  "ha": {
+    "m": "ha (exclamation of surprise or laughter)",
+    "n": "interj."
+  },
+  "habituel": {
+    "m": "usual",
+    "n": "word"
+  },
+  "habituer": {
+    "m": "get used to it",
+    "n": "word"
+  },
+  "hah": {
+    "m": "hah",
+    "n": "word"
+  },
+  "hanche": {
+    "m": "hip",
+    "n": "word"
+  },
+  "haut": {
+    "m": "high",
+    "n": "adj."
+  },
+  "hein": {
+    "m": "huh",
+    "n": "interj."
+  },
+  "hell": {
+    "m": "hell",
+    "n": "word"
+  },
+  "heure": {
+    "m": "hour, time",
+    "n": "f."
+  },
+  "heures": {
+    "m": "hours",
+    "n": "f. pl."
+  },
+  "heureux": {
+    "m": "happy",
+    "n": "word"
+  },
+  "hey-hey": {
+    "m": "hey-hey",
+    "n": "word"
+  },
+  "hh": {
+    "m": "hh",
+    "n": "word"
+  },
+  "hier": {
+    "m": "yesterday",
+    "n": "adv."
+  },
+  "hiroshi": {
+    "m": "hiroshi",
+    "n": "word"
+  },
+  "histoire": {
+    "m": "story",
+    "n": "f."
+  },
+  "hiver": {
+    "m": "winter",
+    "n": "m."
+  },
+  "hl": {
+    "m": "hl",
+    "n": "word"
+  },
+  "ho": {
+    "m": "Used by tamers to calm the animal they are taming, especially horses",
+    "n": "interj."
+  },
+  "holtop": {
+    "m": "holtop",
+    "n": "word"
+  },
+  "homme": {
+    "m": "man / male",
+    "n": "m."
+  },
+  "hommes": {
+    "m": "men",
+    "n": "word"
+  },
+  "honneur": {
+    "m": "honor",
+    "n": "m."
+  },
+  "honnête": {
+    "m": "honest",
+    "n": "word"
+  },
+  "honnêtement": {
+    "m": "honestly",
+    "n": "word"
+  },
+  "honte": {
+    "m": "shame (feeling)",
+    "n": "f."
+  },
+  "hooray": {
+    "m": "hooray",
+    "n": "word"
+  },
+  "hors": {
+    "m": "outside, out of, off",
+    "n": "prep."
+  },
+  "hos": {
+    "m": "hos",
+    "n": "word"
+  },
+  "hosp": {
+    "m": "hosp",
+    "n": "word"
+  },
+  "hospitalier": {
+    "m": "hospital",
+    "n": "word"
+  },
+  "hospitalisé": {
+    "m": "hospitalized",
+    "n": "word"
+  },
+  "host": {
+    "m": "host",
+    "n": "word"
+  },
+  "ht": {
+    "m": "ht",
+    "n": "word"
+  },
+  "huit": {
+    "m": "eight",
+    "n": "num."
+  },
+  "humanité": {
+    "m": "humanity",
+    "n": "f."
+  },
+  "hy": {
+    "m": "hy",
+    "n": "word"
+  },
+  "hypertension": {
+    "m": "hypertension",
+    "n": "word"
+  },
+  "hâte": {
+    "m": "haste; impatience",
+    "n": "f."
+  },
+  "hé": {
+    "m": "hey",
+    "n": "interj."
+  },
+  "héh": {
+    "m": "hey",
+    "n": "word"
+  },
+  "hématologiques": {
+    "m": "haematological",
+    "n": "word"
+  },
+  "hémorragie": {
+    "m": "hemorrhage",
+    "n": "word"
+  },
+  "héparine": {
+    "m": "heparin",
+    "n": "word"
+  },
+  "hépatique": {
+    "m": "liver",
+    "n": "word"
+  },
+  "hésitez": {
+    "m": "please feel free",
+    "n": "word"
+  },
+  "hévd": {
+    "m": "hevd",
+    "n": "word"
+  },
+  "hôpital": {
+    "m": "hospital",
+    "n": "m."
+  },
+  "hôpitaux": {
+    "m": "hospitals",
+    "n": "word"
+  },
+  "i": {
+    "m": "The ninth letter of the French alphabet, written in the Latin script",
+    "n": "character."
+  },
+  "ia": {
+    "m": "ia",
+    "n": "word"
+  },
+  "ichiro": {
+    "m": "ichiro",
+    "n": "word"
+  },
+  "ici": {
+    "m": "here",
+    "n": "adv."
+  },
+  "idiot": {
+    "m": "idiot",
+    "n": "word"
+  },
+  "idiots": {
+    "m": "idiotic; stupid",
+    "n": "pl. (idiot)"
+  },
+  "idéal": {
+    "m": "ideal",
+    "n": "m."
+  },
+  "idée": {
+    "m": "idea",
+    "n": "f."
+  },
+  "igestve": {
+    "m": "igestve",
+    "n": "word"
+  },
+  "ignores": {
+    "m": "not known",
+    "n": "word"
+  },
+  "ii": {
+    "m": "ii",
+    "n": "word"
+  },
+  "il": {
+    "m": "he / it",
+    "n": "pron."
+  },
+  "ilnterta": {
+    "m": "interta",
+    "n": "word"
+  },
+  "ils": {
+    "m": "they (m.)",
+    "n": "pron."
+  },
+  "images": {
+    "m": "pictures",
+    "n": "word"
+  },
+  "imaginer": {
+    "m": "to imagine",
+    "n": "v."
+  },
+  "imer": {
+    "m": "imer",
+    "n": "word"
+  },
+  "immédiatement": {
+    "m": "immediately",
+    "n": "adv."
+  },
+  "importance": {
+    "m": "importance",
+    "n": "word"
+  },
+  "important": {
+    "m": "important",
+    "n": "word"
+  },
+  "importe": {
+    "m": "to import",
+    "n": "v. (importer)"
+  },
+  "impossible": {
+    "m": "impossible",
+    "n": "adj."
+  },
+  "impression": {
+    "m": "printing",
+    "n": "word"
+  },
+  "impressionnant": {
+    "m": "impressive",
+    "n": "adj."
+  },
+  "in": {
+    "m": "in",
+    "n": "word"
+  },
+  "incision": {
+    "m": "incision",
+    "n": "word"
+  },
+  "incisions": {
+    "m": "incisions",
+    "n": "word"
+  },
+  "inconnu": {
+    "m": "unknown",
+    "n": "word"
+  },
+  "inconscient": {
+    "m": "unconscious",
+    "n": "adj. m."
+  },
+  "incroyable": {
+    "m": "incredible / amazing",
+    "n": "adj."
+  },
+  "indiquent": {
+    "m": "indicate",
+    "n": "word"
+  },
+  "indiqué": {
+    "m": "indicated",
+    "n": "word"
+  },
+  "indiquée": {
+    "m": "indicated",
+    "n": "word"
+  },
+  "indépendamment": {
+    "m": "independently",
+    "n": "word"
+  },
+  "indépendants": {
+    "m": "independent",
+    "n": "word"
+  },
+  "inexpérimenté": {
+    "m": "inexperienced",
+    "n": "word"
+  },
+  "infarctus": {
+    "m": "infarction",
+    "n": "word"
+  },
+  "infirmière": {
+    "m": "nurse",
+    "n": "word"
+  },
+  "infirmières": {
+    "m": "nurses",
+    "n": "word"
+  },
+  "infériorité": {
+    "m": "inferiority",
+    "n": "word"
+  },
+  "inhabituel": {
+    "m": "unusual",
+    "n": "word"
+  },
+  "injecte": {
+    "m": "inject / push",
+    "n": "injecter, imp."
+  },
+  "injection": {
+    "m": "injection",
+    "n": "word"
+  },
+  "inquiète": {
+    "m": "worried",
+    "n": "adj. f. (inquiet)"
+  },
+  "inquiéter": {
+    "m": "worry",
+    "n": "word"
+  },
+  "inquiétudes": {
+    "m": "worry, concern, trepidation",
+    "n": "f. pl. (inquiétude)"
+  },
+  "instable": {
+    "m": "unstable",
+    "n": "word"
+  },
+  "instantanément": {
+    "m": "instant",
+    "n": "word"
+  },
+  "instants": {
+    "m": "moments",
+    "n": "word"
+  },
+  "instructions": {
+    "m": "instruction, direction",
+    "n": "f. pl. (instruction)"
+  },
+  "insuffisance": {
+    "m": "insufficient",
+    "n": "word"
+  },
+  "insérez": {
+    "m": "insert",
+    "n": "word"
+  },
+  "interdit": {
+    "m": "forbidden, prohibited, off-limits",
+    "n": "adj."
+  },
+  "interne": {
+    "m": "medical intern / resident",
+    "n": "m."
+  },
+  "internes": {
+    "m": "internal",
+    "n": "word"
+  },
+  "internistes": {
+    "m": "internist",
+    "n": "word"
+  },
+  "internés": {
+    "m": "internees",
+    "n": "word"
+  },
+  "interruption": {
+    "m": "interruption",
+    "n": "word"
+  },
+  "intestins": {
+    "m": "intestines",
+    "n": "word"
+  },
+  "intéresse": {
+    "m": "interested",
+    "n": "word"
+  },
+  "intérieur": {
+    "m": "interior",
+    "n": "adj."
+  },
+  "intérêt": {
+    "m": "interest",
+    "n": "word"
+  },
+  "inutile": {
+    "m": "useless, unnecessary, pointless",
+    "n": "adj."
+  },
+  "inutiles": {
+    "m": "useless, unnecessary, pointless",
+    "n": "pl. (inutile)"
+  },
+  "inversité": {
+    "m": "inversity",
+    "n": "word"
+  },
+  "io": {
+    "m": "io",
+    "n": "word"
+  },
+  "iostcard": {
+    "m": "oostcard",
+    "n": "word"
+  },
+  "ipt": {
+    "m": "ipt",
+    "n": "word"
+  },
+  "irez": {
+    "m": "I'll go",
+    "n": "word"
+  },
+  "iriez-vous": {
+    "m": "would you go?",
+    "n": "word"
+  },
+  "irs": {
+    "m": "irs",
+    "n": "word"
+  },
+  "ist": {
+    "m": "ist",
+    "n": "word"
+  },
+  "ital": {
+    "m": "ital",
+    "n": "word"
+  },
+  "iti": {
+    "m": "iti",
+    "n": "word"
+  },
+  "iv": {
+    "m": "iv",
+    "n": "word"
+  },
+  "ive": {
+    "m": "ive",
+    "n": "word"
+  },
+  "j'": {
+    "m": "I",
+    "n": "pron. (je)"
+  },
+  "j'ai": {
+    "m": "I have",
+    "n": "v. (avoir)"
+  },
+  "j'ai dormi": {
+    "m": "I slept",
+    "n": "dormir, p.c."
+  },
+  "j'aidais": {
+    "m": "I was helping",
+    "n": "aider, imp."
+  },
+  "j'avais gagné": {
+    "m": "I had earned",
+    "n": "gagner, pluperf."
+  },
+  "jamais": {
+    "m": "never / ever",
+    "n": "adv."
+  },
+  "jambe": {
+    "m": "leg",
+    "n": "f."
+  },
+  "japon": {
+    "m": "japan",
+    "n": "word"
+  },
+  "japonais": {
+    "m": "japanese",
+    "n": "word"
+  },
+  "japonaise": {
+    "m": "Japanese",
+    "n": "adj. f."
+  },
+  "jaran": {
+    "m": "jaran",
+    "n": "word"
+  },
+  "je": {
+    "m": "I",
+    "n": "pron."
+  },
+  "je n'ai servi": {
+    "m": "I was of (no) use",
+    "n": "servir, p.c. neg."
+  },
+  "jeune": {
+    "m": "young",
+    "n": "adj."
+  },
+  "jiro": {
+    "m": "jiro",
+    "n": "word"
+  },
+  "joint": {
+    "m": "attached",
+    "n": "word"
+  },
+  "joues": {
+    "m": "to play (engage in games or play)",
+    "n": "v. (jouer)"
+  },
+  "jour": {
+    "m": "day",
+    "n": "m."
+  },
+  "journée": {
+    "m": "day",
+    "n": "f."
+  },
+  "jours": {
+    "m": "day",
+    "n": "m. pl. (jour)"
+  },
+  "juillet": {
+    "m": "July",
+    "n": "m."
+  },
+  "jusqu'": {
+    "m": "until, up to",
+    "n": "prep."
+  },
+  "juste": {
+    "m": "just",
+    "n": "adv."
+  },
+  "justifie": {
+    "m": "justifies",
+    "n": "word"
+  },
+  "k": {
+    "m": "The eleventh letter of the French alphabet, written in the Latin...",
+    "n": "character."
+  },
+  "ka": {
+    "m": "ka",
+    "n": "word"
+  },
+  "kagukabe": {
+    "m": "kagukabe",
+    "n": "word"
+  },
+  "kaneko": {
+    "m": "Kaneko (character)",
+    "n": "name"
+  },
+  "kaori": {
+    "m": "kaori",
+    "n": "word"
+  },
+  "kar": {
+    "m": "kar",
+    "n": "word"
+  },
+  "karé": {
+    "m": "kare",
+    "n": "word"
+  },
+  "kasukabe": {
+    "m": "kasukabe",
+    "n": "word"
+  },
+  "kasukabé": {
+    "m": "kasukabe",
+    "n": "word"
+  },
+  "kattju": {
+    "m": "kattju",
+    "n": "word"
+  },
+  "kazuo": {
+    "m": "kazuo",
+    "n": "word"
+  },
+  "keio": {
+    "m": "keio",
+    "n": "word"
+  },
+  "kume": {
+    "m": "kume",
+    "n": "word"
+  },
+  "kuniya": {
+    "m": "kuniya",
+    "n": "word"
+  },
+  "kuwazawa": {
+    "m": "kuwazawa",
+    "n": "word"
+  },
+  "l": {
+    "m": "The twelfth letter of the French alphabet, written in the Latin script",
+    "n": "character."
+  },
+  "l'": {
+    "m": "the",
+    "n": "art. (before vowel)"
+  },
+  "l'air": {
+    "m": "the look / seem",
+    "n": "avoir l'air = to look"
+  },
+  "l'assurance automobile": {
+    "m": "auto insurance",
+    "n": "f."
+  },
+  "l'assurance maladie": {
+    "m": "health insurance",
+    "n": "f."
+  },
+  "l'avais": {
+    "m": "had (it)",
+    "n": "avoir, imp."
+  },
+  "l'examen": {
+    "m": "the exam",
+    "n": "m."
+  },
+  "l'hôpital": {
+    "m": "the hospital",
+    "n": "m."
+  },
+  "l'occasion": {
+    "m": "the chance / opportunity",
+    "n": "f."
+  },
+  "l'élite": {
+    "m": "the elite",
+    "n": "f."
+  },
+  "la": {
+    "m": "the / her / it",
+    "n": "art. f. / pron."
+  },
+  "lactec": {
+    "m": "lactec",
+    "n": "word"
+  },
+  "laisse": {
+    "m": "leash, lead",
+    "n": "f."
+  },
+  "laisser": {
+    "m": "to leave, to leave behind",
+    "n": "v."
+  },
+  "laisserai": {
+    "m": "leave it",
+    "n": "word"
+  },
+  "laisseront": {
+    "m": "I'll leave",
+    "n": "word"
+  },
+  "laisses": {
+    "m": "leaves",
+    "n": "word"
+  },
+  "laissez": {
+    "m": "to leave, to leave behind",
+    "n": "v. (laisser)"
+  },
+  "laissez-moi": {
+    "m": "let me / leave me",
+    "n": "v. (laisser)"
+  },
+  "laissé": {
+    "m": "to leave, to leave behind",
+    "n": "v. (laisser)"
+  },
+  "lait": {
+    "m": "milk",
+    "n": "m."
+  },
+  "langue": {
+    "m": "language",
+    "n": "word"
+  },
+  "lasix": {
+    "m": "lasix",
+    "n": "word"
+  },
+  "lavement": {
+    "m": "enema",
+    "n": "word"
+  },
+  "le": {
+    "m": "the / him / it",
+    "n": "art. m. / pron."
+  },
+  "lent": {
+    "m": "slow",
+    "n": "word"
+  },
+  "lept": {
+    "m": "lept",
+    "n": "word"
+  },
+  "les": {
+    "m": "the / them",
+    "n": "art. pl. / pron."
+  },
+  "lesquelles": {
+    "m": "which",
+    "n": "word"
+  },
+  "lettres": {
+    "m": "letters",
+    "n": "word"
+  },
+  "leur": {
+    "m": "their / to them",
+    "n": "det. / pron."
+  },
+  "leurs": {
+    "m": "their (pl.)",
+    "n": "det. pl."
+  },
+  "librement": {
+    "m": "freely",
+    "n": "adv."
+  },
+  "libérer": {
+    "m": "to liberate, to set free, to release from captivity",
+    "n": "v."
+  },
+  "lien": {
+    "m": "link",
+    "n": "word"
+  },
+  "lieu": {
+    "m": "place",
+    "n": "m."
+  },
+  "lignée": {
+    "m": "line",
+    "n": "word"
+  },
+  "linge": {
+    "m": "linen",
+    "n": "word"
+  },
+  "liquide": {
+    "m": "liquid",
+    "n": "word"
+  },
+  "lire": {
+    "m": "to read",
+    "n": "v."
+  },
+  "lit": {
+    "m": "bed",
+    "n": "m."
+  },
+  "litière": {
+    "m": "bedding",
+    "n": "word"
+  },
+  "lits": {
+    "m": "beds",
+    "n": "word"
+  },
+  "livre": {
+    "m": "book",
+    "n": "m."
+  },
+  "ll": {
+    "m": "it's all right",
+    "n": "word"
+  },
+  "locale": {
+    "m": "local",
+    "n": "word"
+  },
+  "location": {
+    "m": "rental",
+    "n": "word"
+  },
+  "logement": {
+    "m": "housing",
+    "n": "m."
+  },
+  "loh": {
+    "m": "loh",
+    "n": "word"
+  },
+  "loin": {
+    "m": "far, distant",
+    "n": "adv."
+  },
+  "longe": {
+    "m": "loin",
+    "n": "word"
+  },
+  "longtemps": {
+    "m": "for a long time; over a long period",
+    "n": "adv."
+  },
+  "longue": {
+    "m": "long",
+    "n": "adj. f. (long)"
+  },
+  "lors": {
+    "m": "then, at that time",
+    "n": "adv."
+  },
+  "los": {
+    "m": "los",
+    "n": "word"
+  },
+  "lourd": {
+    "m": "heavy",
+    "n": "word"
+  },
+  "lpi": {
+    "m": "ipi",
+    "n": "word"
+  },
+  "lr": {
+    "m": "ir",
+    "n": "word"
+  },
+  "lu": {
+    "m": "read",
+    "n": "word"
+  },
+  "lucenses": {
+    "m": "lucenses",
+    "n": "word"
+  },
+  "lueur": {
+    "m": "light",
+    "n": "word"
+  },
+  "lui": {
+    "m": "him / her / to him",
+    "n": "pron."
+  },
+  "ly": {
+    "m": "ly",
+    "n": "word"
+  },
+  "là": {
+    "m": "there",
+    "n": "adv."
+  },
+  "là-bas": {
+    "m": "there, over there",
+    "n": "adv."
+  },
+  "là-dedans": {
+    "m": "in there",
+    "n": "word"
+  },
+  "légendaire": {
+    "m": "legendary",
+    "n": "word"
+  },
+  "m": {
+    "m": "Mr. (Monsieur)",
+    "n": "abbr."
+  },
+  "m'": {
+    "m": "me",
+    "n": "pron. (me)"
+  },
+  "ma": {
+    "m": "my (f.)",
+    "n": "det."
+  },
+  "mafia": {
+    "m": "mafia",
+    "n": "word"
+  },
+  "magasin": {
+    "m": "shop, store",
+    "n": "m."
+  },
+  "mains": {
+    "m": "hand",
+    "n": "f. pl. (main)"
+  },
+  "maintenant": {
+    "m": "now",
+    "n": "adv."
+  },
+  "mais": {
+    "m": "but",
+    "n": "conj."
+  },
+  "maison": {
+    "m": "house",
+    "n": "f."
+  },
+  "majeure": {
+    "m": "greater, larger, more important",
+    "n": "adj. f. (majeur)"
+  },
+  "majorité": {
+    "m": "majority",
+    "n": "word"
+  },
+  "mal": {
+    "m": "badly / pain",
+    "n": "adv. / m."
+  },
+  "malade": {
+    "m": "sick",
+    "n": "word"
+  },
+  "maladie": {
+    "m": "disease",
+    "n": "word"
+  },
+  "maladies": {
+    "m": "diseases",
+    "n": "word"
+  },
+  "malaise": {
+    "m": "malaise",
+    "n": "word"
+  },
+  "malformation": {
+    "m": "malformation",
+    "n": "word"
+  },
+  "malgré": {
+    "m": "despite",
+    "n": "word"
+  },
+  "malheur": {
+    "m": "woe",
+    "n": "word"
+  },
+  "malsaines": {
+    "m": "unhealthy",
+    "n": "word"
+  },
+  "maman": {
+    "m": "mom",
+    "n": "word"
+  },
+  "manate": {
+    "m": "manate",
+    "n": "word"
+  },
+  "mange": {
+    "m": "eat",
+    "n": "manger, imp."
+  },
+  "manger": {
+    "m": "to eat",
+    "n": "inf."
+  },
+  "manges": {
+    "m": "eat",
+    "n": "word"
+  },
+  "manière": {
+    "m": "manner, way",
+    "n": "f."
+  },
+  "marcher": {
+    "m": "to walk",
+    "n": "v."
+  },
+  "mari": {
+    "m": "husband",
+    "n": "word"
+  },
+  "marier": {
+    "m": "marrying",
+    "n": "word"
+  },
+  "marre": {
+    "m": "a sort of hoe (gardening tool)",
+    "n": "f."
+  },
+  "massage": {
+    "m": "massage",
+    "n": "word"
+  },
+  "massive": {
+    "m": "massive",
+    "n": "word"
+  },
+  "maternité": {
+    "m": "maternity",
+    "n": "word"
+  },
+  "matin": {
+    "m": "morning",
+    "n": "m."
+  },
+  "matières": {
+    "m": "materials",
+    "n": "word"
+  },
+  "mauvais": {
+    "m": "bad",
+    "n": "word"
+  },
+  "me": {
+    "m": "me",
+    "n": "pron."
+  },
+  "mean": {
+    "m": "average",
+    "n": "word"
+  },
+  "meese": {
+    "m": "meese",
+    "n": "word"
+  },
+  "meilleur": {
+    "m": "best",
+    "n": "m."
+  },
+  "meilleures": {
+    "m": "best",
+    "n": "adj. f. pl. (meilleur)"
+  },
+  "meilleurs": {
+    "m": "best",
+    "n": "adj. m. pl."
+  },
+  "membre": {
+    "m": "member",
+    "n": "m."
+  },
+  "menacent": {
+    "m": "threaten",
+    "n": "word"
+  },
+  "mensonge": {
+    "m": "lie, falsehood",
+    "n": "m."
+  },
+  "mensonges": {
+    "m": "lies",
+    "n": "word"
+  },
+  "mensuel": {
+    "m": "monthly",
+    "n": "adj. m."
+  },
+  "menée": {
+    "m": "carried out",
+    "n": "word"
+  },
+  "meo": {
+    "m": "meo",
+    "n": "word"
+  },
+  "merci": {
+    "m": "thank you",
+    "n": "interj."
+  },
+  "merde": {
+    "m": "fuck",
+    "n": "word"
+  },
+  "mes": {
+    "m": "my (pl.)",
+    "n": "det."
+  },
+  "mesdames": {
+    "m": "a title or form of address for a woman, formerly for a married...",
+    "n": "f. pl. (madame)"
+  },
+  "message": {
+    "m": "message",
+    "n": "word"
+  },
+  "mesure": {
+    "m": "measurement",
+    "n": "word"
+  },
+  "mesures": {
+    "m": "measures",
+    "n": "word"
+  },
+  "mets": {
+    "m": "dish",
+    "n": "m."
+  },
+  "mettre": {
+    "m": "to put; to place",
+    "n": "v."
+  },
+  "meurent": {
+    "m": "die",
+    "n": "word"
+  },
+  "meurtrier": {
+    "m": "murderer",
+    "n": "word"
+  },
+  "mext": {
+    "m": "mext",
+    "n": "word"
+  },
+  "mg": {
+    "m": "mg",
+    "n": "word"
+  },
+  "mi": {
+    "m": "mi, the note 'E'",
+    "n": "m."
+  },
+  "mieux": {
+    "m": "better",
+    "n": "adv."
+  },
+  "milieu": {
+    "m": "middle",
+    "n": "word"
+  },
+  "mille": {
+    "m": "thousand",
+    "n": "num."
+  },
+  "milliers": {
+    "m": "thousand; a number of about a thousand",
+    "n": "m. pl. (millier)"
+  },
+  "millions": {
+    "m": "million",
+    "n": "word"
+  },
+  "millisrol": {
+    "m": "millisrol",
+    "n": "word"
+  },
+  "ministère": {
+    "m": "ministry",
+    "n": "word"
+  },
+  "minutes": {
+    "m": "minute (etymology 1, time unit, all same senses)",
+    "n": "f. pl. (minute)"
+  },
+  "miracle": {
+    "m": "miracle",
+    "n": "m."
+  },
+  "mis": {
+    "m": "to put; to place",
+    "n": "v. (mettre)"
+  },
+  "mission": {
+    "m": "mission (duty that involves fulfilling a request)",
+    "n": "f."
+  },
+  "miyamura": {
+    "m": "miyamura",
+    "n": "word"
+  },
+  "mlertt": {
+    "m": "mlertt",
+    "n": "word"
+  },
+  "mm": {
+    "m": "alternative form of MM",
+    "n": "n."
+  },
+  "mo": {
+    "m": "mo",
+    "n": "word"
+  },
+  "mocassins": {
+    "m": "moccasins",
+    "n": "word"
+  },
+  "moi": {
+    "m": "me / I",
+    "n": "pron."
+  },
+  "moi-même": {
+    "m": "myself",
+    "n": "pron."
+  },
+  "moins": {
+    "m": "minus; negative",
+    "n": "adv."
+  },
+  "mois": {
+    "m": "months",
+    "n": "m."
+  },
+  "moitié": {
+    "m": "half",
+    "n": "word"
+  },
+  "moment": {
+    "m": "moment (point in time)",
+    "n": "m."
+  },
+  "mon": {
+    "m": "my (m.)",
+    "n": "det."
+  },
+  "monde": {
+    "m": "world",
+    "n": "m."
+  },
+  "montagne": {
+    "m": "mountain",
+    "n": "f."
+  },
+  "monter": {
+    "m": "to go up, to climb (go to a higher position)",
+    "n": "v."
+  },
+  "montez": {
+    "m": "get up",
+    "n": "word"
+  },
+  "montrer": {
+    "m": "to show",
+    "n": "v."
+  },
+  "mort": {
+    "m": "dead",
+    "n": "adj."
+  },
+  "morte": {
+    "m": "dead",
+    "n": "word"
+  },
+  "mot": {
+    "m": "word",
+    "n": "word"
+  },
+  "moto": {
+    "m": "motorcycle",
+    "n": "word"
+  },
+  "mots": {
+    "m": "word",
+    "n": "m. pl. (mot)"
+  },
+  "mourir": {
+    "m": "to die",
+    "n": "word"
+  },
+  "mourra": {
+    "m": "will die",
+    "n": "word"
+  },
+  "moyen": {
+    "m": "average",
+    "n": "adj. m."
+  },
+  "moyenne": {
+    "m": "medium",
+    "n": "word"
+  },
+  "moyens": {
+    "m": "average",
+    "n": "word"
+  },
+  "multiples": {
+    "m": "multiple",
+    "n": "word"
+  },
+  "mur": {
+    "m": "wall",
+    "n": "m."
+  },
+  "muscle": {
+    "m": "muscle",
+    "n": "word"
+  },
+  "my": {
+    "m": "my",
+    "n": "word"
+  },
+  "mère": {
+    "m": "mother",
+    "n": "word"
+  },
+  "médecin": {
+    "m": "doctor",
+    "n": "m."
+  },
+  "médecine": {
+    "m": "medicine",
+    "n": "f."
+  },
+  "médecins": {
+    "m": "doctors",
+    "n": "word"
+  },
+  "médical": {
+    "m": "medical",
+    "n": "word"
+  },
+  "médicale": {
+    "m": "medical",
+    "n": "adj. f. (médical)"
+  },
+  "médicales": {
+    "m": "medical",
+    "n": "word"
+  },
+  "médicaux": {
+    "m": "medical",
+    "n": "word"
+  },
+  "même": {
+    "m": "even",
+    "n": "adv."
+  },
+  "n": {
+    "m": "The fourteenth letter of the French alphabet, written in the Latin...",
+    "n": "character."
+  },
+  "n'": {
+    "m": "not (negation)",
+    "n": "adv. (ne)"
+  },
+  "n'ai dormi que": {
+    "m": "only slept",
+    "n": "ne...que + dormir, p.c."
+  },
+  "n'arrive plus à": {
+    "m": "can no longer manage to",
+    "n": "arriver à, neg."
+  },
+  "n'est": {
+    "m": "is not (with pas)",
+    "n": "v. (être)"
+  },
+  "nap": {
+    "m": "nap",
+    "n": "word"
+  },
+  "nation": {
+    "m": "nation",
+    "n": "word"
+  },
+  "national": {
+    "m": "national",
+    "n": "adj. m."
+  },
+  "nc": {
+    "m": "nc",
+    "n": "word"
+  },
+  "ne": {
+    "m": "not (negation)",
+    "n": "adv."
+  },
+  "nerf": {
+    "m": "nerve",
+    "n": "word"
+  },
+  "nes": {
+    "m": "ns",
+    "n": "word"
+  },
+  "nettoyer": {
+    "m": "to clean",
+    "n": "v."
+  },
+  "nettoyons": {
+    "m": "cleaners",
+    "n": "word"
+  },
+  "ni": {
+    "m": "neither / nor",
+    "n": "conj."
+  },
+  "niveau": {
+    "m": "level (general)",
+    "n": "m."
+  },
+  "niveaux": {
+    "m": "levels",
+    "n": "word"
+  },
+  "no": {
+    "m": "no",
+    "n": "word"
+  },
+  "no-fir": {
+    "m": "no-fir",
+    "n": "word"
+  },
+  "nofthechest": {
+    "m": "nofthechest",
+    "n": "word"
+  },
+  "noire": {
+    "m": "black",
+    "n": "word"
+  },
+  "nom": {
+    "m": "name",
+    "n": "m."
+  },
+  "nombre": {
+    "m": "number",
+    "n": "word"
+  },
+  "non": {
+    "m": "no",
+    "n": "adv."
+  },
+  "non-neces": {
+    "m": "non-neces",
+    "n": "word"
+  },
+  "normal": {
+    "m": "normal",
+    "n": "adj. m."
+  },
+  "normale": {
+    "m": "normal",
+    "n": "word"
+  },
+  "normalement": {
+    "m": "normally",
+    "n": "word"
+  },
+  "nos": {
+    "m": "our (pl.)",
+    "n": "det."
+  },
+  "notre": {
+    "m": "our",
+    "n": "det."
+  },
+  "nourriture": {
+    "m": "food",
+    "n": "word"
+  },
+  "nous": {
+    "m": "we / us",
+    "n": "pron."
+  },
+  "nouveau": {
+    "m": "new, novel",
+    "n": "adj."
+  },
+  "nouveaux": {
+    "m": "new",
+    "n": "adj. m. pl."
+  },
+  "nouvelles": {
+    "m": "new",
+    "n": "word"
+  },
+  "nu": {
+    "m": "naked",
+    "n": "word"
+  },
+  "nuages": {
+    "m": "cloud",
+    "n": "m. pl. (nuage)"
+  },
+  "nuit": {
+    "m": "night",
+    "n": "f."
+  },
+  "nulle": {
+    "m": "none",
+    "n": "word"
+  },
+  "numération": {
+    "m": "number",
+    "n": "word"
+  },
+  "numéro": {
+    "m": "number",
+    "n": "word"
+  },
+  "nutrition": {
+    "m": "nutrition",
+    "n": "word"
+  },
+  "nécessaire": {
+    "m": "necessary",
+    "n": "word"
+  },
+  "nécessairement": {
+    "m": "of necessity",
+    "n": "word"
+  },
+  "nécessaires": {
+    "m": "necessary",
+    "n": "word"
+  },
+  "nécessitent": {
+    "m": "require",
+    "n": "word"
+  },
+  "nôtre": {
+    "m": "ours",
+    "n": "word"
+  },
+  "o": {
+    "m": "The fifteenth letter of the French alphabet, written in the Latin...",
+    "n": "character."
+  },
+  "objectif": {
+    "m": "objective",
+    "n": "word"
+  },
+  "objectifs": {
+    "m": "objectives",
+    "n": "word"
+  },
+  "obligatoire": {
+    "m": "mandatory",
+    "n": "word"
+  },
+  "obtenir": {
+    "m": "obtain",
+    "n": "word"
+  },
+  "obtenu": {
+    "m": "obtained",
+    "n": "word"
+  },
+  "occupe": {
+    "m": "to occupy, to take up",
+    "n": "v. (occuper)"
+  },
+  "océans": {
+    "m": "oceans",
+    "n": "word"
+  },
+  "od": {
+    "m": "od",
+    "n": "word"
+  },
+  "oe": {
+    "m": "oe",
+    "n": "word"
+  },
+  "oesophage": {
+    "m": "oesophagus",
+    "n": "word"
+  },
+  "oesophagiennes": {
+    "m": "oesophageal",
+    "n": "word"
+  },
+  "of": {
+    "m": "of (English)",
+    "n": "eng."
+  },
+  "oh": {
+    "m": "oh",
+    "n": "interj."
+  },
+  "oie": {
+    "m": "goose",
+    "n": "word"
+  },
+  "ok": {
+    "m": "OK (endorsement; approval)",
+    "n": "interj."
+  },
+  "on": {
+    "m": "one / we / they",
+    "n": "pron."
+  },
+  "onout": {
+    "m": "onout",
+    "n": "word"
+  },
+  "ont": {
+    "m": "have (ils)",
+    "n": "avoir, pres."
+  },
+  "oo": {
+    "m": "oo",
+    "n": "word"
+  },
+  "oom": {
+    "m": "om",
+    "n": "word"
+  },
+  "operate": {
+    "m": "operate",
+    "n": "word"
+  },
+  "ophtalmologie": {
+    "m": "ophthalmology",
+    "n": "word"
+  },
+  "opposé": {
+    "m": "opposite",
+    "n": "word"
+  },
+  "opère": {
+    "m": "operations",
+    "n": "word"
+  },
+  "opèrent": {
+    "m": "operations",
+    "n": "word"
+  },
+  "opérait": {
+    "m": "operated",
+    "n": "word"
+  },
+  "opération": {
+    "m": "surgery / operation",
+    "n": "f."
+  },
+  "opérations": {
+    "m": "operations",
+    "n": "word"
+  },
+  "opératoire": {
+    "m": "surgical / operating",
+    "n": "adj."
+  },
+  "opérer": {
+    "m": "operate",
+    "n": "word"
+  },
+  "opéré": {
+    "m": "performed",
+    "n": "word"
+  },
+  "or": {
+    "m": "gold",
+    "n": "m."
+  },
+  "ordinaire": {
+    "m": "regular",
+    "n": "word"
+  },
+  "ordres": {
+    "m": "orders",
+    "n": "word"
+  },
+  "organes": {
+    "m": "bodies",
+    "n": "word"
+  },
+  "organisation": {
+    "m": "organization",
+    "n": "word"
+  },
+  "ori": {
+    "m": "ori",
+    "n": "word"
+  },
+  "orrin": {
+    "m": "orrin",
+    "n": "word"
+  },
+  "ose": {
+    "m": "bone",
+    "n": "word"
+  },
+  "osseuses": {
+    "m": "bone",
+    "n": "word"
+  },
+  "ou": {
+    "m": "or",
+    "n": "conj."
+  },
+  "ouais": {
+    "m": "yeah",
+    "n": "colloq."
+  },
+  "oublie": {
+    "m": "wafer",
+    "n": "f."
+  },
+  "oublier": {
+    "m": "to forget",
+    "n": "v."
+  },
+  "oublies": {
+    "m": "forget it",
+    "n": "word"
+  },
+  "oubliez": {
+    "m": "forget it",
+    "n": "word"
+  },
+  "oublié": {
+    "m": "forgotten",
+    "n": "adj."
+  },
+  "oui": {
+    "m": "yes",
+    "n": "adv."
+  },
+  "outil": {
+    "m": "tool",
+    "n": "word"
+  },
+  "outre": {
+    "m": "in addition",
+    "n": "word"
+  },
+  "ouvert": {
+    "m": "open",
+    "n": "adj."
+  },
+  "ouvre": {
+    "m": "open",
+    "n": "ouvrir, imp."
+  },
+  "ouvrez": {
+    "m": "open",
+    "n": "ouvrir, imp."
+  },
+  "ouvrir": {
+    "m": "to open",
+    "n": "v."
+  },
+  "ox": {
+    "m": "ox",
+    "n": "word"
+  },
+  "oxygène": {
+    "m": "oxygen",
+    "n": "word"
+  },
+  "oy": {
+    "m": "oy",
+    "n": "word"
+  },
+  "oye": {
+    "m": "oye",
+    "n": "word"
+  },
+  "où": {
+    "m": "where",
+    "n": "adv."
+  },
+  "paie": {
+    "m": "pay",
+    "n": "word"
+  },
+  "paierai": {
+    "m": "pay",
+    "n": "word"
+  },
+  "pain": {
+    "m": "bread",
+    "n": "word"
+  },
+  "pak": {
+    "m": "pak",
+    "n": "word"
+  },
+  "palpitations": {
+    "m": "palpitations",
+    "n": "word"
+  },
+  "panne": {
+    "m": "outage",
+    "n": "word"
+  },
+  "papa": {
+    "m": "dad",
+    "n": "word"
+  },
+  "paperasse": {
+    "m": "paperwork",
+    "n": "word"
+  },
+  "par": {
+    "m": "by / through",
+    "n": "prep."
+  },
+  "paragraphe": {
+    "m": "paragraph",
+    "n": "word"
+  },
+  "parce": {
+    "m": "because (parce que)",
+    "n": "conj."
+  },
+  "parents": {
+    "m": "parents",
+    "n": "word"
+  },
+  "parle": {
+    "m": "to speak, talk",
+    "n": "v. (parler)"
+  },
+  "parler": {
+    "m": "to speak, talk",
+    "n": "v."
+  },
+  "part": {
+    "m": "share",
+    "n": "f."
+  },
+  "parti": {
+    "m": "party",
+    "n": "word"
+  },
+  "participant": {
+    "m": "participant",
+    "n": "word"
+  },
+  "particulier": {
+    "m": "particular",
+    "n": "word"
+  },
+  "particulièrement": {
+    "m": "particularly",
+    "n": "adv."
+  },
+  "partie": {
+    "m": "part (portion, amount)",
+    "n": "f."
+  },
+  "partiel": {
+    "m": "partial",
+    "n": "word"
+  },
+  "partir": {
+    "m": "to go away, leave, depart",
+    "n": "v."
+  },
+  "partis": {
+    "m": "parties",
+    "n": "word"
+  },
+  "partout": {
+    "m": "everywhere",
+    "n": "adv."
+  },
+  "pas": {
+    "m": "not / step",
+    "n": "adv. / m."
+  },
+  "passait": {
+    "m": "passed",
+    "n": "word"
+  },
+  "passe": {
+    "m": "pass (the act of passing)",
+    "n": "f."
+  },
+  "passer": {
+    "m": "to pass; to go past",
+    "n": "v."
+  },
+  "passeront": {
+    "m": "will pass",
+    "n": "word"
+  },
+  "passons": {
+    "m": "to pass; to go past",
+    "n": "v. (passer)"
+  },
+  "pateints": {
+    "m": "patented",
+    "n": "word"
+  },
+  "patient": {
+    "m": "patient",
+    "n": "m."
+  },
+  "patiente": {
+    "m": "patient",
+    "n": "word"
+  },
+  "patients": {
+    "m": "patients",
+    "n": "m. pl."
+  },
+  "pause": {
+    "m": "pause, break",
+    "n": "f."
+  },
+  "pauvre": {
+    "m": "poor",
+    "n": "word"
+  },
+  "payer": {
+    "m": "to pay (for)",
+    "n": "v."
+  },
+  "pays": {
+    "m": "country / nation",
+    "n": "m."
+  },
+  "payé": {
+    "m": "paid",
+    "n": "word"
+  },
+  "payés": {
+    "m": "paid",
+    "n": "word"
+  },
+  "pee": {
+    "m": "pee",
+    "n": "word"
+  },
+  "peeatw": {
+    "m": "peelw",
+    "n": "word"
+  },
+  "peine": {
+    "m": "punishment",
+    "n": "f."
+  },
+  "pendant": {
+    "m": "during / for",
+    "n": "prep."
+  },
+  "pensais": {
+    "m": "to think, reflect, concentrate one's mind on something",
+    "n": "v. (penser)"
+  },
+  "pense": {
+    "m": "to think, reflect, concentrate one's mind on something",
+    "n": "v. (penser)"
+  },
+  "penser": {
+    "m": "to think, reflect, concentrate one's mind on something",
+    "n": "v."
+  },
+  "penses": {
+    "m": "think",
+    "n": "word"
+  },
+  "pensez": {
+    "m": "to think, reflect, concentrate one's mind on something",
+    "n": "v. (penser)"
+  },
+  "pensé": {
+    "m": "to think, reflect, concentrate one's mind on something",
+    "n": "v. (penser)"
+  },
+  "pente": {
+    "m": "slope",
+    "n": "f."
+  },
+  "perdre": {
+    "m": "to lose",
+    "n": "inf."
+  },
+  "perds": {
+    "m": "losses",
+    "n": "word"
+  },
+  "permis": {
+    "m": "permit",
+    "n": "word"
+  },
+  "personne": {
+    "m": "person",
+    "n": "f."
+  },
+  "personnel": {
+    "m": "personal",
+    "n": "adj."
+  },
+  "personnes": {
+    "m": "persons",
+    "n": "word"
+  },
+  "pes": {
+    "m": "pes",
+    "n": "word"
+  },
+  "peseer": {
+    "m": "weighing",
+    "n": "word"
+  },
+  "petit": {
+    "m": "small",
+    "n": "adj."
+  },
+  "peu": {
+    "m": "little; not very much/many",
+    "n": "adv."
+  },
+  "peut": {
+    "m": "can",
+    "n": "pouvoir, pres."
+  },
+  "peut-être": {
+    "m": "maybe, perhaps",
+    "n": "adv."
+  },
+  "peuvent": {
+    "m": "can, to be able to",
+    "n": "v. (pouvoir)"
+  },
+  "peux": {
+    "m": "can",
+    "n": "pouvoir, pres."
+  },
+  "pf": {
+    "m": "pf",
+    "n": "word"
+  },
+  "pff": {
+    "m": "sigh",
+    "n": "interj."
+  },
+  "philosophiques": {
+    "m": "philosophical",
+    "n": "word"
+  },
+  "physique": {
+    "m": "physical",
+    "n": "word"
+  },
+  "pigin": {
+    "m": "pigin",
+    "n": "word"
+  },
+  "piiiqûre": {
+    "m": "shot / injection (drawn out)",
+    "n": "f. piqûre"
+  },
+  "piqûre": {
+    "m": "injection / shot",
+    "n": "f."
+  },
+  "pire": {
+    "m": "worse",
+    "n": "word"
+  },
+  "pires": {
+    "m": "worse",
+    "n": "adj. pl."
+  },
+  "piste": {
+    "m": "track",
+    "n": "word"
+  },
+  "piège": {
+    "m": "trap, snare, booby trap",
+    "n": "m."
+  },
+  "placebo": {
+    "m": "placebo",
+    "n": "word"
+  },
+  "plaignait": {
+    "m": "complaining",
+    "n": "word"
+  },
+  "plaindre": {
+    "m": "to pity",
+    "n": "v."
+  },
+  "plaine": {
+    "m": "plain",
+    "n": "word"
+  },
+  "plaisantait": {
+    "m": "I was kidding",
+    "n": "word"
+  },
+  "planez": {
+    "m": "hover",
+    "n": "word"
+  },
+  "plaquette": {
+    "m": "platelet",
+    "n": "word"
+  },
+  "plaquettes": {
+    "m": "platelets",
+    "n": "word"
+  },
+  "plaît": {
+    "m": "pleases (s'il te/vous plaît = please)",
+    "n": "v. (plaire)"
+  },
+  "plein": {
+    "m": "full, full up",
+    "n": "adj."
+  },
+  "pleins": {
+    "m": "full",
+    "n": "adj. m. pl."
+  },
+  "plupart": {
+    "m": "most",
+    "n": "word"
+  },
+  "plus": {
+    "m": "more / no longer",
+    "n": "adv."
+  },
+  "plusieurs": {
+    "m": "several, many, a lot",
+    "n": "adj."
+  },
+  "poches": {
+    "m": "pockets",
+    "n": "word"
+  },
+  "poids": {
+    "m": "weight",
+    "n": "m."
+  },
+  "poignée": {
+    "m": "handle",
+    "n": "word"
+  },
+  "point": {
+    "m": "point",
+    "n": "m."
+  },
+  "points": {
+    "m": "point (small mark)",
+    "n": "m. pl. (point)"
+  },
+  "pois": {
+    "m": "peas",
+    "n": "word"
+  },
+  "poitrine": {
+    "m": "chest",
+    "n": "word"
+  },
+  "poli": {
+    "m": "polite",
+    "n": "word"
+  },
+  "politicien": {
+    "m": "politician",
+    "n": "word"
+  },
+  "pompée": {
+    "m": "pumped",
+    "n": "word"
+  },
+  "pores": {
+    "m": "pores",
+    "n": "word"
+  },
+  "port": {
+    "m": "port",
+    "n": "word"
+  },
+  "portent": {
+    "m": "carry",
+    "n": "word"
+  },
+  "porterez": {
+    "m": "will carry",
+    "n": "porter, fut."
+  },
+  "possibilité": {
+    "m": "possibility",
+    "n": "word"
+  },
+  "possible": {
+    "m": "possible",
+    "n": "adj."
+  },
+  "post-interne": {
+    "m": "post-internal",
+    "n": "word"
+  },
+  "postale": {
+    "m": "postal",
+    "n": "word"
+  },
+  "poste": {
+    "m": "post",
+    "n": "word"
+  },
+  "postes": {
+    "m": "posts",
+    "n": "word"
+  },
+  "poubelles": {
+    "m": "waste bins",
+    "n": "word"
+  },
+  "pouls": {
+    "m": "pulse",
+    "n": "word"
+  },
+  "pour": {
+    "m": "for / in order to",
+    "n": "prep."
+  },
+  "pourquoi": {
+    "m": "why",
+    "n": "adv."
+  },
+  "pourrais": {
+    "m": "can, to be able to",
+    "n": "v. (pouvoir)"
+  },
+  "pourrait": {
+    "m": "can, to be able to",
+    "n": "v. (pouvoir)"
+  },
+  "pourriez": {
+    "m": "can, to be able to",
+    "n": "v. (pouvoir)"
+  },
+  "pourrions": {
+    "m": "could",
+    "n": "word"
+  },
+  "poursuivi": {
+    "m": "continued",
+    "n": "word"
+  },
+  "pourtant": {
+    "m": "however / yet",
+    "n": "adv."
+  },
+  "pouvais": {
+    "m": "can, to be able to",
+    "n": "v. (pouvoir)"
+  },
+  "pouvait": {
+    "m": "could",
+    "n": "word"
+  },
+  "pouvez": {
+    "m": "may",
+    "n": "word"
+  },
+  "pouvoir": {
+    "m": "can, to be able to",
+    "n": "v."
+  },
+  "pouvons": {
+    "m": "may",
+    "n": "word"
+  },
+  "pratique": {
+    "m": "practical",
+    "n": "adj."
+  },
+  "premier": {
+    "m": "first",
+    "n": "adj. m."
+  },
+  "première": {
+    "m": "first",
+    "n": "adj. f."
+  },
+  "prenaient": {
+    "m": "took",
+    "n": "word"
+  },
+  "prend": {
+    "m": "to take",
+    "n": "v. (prendre)"
+  },
+  "prendrait": {
+    "m": "would take",
+    "n": "word"
+  },
+  "prendre": {
+    "m": "to take",
+    "n": "v."
+  },
+  "prends": {
+    "m": "to take",
+    "n": "v. (prendre)"
+  },
+  "prenez": {
+    "m": "take",
+    "n": "word"
+  },
+  "presque": {
+    "m": "almost",
+    "n": "adv."
+  },
+  "pression": {
+    "m": "pressure",
+    "n": "word"
+  },
+  "pri": {
+    "m": "pri",
+    "n": "word"
+  },
+  "primaire": {
+    "m": "primary",
+    "n": "word"
+  },
+  "principalement": {
+    "m": "mainly",
+    "n": "word"
+  },
+  "pris": {
+    "m": "taken",
+    "n": "adj."
+  },
+  "prise": {
+    "m": "socket, wall socket (also prise électrique)",
+    "n": "f."
+  },
+  "privé": {
+    "m": "private",
+    "n": "word"
+  },
+  "privés": {
+    "m": "private",
+    "n": "adj. m. pl."
+  },
+  "prix": {
+    "m": "prize",
+    "n": "m."
+  },
+  "probablement": {
+    "m": "probably",
+    "n": "adv."
+  },
+  "problème": {
+    "m": "problem",
+    "n": "m."
+  },
+  "problèmes": {
+    "m": "problem",
+    "n": "m. pl. (problème)"
+  },
+  "prochaine": {
+    "m": "next",
+    "n": "word"
+  },
+  "prof": {
+    "m": "teacher",
+    "n": "word"
+  },
+  "professeur": {
+    "m": "professor",
+    "n": "m."
+  },
+  "professeurs": {
+    "m": "professors",
+    "n": "word"
+  },
+  "profs": {
+    "m": "teachers",
+    "n": "word"
+  },
+  "prolongation": {
+    "m": "extension",
+    "n": "word"
+  },
+  "prolonge": {
+    "m": "extended",
+    "n": "word"
+  },
+  "prolongeant": {
+    "m": "prolonging",
+    "n": "word"
+  },
+  "prolonger": {
+    "m": "extend",
+    "n": "word"
+  },
+  "propre": {
+    "m": "own",
+    "n": "adj."
+  },
+  "propres": {
+    "m": "clean",
+    "n": "word"
+  },
+  "propriétaire": {
+    "m": "owner",
+    "n": "word"
+  },
+  "protéger": {
+    "m": "to protect",
+    "n": "v."
+  },
+  "proximité": {
+    "m": "proximity",
+    "n": "word"
+  },
+  "près": {
+    "m": "near (a time or a place); close (to a time or a place)",
+    "n": "adv."
+  },
+  "prélevés": {
+    "m": "taken",
+    "n": "word"
+  },
+  "préoccupe": {
+    "m": "concern",
+    "n": "word"
+  },
+  "préparer": {
+    "m": "to prepare",
+    "n": "v."
+  },
+  "présence": {
+    "m": "presence",
+    "n": "f."
+  },
+  "présent": {
+    "m": "present",
+    "n": "adj."
+  },
+  "président": {
+    "m": "president",
+    "n": "word"
+  },
+  "prévue": {
+    "m": "planned",
+    "n": "word"
+  },
+  "prêt": {
+    "m": "ready",
+    "n": "adj."
+  },
+  "prêts": {
+    "m": "loans",
+    "n": "word"
+  },
+  "ps": {
+    "m": "ps",
+    "n": "word"
+  },
+  "pu": {
+    "m": "can, to be able to",
+    "n": "v. (pouvoir)"
+  },
+  "public": {
+    "m": "public",
+    "n": "adj."
+  },
+  "publicitaire": {
+    "m": "advertising",
+    "n": "word"
+  },
+  "publieront": {
+    "m": "publish",
+    "n": "word"
+  },
+  "puis": {
+    "m": "then",
+    "n": "adv."
+  },
+  "puisque": {
+    "m": "since, because",
+    "n": "conj."
+  },
+  "puissant": {
+    "m": "powerful; mighty",
+    "n": "adj."
+  },
+  "puisse": {
+    "m": "can, to be able to",
+    "n": "v. (pouvoir)"
+  },
+  "pulmonaire": {
+    "m": "pulmonary",
+    "n": "word"
+  },
+  "punaise": {
+    "m": "bugs",
+    "n": "word"
+  },
+  "py": {
+    "m": "py",
+    "n": "word"
+  },
+  "père": {
+    "m": "father",
+    "n": "word"
+  },
+  "péritonéale": {
+    "m": "peritoneal",
+    "n": "word"
+  },
+  "qu'": {
+    "m": "that / what",
+    "n": "conj./pron. (before vowel)"
+  },
+  "qu'ailleurs": {
+    "m": "than elsewhere",
+    "n": "que + ailleurs"
+  },
+  "qu'en cas": {
+    "m": "that in case",
+    "n": "que + en cas"
+  },
+  "qu'est-ce que": {
+    "m": "what",
+    "n": "interrog."
+  },
+  "qu'est-ce qui": {
+    "m": "what (subject)",
+    "n": "interrog."
+  },
+  "qu'on veut": {
+    "m": "as one wants",
+    "n": "vouloir, pres."
+  },
+  "qualifié": {
+    "m": "qualified",
+    "n": "word"
+  },
+  "quand": {
+    "m": "when",
+    "n": "conj. / adv."
+  },
+  "quatre": {
+    "m": "four",
+    "n": "num."
+  },
+  "que": {
+    "m": "that / what / than",
+    "n": "conj. / pron."
+  },
+  "quel": {
+    "m": "which",
+    "n": "det."
+  },
+  "quelqu'": {
+    "m": "some (e.g. quelqu'un = someone)",
+    "n": "det."
+  },
+  "quelque": {
+    "m": "some (singular)",
+    "n": "det."
+  },
+  "quelques": {
+    "m": "some (singular)",
+    "n": "pl. (quelque)"
+  },
+  "question": {
+    "m": "question (interrogation by torture)",
+    "n": "f."
+  },
+  "queue": {
+    "m": "tail",
+    "n": "word"
+  },
+  "qui": {
+    "m": "who / which / that",
+    "n": "pron."
+  },
+  "quoi": {
+    "m": "what",
+    "n": "pron."
+  },
+  "ra": {
+    "m": "ra",
+    "n": "word"
+  },
+  "raccroché": {
+    "m": "hanged up",
+    "n": "word"
+  },
+  "racontes": {
+    "m": "are saying / telling",
+    "n": "raconter, pres."
+  },
+  "radiographiques": {
+    "m": "X-ray",
+    "n": "word"
+  },
+  "rae": {
+    "m": "rae",
+    "n": "word"
+  },
+  "raison": {
+    "m": "reason (cause)",
+    "n": "f."
+  },
+  "ramène": {
+    "m": "bring it back",
+    "n": "word"
+  },
+  "rang": {
+    "m": "row",
+    "n": "word"
+  },
+  "rapide": {
+    "m": "fast, rapid",
+    "n": "adj."
+  },
+  "rappellerai": {
+    "m": "will call back",
+    "n": "word"
+  },
+  "rare": {
+    "m": "rare",
+    "n": "adj."
+  },
+  "rat": {
+    "m": "rat",
+    "n": "word"
+  },
+  "ratio": {
+    "m": "ratio",
+    "n": "word"
+  },
+  "rationalisation": {
+    "m": "rationalization",
+    "n": "word"
+  },
+  "rayons": {
+    "m": "rays",
+    "n": "word"
+  },
+  "re": {
+    "m": "re",
+    "n": "word"
+  },
+  "recherche": {
+    "m": "research",
+    "n": "f."
+  },
+  "recherches": {
+    "m": "research",
+    "n": "word"
+  },
+  "recommande": {
+    "m": "to recommend, to endorse",
+    "n": "v. (recommander)"
+  },
+  "recommencé": {
+    "m": "recommenced",
+    "n": "word"
+  },
+  "reek": {
+    "m": "reek",
+    "n": "word"
+  },
+  "refuse": {
+    "m": "refuses",
+    "n": "word"
+  },
+  "regarde": {
+    "m": "to look at",
+    "n": "v. (regarder)"
+  },
+  "regarder": {
+    "m": "to look at",
+    "n": "v."
+  },
+  "regarderait": {
+    "m": "would watch",
+    "n": "word"
+  },
+  "regardez": {
+    "m": "to look at",
+    "n": "v. (regarder)"
+  },
+  "regardée": {
+    "m": "looked at",
+    "n": "word"
+  },
+  "reis": {
+    "m": "reis",
+    "n": "word"
+  },
+  "relaxez-vous": {
+    "m": "relax",
+    "n": "word"
+  },
+  "remarqué": {
+    "m": "noticed",
+    "n": "remarquer, p.p."
+  },
+  "remercie": {
+    "m": "thanks",
+    "n": "word"
+  },
+  "remettre": {
+    "m": "to put back, replace",
+    "n": "v."
+  },
+  "rencard": {
+    "m": "date",
+    "n": "word"
+  },
+  "rencontre": {
+    "m": "encounter",
+    "n": "f."
+  },
+  "rencontrer": {
+    "m": "meeting",
+    "n": "word"
+  },
+  "rends": {
+    "m": "to give back",
+    "n": "v. (rendre)"
+  },
+  "rentrez": {
+    "m": "come in",
+    "n": "word"
+  },
+  "rentré": {
+    "m": "returned",
+    "n": "word"
+  },
+  "repas": {
+    "m": "meals",
+    "n": "m."
+  },
+  "reprendrai": {
+    "m": "will resume",
+    "n": "word"
+  },
+  "reprenne": {
+    "m": "to take back, recover, regain",
+    "n": "v. (reprendre)"
+  },
+  "reprise": {
+    "m": "resumed",
+    "n": "word"
+  },
+  "reprises": {
+    "m": "taken over",
+    "n": "word"
+  },
+  "res": {
+    "m": "res",
+    "n": "word"
+  },
+  "reset": {
+    "m": "reset",
+    "n": "word"
+  },
+  "respectivement": {
+    "m": "respectively",
+    "n": "word"
+  },
+  "respiration": {
+    "m": "breathing",
+    "n": "word"
+  },
+  "respirer": {
+    "m": "to breathe",
+    "n": "inf."
+  },
+  "responsabilité": {
+    "m": "responsibility",
+    "n": "f."
+  },
+  "restauré": {
+    "m": "restored",
+    "n": "word"
+  },
+  "reste": {
+    "m": "rest, remainder",
+    "n": "m."
+  },
+  "rester": {
+    "m": "remain",
+    "n": "word"
+  },
+  "retcer": {
+    "m": "retrace",
+    "n": "word"
+  },
+  "retirer": {
+    "m": "to take off; to remove (e.g. clothes); to pull out",
+    "n": "v."
+  },
+  "retiré": {
+    "m": "withdrawn",
+    "n": "word"
+  },
+  "retour": {
+    "m": "return",
+    "n": "m."
+  },
+  "retourne": {
+    "m": "go back",
+    "n": "word"
+  },
+  "retournez": {
+    "m": "go back",
+    "n": "word"
+  },
+  "retrouve": {
+    "m": "find",
+    "n": "word"
+  },
+  "retrouver": {
+    "m": "to find (again); to rediscover",
+    "n": "v."
+  },
+  "retrouvez": {
+    "m": "find",
+    "n": "word"
+  },
+  "revenir": {
+    "m": "come back",
+    "n": "word"
+  },
+  "reviendra": {
+    "m": "come back",
+    "n": "word"
+  },
+  "reviendrai": {
+    "m": "will come back",
+    "n": "word"
+  },
+  "reviennes": {
+    "m": "come back",
+    "n": "word"
+  },
+  "reviens": {
+    "m": "to come back, to return",
+    "n": "v. (revenir)"
+  },
+  "reçu": {
+    "m": "accomplished",
+    "n": "adj."
+  },
+  "rh": {
+    "m": "rh",
+    "n": "word"
+  },
+  "riches": {
+    "m": "rich",
+    "n": "word"
+  },
+  "ridicule": {
+    "m": "ridiculous",
+    "n": "word"
+  },
+  "rien": {
+    "m": "nothing",
+    "n": "pron."
+  },
+  "ris": {
+    "m": "ris",
+    "n": "word"
+  },
+  "rode": {
+    "m": "rode",
+    "n": "word"
+  },
+  "roe": {
+    "m": "roe",
+    "n": "word"
+  },
+  "rogue": {
+    "m": "rogue",
+    "n": "word"
+  },
+  "rois": {
+    "m": "king",
+    "n": "m. pl. (roi)"
+  },
+  "rompu": {
+    "m": "broken",
+    "n": "word"
+  },
+  "rompue": {
+    "m": "broken",
+    "n": "word"
+  },
+  "rompus": {
+    "m": "broken",
+    "n": "word"
+  },
+  "rondes": {
+    "m": "round tables",
+    "n": "word"
+  },
+  "ronson": {
+    "m": "ronson",
+    "n": "word"
+  },
+  "rotation": {
+    "m": "rotation",
+    "n": "word"
+  },
+  "roues": {
+    "m": "wheels",
+    "n": "word"
+  },
+  "rouges": {
+    "m": "red (of a red color)",
+    "n": "pl. (rouge)"
+  },
+  "roulez": {
+    "m": "roll",
+    "n": "word"
+  },
+  "route": {
+    "m": "road (sometimes route like \"Route 66\")",
+    "n": "f."
+  },
+  "rr": {
+    "m": "rr",
+    "n": "word"
+  },
+  "rude": {
+    "m": "rough",
+    "n": "word"
+  },
+  "rumble": {
+    "m": "ruble",
+    "n": "word"
+  },
+  "rumeurs": {
+    "m": "rumours",
+    "n": "word"
+  },
+  "rupture": {
+    "m": "rupture",
+    "n": "word"
+  },
+  "ruse": {
+    "m": "cunning",
+    "n": "word"
+  },
+  "ry": {
+    "m": "ry",
+    "n": "word"
+  },
+  "rythme": {
+    "m": "rate",
+    "n": "word"
+  },
+  "règlement": {
+    "m": "regulation",
+    "n": "word"
+  },
+  "réagir": {
+    "m": "react",
+    "n": "word"
+  },
+  "réalisateur": {
+    "m": "director",
+    "n": "word"
+  },
+  "réalité": {
+    "m": "reality; actuality; truth",
+    "n": "f."
+  },
+  "réfléchi": {
+    "m": "thinking",
+    "n": "word"
+  },
+  "réguliers": {
+    "m": "regular",
+    "n": "word"
+  },
+  "réparer": {
+    "m": "repair",
+    "n": "word"
+  },
+  "répondez-moi": {
+    "m": "answer me",
+    "n": "word"
+  },
+  "répondre": {
+    "m": "answer",
+    "n": "word"
+  },
+  "réponse": {
+    "m": "response, answer, reply (a communication)",
+    "n": "f."
+  },
+  "résidence": {
+    "m": "residence",
+    "n": "word"
+  },
+  "résistera": {
+    "m": "will resist",
+    "n": "word"
+  },
+  "résultats": {
+    "m": "outcome; result",
+    "n": "m. pl. (résultat)"
+  },
+  "rétablir": {
+    "m": "restore",
+    "n": "word"
+  },
+  "rétablissent": {
+    "m": "restore",
+    "n": "word"
+  },
+  "rétrécissement": {
+    "m": "shrinkage",
+    "n": "word"
+  },
+  "réunissent": {
+    "m": "bring together",
+    "n": "word"
+  },
+  "réussir": {
+    "m": "to pass / succeed at",
+    "n": "inf."
+  },
+  "réveiller": {
+    "m": "wake up",
+    "n": "word"
+  },
+  "réveillez-vous": {
+    "m": "wake up",
+    "n": "word"
+  },
+  "rêve": {
+    "m": "dream",
+    "n": "m."
+  },
+  "s": {
+    "m": "The nineteenth letter of the French alphabet, written in the Latin...",
+    "n": "character."
+  },
+  "s'": {
+    "m": "oneself / if",
+    "n": "pron./conj. (se/si)"
+  },
+  "s'en sortir": {
+    "m": "pull through / make it",
+    "n": "idiom"
+  },
+  "s'il a": {
+    "m": "if he has",
+    "n": "si + avoir"
+  },
+  "sa": {
+    "m": "his / her / its (f.)",
+    "n": "det."
+  },
+  "sachez": {
+    "m": "know",
+    "n": "word"
+  },
+  "saeed": {
+    "m": "saeed",
+    "n": "word"
+  },
+  "sais": {
+    "m": "to know (something)",
+    "n": "v. (savoir)"
+  },
+  "sait": {
+    "m": "to know (something)",
+    "n": "v. (savoir)"
+  },
+  "saito": {
+    "m": "Saito (protagonist)",
+    "n": "name"
+  },
+  "saké": {
+    "m": "sake",
+    "n": "word"
+  },
+  "salaire": {
+    "m": "salary",
+    "n": "m."
+  },
+  "sales": {
+    "m": "dirty",
+    "n": "word"
+  },
+  "salle": {
+    "m": "hall",
+    "n": "f."
+  },
+  "salut": {
+    "m": "hi, hello",
+    "n": "interj."
+  },
+  "sang": {
+    "m": "blood",
+    "n": "m."
+  },
+  "sanguine": {
+    "m": "blood",
+    "n": "word"
+  },
+  "sanguines": {
+    "m": "blood",
+    "n": "word"
+  },
+  "sans": {
+    "m": "without",
+    "n": "prep."
+  },
+  "santé": {
+    "m": "health",
+    "n": "f."
+  },
+  "saoul": {
+    "m": "drunk",
+    "n": "word"
+  },
+  "saouler": {
+    "m": "drunken",
+    "n": "word"
+  },
+  "sarto": {
+    "m": "sarto",
+    "n": "word"
+  },
+  "satisfaire": {
+    "m": "satisfy",
+    "n": "word"
+  },
+  "satisfait": {
+    "m": "satisfied",
+    "n": "adj."
+  },
+  "sauve": {
+    "m": "to save, rescue; to protect",
+    "n": "v. (sauver)"
+  },
+  "sauver": {
+    "m": "save",
+    "n": "word"
+  },
+  "sauveront": {
+    "m": "save",
+    "n": "word"
+  },
+  "sauvons": {
+    "m": "save",
+    "n": "word"
+  },
+  "savais": {
+    "m": "to know (something)",
+    "n": "v. (savoir)"
+  },
+  "savez": {
+    "m": "to know (something)",
+    "n": "v. (savoir)"
+  },
+  "savoir": {
+    "m": "know",
+    "n": "word"
+  },
+  "savons": {
+    "m": "know",
+    "n": "word"
+  },
+  "scalpels": {
+    "m": "scalpels",
+    "n": "word"
+  },
+  "se": {
+    "m": "oneself / themselves",
+    "n": "pron."
+  },
+  "seconde": {
+    "m": "second",
+    "n": "word"
+  },
+  "see": {
+    "m": "see",
+    "n": "word"
+  },
+  "seido": {
+    "m": "seido",
+    "n": "word"
+  },
+  "seishin": {
+    "m": "Seishin (Hospital)",
+    "n": "name"
+  },
+  "selon": {
+    "m": "according to",
+    "n": "prep."
+  },
+  "semaine": {
+    "m": "week",
+    "n": "f."
+  },
+  "semble": {
+    "m": "to seem, to resemble, to look like",
+    "n": "v. (sembler)"
+  },
+  "sens": {
+    "m": "meaning, sense",
+    "n": "m."
+  },
+  "sent": {
+    "m": "to smell (to have a certain odor)",
+    "n": "v. (sentir)"
+  },
+  "sentent": {
+    "m": "feel",
+    "n": "word"
+  },
+  "sentez": {
+    "m": "feel",
+    "n": "word"
+  },
+  "sentiments": {
+    "m": "feelings",
+    "n": "word"
+  },
+  "sept": {
+    "m": "seven",
+    "n": "num."
+  },
+  "septembre": {
+    "m": "september",
+    "n": "word"
+  },
+  "sera": {
+    "m": "to be",
+    "n": "v. (être)"
+  },
+  "serai": {
+    "m": "to be",
+    "n": "v. (être)"
+  },
+  "seraient": {
+    "m": "would be",
+    "n": "word"
+  },
+  "serait": {
+    "m": "to be",
+    "n": "v. (être)"
+  },
+  "seras": {
+    "m": "to be",
+    "n": "v. (être)"
+  },
+  "seront": {
+    "m": "will be",
+    "n": "word"
+  },
+  "service": {
+    "m": "service",
+    "n": "m."
+  },
+  "ses": {
+    "m": "his / her / its (pl.)",
+    "n": "det."
+  },
+  "sesiat": {
+    "m": "sasiat",
+    "n": "word"
+  },
+  "seul": {
+    "m": "lonely",
+    "n": "adj."
+  },
+  "seule": {
+    "m": "lonely",
+    "n": "adj. f. (seul)"
+  },
+  "seulement": {
+    "m": "only",
+    "n": "adv."
+  },
+  "seuls": {
+    "m": "lonely",
+    "n": "pl. (seul)"
+  },
+  "sexy": {
+    "m": "sexy",
+    "n": "word"
+  },
+  "sg": {
+    "m": "sg",
+    "n": "word"
+  },
+  "sgn": {
+    "m": "sgn",
+    "n": "word"
+  },
+  "sgrams": {
+    "m": "sgrams",
+    "n": "word"
+  },
+  "shinano-machi": {
+    "m": "shinano-machi",
+    "n": "word"
+  },
+  "shinanomachi": {
+    "m": "shinanomachi",
+    "n": "word"
+  },
+  "shirat": {
+    "m": "shirat",
+    "n": "word"
+  },
+  "shiratori": {
+    "m": "Shiratori (doctor)",
+    "n": "name"
+  },
+  "shiratoriz": {
+    "m": "shiratoriz",
+    "n": "word"
+  },
+  "si": {
+    "m": "if / so / yes",
+    "n": "conj. / adv."
+  },
+  "sie": {
+    "m": "p.e",
+    "n": "word"
+  },
+  "signification": {
+    "m": "meaning",
+    "n": "word"
+  },
+  "signifie": {
+    "m": "means",
+    "n": "word"
+  },
+  "simplement": {
+    "m": "simply",
+    "n": "adv."
+  },
+  "sims": {
+    "m": "sims",
+    "n": "word"
+  },
+  "sister": {
+    "m": "sister",
+    "n": "word"
+  },
+  "siz": {
+    "m": "siz",
+    "n": "word"
+  },
+  "snap": {
+    "m": "snap",
+    "n": "word"
+  },
+  "social": {
+    "m": "social",
+    "n": "word"
+  },
+  "société": {
+    "m": "company",
+    "n": "word"
+  },
+  "sococc": {
+    "m": "sococc",
+    "n": "word"
+  },
+  "soient": {
+    "m": "to be",
+    "n": "v. (être)"
+  },
+  "soigneusement": {
+    "m": "carefully",
+    "n": "word"
+  },
+  "soin": {
+    "m": "care",
+    "n": "word"
+  },
+  "soins": {
+    "m": "care",
+    "n": "word"
+  },
+  "soir": {
+    "m": "evening / night",
+    "n": "m."
+  },
+  "sois": {
+    "m": "to be",
+    "n": "v. (être)"
+  },
+  "soit": {
+    "m": "let be",
+    "n": "v."
+  },
+  "sol": {
+    "m": "soil",
+    "n": "word"
+  },
+  "somme": {
+    "m": "Somme (a department of Hauts-de-France, France)",
+    "n": "prop. n."
+  },
+  "sommes": {
+    "m": "are (nous)",
+    "n": "être, pres."
+  },
+  "sommet": {
+    "m": "summit",
+    "n": "word"
+  },
+  "son": {
+    "m": "his / her / its (m.)",
+    "n": "det."
+  },
+  "sont": {
+    "m": "are",
+    "n": "être, pres."
+  },
+  "sorte": {
+    "m": "sort, kind, type",
+    "n": "f."
+  },
+  "sortent": {
+    "m": "leave / graduate",
+    "n": "sortir, pres."
+  },
+  "sortes": {
+    "m": "kinds",
+    "n": "word"
+  },
+  "sortez": {
+    "m": "get out",
+    "n": "word"
+  },
+  "sorti": {
+    "m": "out",
+    "n": "word"
+  },
+  "sortir": {
+    "m": "get out",
+    "n": "word"
+  },
+  "soudain": {
+    "m": "suddenly",
+    "n": "word"
+  },
+  "soudainement": {
+    "m": "suddenly",
+    "n": "word"
+  },
+  "souffert": {
+    "m": "suffering",
+    "n": "word"
+  },
+  "souhaitons": {
+    "m": "wish",
+    "n": "word"
+  },
+  "source": {
+    "m": "source",
+    "n": "word"
+  },
+  "sources": {
+    "m": "sources",
+    "n": "word"
+  },
+  "sourire": {
+    "m": "smile",
+    "n": "inf."
+  },
+  "sous": {
+    "m": "under",
+    "n": "prep."
+  },
+  "soutenons": {
+    "m": "support / hold up",
+    "n": "soutenir, pres."
+  },
+  "soutien": {
+    "m": "support",
+    "n": "word"
+  },
+  "soyez": {
+    "m": "to be",
+    "n": "v. (être)"
+  },
+  "spates": {
+    "m": "spats",
+    "n": "word"
+  },
+  "spécialement": {
+    "m": "specially",
+    "n": "adv."
+  },
+  "spécialité": {
+    "m": "specialty",
+    "n": "word"
+  },
+  "spécialités": {
+    "m": "specialties",
+    "n": "word"
+  },
+  "spécifiques": {
+    "m": "specific",
+    "n": "word"
+  },
+  "srcang": {
+    "m": "srcang",
+    "n": "word"
+  },
+  "srg": {
+    "m": "srg",
+    "n": "word"
+  },
+  "ss": {
+    "m": "ss",
+    "n": "word"
+  },
+  "st-world": {
+    "m": "st-world",
+    "n": "word"
+  },
+  "stable": {
+    "m": "stable (relatively unchanging)",
+    "n": "adj."
+  },
+  "stage": {
+    "m": "internship",
+    "n": "word"
+  },
+  "stages": {
+    "m": "internships",
+    "n": "word"
+  },
+  "stagiaire": {
+    "m": "trainee",
+    "n": "word"
+  },
+  "stagiaires": {
+    "m": "interns",
+    "n": "word"
+  },
+  "stock": {
+    "m": "stock, goods in supply",
+    "n": "m."
+  },
+  "stote": {
+    "m": "stote",
+    "n": "word"
+  },
+  "style": {
+    "m": "style (manner of doing something)",
+    "n": "m."
+  },
+  "styles": {
+    "m": "styles",
+    "n": "word"
+  },
+  "su": {
+    "m": "sur",
+    "n": "contr."
+  },
+  "subir": {
+    "m": "to suffer",
+    "n": "v."
+  },
+  "subsistance": {
+    "m": "subsistence",
+    "n": "word"
+  },
+  "succès": {
+    "m": "success",
+    "n": "m."
+  },
+  "suffit": {
+    "m": "to be enough, to suffice",
+    "n": "v. (suffire)"
+  },
+  "suis": {
+    "m": "am",
+    "n": "être, pres."
+  },
+  "suit": {
+    "m": "next",
+    "n": "word"
+  },
+  "suite": {
+    "m": "result",
+    "n": "f."
+  },
+  "suivais": {
+    "m": "followed",
+    "n": "word"
+  },
+  "sukabel": {
+    "m": "sukabel",
+    "n": "word"
+  },
+  "supervision": {
+    "m": "supervision",
+    "n": "word"
+  },
+  "supplie": {
+    "m": "beg",
+    "n": "word"
+  },
+  "supposons": {
+    "m": "suppose",
+    "n": "word"
+  },
+  "sur": {
+    "m": "on / upon / about",
+    "n": "prep."
+  },
+  "surface": {
+    "m": "surface",
+    "n": "f."
+  },
+  "surfacturation": {
+    "m": "overbilling",
+    "n": "word"
+  },
+  "surmonter": {
+    "m": "overcoming",
+    "n": "word"
+  },
+  "surtout": {
+    "m": "above all",
+    "n": "adv."
+  },
+  "surveillant": {
+    "m": "supervisor",
+    "n": "word"
+  },
+  "surveillés": {
+    "m": "monitored",
+    "n": "word"
+  },
+  "survie": {
+    "m": "survival",
+    "n": "word"
+  },
+  "susceptible": {
+    "m": "susceptible",
+    "n": "word"
+  },
+  "sx": {
+    "m": "sx",
+    "n": "word"
+  },
+  "sy": {
+    "m": "sy",
+    "n": "word"
+  },
+  "symptômes": {
+    "m": "symptoms",
+    "n": "word"
+  },
+  "système": {
+    "m": "system (various meanings)",
+    "n": "m."
+  },
+  "sécuriser": {
+    "m": "secure",
+    "n": "word"
+  },
+  "sécurité": {
+    "m": "security, safety",
+    "n": "f."
+  },
+  "sérieusement": {
+    "m": "seriously",
+    "n": "adv."
+  },
+  "sévère": {
+    "m": "severe",
+    "n": "word"
+  },
+  "sûr": {
+    "m": "sure, certain",
+    "n": "adj."
+  },
+  "t": {
+    "m": "The twentieth letter of the French alphabet, written in the Latin...",
+    "n": "character."
+  },
+  "t'": {
+    "m": "you (object)",
+    "n": "pron. (te)"
+  },
+  "t'ai": {
+    "m": "have (for you: je t'ai = I have ... you)",
+    "n": "v. (avoir)"
+  },
+  "t'es": {
+    "m": "you are (colloq. for tu es)",
+    "n": "v. (être)"
+  },
+  "ta": {
+    "m": "your (f.)",
+    "n": "det."
+  },
+  "table": {
+    "m": "table (furniture with a top surface to accommodate a variety of uses)",
+    "n": "f."
+  },
+  "taire": {
+    "m": "silence",
+    "n": "word"
+  },
+  "tais-toi": {
+    "m": "shut up / be quiet",
+    "n": "se taire, imp."
+  },
+  "takahisa": {
+    "m": "takahisa",
+    "n": "word"
+  },
+  "tamura": {
+    "m": "tamura",
+    "n": "word"
+  },
+  "tant": {
+    "m": "so much",
+    "n": "adv."
+  },
+  "tard": {
+    "m": "late",
+    "n": "adv."
+  },
+  "tarif": {
+    "m": "tariff",
+    "n": "word"
+  },
+  "tasse": {
+    "m": "cup",
+    "n": "word"
+  },
+  "taxi": {
+    "m": "taxi",
+    "n": "word"
+  },
+  "te": {
+    "m": "you (object)",
+    "n": "pron."
+  },
+  "teeee": {
+    "m": "teeee",
+    "n": "word"
+  },
+  "tel": {
+    "m": "such",
+    "n": "adj."
+  },
+  "telle": {
+    "m": "such",
+    "n": "adj. f."
+  },
+  "tellement": {
+    "m": "so; so much; very",
+    "n": "adv."
+  },
+  "temporairement": {
+    "m": "temporarily",
+    "n": "adv."
+  },
+  "temps": {
+    "m": "time",
+    "n": "m."
+  },
+  "teneur": {
+    "m": "content",
+    "n": "word"
+  },
+  "tension": {
+    "m": "blood pressure",
+    "n": "f."
+  },
+  "tenus": {
+    "m": "held",
+    "n": "word"
+  },
+  "termes": {
+    "m": "terms",
+    "n": "word"
+  },
+  "terminaux": {
+    "m": "terminals",
+    "n": "word"
+  },
+  "terminé": {
+    "m": "completed",
+    "n": "word"
+  },
+  "terrible": {
+    "m": "terrible",
+    "n": "adj."
+  },
+  "tes": {
+    "m": "your (pl.)",
+    "n": "det."
+  },
+  "test": {
+    "m": "test, a cupel or cupelling hearth in which precious metals are...",
+    "n": "m."
+  },
+  "teste": {
+    "m": "test",
+    "n": "word"
+  },
+  "tests": {
+    "m": "tests",
+    "n": "word"
+  },
+  "testé": {
+    "m": "tested",
+    "n": "word"
+  },
+  "thad": {
+    "m": "thad",
+    "n": "word"
+  },
+  "the": {
+    "m": "the (English)",
+    "n": "eng."
+  },
+  "thermales": {
+    "m": "thermal",
+    "n": "word"
+  },
+  "theroot": {
+    "m": "theroot",
+    "n": "word"
+  },
+  "thoraciques": {
+    "m": "thoracic",
+    "n": "word"
+  },
+  "thèse": {
+    "m": "thesis",
+    "n": "word"
+  },
+  "théoriques": {
+    "m": "theoretical",
+    "n": "adj. pl."
+  },
+  "tiens": {
+    "m": "used to show uncertainty; like, you know",
+    "n": "interj."
+  },
+  "tirer": {
+    "m": "pull",
+    "n": "word"
+  },
+  "tiré": {
+    "m": "fired",
+    "n": "word"
+  },
+  "tirées": {
+    "m": "drawn",
+    "n": "word"
+  },
+  "tm": {
+    "m": "tm",
+    "n": "word"
+  },
+  "tma": {
+    "m": "tma",
+    "n": "word"
+  },
+  "tmwot": {
+    "m": "tmwot",
+    "n": "word"
+  },
+  "tohin": {
+    "m": "tohin",
+    "n": "word"
+  },
+  "toi": {
+    "m": "you",
+    "n": "pron."
+  },
+  "tokyo": {
+    "m": "tokyo",
+    "n": "word"
+  },
+  "toler": {
+    "m": "toler",
+    "n": "word"
+  },
+  "tombe": {
+    "m": "fall",
+    "n": "word"
+  },
+  "tomber": {
+    "m": "to fall",
+    "n": "v."
+  },
+  "tombé": {
+    "m": "fallen",
+    "n": "word"
+  },
+  "ton": {
+    "m": "your (m.)",
+    "n": "det."
+  },
+  "tonght": {
+    "m": "tonght",
+    "n": "word"
+  },
+  "tort": {
+    "m": "wrong",
+    "n": "word"
+  },
+  "toshio": {
+    "m": "toshio",
+    "n": "word"
+  },
+  "tosho": {
+    "m": "tosho",
+    "n": "word"
+  },
+  "tostart": {
+    "m": "costart",
+    "n": "word"
+  },
+  "total": {
+    "m": "total",
+    "n": "adj."
+  },
+  "touchant": {
+    "m": "concerning",
+    "n": "word"
+  },
+  "toujours": {
+    "m": "always / still",
+    "n": "adv."
+  },
+  "tour": {
+    "m": "tower",
+    "n": "f."
+  },
+  "tournant": {
+    "m": "turning",
+    "n": "word"
+  },
+  "tourne": {
+    "m": "turn",
+    "n": "word"
+  },
+  "tous": {
+    "m": "all / everyone (m. pl.)",
+    "n": "det. / pron."
+  },
+  "tout": {
+    "m": "all / everything / very",
+    "n": "det. / pron."
+  },
+  "toute": {
+    "m": "all / whole (f.)",
+    "n": "det."
+  },
+  "toutes": {
+    "m": "all (f. pl.)",
+    "n": "det."
+  },
+  "toyoku": {
+    "m": "toyoku",
+    "n": "word"
+  },
+  "train": {
+    "m": "train (rail mounted vehicle)",
+    "n": "m."
+  },
+  "traitant": {
+    "m": "dealing with",
+    "n": "word"
+  },
+  "traite": {
+    "m": "trafficking",
+    "n": "word"
+  },
+  "traitement": {
+    "m": "treatment",
+    "n": "word"
+  },
+  "traitent": {
+    "m": "process",
+    "n": "word"
+  },
+  "traité": {
+    "m": "treaty",
+    "n": "word"
+  },
+  "traitées": {
+    "m": "processed",
+    "n": "word"
+  },
+  "transactions": {
+    "m": "transactions",
+    "n": "word"
+  },
+  "transfuse-le": {
+    "m": "transfuse him",
+    "n": "transfuser, imp."
+  },
+  "transfusion": {
+    "m": "transfusion",
+    "n": "word"
+  },
+  "traumatiques": {
+    "m": "traumatic",
+    "n": "word"
+  },
+  "travail": {
+    "m": "work; labor",
+    "n": "m."
+  },
+  "travaillant": {
+    "m": "working",
+    "n": "word"
+  },
+  "travaille": {
+    "m": "work",
+    "n": "travailler, pres."
+  },
+  "travailler": {
+    "m": "to work",
+    "n": "v."
+  },
+  "travailles": {
+    "m": "work",
+    "n": "word"
+  },
+  "travaillez": {
+    "m": "work",
+    "n": "word"
+  },
+  "travaillé": {
+    "m": "polished, finely wrought, refined, well-made",
+    "n": "adj."
+  },
+  "travers": {
+    "m": "through",
+    "n": "word"
+  },
+  "trois": {
+    "m": "three",
+    "n": "num."
+  },
+  "trop": {
+    "m": "too; too much",
+    "n": "adv."
+  },
+  "trou": {
+    "m": "hole",
+    "n": "m."
+  },
+  "trouver": {
+    "m": "to find; to retrieve something lost, turn up something hidden, or...",
+    "n": "v."
+  },
+  "trouvez": {
+    "m": "find",
+    "n": "word"
+  },
+  "trouvé": {
+    "m": "found, being to object of a find(ing)",
+    "n": "adj."
+  },
+  "très": {
+    "m": "very",
+    "n": "adv."
+  },
+  "tstme": {
+    "m": "tstme",
+    "n": "word"
+  },
+  "tt": {
+    "m": "ttt",
+    "n": "word"
+  },
+  "ttla": {
+    "m": "ttla",
+    "n": "word"
+  },
+  "tu": {
+    "m": "you (informal)",
+    "n": "pron."
+  },
+  "tve": {
+    "m": "tve",
+    "n": "word"
+  },
+  "types": {
+    "m": "types",
+    "n": "word"
+  },
+  "tyrans": {
+    "m": "tyrants",
+    "n": "word"
+  },
+  "tâche": {
+    "m": "task",
+    "n": "word"
+  },
+  "téléphone": {
+    "m": "telephone",
+    "n": "word"
+  },
+  "tête": {
+    "m": "face / expression",
+    "n": "f."
+  },
+  "tôt": {
+    "m": "early",
+    "n": "adv."
+  },
+  "u": {
+    "m": "u",
+    "n": "word"
+  },
+  "ue": {
+    "m": "ue",
+    "n": "word"
+  },
+  "uleacon": {
+    "m": "uleacon",
+    "n": "word"
+  },
+  "uminay": {
+    "m": "luminay",
+    "n": "word"
+  },
+  "umversity": {
+    "m": "umversity",
+    "n": "word"
+  },
+  "un": {
+    "m": "a / an / one",
+    "n": "art. m."
+  },
+  "une": {
+    "m": "a / an / one",
+    "n": "art. f."
+  },
+  "uniquement": {
+    "m": "only",
+    "n": "word"
+  },
+  "unités": {
+    "m": "units",
+    "n": "word"
+  },
+  "univereirokusity": {
+    "m": "univereirokusity",
+    "n": "word"
+  },
+  "universitaire": {
+    "m": "university",
+    "n": "adj."
+  },
+  "universitaires": {
+    "m": "university",
+    "n": "adj. pl."
+  },
+  "université": {
+    "m": "university",
+    "n": "word"
+  },
+  "unversity": {
+    "m": "unversity",
+    "n": "word"
+  },
+  "unversité": {
+    "m": "unversity",
+    "n": "word"
+  },
+  "ur": {
+    "m": "ur",
+    "n": "word"
+  },
+  "urgence": {
+    "m": "emergency",
+    "n": "word"
+  },
+  "urine": {
+    "m": "urine",
+    "n": "f."
+  },
+  "ushida": {
+    "m": "Ushida (character)",
+    "n": "name"
+  },
+  "utilisation": {
+    "m": "use",
+    "n": "word"
+  },
+  "utiliser": {
+    "m": "to use, to utilize",
+    "n": "v."
+  },
+  "utilisez": {
+    "m": "use",
+    "n": "word"
+  },
+  "utilisé": {
+    "m": "used",
+    "n": "word"
+  },
+  "uversity": {
+    "m": "uversity",
+    "n": "word"
+  },
+  "v": {
+    "m": "the twenty-second letter of the basic modern Latin alphabet",
+    "n": "character."
+  },
+  "va": {
+    "m": "goes, going to (or go!)",
+    "n": "v. (aller)"
+  },
+  "vache": {
+    "m": "cow",
+    "n": "word"
+  },
+  "vais": {
+    "m": "am going (I go)",
+    "n": "v. (aller)"
+  },
+  "vaisseaux": {
+    "m": "vessels",
+    "n": "word"
+  },
+  "valvulaire": {
+    "m": "valvular",
+    "n": "word"
+  },
+  "varices": {
+    "m": "varicose veins",
+    "n": "word"
+  },
+  "vas-tu": {
+    "m": "are you going",
+    "n": "v. (aller)"
+  },
+  "vasculaires": {
+    "m": "vascular",
+    "n": "word"
+  },
+  "vaut": {
+    "m": "is worth",
+    "n": "valoir, pres."
+  },
+  "ve": {
+    "m": "ve",
+    "n": "word"
+  },
+  "venir": {
+    "m": "to come (to move from one place to another that is nearer the speaker)",
+    "n": "v."
+  },
+  "vente": {
+    "m": "sale",
+    "n": "f."
+  },
+  "venu": {
+    "m": "come / arrived",
+    "n": "venir, p.p."
+  },
+  "verre": {
+    "m": "glass (substance)",
+    "n": "m."
+  },
+  "verrue": {
+    "m": "wart",
+    "n": "word"
+  },
+  "versé": {
+    "m": "paid",
+    "n": "word"
+  },
+  "veuillez": {
+    "m": "to want, wish, desire",
+    "n": "v. (vouloir)"
+  },
+  "veulent": {
+    "m": "to want, wish, desire",
+    "n": "v. (vouloir)"
+  },
+  "veut": {
+    "m": "to want, wish, desire",
+    "n": "v. (vouloir)"
+  },
+  "veux": {
+    "m": "to want, wish, desire",
+    "n": "v. (vouloir)"
+  },
+  "vex": {
+    "m": "vex",
+    "n": "word"
+  },
+  "viales": {
+    "m": "services",
+    "n": "word"
+  },
+  "victimes": {
+    "m": "victims",
+    "n": "word"
+  },
+  "vie": {
+    "m": "life, the state of organisms (organic beings) prior to death",
+    "n": "f."
+  },
+  "vieil": {
+    "m": "old",
+    "n": "word"
+  },
+  "vieille": {
+    "m": "old",
+    "n": "adj. f. (vieux)"
+  },
+  "vieillesse": {
+    "m": "old age",
+    "n": "word"
+  },
+  "vieillissons": {
+    "m": "let's get older",
+    "n": "word"
+  },
+  "viendrai": {
+    "m": "will come",
+    "n": "word"
+  },
+  "viennent": {
+    "m": "to come (to move from one place to another that is nearer the speaker)",
+    "n": "v. (venir)"
+  },
+  "viens": {
+    "m": "just (did)",
+    "n": "venir de = just did"
+  },
+  "vient": {
+    "m": "to come (to move from one place to another that is nearer the speaker)",
+    "n": "v. (venir)"
+  },
+  "vies": {
+    "m": "lives",
+    "n": "word"
+  },
+  "vieux": {
+    "m": "old",
+    "n": "adj."
+  },
+  "vis": {
+    "m": "screws",
+    "n": "word"
+  },
+  "vitesse": {
+    "m": "speed",
+    "n": "f."
+  },
+  "vivant": {
+    "m": "living",
+    "n": "word"
+  },
+  "vive": {
+    "m": "sharp",
+    "n": "word"
+  },
+  "vivre": {
+    "m": "to live",
+    "n": "v."
+  },
+  "vo": {
+    "m": "vo",
+    "n": "word"
+  },
+  "voeu": {
+    "m": "wish",
+    "n": "word"
+  },
+  "voici": {
+    "m": "here (it) is",
+    "n": "v."
+  },
+  "voilà": {
+    "m": "there (it) is, there (it) comes",
+    "n": "v."
+  },
+  "voir": {
+    "m": "to see (visually)",
+    "n": "v."
+  },
+  "vois": {
+    "m": "to see (visually)",
+    "n": "v. (voir)"
+  },
+  "voiture": {
+    "m": "car",
+    "n": "word"
+  },
+  "voix": {
+    "m": "votes",
+    "n": "word"
+  },
+  "vol": {
+    "m": "flight",
+    "n": "m."
+  },
+  "vomit": {
+    "m": "vomit",
+    "n": "word"
+  },
+  "vont": {
+    "m": "to go",
+    "n": "v. (aller)"
+  },
+  "vos": {
+    "m": "your (pl.)",
+    "n": "det."
+  },
+  "votre": {
+    "m": "your (formal)",
+    "n": "det."
+  },
+  "voulais": {
+    "m": "to want, wish, desire",
+    "n": "v. (vouloir)"
+  },
+  "voulait": {
+    "m": "wanted",
+    "n": "word"
+  },
+  "voulez": {
+    "m": "to want, wish, desire",
+    "n": "v. (vouloir)"
+  },
+  "vouloir": {
+    "m": "to want, wish, desire",
+    "n": "v."
+  },
+  "voulu": {
+    "m": "to want, wish, desire",
+    "n": "v. (vouloir)"
+  },
+  "vous": {
+    "m": "you (formal/pl.)",
+    "n": "pron."
+  },
+  "voyage": {
+    "m": "travel",
+    "n": "word"
+  },
+  "vrai": {
+    "m": "true",
+    "n": "adj."
+  },
+  "vraie": {
+    "m": "real / true",
+    "n": "adj. f."
+  },
+  "vraiment": {
+    "m": "truly, really, genuinely",
+    "n": "adv."
+  },
+  "vu": {
+    "m": "given (based on)",
+    "n": "prep."
+  },
+  "vue": {
+    "m": "sight (something seen)",
+    "n": "f."
+  },
+  "vy": {
+    "m": "vy",
+    "n": "word"
+  },
+  "vélo": {
+    "m": "bicycle",
+    "n": "word"
+  },
+  "vérifier": {
+    "m": "check",
+    "n": "word"
+  },
+  "vérité": {
+    "m": "truth",
+    "n": "word"
+  },
+  "vétérans": {
+    "m": "veterans",
+    "n": "word"
+  },
+  "wand": {
+    "m": "wand",
+    "n": "word"
+  },
+  "we": {
+    "m": "we",
+    "n": "word"
+  },
+  "wee": {
+    "m": "wee",
+    "n": "word"
+  },
+  "wes": {
+    "m": "wes",
+    "n": "word"
+  },
+  "weve": {
+    "m": "weve",
+    "n": "word"
+  },
+  "wh": {
+    "m": "wh",
+    "n": "word"
+  },
+  "whet": {
+    "m": "whet",
+    "n": "word"
+  },
+  "wou": {
+    "m": "wou",
+    "n": "word"
+  },
+  "wow": {
+    "m": "wow",
+    "n": "word"
+  },
+  "wy": {
+    "m": "wy",
+    "n": "word"
+  },
+  "x": {
+    "m": "The twenty-fourth letter of the French alphabet, called ixe and...",
+    "n": "character."
+  },
+  "y": {
+    "m": "there / about it",
+    "n": "pron."
+  },
+  "ya": {
+    "m": "there",
+    "n": "word"
+  },
+  "yas": {
+    "m": "yas",
+    "n": "word"
+  },
+  "yens": {
+    "m": "yen",
+    "n": "m. pl."
+  },
+  "yer": {
+    "m": "yer",
+    "n": "word"
+  },
+  "yeux": {
+    "m": "eye, organ that is sensitive to light, helping organisms to see",
+    "n": "m. pl. (œil)"
+  },
+  "yh": {
+    "m": "yh",
+    "n": "word"
+  },
+  "yoeanaciesciac": {
+    "m": "yoeanaciesciac",
+    "n": "word"
+  },
+  "yoshiva": {
+    "m": "yoshiva",
+    "n": "word"
+  },
+  "yr": {
+    "m": "yr",
+    "n": "word"
+  },
+  "z": {
+    "m": "The twenty-sixth letter of the French alphabet, written in the...",
+    "n": "character."
+  },
+  "ze": {
+    "m": "ze",
+    "n": "word"
+  },
+  "zero": {
+    "m": "zero",
+    "n": "word"
+  },
+  "zi": {
+    "m": "zi",
+    "n": "word"
+  },
+  "zl": {
+    "m": "zl",
+    "n": "word"
+  },
+  "zz": {
+    "m": "zz",
+    "n": "word"
+  },
+  "à": {
+    "m": "to / at / in",
+    "n": "prep."
+  },
+  "à l'université": {
+    "m": "at university",
+    "n": "f."
+  },
+  "âge": {
+    "m": "age",
+    "n": "m."
+  },
+  "ça": {
+    "m": "that / this / it",
+    "n": "pron."
+  },
+  "ème": {
+    "m": "ème",
+    "n": "word"
+  },
+  "ère": {
+    "m": "era",
+    "n": "word"
+  },
+  "écarte": {
+    "m": "widen / hold apart",
+    "n": "écarter, imp."
+  },
+  "écho": {
+    "m": "echo (a reflected sound that is heard again by its initial observer)",
+    "n": "m."
+  },
+  "école": {
+    "m": "school",
+    "n": "f."
+  },
+  "économie": {
+    "m": "economy",
+    "n": "word"
+  },
+  "écoutez": {
+    "m": "listen",
+    "n": "word"
+  },
+  "écraser": {
+    "m": "crush",
+    "n": "word"
+  },
+  "écrire": {
+    "m": "write",
+    "n": "word"
+  },
+  "éducation": {
+    "m": "education",
+    "n": "word"
+  },
+  "également": {
+    "m": "also",
+    "n": "word"
+  },
+  "élevé": {
+    "m": "high",
+    "n": "word"
+  },
+  "élevés": {
+    "m": "high",
+    "n": "word"
+  },
+  "émotions": {
+    "m": "emotions",
+    "n": "word"
+  },
+  "énergie": {
+    "m": "energy (quantity that denotes the ability to do work)",
+    "n": "f."
+  },
+  "énervé": {
+    "m": "pissed off",
+    "n": "word"
+  },
+  "épaule": {
+    "m": "shoulder",
+    "n": "word"
+  },
+  "épaules": {
+    "m": "shoulders",
+    "n": "f. pl."
+  },
+  "épidermiques": {
+    "m": "epidermal",
+    "n": "word"
+  },
+  "épreuve": {
+    "m": "test / exam paper",
+    "n": "f."
+  },
+  "épuiser": {
+    "m": "run out",
+    "n": "word"
+  },
+  "équipe": {
+    "m": "team",
+    "n": "word"
+  },
+  "ésophage": {
+    "m": "esophagus",
+    "n": "word"
+  },
+  "étaient": {
+    "m": "were",
+    "n": "être, imp."
+  },
+  "étais": {
+    "m": "to be",
+    "n": "v. (être)"
+  },
+  "était": {
+    "m": "was",
+    "n": "être, imp."
+  },
+  "état": {
+    "m": "status",
+    "n": "word"
+  },
+  "étiez": {
+    "m": "to be",
+    "n": "v. (être)"
+  },
+  "étions": {
+    "m": "were",
+    "n": "word"
+  },
+  "étrange": {
+    "m": "strange (bizarre, odd, abnormal)",
+    "n": "adj."
+  },
+  "étudiants": {
+    "m": "students",
+    "n": "m. pl."
+  },
+  "étudie": {
+    "m": "studies",
+    "n": "étudier, pres."
+  },
+  "étudié": {
+    "m": "to study",
+    "n": "v. (étudier)"
+  },
+  "été": {
+    "m": "been / summer",
+    "n": "être, p.p. / m."
+  },
+  "éventuellement": {
+    "m": "possible",
+    "n": "word"
+  },
+  "êtes": {
+    "m": "are (vous)",
+    "n": "être, pres."
+  },
+  "êtes-vous": {
+    "m": "are you",
+    "n": "v. (être)"
+  },
+  "être": {
+    "m": "to be / being",
+    "n": "v. / m."
+  },
+  "œuvre": {
+    "m": "implementation",
+    "n": "word"
+  }
+}

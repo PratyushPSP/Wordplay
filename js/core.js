@@ -2,8 +2,10 @@
   const VOCAB_KEY = 'wordplay-vocab';
   const GAMES_KEY = 'wordplay-games';
   const HEALER_KEY = 'wordplay-healer-ch1';
-  const BJ_KEY = 'wordplay-manga-ch1';
+  const BJ_KEY = 'wordplay-blackjack';
+  const BJ_LEGACY_KEY = 'wordplay-manga-ch1';
   const PC_KEY = 'wordplay-peppercarrot';
+  const BJ_BUBBLES = 1130;
   const DAILY_KEY = 'wordplay-daily';
   const LAST_KEY = 'wordplay-last';
   const DAILY_GOAL = 12;
@@ -88,7 +90,10 @@
       const ep = /^ep\d{2}$/.test(last.ep || '') ? last.ep : 'ep01';
       return 'reader.html?series=peppercarrot&ep=' + ep;
     }
-    if (last && last.series === 'blackjack') return 'reader.html?series=blackjack';
+    if (last && last.series === 'blackjack') {
+      const ep = /^ep0[1-7]$/.test(last.ep || '') ? last.ep : 'ep01';
+      return 'reader.html?series=blackjack&ep=' + ep;
+    }
     if (last && last.series === 'healer') return 'reader.html?series=healer';
     const healer = loadJSON(HEALER_KEY, {});
     if (healer && healer.page) return 'reader.html?series=healer';
@@ -124,14 +129,61 @@
     if (Array.isArray(progress.bubbles)) return progress.bubbles.length;
     return 0;
   }
+  function isChapterMap(raw) {
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return false;
+    if (Array.isArray(raw.bubbles)) return false;
+    return Object.keys(raw).some(k => /^ep\d{2}$/.test(k));
+  }
+  function chapterMapCount(raw) {
+    if (!raw || typeof raw !== 'object') return 0;
+    if (Array.isArray(raw.bubbles)) return raw.bubbles.length;
+    let n = 0;
+    Object.keys(raw).forEach(ep => {
+      if (/^ep\d{2}$/.test(ep)) n += bubbleCount(raw[ep]);
+    });
+    return n;
+  }
+  function loadBlackjackProgress() {
+    const current = loadJSON(BJ_KEY, null);
+    const legacy = loadJSON(BJ_LEGACY_KEY, null);
+    let store = {};
+    if (isChapterMap(current)) {
+      store = current;
+    } else if (current && Array.isArray(current.bubbles)) {
+      store = { ep01: current, lastEp: 'ep01' };
+    }
+    if (legacy && Array.isArray(legacy.bubbles) && !store.ep01) {
+      store.ep01 = {
+        pages: Array.isArray(legacy.pages) ? legacy.pages : [],
+        bubbles: [],
+        page: legacy.page || 1,
+        last: null
+      };
+      store.lastEp = store.lastEp || 'ep01';
+    }
+    if (!store.lastEp) {
+      const last = loadLast();
+      if (last && last.series === 'blackjack' && /^ep0[1-7]$/.test(last.ep || '')) store.lastEp = last.ep;
+    }
+    if ((legacy && Array.isArray(legacy.bubbles) && !isChapterMap(current)) || (current && Array.isArray(current.bubbles))) {
+      saveJSON(BJ_KEY, store);
+    }
+    return store;
+  }
+  function blackjackBubbleCount() {
+    const store = loadBlackjackProgress();
+    const n = chapterMapCount(store);
+    if (n) return n;
+    return bubbleCount(loadJSON(BJ_LEGACY_KEY, {}));
+  }
   function seriesProgress(kind) {
     if (kind === 'healer') {
       const n = bubbleCount(loadJSON(HEALER_KEY, {}));
       return Math.min(100, Math.round(100 * n / 24));
     }
     if (kind === 'blackjack') {
-      const n = bubbleCount(loadJSON(BJ_KEY, {}));
-      return Math.min(100, Math.round(100 * n / 118));
+      const n = blackjackBubbleCount();
+      return Math.min(100, Math.round(100 * n / BJ_BUBBLES));
     }
     if (kind === 'peppercarrot') {
       const pc = loadJSON(PC_KEY, {});
@@ -143,9 +195,9 @@
   }
   function studyStats() {
     const healer = loadJSON(HEALER_KEY, {});
-    const bj = loadJSON(BJ_KEY, {});
     const pc = loadJSON(PC_KEY, {});
-    let bubbles = bubbleCount(healer) + bubbleCount(bj);
+    const blackjack = blackjackBubbleCount();
+    let bubbles = bubbleCount(healer) + blackjack;
     Object.keys(pc || {}).forEach(ep => { bubbles += bubbleCount(pc[ep]); });
     const games = loadGames();
     const daily = loadDaily();
@@ -154,7 +206,7 @@
       words: loadVocab().length,
       streak: games.streak || 0,
       healer: bubbleCount(healer),
-      blackjack: bubbleCount(bj),
+      blackjack,
       daily: daily.bubbles,
       goal: daily.goal
     };
@@ -227,10 +279,10 @@
   }
 
   global.Wordplay = {
-    VOCAB_KEY, GAMES_KEY, HEALER_KEY, BJ_KEY, PC_KEY, DAILY_KEY, LAST_KEY,
+    VOCAB_KEY, GAMES_KEY, HEALER_KEY, BJ_KEY, BJ_LEGACY_KEY, PC_KEY, DAILY_KEY, LAST_KEY,
     loadJSON, saveJSON, escapeHTML, speak,
     loadVocab, saveVocab, hasWord, addWord,
-    loadGames, recordGameRound, studyStats,
+    loadGames, recordGameRound, studyStats, loadBlackjackProgress,
     loadDaily, noteBubbleStudy, saveLast, loadLast, resumeHref, seriesProgress,
     tokenizeFrench, lookupVocab, wordsFromFrench, wordCount, isSfx
   };

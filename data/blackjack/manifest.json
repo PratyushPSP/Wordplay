@@ -1,0 +1,88 @@
+{
+  "series": "Give My Regards to Black Jack",
+  "frenchTitle": "Bonjour Black Jack",
+  "japaneseTitle": "ブラックジャックによろしく",
+  "author": "Shuho Sato (佐藤秀峰)",
+  "volume": 1,
+  "attribution": "Give My Regards to Black Jack / SHUHO SATO",
+  "licenseNote": "Give My Regards to Black Jack (『ブラックジャックによろしく』) by Shuho Sato (佐藤秀峰 / Manga on Web / Sato Manga Factory) — officially released free for secondary use via Densho Bato (https://densho810.com/free/).",
+  "sourceUrl": "https://densho810.com/free/dl/001bj.zip",
+  "coverImage": "assets/blackjack/v01_cover.webp",
+  "vocabFile": "vocab.json",
+  "chapterCount": 7,
+  "totalPages": 194,
+  "totalBubbles": 1130,
+  "vocabCount": 2016,
+  "chapters": [
+    {
+      "id": "ep01",
+      "number": 1,
+      "titleFr": "La nuit d'un interne",
+      "titleEn": "Night of the Intern",
+      "pageCount": 56,
+      "bubbleCount": 281,
+      "coverImage": "assets/blackjack/v01_p001.webp",
+      "dataFile": "chapters/ep01.json"
+    },
+    {
+      "id": "ep02",
+      "number": 2,
+      "titleFr": "Anguilles et mains de Dieu",
+      "titleEn": "Eels and Godhands",
+      "pageCount": 24,
+      "bubbleCount": 147,
+      "coverImage": "assets/blackjack/v01_p057.webp",
+      "dataFile": "chapters/ep02.json"
+    },
+    {
+      "id": "ep03",
+      "number": 3,
+      "titleFr": "Le prix d'avoir 75 ans",
+      "titleEn": "The Price of Being 75",
+      "pageCount": 22,
+      "bubbleCount": 126,
+      "coverImage": "assets/blackjack/v01_p081.webp",
+      "dataFile": "chapters/ep03.json"
+    },
+    {
+      "id": "ep04",
+      "number": 4,
+      "titleFr": "Nuages d'été",
+      "titleEn": "Summer Clouds",
+      "pageCount": 32,
+      "bubbleCount": 149,
+      "coverImage": "assets/blackjack/v01_p103.webp",
+      "dataFile": "chapters/ep04.json"
+    },
+    {
+      "id": "ep05",
+      "number": 5,
+      "titleFr": "Chirurgie, internistes, services et Saito",
+      "titleEn": "Surgery, Internists, Departments, and Saito",
+      "pageCount": 20,
+      "bubbleCount": 142,
+      "coverImage": "assets/blackjack/v01_p135.webp",
+      "dataFile": "chapters/ep05.json"
+    },
+    {
+      "id": "ep06",
+      "number": 6,
+      "titleFr": "Le premier mensonge",
+      "titleEn": "The First Lie",
+      "pageCount": 20,
+      "bubbleCount": 135,
+      "coverImage": "assets/blackjack/v01_p155.webp",
+      "dataFile": "chapters/ep06.json"
+    },
+    {
+      "id": "ep07",
+      "number": 7,
+      "titleFr": "Le piège du sommet",
+      "titleEn": "The Top-tier Trap",
+      "pageCount": 20,
+      "bubbleCount": 150,
+      "coverImage": "assets/blackjack/v01_p175.webp",
+      "dataFile": "chapters/ep07.json"
+    }
+  ]
+}

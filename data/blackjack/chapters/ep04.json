@@ -1,0 +1,1792 @@
+{
+  "id": "ep04",
+  "volume": 1,
+  "number": 4,
+  "title": "Give My Regards to Black Jack",
+  "frenchTitle": "Bonjour Black Jack",
+  "titleFr": "Nuages d'été",
+  "titleEn": "Summer Clouds",
+  "chapterTitle": "Épisode 04 — Nuages d'été",
+  "chapterTitleEn": "Episode 04 — Summer Clouds",
+  "attribution": "Give My Regards to Black Jack / SHUHO SATO",
+  "pageCount": 32,
+  "bubbleCount": 149,
+  "pages": [
+    {
+      "index": 1,
+      "pdfPage": 111,
+      "image": "assets/blackjack/v01_p103.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p01-b01",
+          "x": 14.07,
+          "y": 10.49,
+          "w": 45.87,
+          "h": 9.26,
+          "type": "narration",
+          "fr": "Toshio Kaneko, 75 ans, a connu un changement soudain dans son état, et son cœur s'est arrêté.",
+          "en": "Toshio Kaneko, 75, experienced a sudden change in his condition, and his heart stopped."
+        },
+        {
+          "id": "v01-ep04-p01-b02",
+          "x": 14.07,
+          "y": 5.45,
+          "w": 16.53,
+          "h": 4.17,
+          "type": "speech",
+          "fr": "1h20.",
+          "en": "1:20Am."
+        },
+        {
+          "id": "v01-ep04-p01-b03",
+          "x": 70.04,
+          "y": 35.39,
+          "w": 20.51,
+          "h": 17.07,
+          "type": "speech",
+          "fr": "a - Od",
+          "en": "a - Od"
+        },
+        {
+          "id": "v01-ep04-p01-b04",
+          "x": 47.02,
+          "y": 77.33,
+          "w": 3.68,
+          "h": 3.21,
+          "type": "speech",
+          "fr": "C'est-à-dire:",
+          "en": "c iy iP ys,"
+        },
+        {
+          "id": "v01-ep04-p01-b05",
+          "x": 23.23,
+          "y": 88.41,
+          "w": 9.08,
+          "h": 7.55,
+          "type": "speech",
+          "fr": "Vente.",
+          "en": "sale."
+        },
+        {
+          "id": "v01-ep04-p01-b06",
+          "x": 12.15,
+          "y": 82.52,
+          "w": 9.01,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Allez, reviens...",
+          "en": "Come on, come back..."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "pdfPage": 112,
+      "image": "assets/blackjack/v01_p104.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p02-b01",
+          "x": 38.15,
+          "y": 8.47,
+          "w": 44.37,
+          "h": 8.86,
+          "type": "speech",
+          "fr": "Reviens !",
+          "en": "Come back!"
+        },
+        {
+          "id": "v01-ep04-p02-b02",
+          "x": 31.47,
+          "y": 84.94,
+          "w": 13.48,
+          "h": 5.78,
+          "type": "speech",
+          "fr": "Ep.04",
+          "en": "Ep.04"
+        },
+        {
+          "id": "v01-ep04-p02-b03",
+          "x": 18.76,
+          "y": 89.32,
+          "w": 38.55,
+          "h": 5.23,
+          "type": "speech",
+          "fr": "Nuages d'été",
+          "en": "Summer Clouds"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "pdfPage": 113,
+      "image": "assets/blackjack/v01_p105.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p03-b01",
+          "x": 75.43,
+          "y": 32.57,
+          "w": 13.76,
+          "h": 10.22,
+          "type": "speech",
+          "fr": "Je suis vraiment désolé de devoir vous dire ceci,",
+          "en": "I'm very sorry to have to tell you this,"
+        },
+        {
+          "id": "v01-ep04-p03-b02",
+          "x": 10.45,
+          "y": 44.01,
+          "w": 20.01,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Mais il n'y a presque aucune possibilité que ton père reprenne conscience.",
+          "en": "But there's almost no possibility your father will regain consciousness."
+        },
+        {
+          "id": "v01-ep04-p03-b03",
+          "x": 69.33,
+          "y": 60.09,
+          "w": 20.58,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "Weve a restauré son rythme cardiaque avec massage cardiaque, mais son foie et. Le coeur sont en panne",
+          "en": "Weve restored his heartbeat with cardiac massage, but his liver and. Heart are failing"
+        },
+        {
+          "id": "v01-ep04-p03-b04",
+          "x": 62.79,
+          "y": 59.68,
+          "w": 5.17,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "C'est vrai.",
+          "en": "U la I -"
+        },
+        {
+          "id": "v01-ep04-p03-b05",
+          "x": 10.59,
+          "y": 62.41,
+          "w": 20.3,
+          "h": 11.38,
+          "type": "speech",
+          "fr": "La chute d'oxygène dans le sang quand son cœur s'est arrêté aura endommagé ses cellules cérébrales.",
+          "en": "The drop in ' blood oxygen when his heart stopped will have damaged his brain cells."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "pdfPage": 114,
+      "image": "assets/blackjack/v01_p106.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p04-b01",
+          "x": 81.19,
+          "y": 41.99,
+          "w": 9.86,
+          "h": 15.11,
+          "type": "speech",
+          "fr": "7, BS e",
+          "en": "7, BS e"
+        },
+        {
+          "id": "v01-ep04-p04-b02",
+          "x": 11.8,
+          "y": 46.63,
+          "w": 10.64,
+          "h": 14.81,
+          "type": "speech",
+          "fr": "FA WH",
+          "en": "fa WH"
+        },
+        {
+          "id": "v01-ep04-p04-b03",
+          "x": 79.62,
+          "y": 68.81,
+          "w": 16.25,
+          "h": 6.74,
+          "type": "speech",
+          "fr": "Pourquoi tu ne l'as pas laissé mourir ?",
+          "en": "Why didn't you just let him die?"
+        },
+        {
+          "id": "v01-ep04-p04-b04",
+          "x": 45.89,
+          "y": 66.79,
+          "w": 14.83,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Je t'avais dit de ne pas faire cette dialyse péritonéale.",
+          "en": "I told you not to do that peritoneal dialysis."
+        },
+        {
+          "id": "v01-ep04-p04-b05",
+          "x": 60.94,
+          "y": 82.47,
+          "w": 9.93,
+          "h": 5.13,
+          "type": "speech",
+          "fr": "Dr Saito...",
+          "en": "Dr. Saito..."
+        },
+        {
+          "id": "v01-ep04-p04-b06",
+          "x": 36.16,
+          "y": 80.6,
+          "w": 17.53,
+          "h": 16.72,
+          "type": "narration",
+          "fr": "Je l'ai déjà vu, mais prolonger sa vie comme ça, c'est 4 gaspillages de fonds de santé.",
+          "en": "Ive sap this before, but simply prolonging his life like this is 4 waste of healthcare funds."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "pdfPage": 115,
+      "image": "assets/blackjack/v01_p107.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p05-b01",
+          "x": 74.87,
+          "y": 6.91,
+          "w": 13.91,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "Dites-moi, Dr Shiratori.",
+          "en": "Tell me, Dr. Shiratori."
+        },
+        {
+          "id": "v01-ep04-p05-b02",
+          "x": 25.22,
+          "y": 6.76,
+          "w": 16.53,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "J'ai vu des centaines de patients comme celui-ci.",
+          "en": "Ive seen hundreds of patients just like. This one."
+        },
+        {
+          "id": "v01-ep04-p05-b03",
+          "x": 43.47,
+          "y": 23.95,
+          "w": 17.74,
+          "h": 11.43,
+          "type": "speech",
+          "fr": "Est-ce vraiment un crime pour un médecin d'essayer de sauver son patient ?",
+          "en": "Is it really such a crime for a doctor to try to save his patient?"
+        },
+        {
+          "id": "v01-ep04-p05-b04",
+          "x": 5.05,
+          "y": 24.0,
+          "w": 16.32,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "Tout le besoin de mourir est que quelqu'un soit là pour eux,",
+          "en": "' All the dying need is someone to be there for them, -"
+        },
+        {
+          "id": "v01-ep04-p05-b05",
+          "x": 72.88,
+          "y": 40.83,
+          "w": 16.89,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Tu veux dire qu'on devrait la fermer et les regarder mourir ?",
+          "en": "Are you saying we should just shut up and watch them die?"
+        },
+        {
+          "id": "v01-ep04-p05-b06",
+          "x": 72.52,
+          "y": 73.09,
+          "w": 12.34,
+          "h": 3.16,
+          "type": "speech",
+          "fr": "Exactement.",
+          "en": "Exactly."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "pdfPage": 116,
+      "image": "assets/blackjack/v01_p108.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p06-b01",
+          "x": 27.78,
+          "y": 6.31,
+          "w": 13.27,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "On ne comprend pas tout ça...",
+          "en": "We don't understand all this..."
+        },
+        {
+          "id": "v01-ep04-p06-b02",
+          "x": 13.57,
+          "y": 11.3,
+          "w": 13.62,
+          "h": 6.69,
+          "type": "speech",
+          "fr": "Laisse-toi gérer.",
+          "en": "Well let you handle it."
+        },
+        {
+          "id": "v01-ep04-p06-b03",
+          "x": 32.32,
+          "y": 40.58,
+          "w": 4.6,
+          "h": 5.58,
+          "type": "speech",
+          "fr": "C'est le cas.",
+          "en": "i U LA i L is"
+        },
+        {
+          "id": "v01-ep04-p06-b04",
+          "x": 12.79,
+          "y": 54.95,
+          "w": 5.1,
+          "h": 5.53,
+          "type": "speech",
+          "fr": "MA ra VE",
+          "en": "MA ra VE"
+        },
+        {
+          "id": "v01-ep04-p06-b05",
+          "x": 80.33,
+          "y": 66.14,
+          "w": 14.33,
+          "h": 8.4,
+          "type": "speech",
+          "fr": "Alors on enlèvera son soutien de vie.",
+          "en": "Then we'll remove his life support.;"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "pdfPage": 117,
+      "image": "assets/blackjack/v01_p109.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p07-b01",
+          "x": 84.38,
+          "y": 24.75,
+          "w": 3.89,
+          "h": 2.2,
+          "type": "speech",
+          "fr": "sims",
+          "en": "sims"
+        },
+        {
+          "id": "v01-ep04-p07-b02",
+          "x": 78.06,
+          "y": 39.32,
+          "w": 11.56,
+          "h": 4.93,
+          "type": "speech",
+          "fr": "Moi, Kaneko...",
+          "en": "Me. Kaneko..."
+        },
+        {
+          "id": "v01-ep04-p07-b03",
+          "x": 14.35,
+          "y": 44.66,
+          "w": 13.76,
+          "h": 9.82,
+          "type": "speech",
+          "fr": "Il n'y a plus personne ?",
+          "en": "Is there really nobody in there anymore?"
+        },
+        {
+          "id": "v01-ep04-p07-b04",
+          "x": 73.52,
+          "y": 57.87,
+          "w": 15.61,
+          "h": 11.53,
+          "type": "speech",
+          "fr": "Même si vous ne pouvez pas bouger vos yeux, votre bouche ou votre corps...",
+          "en": "Even if you can't move your eyes or your mouth or your body..."
+        },
+        {
+          "id": "v01-ep04-p07-b05",
+          "x": 10.87,
+          "y": 62.61,
+          "w": 20.87,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "Ça ne veut pas dire que tu ne peux pas dire aux gens ce que tu penses ?",
+          "en": "Doesn't that just mean you can't tell people what you're thinking?"
+        },
+        {
+          "id": "v01-ep04-p07-b06",
+          "x": 43.4,
+          "y": 78.33,
+          "w": 11.78,
+          "h": 6.74,
+          "type": "speech",
+          "fr": "S'il vous plaît, répondez-moi :",
+          "en": "Please, answer me this:"
+        },
+        {
+          "id": "v01-ep04-p07-b07",
+          "x": 11.94,
+          "y": 78.74,
+          "w": 14.26,
+          "h": 8.1,
+          "type": "speech",
+          "fr": "Ça va, c'est la fin ?",
+          "en": "Are you Okay with this being the end?"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "pdfPage": 118,
+      "image": "assets/blackjack/v01_p110.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p08-b01",
+          "x": 73.23,
+          "y": 10.84,
+          "w": 12.06,
+          "h": 4.78,
+          "type": "speech",
+          "fr": "6 juillet",
+          "en": "July 6,"
+        },
+        {
+          "id": "v01-ep04-p08-b02",
+          "x": 17.48,
+          "y": 8.98,
+          "w": 18.95,
+          "h": 11.88,
+          "type": "speech",
+          "fr": "trois jours après l'interruption du soutien de vie.",
+          "en": "three days after discontinuing life support."
+        },
+        {
+          "id": "v01-ep04-p08-b03",
+          "x": 78.63,
+          "y": 46.08,
+          "w": 11.06,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "M. Kaneko,",
+          "en": "Mr. Kaneko,"
+        },
+        {
+          "id": "v01-ep04-p08-b04",
+          "x": 13.71,
+          "y": 53.03,
+          "w": 15.75,
+          "h": 11.68,
+          "type": "speech",
+          "fr": "Personne ne vient te voir maintenant.",
+          "en": "' No one's coming by to see you now. Not even your"
+        },
+        {
+          "id": "v01-ep04-p08-b05",
+          "x": 79.69,
+          "y": 70.27,
+          "w": 14.26,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "Il a payé 10000 $ pour votre opération.",
+          "en": "He paid $10000 for your operation. Too."
+        },
+        {
+          "id": "v01-ep04-p08-b06",
+          "x": 50.58,
+          "y": 81.16,
+          "w": 15.26,
+          "h": 13.14,
+          "type": "speech",
+          "fr": "Mais une fois qu'on a décidé de te laisser mourir, il ne vient même pas",
+          "en": "But once we decided to let you die, he doesn't even visit"
+        },
+        {
+          "id": "v01-ep04-p08-b07",
+          "x": 38.5,
+          "y": 71.73,
+          "w": 11.63,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "Je me demande pourquoi ?",
+          "en": "I wonder why?"
+        },
+        {
+          "id": "v01-ep04-p08-b08",
+          "x": 12.01,
+          "y": 72.13,
+          "w": 14.9,
+          "h": 8.15,
+          "type": "speech",
+          "fr": "C'était un cadeau d'adieu ?",
+          "en": "Was that money a farewell present..?"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "pdfPage": 119,
+      "image": "assets/blackjack/v01_p111.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p09-b01",
+          "x": 75.43,
+          "y": 80.2,
+          "w": 14.54,
+          "h": 8.2,
+          "type": "speech",
+          "fr": "C'est vrai.",
+          "en": "Ste,"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "pdfPage": 120,
+      "image": "assets/blackjack/v01_p112.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p10-b01",
+          "x": 40.14,
+          "y": 5.5,
+          "w": 7.73,
+          "h": 8.71,
+          "type": "speech",
+          "fr": "J'ai une voix.",
+          "en": "I a ee}"
+        },
+        {
+          "id": "v01-ep04-p10-b02",
+          "x": 83.53,
+          "y": 47.74,
+          "w": 11.85,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Bonjour.",
+          "en": "Good morning."
+        },
+        {
+          "id": "v01-ep04-p10-b03",
+          "x": 37.15,
+          "y": 70.07,
+          "w": 31.09,
+          "h": 11.13,
+          "type": "narration",
+          "fr": "Même bien comateux, les patients deviennent docteurs, sales, et l'enfer aussi, si on ne le déplace pas,",
+          "en": "Even comatose well, patients get doctor, dirty. And hell get bedsores, too, if we don't move him,"
+        },
+        {
+          "id": "v01-ep04-p10-b04",
+          "x": 68.83,
+          "y": 86.35,
+          "w": 11.42,
+          "h": 6.69,
+          "type": "speech",
+          "fr": "Qu'est-ce que tu fais ?",
+          "en": "What are you doing?"
+        },
+        {
+          "id": "v01-ep04-p10-b05",
+          "x": 38.0,
+          "y": 81.46,
+          "w": 6.73,
+          "h": 8.35,
+          "type": "speech",
+          "fr": "los I 4 S = a",
+          "en": "los I 4 S = a"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "pdfPage": 121,
+      "image": "assets/blackjack/v01_p113.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p11-b01",
+          "x": 77.14,
+          "y": 8.42,
+          "w": 10.07,
+          "h": 6.89,
+          "type": "speech",
+          "fr": "Sa croissance.",
+          "en": "Its growing."
+        },
+        {
+          "id": "v01-ep04-p11-b02",
+          "x": 77.42,
+          "y": 32.92,
+          "w": 11.78,
+          "h": 5.53,
+          "type": "speech",
+          "fr": "Sa barbe...",
+          "en": "His beard--"
+        },
+        {
+          "id": "v01-ep04-p11-b03",
+          "x": 11.87,
+          "y": 38.06,
+          "w": 13.62,
+          "h": 5.53,
+          "type": "speech",
+          "fr": "Ça grandit.",
+          "en": "It's growing."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "pdfPage": 122,
+      "image": "assets/blackjack/v01_p114.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p12-b01",
+          "x": 47.95,
+          "y": 9.78,
+          "w": 12.77,
+          "h": 5.33,
+          "type": "speech",
+          "fr": "Aidez-moi, docteur...",
+          "en": "Help me, doctor..."
+        },
+        {
+          "id": "v01-ep04-p12-b02",
+          "x": 75.79,
+          "y": 43.05,
+          "w": 12.7,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Docteur... s'il vous plaît...",
+          "en": "Doctor... Please..."
+        },
+        {
+          "id": "v01-ep04-p12-b03",
+          "x": 12.79,
+          "y": 42.9,
+          "w": 10.78,
+          "h": 6.89,
+          "type": "speech",
+          "fr": "C'est pas prêt...",
+          "en": "T ain't ready to dee..."
+        },
+        {
+          "id": "v01-ep04-p12-b04",
+          "x": 78.13,
+          "y": 70.07,
+          "w": 16.39,
+          "h": 6.89,
+          "type": "speech",
+          "fr": "Tu ne peux pas faire quelque chose ?",
+          "en": "Can't you do something?"
+        },
+        {
+          "id": "v01-ep04-p12-b05",
+          "x": 44.04,
+          "y": 80.85,
+          "w": 18.52,
+          "h": 8.51,
+          "type": "speech",
+          "fr": "Vous êtes docteurs pour sauver des vies, Aintcha ?",
+          "en": "You doctors are all about saving lives, aintcha?"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "pdfPage": 123,
+      "image": "assets/blackjack/v01_p115.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p13-b01",
+          "x": 69.96,
+          "y": 10.94,
+          "w": 11.21,
+          "h": 5.73,
+          "type": "speech",
+          "fr": "Nous.",
+          "en": "dv we."
+        },
+        {
+          "id": "v01-ep04-p13-b02",
+          "x": 32.18,
+          "y": 5.05,
+          "w": 15.97,
+          "h": 13.55,
+          "type": "speech",
+          "fr": "Même s'il y a à peine 1% de chances de retrouver la conscience,",
+          "en": "Even if there's barely a 1% chance of recovering consciousness,"
+        },
+        {
+          "id": "v01-ep04-p13-b03",
+          "x": 1.36,
+          "y": 22.13,
+          "w": 18.81,
+          "h": 13.44,
+          "type": "speech",
+          "fr": "Ce n'est pas le droit pour les médecins de retirer les soins pour le bien de la compagnie.",
+          "en": "Its not right for doctors to withdraw care for comwvemence's sake."
+        },
+        {
+          "id": "v01-ep04-p13-b04",
+          "x": 73.09,
+          "y": 37.51,
+          "w": 16.46,
+          "h": 11.73,
+          "type": "speech",
+          "fr": "S'il doit mourir, tu pourrais lui couper l'abdomen.",
+          "en": "If he's got to die, you might as well cut his abdomen. Open.."
+        },
+        {
+          "id": "v01-ep04-p13-b05",
+          "x": 11.23,
+          "y": 41.19,
+          "w": 16.53,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "C'est mieux que ne rien faire.",
+          "en": "Its better than doing nothing."
+        },
+        {
+          "id": "v01-ep04-p13-b06",
+          "x": 67.98,
+          "y": 66.39,
+          "w": 14.12,
+          "h": 5.48,
+          "type": "speech",
+          "fr": "Vous êtes médecin...",
+          "en": "You're a doctor..."
+        },
+        {
+          "id": "v01-ep04-p13-b07",
+          "x": 12.44,
+          "y": 75.36,
+          "w": 23.0,
+          "h": 12.99,
+          "type": "narration",
+          "fr": "Que vous soyez nouveau ou inexpérimenté, pour le patient, vous êtes toujours médecin.",
+          "en": "Whether you're new or inexperienced, to the patient, you're still a doctor."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "pdfPage": 124,
+      "image": "assets/blackjack/v01_p116.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p14-b01",
+          "x": 73.59,
+          "y": 2.27,
+          "w": 23.64,
+          "h": 9.11,
+          "type": "speech",
+          "fr": "C'est moi !",
+          "en": "am!"
+        },
+        {
+          "id": "v01-ep04-p14-b02",
+          "x": 12.86,
+          "y": 47.74,
+          "w": 36.06,
+          "h": 17.43,
+          "type": "speech",
+          "fr": "'ya un Pf ees ep. est",
+          "en": "' ya A Pf ees ep. is"
+        },
+        {
+          "id": "v01-ep04-p14-b03",
+          "x": 83.03,
+          "y": 75.16,
+          "w": 15.89,
+          "h": 7.35,
+          "type": "speech",
+          "fr": "ps",
+          "en": "ps"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "pdfPage": 125,
+      "image": "assets/blackjack/v01_p117.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p15-b01",
+          "x": 76.14,
+          "y": 8.93,
+          "w": 11.7,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Ce n'est pas le Dr Saito !",
+          "en": "Isn't Dr. Saito!"
+        },
+        {
+          "id": "v01-ep04-p15-b02",
+          "x": 52.0,
+          "y": 22.44,
+          "w": 8.72,
+          "h": 6.64,
+          "type": "speech",
+          "fr": "Je peux vous aider ?",
+          "en": "Can I help you?"
+        },
+        {
+          "id": "v01-ep04-p15-b03",
+          "x": 66.98,
+          "y": 38.92,
+          "w": 13.76,
+          "h": 3.46,
+          "type": "speech",
+          "fr": "S'il vous plaît...",
+          "en": "Please..."
+        },
+        {
+          "id": "v01-ep04-p15-b04",
+          "x": 10.8,
+          "y": 34.28,
+          "w": 17.17,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "Laissez-moi faire une dialyse péritonéale de M. Kaneko et une transfusion sanguine.",
+          "en": "F pleasse let me give Mr. Kaneko peritoneal dialysis and a blood transfusion."
+        },
+        {
+          "id": "v01-ep04-p15-b05",
+          "x": 68.9,
+          "y": 54.49,
+          "w": 20.58,
+          "h": 13.39,
+          "type": "speech",
+          "fr": "Je vous en supplie !",
+          "en": "I'm begging - you!"
+        },
+        {
+          "id": "v01-ep04-p15-b06",
+          "x": 25.22,
+          "y": 51.22,
+          "w": 25.48,
+          "h": 20.75,
+          "type": "speech",
+          "fr": "Nous devons remettre M. Kaneko sur le soutien de vie !",
+          "en": "We've got to put Mr. Kaneko back on life support!"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "pdfPage": 126,
+      "image": "assets/blackjack/v01_p118.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p16-b01",
+          "x": 81.54,
+          "y": 6.86,
+          "w": 14.05,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Combien de fois dois-je te le dire ?",
+          "en": "How many times do I have to tell you?"
+        },
+        {
+          "id": "v01-ep04-p16-b02",
+          "x": 32.18,
+          "y": 4.95,
+          "w": 16.6,
+          "h": 13.09,
+          "type": "speech",
+          "fr": "Tu veux juste te convaincre que tu as fait du toler. Tu peux.",
+          "en": "You just > want to convince yourself you've done toler. You can. A"
+        },
+        {
+          "id": "v01-ep04-p16-b03",
+          "x": 49.65,
+          "y": 24.8,
+          "w": 15.82,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Non-neces- { prolongeant temporairement la vie est 4 mal social.",
+          "en": "Unneces- { sarily prolonging life is 4 social evil."
+        },
+        {
+          "id": "v01-ep04-p16-b04",
+          "x": 10.8,
+          "y": 23.44,
+          "w": 17.39,
+          "h": 11.58,
+          "type": "speech",
+          "fr": "On n'a pas l'argent pour te faire tomber sur ta complaisance !",
+          "en": "We don't have the money to blow on your damn complacency!"
+        },
+        {
+          "id": "v01-ep04-p16-b05",
+          "x": 77.64,
+          "y": 68.4,
+          "w": 16.68,
+          "h": 9.77,
+          "type": "speech",
+          "fr": "Quand je t'ai vu pour la première fois effectuer l'opération de Mi. Kaneko...)",
+          "en": "When I first saw you performing mi. Kaneko's surgery...)"
+        },
+        {
+          "id": "v01-ep04-p16-b06",
+          "x": 64.14,
+          "y": 75.01,
+          "w": 10.28,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "J'ai été déplacé.",
+          "en": "I was moved."
+        },
+        {
+          "id": "v01-ep04-p16-b07",
+          "x": 32.82,
+          "y": 68.5,
+          "w": 13.41,
+          "h": 6.94,
+          "type": "speech",
+          "fr": "Pensé, si je tombe malade,",
+          "en": "Thought, if I get sick,"
+        },
+        {
+          "id": "v01-ep04-p16-b08",
+          "x": 11.02,
+          "y": 67.09,
+          "w": 17.46,
+          "h": 9.92,
+          "type": "speech",
+          "fr": "Je veux que quelqu'un comme le Dr Shiratori m'opère.",
+          "en": "I want someone like Dr. Shiratori to operate on me I"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "pdfPage": 127,
+      "image": "assets/blackjack/v01_p119.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p17-b01",
+          "x": 10.31,
+          "y": 16.59,
+          "w": 22.5,
+          "h": 11.43,
+          "type": "speech",
+          "fr": "Qu'est-ce qui se passait dans ta tête pendant cette opération ?",
+          "en": "What was going through your head during that operation?"
+        },
+        {
+          "id": "v01-ep04-p17-b02",
+          "x": 74.65,
+          "y": 34.73,
+          "w": 14.69,
+          "h": 10.07,
+          "type": "speech",
+          "fr": "Si tu pensais qu'il allait mourir de toute façon,",
+          "en": "If you figured he was going to die anyway,"
+        },
+        {
+          "id": "v01-ep04-p17-b03",
+          "x": 46.74,
+          "y": 36.4,
+          "w": 16.25,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Pourquoi as-tu pris le temps de faire si bien ?",
+          "en": "Why did you take the time to do so well?"
+        },
+        {
+          "id": "v01-ep04-p17-b04",
+          "x": 76.14,
+          "y": 63.46,
+          "w": 13.05,
+          "h": 5.08,
+          "type": "speech",
+          "fr": "Je suis chirurgien.",
+          "en": "I'ma surgeon."
+        },
+        {
+          "id": "v01-ep04-p17-b05",
+          "x": 61.23,
+          "y": 84.99,
+          "w": 12.41,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Je suis fier de mon travail.",
+          "en": "I take pride in my work."
+        },
+        {
+          "id": "v01-ep04-p17-b06",
+          "x": 35.52,
+          "y": 61.8,
+          "w": 24.06,
+          "h": 24.43,
+          "type": "speech",
+          "fr": "Pas parce que tu voulais le sauver ?",
+          "en": "That's why? Not because you wanted to save him?"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "pdfPage": 128,
+      "image": "assets/blackjack/v01_p120.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p18-b01",
+          "x": 80.05,
+          "y": 34.48,
+          "w": 15.89,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Il est vrai que les mesures de prolongation de la vie augmentent les coûts des soins de santé.",
+          "en": "True, lifeprolonging measures do Jack up healthcare costs."
+        },
+        {
+          "id": "v01-ep04-p18-b02",
+          "x": 36.37,
+          "y": 34.94,
+          "w": 13.41,
+          "h": 8.76,
+          "type": "speech",
+          "fr": "Arrête de parler comme un amateur !",
+          "en": "Quit talking like an amateur!"
+        },
+        {
+          "id": "v01-ep04-p18-b03",
+          "x": 11.58,
+          "y": 32.97,
+          "w": 16.18,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "Des docteurs comme ça vont être la fin des 4s de médecine qu'on connaît.",
+          "en": "Rinky-dink doctors like that will be the end of medicine 4s we know it,"
+        },
+        {
+          "id": "v01-ep04-p18-b04",
+          "x": 50.65,
+          "y": 48.6,
+          "w": 16.96,
+          "h": 13.04,
+          "type": "speech",
+          "fr": "Mais si un < patient a même 1 % de chance de survie, nous les médecins essayons de sauver",
+          "en": "Butif a < patient has even a 1% chance of survival, we doctors try to save"
+        },
+        {
+          "id": "v01-ep04-p18-b05",
+          "x": 63.71,
+          "y": 66.74,
+          "w": 33.86,
+          "h": 14.0,
+          "type": "narration",
+          "fr": "4 Vy vous a fait par... voilà ce qui a formé un je ne veux pas dire sans rien faire de chirurgie. Vous.",
+          "en": "4 Vy sthen you per- here's what formed a I don't meanngless yt don't surgery. You. Drove up healthcare I costs. I"
+        },
+        {
+          "id": "v01-ep04-p18-b06",
+          "x": 38.57,
+          "y": 66.44,
+          "w": 25.7,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Je ne suivais pas les ordres que je voulais de ma part.",
+          "en": "Iwas it's not following lket orders I wanted frommy to attending."
+        },
+        {
+          "id": "v01-ep04-p18-b07",
+          "x": 25.79,
+          "y": 67.14,
+          "w": 13.2,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "Allez, c'est un flic-out.",
+          "en": "Come on-- that's a cop-out"
+        },
+        {
+          "id": "v01-ep04-p18-b08",
+          "x": 11.3,
+          "y": 82.72,
+          "w": 13.34,
+          "h": 11.48,
+          "type": "speech",
+          "fr": "Ta présence t'a dit que tu manges de la merde ?",
+          "en": "Hae if. Your attending told you y eat shit? A"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "pdfPage": 129,
+      "image": "assets/blackjack/v01_p121.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p19-b01",
+          "x": 69.96,
+          "y": 6.36,
+          "w": 18.24,
+          "h": 10.97,
+          "type": "speech",
+          "fr": "Je suis prêt à faire...",
+          "en": "F I'm I prepared todo -"
+        },
+        {
+          "id": "v01-ep04-p19-b02",
+          "x": 7.54,
+          "y": 15.08,
+          "w": 19.3,
+          "h": 13.24,
+          "type": "speech",
+          "fr": "Un jour, je serai présent ici moi-même !",
+          "en": "One day I'll be an attending here myself!"
+        },
+        {
+          "id": "v01-ep04-p19-b03",
+          "x": 61.23,
+          "y": 37.2,
+          "w": 27.19,
+          "h": 16.02,
+          "type": "narration",
+          "fr": "Mon I awd quand 7 fier: Je changerai e e e chaque univereirokusity... Affilié yr hosp iti al in nes ss la nation..}",
+          "en": "My I awd when 7 fier: I'll change oe e every univereirokusity... Affiliated yr hosp iti al in nes ss the nation..}"
+        },
+        {
+          "id": "v01-ep04-p19-b04",
+          "x": 7.68,
+          "y": 43.25,
+          "w": 15.82,
+          "h": 11.73,
+          "type": "speech",
+          "fr": "Alors je changerai la médecine japonaise elle-même.",
+          "en": "Then I'll change the Japanese medical practice itself"
+        },
+        {
+          "id": "v01-ep04-p19-b05",
+          "x": 64.0,
+          "y": 59.33,
+          "w": 25.13,
+          "h": 15.36,
+          "type": "speech",
+          "fr": "Oe [et cela, en fin de compte, est le moyen de sauver plus de gens!",
+          "en": "Oe [ and that, in the end, is the way to save p more people! I ff"
+        },
+        {
+          "id": "v01-ep04-p19-b06",
+          "x": 50.22,
+          "y": 59.08,
+          "w": 14.05,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Je ne veux pas entendre votre rationalisation.",
+          "en": "I don't want to hear your rationalization."
+        },
+        {
+          "id": "v01-ep04-p19-b07",
+          "x": 37.65,
+          "y": 60.74,
+          "w": 9.22,
+          "h": 5.58,
+          "type": "speech",
+          "fr": "Docteur...",
+          "en": "Doctor..."
+        },
+        {
+          "id": "v01-ep04-p19-b08",
+          "x": 28.56,
+          "y": 82.62,
+          "w": 10.64,
+          "h": 5.33,
+          "type": "speech",
+          "fr": "Et alors ?",
+          "en": "What about"
+        },
+        {
+          "id": "v01-ep04-p19-b09",
+          "x": 27.14,
+          "y": 88.41,
+          "w": 13.2,
+          "h": 3.31,
+          "type": "speech",
+          "fr": "Patient ?",
+          "en": "Patient?"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "pdfPage": 130,
+      "image": "assets/blackjack/v01_p122.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p20-b01",
+          "x": 75.72,
+          "y": 12.66,
+          "w": 17.39,
+          "h": 8.81,
+          "type": "speech",
+          "fr": "Ne fais pas...",
+          "en": "Don't you..."
+        },
+        {
+          "id": "v01-ep04-p20-b02",
+          "x": 12.22,
+          "y": 17.8,
+          "w": 26.19,
+          "h": 16.32,
+          "type": "speech",
+          "fr": "Vous ne voulez pas le sauver !?",
+          "en": "Don't you want to save him!?"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "pdfPage": 131,
+      "image": "assets/blackjack/v01_p123.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p21-b01",
+          "x": 73.73,
+          "y": 43.61,
+          "w": 16.25,
+          "h": 10.02,
+          "type": "speech",
+          "fr": "Je reprendrai la transfusion et la dialyse péritonéale.",
+          "en": "'I'll resume transfusion and peritoneal dialysis."
+        },
+        {
+          "id": "v01-ep04-p21-b02",
+          "x": 73.23,
+          "y": 70.67,
+          "w": 15.75,
+          "h": 7.55,
+          "type": "speech",
+          "fr": "Après tout...",
+          "en": "After all..."
+        },
+        {
+          "id": "v01-ep04-p21-b03",
+          "x": 13.57,
+          "y": 79.44,
+          "w": 21.36,
+          "h": 8.86,
+          "type": "speech",
+          "fr": "Je suis son médecin !",
+          "en": "I'm his doctor!"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "pdfPage": 132,
+      "image": "assets/blackjack/v01_p124.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p22-b01",
+          "x": 77.85,
+          "y": 4.04,
+          "w": 13.2,
+          "h": 4.98,
+          "type": "speech",
+          "fr": "Teeee RESET peseer Roe SESiat. eS HOST oie 2s Meese BOR mY CRESS cônes Saeed ff MA pee Aged: Be + Bs 8 Ba Rois Pes",
+          "en": "Teeee RESET peseeer Roe SEsiate. eS HOST oie 2s Meese BOR mY CRESS cones Saeed ff MA pee Aged: Be + Bs 8 Ba Rois Pes"
+        },
+        {
+          "id": "v01-ep04-p22-b02",
+          "x": 70.75,
+          "y": 53.94,
+          "w": 18.88,
+          "h": 10.72,
+          "type": "speech",
+          "fr": "Allez, docteur, prenez bien ce drap !",
+          "en": "Come on, doctor! Grab that sheet properly! Iii"
+        },
+        {
+          "id": "v01-ep04-p22-b03",
+          "x": 10.52,
+          "y": 63.16,
+          "w": 18.24,
+          "h": 13.39,
+          "type": "speech",
+          "fr": "Tu laisses toujours tout pour que nous les infirmières - faire!",
+          "en": "Yo always leave everything for us nurses to - do!"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "pdfPage": 133,
+      "image": "assets/blackjack/v01_p125.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p23-b01",
+          "x": 80.69,
+          "y": 38.67,
+          "w": 7.16,
+          "h": 3.52,
+          "type": "speech",
+          "fr": "Oh... c'est ça.",
+          "en": "Oh..."
+        },
+        {
+          "id": "v01-ep04-p23-b02",
+          "x": 77.56,
+          "y": 30.3,
+          "w": 9.29,
+          "h": 4.22,
+          "type": "speech",
+          "fr": "Cliquez sur",
+          "en": "Click"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "pdfPage": 134,
+      "image": "assets/blackjack/v01_p126.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p24-b01",
+          "x": 72.24,
+          "y": 51.87,
+          "w": 15.26,
+          "h": 8.45,
+          "type": "speech",
+          "fr": "Peu de temps après la reprise du traitement,",
+          "en": "Soon after we resumed treatment,"
+        },
+        {
+          "id": "v01-ep04-p24-b02",
+          "x": 14.21,
+          "y": 58.73,
+          "w": 16.46,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "La famille du vieil homme a recommencé à venir.",
+          "en": "The old man's family started coming by again."
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "pdfPage": 135,
+      "image": "assets/blackjack/v01_p127.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p25-b01",
+          "x": 34.03,
+          "y": 4.54,
+          "w": 13.91,
+          "h": 5.28,
+          "type": "speech",
+          "fr": "De Shiratori,",
+          "en": "De Shiratori,"
+        },
+        {
+          "id": "v01-ep04-p25-b02",
+          "x": 6.9,
+          "y": 22.13,
+          "w": 15.33,
+          "h": 11.88,
+          "type": "speech",
+          "fr": "Kaneko veut vivre.",
+          "en": "I dowt really know if me. Kaneko wants to live."
+        },
+        {
+          "id": "v01-ep04-p25-b03",
+          "x": 77.42,
+          "y": 38.92,
+          "w": 8.22,
+          "h": 3.72,
+          "type": "speech",
+          "fr": "Mais...",
+          "en": "But..."
+        },
+        {
+          "id": "v01-ep04-p25-b04",
+          "x": 7.54,
+          "y": 52.07,
+          "w": 14.69,
+          "h": 11.83,
+          "type": "speech",
+          "fr": "Je peux dire à sa famille qu'il le veut vraiment, au moins.",
+          "en": "I can tell his family really wants him to, at least."
+        },
+        {
+          "id": "v01-ep04-p25-b05",
+          "x": 78.06,
+          "y": 68.05,
+          "w": 9.29,
+          "h": 6.79,
+          "type": "speech",
+          "fr": "Vraiment.",
+          "en": "They truly do."
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "pdfPage": 136,
+      "image": "assets/blackjack/v01_p128.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": []
+    },
+    {
+      "index": 27,
+      "pdfPage": 137,
+      "image": "assets/blackjack/v01_p129.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": []
+    },
+    {
+      "index": 28,
+      "pdfPage": 138,
+      "image": "assets/blackjack/v01_p130.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p28-b01",
+          "x": 77.78,
+          "y": 11.75,
+          "w": 15.33,
+          "h": 8.25,
+          "type": "speech",
+          "fr": "Toshio Kaneko",
+          "en": "Toshio Kaneko"
+        },
+        {
+          "id": "v01-ep04-p28-b02",
+          "x": 17.98,
+          "y": 42.6,
+          "w": 16.89,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "75 ans au moment du décès.",
+          "en": "75 years old at time of death."
+        },
+        {
+          "id": "v01-ep04-p28-b03",
+          "x": 68.76,
+          "y": 66.84,
+          "w": 13.41,
+          "h": 5.13,
+          "type": "speech",
+          "fr": "Mon premier patient.",
+          "en": "My first patient."
+        },
+        {
+          "id": "v01-ep04-p28-b04",
+          "x": 74.65,
+          "y": 79.39,
+          "w": 12.13,
+          "h": 10.17,
+          "type": "speech",
+          "fr": "Voici ses affaires.",
+          "en": "Here, these are his belongings."
+        },
+        {
+          "id": "v01-ep04-p28-b05",
+          "x": 13.43,
+          "y": 86.75,
+          "w": 11.14,
+          "h": 6.59,
+          "type": "speech",
+          "fr": "Merci beaucoup.",
+          "en": "Thank you so much."
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "pdfPage": 139,
+      "image": "assets/blackjack/v01_p131.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p29-b01",
+          "x": 76.21,
+          "y": 7.87,
+          "w": 10.5,
+          "h": 5.03,
+          "type": "speech",
+          "fr": "Je suis désolée.",
+          "en": "I'm so sorry."
+        },
+        {
+          "id": "v01-ep04-p29-b02",
+          "x": 45.68,
+          "y": 20.62,
+          "w": 15.04,
+          "h": 9.87,
+          "type": "speech",
+          "fr": "Si seulement j'avais pu faire plus..",
+          "en": "If only there were more I could have done.."
+        },
+        {
+          "id": "v01-ep04-p29-b03",
+          "x": 78.06,
+          "y": 36.95,
+          "w": 11.35,
+          "h": 3.16,
+          "type": "speech",
+          "fr": "Docteur...",
+          "en": "Doctor.."
+        },
+        {
+          "id": "v01-ep04-p29-b04",
+          "x": 10.94,
+          "y": 37.96,
+          "w": 32.16,
+          "h": 14.45,
+          "type": "narration",
+          "fr": "Quand mon père je suis tombé malade, je voulais faire sol a donné du linge, le participant '10000 dollars.",
+          "en": "I ss) when my dad I fell ill, I wanted to do sol gave towelp, the attending ' a 10000 dollars."
+        },
+        {
+          "id": "v01-ep04-p29-b05",
+          "x": 18.9,
+          "y": 32.72,
+          "w": 6.24,
+          "h": 3.26,
+          "type": "speech",
+          "fr": "Asim",
+          "en": "Asim"
+        },
+        {
+          "id": "v01-ep04-p29-b06",
+          "x": 70.11,
+          "y": 59.43,
+          "w": 18.88,
+          "h": 8.1,
+          "type": "speech",
+          "fr": "Et s'il s'est mis au lit, on travaille tous les deux.",
+          "en": "But what if he wound up bedridden? We both work.."
+        },
+        {
+          "id": "v01-ep04-p29-b07",
+          "x": 32.11,
+          "y": 58.58,
+          "w": 27.33,
+          "h": 19.95,
+          "type": "narration",
+          "fr": "Donc quand tu as dit que tu l'enlèverais du soutien de la vie, nos consciences coupables nous ont tenus loin de l'hôpital...",
+          "en": "So when you said you'd take him off life support, our guilty consciences kept us away from the hospital..."
+        },
+        {
+          "id": "v01-ep04-p29-b08",
+          "x": 59.38,
+          "y": 85.59,
+          "w": 14.69,
+          "h": 6.49,
+          "type": "speech",
+          "fr": "J'admets que nous avons eu quelques inquiétudes.",
+          "en": "I admit we had some concerns."
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "pdfPage": 140,
+      "image": "assets/blackjack/v01_p132.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p30-b01",
+          "x": 76.57,
+          "y": 9.33,
+          "w": 16.11,
+          "h": 8.91,
+          "type": "speech",
+          "fr": "Papa a eu une bonne mort.",
+          "en": "Dad had a good death."
+        },
+        {
+          "id": "v01-ep04-p30-b02",
+          "x": 76.85,
+          "y": 39.22,
+          "w": 12.41,
+          "h": 6.39,
+          "type": "speech",
+          "fr": "Je vous remercie...",
+          "en": "Thank you..."
+        },
+        {
+          "id": "v01-ep04-p30-b03",
+          "x": 11.23,
+          "y": 38.16,
+          "w": 17.17,
+          "h": 11.18,
+          "type": "speech",
+          "fr": "Pour l'avoir vu passer.",
+          "en": "For seeing him through."
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "pdfPage": 141,
+      "image": "assets/blackjack/v01_p133.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p31-b01",
+          "x": 70.39,
+          "y": 8.47,
+          "w": 15.11,
+          "h": 8.3,
+          "type": "speech",
+          "fr": "Il n'y a pas de bon ou de mauvais moyen de mourir.",
+          "en": "There's no good or bad way to die."
+        },
+        {
+          "id": "v01-ep04-p31-b02",
+          "x": 73.59,
+          "y": 35.44,
+          "w": 10.64,
+          "h": 6.74,
+          "type": "speech",
+          "fr": "La mort, c'est la mort...",
+          "en": "Death is death..."
+        },
+        {
+          "id": "v01-ep04-p31-b03",
+          "x": 15.35,
+          "y": 45.12,
+          "w": 14.54,
+          "h": 8.51,
+          "type": "speech",
+          "fr": "Et je pourrais sauver ce patient.",
+          "en": "And I couldvt save that patient."
+        },
+        {
+          "id": "v01-ep04-p31-b04",
+          "x": 79.06,
+          "y": 60.64,
+          "w": 10.35,
+          "h": 4.93,
+          "type": "speech",
+          "fr": "Dr Saito ?",
+          "en": "Dr. Saito?"
+        },
+        {
+          "id": "v01-ep04-p31-b05",
+          "x": 53.27,
+          "y": 61.55,
+          "w": 14.83,
+          "h": 9.97,
+          "type": "speech",
+          "fr": "Combien de temps vas-tu garder ça ?",
+          "en": "How long are you going to keep dong this?"
+        },
+        {
+          "id": "v01-ep04-p31-b06",
+          "x": 22.17,
+          "y": 59.78,
+          "w": 10.43,
+          "h": 6.74,
+          "type": "speech",
+          "fr": "Vous comprenez.",
+          "en": "You understand"
+        },
+        {
+          "id": "v01-ep04-p31-b07",
+          "x": 5.97,
+          "y": 79.64,
+          "w": 14.33,
+          "h": 11.63,
+          "type": "speech",
+          "fr": "C'est juste le premier patient d'une longue lignée, comme lui.",
+          "en": "He's just the first in a long line of patients - like him.,"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "pdfPage": 142,
+      "image": "assets/blackjack/v01_p134.webp",
+      "width": 900,
+      "height": 1273,
+      "bubbles": [
+        {
+          "id": "v01-ep04-p32-b01",
+          "x": 59.45,
+          "y": 72.39,
+          "w": 9.43,
+          "h": 4.78,
+          "type": "speech",
+          "fr": "Oui, bonjour.",
+          "en": "Yes, hello."
+        },
+        {
+          "id": "v01-ep04-p32-b02",
+          "x": 26.43,
+          "y": 72.49,
+          "w": 13.76,
+          "h": 12.29,
+          "type": "speech",
+          "fr": "Tu te demandais si tu avais un autre poste à temps partiel...",
+          "en": "Twas wondering if you had another part-time shift opening...,"
+        }
+      ]
+    }
+  ]
+}
