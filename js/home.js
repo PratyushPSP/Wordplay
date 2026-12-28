@@ -5,6 +5,7 @@
     if (!last) return "Continue with The Healer's Awakening";
     if (last.series === 'peppercarrot') return 'Continue Pepper&Carrot · ' + (last.ep || 'ep01').toUpperCase();
     if (last.series === 'blackjack') return 'Continue Black Jack · ' + (last.ep || 'ep01').toUpperCase();
+    if (last.series === 'lames-de-mumbai') return 'Continue Les Lames de Mumbai · ' + (last.ep || 'ep01').toUpperCase();
     return "Continue with The Healer's Awakening";
   }
   function paintProgress(){
@@ -21,6 +22,7 @@
     const hairH = $('hairHealer'); if (hairH) hairH.style.width = WP.seriesProgress('healer') + '%';
     const hairP = $('hairPc'); if (hairP) hairP.style.width = WP.seriesProgress('peppercarrot') + '%';
     const hairB = $('hairBj'); if (hairB) hairB.style.width = WP.seriesProgress('blackjack') + '%';
+    const hairL = $('hairLames'); if (hairL) hairL.style.width = WP.seriesProgress('lames-de-mumbai') + '%';
   }
   async function loadEpisodes(){
     const host = $('epGrid');

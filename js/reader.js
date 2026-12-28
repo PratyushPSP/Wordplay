@@ -32,7 +32,7 @@
     const q = new URLSearchParams(location.search);
     const series = q.get('series') || 'healer';
     const rawEp = q.get('ep');
-    const seriesOk = ['healer','peppercarrot','blackjack'].includes(series) ? series : 'healer';
+    const seriesOk = ['healer','peppercarrot','blackjack','lames-de-mumbai'].includes(series) ? series : 'healer';
     let ep = /^ep\d{2}$/.test(rawEp || '') ? rawEp : '';
     if (!ep && seriesOk === 'blackjack') {
       const last = WP.loadLast();
@@ -41,14 +41,32 @@
       else if (stored && /^ep0[1-7]$/.test(stored.lastEp || '')) ep = stored.lastEp;
       else ep = 'ep01';
     }
+    if (!ep && seriesOk === 'lames-de-mumbai') {
+      const last = WP.loadLast();
+      const stored = WP.loadLamesProgress();
+      if (last && last.series === 'lames-de-mumbai' && /^ep0[1-4]$/.test(last.ep || '')) ep = last.ep;
+      else if (stored && /^ep0[1-4]$/.test(stored.lastEp || '')) ep = stored.lastEp;
+      else ep = 'ep01';
+    }
     if (!ep) ep = 'ep01';
     if (seriesOk === 'blackjack' && !/^ep0[1-7]$/.test(ep)) ep = 'ep01';
+    if (seriesOk === 'lames-de-mumbai' && !/^ep0[1-4]$/.test(ep)) ep = 'ep01';
     return { series: seriesOk, ep, explicitEp: !!rawEp };
   }
   function progressKey(){
     if (state.series === 'blackjack') return WP.BJ_KEY;
     if (state.series === 'healer') return WP.HEALER_KEY;
+    if (state.series === 'lames-de-mumbai') return WP.LAMES_KEY;
     return WP.PC_KEY;
+  }
+  function seriesRoot(){
+    return state.series === 'lames-de-mumbai' ? 'assets/comics/lames-de-mumbai/' : '';
+  }
+  function resolveAsset(path){
+    if (!path) return '';
+    if (/^(https?:|data:|assets\/)/.test(path)) return path;
+    const root = seriesRoot();
+    return root ? root + String(path).replace(/^\.\//, '') : path;
   }
   function loadProgress(){
     if (state.series === 'peppercarrot') {
@@ -61,6 +79,14 @@
     }
     if (state.series === 'blackjack') {
       const all = WP.loadBlackjackProgress();
+      const p = all[state.ep] || {};
+      state.pagesRead = new Set(p.pages || []);
+      state.bubblesStudied = new Set(p.bubbles || []);
+      state.page = p.page || 1;
+      return;
+    }
+    if (state.series === 'lames-de-mumbai') {
+      const all = WP.loadLamesProgress();
       const p = all[state.ep] || {};
       state.pagesRead = new Set(p.pages || []);
       state.bubblesStudied = new Set(p.bubbles || []);
@@ -88,6 +114,11 @@
       all[state.ep] = payload;
       all.lastEp = state.ep;
       WP.saveJSON(WP.BJ_KEY, all);
+    } else if (state.series === 'lames-de-mumbai') {
+      const all = WP.loadLamesProgress();
+      all[state.ep] = payload;
+      all.lastEp = state.ep;
+      WP.saveJSON(WP.LAMES_KEY, all);
     } else {
       WP.saveJSON(progressKey(), payload);
     }
@@ -170,7 +201,7 @@
 
   function pageImage(p){
     if (state.kind === 'lettered') return p.frImageUrl;
-    return p.image;
+    return resolveAsset(p.image);
   }
   function pageNumber(b){
     const page = state.data.pages.find(p => p.index === b.page);
@@ -396,11 +427,19 @@
   }
 
   function multiChapter(){
-    return state.series === 'peppercarrot' || state.series === 'blackjack';
+    return state.series === 'peppercarrot' || state.series === 'blackjack' || state.series === 'lames-de-mumbai';
   }
   function chapterList(){
     if (!state.index) return [];
-    return state.series === 'blackjack' ? (state.index.chapters || []) : (state.index.episodes || []);
+    if (state.series === 'blackjack' || state.series === 'lames-de-mumbai') return state.index.chapters || [];
+    return state.index.episodes || [];
+  }
+  function liveChapterCount(){
+    const list = chapterList();
+    if (list.length) return list.length;
+    if (state.series === 'blackjack') return 7;
+    if (state.series === 'lames-de-mumbai') return 4;
+    return 39;
   }
   function chapterHref(ep){
     return 'reader.html?series=' + state.series + '&ep=' + ep;
@@ -419,8 +458,8 @@
     if (!multiChapter() || !state.index) return;
     const list = chapterList();
     const n = parseInt(state.ep.slice(2), 10);
-    const last = list.length || (state.series === 'blackjack' ? 7 : 39);
-    const noun = state.series === 'blackjack' ? 'chapter' : 'episode';
+    const last = liveChapterCount();
+    const noun = (state.series === 'blackjack' || state.series === 'lames-de-mumbai') ? 'chapter' : 'episode';
     const prev = $('prevEp'), next = $('nextEp');
     prev.textContent = '← Previous ' + noun;
     next.textContent = 'Next ' + noun + ' →';
@@ -429,21 +468,62 @@
     if (n < last) { next.href = chapterHref('ep' + String(n+1).padStart(2,'0')); next.hidden = false; }
     else { next.hidden = true; }
   }
-  function renderEpisodeDrawer(){
-    if (!state.index) return;
+  function renderLamesDrawer(){
+    const saga = state.saga;
+    const live = {};
+    (state.index.chapters || []).forEach(ch => { live[ch.id] = ch; });
+    const heading = document.querySelector('#epDrawer .drawerHead h2');
+    if (heading) heading.textContent = '50-chapter saga';
+    $('epDrawer').setAttribute('aria-label', 'Les Lames de Mumbai chapters');
+    if (!saga || !Array.isArray(saga.arcs)) {
+      renderLiveChapterGrid();
+      return;
+    }
+    $('epBody').innerHTML = saga.arcs.map(arc => {
+      const chapters = (saga.chapters || []).filter(ch => ch.arc === arc.arc);
+      const liveCards = chapters.filter(ch => live[ch.id]).map(ch => {
+        const meta = live[ch.id];
+        const cover = resolveAsset(meta.coverImage || '');
+        return `<a class="epCard${ch.id===state.ep?' on':''}" href="${chapterHref(ch.id)}">
+          <img src="${WP.escapeHTML(cover)}" alt="" loading="lazy">
+          <b>Ch. ${ch.number} · ${WP.escapeHTML(ch.titleFr)}</b>
+          <span>${WP.escapeHTML(ch.titleEn)}</span>
+        </a>`;
+      }).join('');
+      const upcoming = chapters.filter(ch => !live[ch.id]).map(ch =>
+        `<div class="sagaSoon"><b>Ch. ${ch.number} · ${WP.escapeHTML(ch.titleFr)}</b><span>Upcoming · ${WP.escapeHTML(ch.titleEn)}</span></div>`
+      ).join('');
+      return `<section class="sagaArc">
+        <h3>Arc ${arc.arc} · ${WP.escapeHTML(arc.titleFr)}</h3>
+        <p>${WP.escapeHTML(arc.titleEn)} · ${WP.escapeHTML(arc.cefr)}</p>
+        ${liveCards ? '<div class="epGrid">' + liveCards + '</div>' : ''}
+        ${upcoming}
+      </section>`;
+    }).join('');
+  }
+  function renderLiveChapterGrid(){
     const list = chapterList();
     const heading = document.querySelector('#epDrawer .drawerHead h2');
-    if (heading) heading.textContent = state.series === 'blackjack' ? (list.length + ' chapters') : (list.length + ' episodes');
-    $('epDrawer').setAttribute('aria-label', state.series === 'blackjack' ? 'Black Jack chapters' : 'Pepper and Carrot episodes');
+    const chapters = state.series === 'blackjack' || state.series === 'lames-de-mumbai';
+    if (heading) heading.textContent = chapters ? (list.length + ' chapters') : (list.length + ' episodes');
+    $('epDrawer').setAttribute('aria-label', chapters ? 'Story chapters' : 'Pepper and Carrot episodes');
     $('epBody').innerHTML = '<div class="epGrid">' + list.map(ep => {
-      const cover = ep.coverUrl || ep.coverImage || '';
-      const label = state.series === 'blackjack' ? 'Ch. ' : 'Ep. ';
+      const cover = resolveAsset(ep.coverUrl || ep.coverImage || '');
+      const label = chapters ? 'Ch. ' : 'Ep. ';
       return `<a class="epCard${ep.id===state.ep?' on':''}" href="${chapterHref(ep.id)}">
         <img src="${WP.escapeHTML(cover)}" alt="" loading="lazy">
         <b>${label}${ep.number} · ${WP.escapeHTML(ep.titleFr)}</b>
         <span>${WP.escapeHTML(ep.titleEn)}</span>
       </a>`;
     }).join('') + '</div>';
+  }
+  function renderEpisodeDrawer(){
+    if (!state.index) return;
+    if (state.series === 'lames-de-mumbai') {
+      renderLamesDrawer();
+      return;
+    }
+    renderLiveChapterGrid();
   }
   function openEp(){ $('epMask').classList.add('open'); $('epDrawer').classList.add('open'); }
   function closeEp(){ $('epMask').classList.remove('open'); $('epDrawer').classList.remove('open'); }
@@ -458,6 +538,9 @@
     state.gloss = {};
     state.byId = {};
     state.bubbles = [];
+    state.saga = null;
+    state.index = null;
+    state.vocab = {};
     loadProgress();
     paintChrome();
     WP.saveLast({ series: state.series, ep: state.ep, page: state.page });
@@ -503,6 +586,41 @@
       if (!p.explicitEp) {
         const url = new URL(location.href);
         url.searchParams.set('series', 'blackjack');
+        url.searchParams.set('ep', state.ep);
+        history.replaceState(null, '', url.pathname + url.search);
+      }
+      renderEpisodeDrawer();
+      paintEpisodeNav();
+    } else if (state.series === 'lames-de-mumbai') {
+      const root = seriesRoot();
+      const [manRes, vocRes, sagaRes] = await Promise.all([
+        fetch(root + 'manifest.json'),
+        fetch(root + 'vocab.json'),
+        fetch(root + 'saga-outline-50.json')
+      ]);
+      if (!manRes.ok || !vocRes.ok) throw new Error('Could not load Les Lames de Mumbai');
+      state.index = await manRes.json();
+      state.vocab = await vocRes.json();
+      if (sagaRes.ok) state.saga = await sagaRes.json();
+      const known = (state.index.chapters || []).map(ch => ch.id);
+      if (known.length && known.indexOf(state.ep) === -1) state.ep = known[0];
+      const epRes = await fetch(root + 'chapters/' + state.ep + '.json');
+      if (!epRes.ok) throw new Error('Could not load Les Lames de Mumbai (' + epRes.status + ')');
+      const raw = await epRes.json();
+      state.data = {
+        title: raw.titleEn || raw.title,
+        frenchTitle: raw.title,
+        pages: normalizePages(raw.pages, false, true)
+      };
+      $('seriesKicker').textContent = (raw.cefr || 'A1') + ' Beginner · Chapter ' + raw.number + ' of ' + (state.index.totalPlannedChapters || 50);
+      $('chapterTitle').textContent = raw.title;
+      $('chapterSub').textContent = raw.chapterTitle + ' · ' + (raw.episodeTitleEn || raw.titleEn) + (raw.location ? ' · ' + raw.location : '');
+      $('licenseNote').textContent = raw.license || 'Original Indian mythic-action manhwa created for Wordplay French learning.';
+      $('epPick').textContent = 'Chapter ' + raw.number + ' · ' + raw.titleFr;
+      document.title = raw.title + ' · Chapter ' + raw.number + ' · Wordplay';
+      if (!p.explicitEp) {
+        const url = new URL(location.href);
+        url.searchParams.set('series', 'lames-de-mumbai');
         url.searchParams.set('ep', state.ep);
         history.replaceState(null, '', url.pathname + url.search);
       }
@@ -618,7 +736,7 @@
     const sw = e.target.closest('[data-series]');
     if (sw) {
       const s = sw.dataset.series;
-      if (s === 'peppercarrot' || s === 'blackjack') {
+      if (s === 'peppercarrot' || s === 'blackjack' || s === 'lames-de-mumbai') {
         const ep = s === state.series ? state.ep : 'ep01';
         location.href = 'reader.html?series=' + s + '&ep=' + ep;
       } else {

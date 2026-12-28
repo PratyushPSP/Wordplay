@@ -1,0 +1,730 @@
+{
+  "id": "ep04",
+  "seriesId": "lames-de-mumbai",
+  "number": 4,
+  "arc": 1,
+  "cefr": "A1",
+  "title": "Les Lames de Mumbai",
+  "titleEn": "The Blades of Mumbai",
+  "titleFr": "Le libraire de Colaba",
+  "episodeTitleEn": "The Bookseller of Colaba",
+  "chapterTitle": "Épisode 04 — Le libraire de Colaba",
+  "chapterTitleEn": "Episode 04 — The Bookseller of Colaba",
+  "location": "Mumbai — Ruelle de Colaba",
+  "original": true,
+  "license": "Original Indian mythic-action manhwa created for Wordplay French learning.",
+  "pageCount": 5,
+  "bubbleCount": 15,
+  "pages": [
+    {
+      "index": 1,
+      "image": "pages/ep04_p01.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Rainy narrow Colaba alley at dusk. Aarav approaches a tiny warm-lit old bookshop.",
+      "bubbles": [
+        {
+          "id": "ep04-p01-b01",
+          "x": 8,
+          "y": 10,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Une petite ruelle sombre à Colaba.",
+          "en": "A small dark alley in Colaba.",
+          "words": [
+            {
+              "t": "Une",
+              "m": "a / one",
+              "n": "f. article"
+            },
+            {
+              "t": "petite",
+              "m": "small",
+              "n": "f. adj."
+            },
+            {
+              "t": "ruelle",
+              "m": "alley",
+              "n": "f."
+            },
+            {
+              "t": "sombre",
+              "m": "dark",
+              "n": "adj."
+            },
+            {
+              "t": "à",
+              "m": "in / at / to",
+              "n": "prep."
+            },
+            {
+              "t": "Colaba",
+              "m": "Colaba (Mumbai)",
+              "n": "proper n."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p01-b02",
+          "x": 52,
+          "y": 24,
+          "w": 38,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Une vieille librairie ? C'est une blague ?",
+          "en": "An old bookshop? Is this a joke?",
+          "words": [
+            {
+              "t": "Une",
+              "m": "a / one",
+              "n": "f. article"
+            },
+            {
+              "t": "vieille",
+              "m": "old",
+              "n": "f. adj."
+            },
+            {
+              "t": "librairie",
+              "m": "bookshop",
+              "n": "f."
+            },
+            {
+              "t": "C'est",
+              "m": "it is / that is",
+              "n": "ce + est"
+            },
+            {
+              "t": "une",
+              "m": "a / one",
+              "n": "f. article"
+            },
+            {
+              "t": "blague",
+              "m": "joke",
+              "n": "f."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p01-b03",
+          "x": 52,
+          "y": 72,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Bon... je n'ai rien à perdre.",
+          "en": "Alright... I have nothing to lose.",
+          "words": [
+            {
+              "t": "Bon",
+              "m": "alright / well",
+              "n": "interj."
+            },
+            {
+              "t": "je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "n'",
+              "m": "not",
+              "n": "ne (before vowel)"
+            },
+            {
+              "t": "ai",
+              "m": "have",
+              "n": "avoir, je form"
+            },
+            {
+              "t": "rien",
+              "m": "nothing",
+              "n": "pron."
+            },
+            {
+              "t": "à",
+              "m": "in / at / to",
+              "n": "prep."
+            },
+            {
+              "t": "perdre",
+              "m": "to lose",
+              "n": "inf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "image": "pages/ep04_p02.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Inside the cramped bookshop. Grumpy silver-bearded Guru Dev eyes Aarav over his glasses.",
+      "bubbles": [
+        {
+          "id": "ep04-p02-b01",
+          "x": 8,
+          "y": 10,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Guru Dev",
+          "fr": "Ferme la porte. Tu fais entrer la pluie.",
+          "en": "Close the door. You're letting the rain in.",
+          "words": [
+            {
+              "t": "Ferme",
+              "m": "closes / close!",
+              "n": "fermer, pres./imp."
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "porte",
+              "m": "door",
+              "n": "f."
+            },
+            {
+              "t": "Tu",
+              "m": "you",
+              "n": "pron."
+            },
+            {
+              "t": "fais",
+              "m": "make / let",
+              "n": "faire, tu form"
+            },
+            {
+              "t": "entrer",
+              "m": "to enter / come in",
+              "n": "inf."
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "pluie",
+              "m": "rain",
+              "n": "f."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p02-b02",
+          "x": 54,
+          "y": 24,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "C'est vous qui avez écrit ce mot ?",
+          "en": "Are you the one who wrote this note?",
+          "words": [
+            {
+              "t": "C'est",
+              "m": "it is / that is",
+              "n": "ce + est"
+            },
+            {
+              "t": "vous",
+              "m": "you (formal)",
+              "n": "pron."
+            },
+            {
+              "t": "qui",
+              "m": "who",
+              "n": "pron."
+            },
+            {
+              "t": "avez",
+              "m": "have",
+              "n": "avoir, vous form"
+            },
+            {
+              "t": "écrit",
+              "m": "wrote",
+              "n": "écrire, p.p."
+            },
+            {
+              "t": "ce",
+              "m": "this / that",
+              "n": "m. det."
+            },
+            {
+              "t": "mot",
+              "m": "note / word",
+              "n": "m."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p02-b03",
+          "x": 8,
+          "y": 70,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Guru Dev",
+          "fr": "Tu parles trop. Montre tes réflexes.",
+          "en": "You talk too much. Show your reflexes.",
+          "words": [
+            {
+              "t": "Tu",
+              "m": "you",
+              "n": "pron."
+            },
+            {
+              "t": "parles",
+              "m": "talk",
+              "n": "parler, tu form"
+            },
+            {
+              "t": "trop",
+              "m": "too / too much",
+              "n": "adv."
+            },
+            {
+              "t": "Montre",
+              "m": "show!",
+              "n": "montrer, imp."
+            },
+            {
+              "t": "tes",
+              "m": "your",
+              "n": "pl. poss."
+            },
+            {
+              "t": "réflexes",
+              "m": "reflexes",
+              "n": "m. pl."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "image": "pages/ep04_p03.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Guru Dev suddenly whips a wooden cane at Aarav; Aarav barely blocks it in shock.",
+      "bubbles": [
+        {
+          "id": "ep04-p03-b01",
+          "x": 8,
+          "y": 12,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "Hé ! Vous êtes fou ?!",
+          "en": "Hey! Are you crazy?!",
+          "words": [
+            {
+              "t": "Hé",
+              "m": "hey",
+              "n": "interj."
+            },
+            {
+              "t": "Vous",
+              "m": "you (formal)",
+              "n": "pron."
+            },
+            {
+              "t": "êtes",
+              "m": "are",
+              "n": "être, vous form"
+            },
+            {
+              "t": "fou",
+              "m": "crazy",
+              "n": "adj."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p03-b02",
+          "x": 52,
+          "y": 14,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Guru Dev",
+          "fr": "Trop lent ! Un monstre te tue déjà.",
+          "en": "Too slow! A monster kills you already.",
+          "words": [
+            {
+              "t": "Trop",
+              "m": "too / too much",
+              "n": "adv."
+            },
+            {
+              "t": "lent",
+              "m": "slow",
+              "n": "adj."
+            },
+            {
+              "t": "Un",
+              "m": "a / one",
+              "n": "m. article"
+            },
+            {
+              "t": "monstre",
+              "m": "monster",
+              "n": "m."
+            },
+            {
+              "t": "te",
+              "m": "you",
+              "n": "obj. pron."
+            },
+            {
+              "t": "tue",
+              "m": "kills",
+              "n": "tuer, pres."
+            },
+            {
+              "t": "déjà",
+              "m": "already",
+              "n": "adv."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p03-b03",
+          "x": 52,
+          "y": 74,
+          "w": 38,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Ce vieux... il est rapide !",
+          "en": "This old man... he's fast!",
+          "words": [
+            {
+              "t": "Ce",
+              "m": "this / that",
+              "n": "m. det."
+            },
+            {
+              "t": "vieux",
+              "m": "old man",
+              "n": "m."
+            },
+            {
+              "t": "il",
+              "m": "he / it",
+              "n": "pron."
+            },
+            {
+              "t": "est",
+              "m": "is",
+              "n": "être, pres."
+            },
+            {
+              "t": "rapide",
+              "m": "fast",
+              "n": "adj."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "image": "pages/ep04_p04.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Guru Dev grips Aarav's wrist and stares grimly at the glowing golden mark on his palm.",
+      "bubbles": [
+        {
+          "id": "ep04-p04-b01",
+          "x": 8,
+          "y": 10,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Le vieux regarde la marque en silence.",
+          "en": "The old man looks at the mark in silence.",
+          "words": [
+            {
+              "t": "Le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "vieux",
+              "m": "old man",
+              "n": "m."
+            },
+            {
+              "t": "regarde",
+              "m": "looks at",
+              "n": "regarder, pres."
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "marque",
+              "m": "mark",
+              "n": "f."
+            },
+            {
+              "t": "en",
+              "m": "in / into",
+              "n": "prep."
+            },
+            {
+              "t": "silence",
+              "m": "silence",
+              "n": "m."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p04-b02",
+          "x": 8,
+          "y": 66,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Guru Dev",
+          "fr": "Un fragment d'Astra... interdit depuis vingt ans.",
+          "en": "An Astra fragment... banned for twenty years.",
+          "words": [
+            {
+              "t": "Un",
+              "m": "a / one",
+              "n": "m. article"
+            },
+            {
+              "t": "fragment",
+              "m": "fragment",
+              "n": "m."
+            },
+            {
+              "t": "d'",
+              "m": "of / from",
+              "n": "de (before vowel)"
+            },
+            {
+              "t": "Astra",
+              "m": "Astra (ancient weapon)",
+              "n": "m."
+            },
+            {
+              "t": "interdit",
+              "m": "banned / forbidden",
+              "n": "adj."
+            },
+            {
+              "t": "depuis",
+              "m": "since / for",
+              "n": "prep."
+            },
+            {
+              "t": "vingt",
+              "m": "twenty",
+              "n": "num."
+            },
+            {
+              "t": "ans",
+              "m": "years",
+              "n": "m. pl."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p04-b03",
+          "x": 52,
+          "y": 76,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "Interdit ? Pourquoi moi ?",
+          "en": "Banned? Why me?",
+          "words": [
+            {
+              "t": "Interdit",
+              "m": "banned / forbidden",
+              "n": "adj."
+            },
+            {
+              "t": "Pourquoi",
+              "m": "why",
+              "n": "adv."
+            },
+            {
+              "t": "moi",
+              "m": "me",
+              "n": "stressed pron."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "image": "pages/ep04_p05.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Cliffhanger lore flash: fractured golden Vajra above three black Syndicate silhouettes with violet eyes.",
+      "bubbles": [
+        {
+          "id": "ep04-p05-b01",
+          "x": 8,
+          "y": 8,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Guru Dev",
+          "fr": "Le Syndicat Asura chasse chaque porteur.",
+          "en": "The Asura Syndicate hunts every bearer.",
+          "words": [
+            {
+              "t": "Le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "Syndicat",
+              "m": "Syndicate",
+              "n": "m."
+            },
+            {
+              "t": "Asura",
+              "m": "Asura",
+              "n": "proper n."
+            },
+            {
+              "t": "chasse",
+              "m": "hunt / hunts",
+              "n": "f. / chasser, pres."
+            },
+            {
+              "t": "chaque",
+              "m": "each / every",
+              "n": "det."
+            },
+            {
+              "t": "porteur",
+              "m": "bearer",
+              "n": "m."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p05-b02",
+          "x": 52,
+          "y": 20,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Guru Dev",
+          "fr": "Cache ta lame. Ou ils te trouvent.",
+          "en": "Hide your blade. Or they find you.",
+          "words": [
+            {
+              "t": "Cache",
+              "m": "hides / hide!",
+              "n": "cacher, pres./imp."
+            },
+            {
+              "t": "ta",
+              "m": "your",
+              "n": "f. poss."
+            },
+            {
+              "t": "lame",
+              "m": "blade",
+              "n": "f."
+            },
+            {
+              "t": "Ou",
+              "m": "or",
+              "n": "conj."
+            },
+            {
+              "t": "ils",
+              "m": "they",
+              "n": "pron."
+            },
+            {
+              "t": "te",
+              "m": "you",
+              "n": "obj. pron."
+            },
+            {
+              "t": "trouvent",
+              "m": "find",
+              "n": "trouver, pres."
+            }
+          ]
+        },
+        {
+          "id": "ep04-p05-b03",
+          "x": 52,
+          "y": 78,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "La chasse à Mumbai vient de commencer.",
+          "en": "The hunt in Mumbai has just begun.",
+          "words": [
+            {
+              "t": "La",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "chasse",
+              "m": "hunt / hunts",
+              "n": "f. / chasser, pres."
+            },
+            {
+              "t": "à",
+              "m": "in / at / to",
+              "n": "prep."
+            },
+            {
+              "t": "Mumbai",
+              "m": "Mumbai",
+              "n": "proper n."
+            },
+            {
+              "t": "vient",
+              "m": "has just (vient de)",
+              "n": "venir, pres."
+            },
+            {
+              "t": "de",
+              "m": "of / from",
+              "n": "prep."
+            },
+            {
+              "t": "commencer",
+              "m": "to begin",
+              "n": "inf."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

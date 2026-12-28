@@ -5,7 +5,9 @@
   const BJ_KEY = 'wordplay-blackjack';
   const BJ_LEGACY_KEY = 'wordplay-manga-ch1';
   const PC_KEY = 'wordplay-peppercarrot';
+  const LAMES_KEY = 'wordplay-lames-de-mumbai';
   const BJ_BUBBLES = 1130;
+  const LAMES_BUBBLES = 69;
   const DAILY_KEY = 'wordplay-daily';
   const LAST_KEY = 'wordplay-last';
   const DAILY_GOAL = 12;
@@ -94,6 +96,10 @@
       const ep = /^ep0[1-7]$/.test(last.ep || '') ? last.ep : 'ep01';
       return 'reader.html?series=blackjack&ep=' + ep;
     }
+    if (last && last.series === 'lames-de-mumbai') {
+      const ep = /^ep0[1-4]$/.test(last.ep || '') ? last.ep : 'ep01';
+      return 'reader.html?series=lames-de-mumbai&ep=' + ep;
+    }
     if (last && last.series === 'healer') return 'reader.html?series=healer';
     const healer = loadJSON(HEALER_KEY, {});
     if (healer && healer.page) return 'reader.html?series=healer';
@@ -143,6 +149,18 @@
     });
     return n;
   }
+  function loadLamesProgress() {
+    const raw = loadJSON(LAMES_KEY, {});
+    const store = isChapterMap(raw) ? raw : {};
+    if (!store.lastEp) {
+      const last = loadLast();
+      if (last && last.series === 'lames-de-mumbai' && /^ep0[1-4]$/.test(last.ep || '')) store.lastEp = last.ep;
+    }
+    return store;
+  }
+  function lamesBubbleCount() {
+    return chapterMapCount(loadLamesProgress());
+  }
   function loadBlackjackProgress() {
     const current = loadJSON(BJ_KEY, null);
     const legacy = loadJSON(BJ_LEGACY_KEY, null);
@@ -191,13 +209,18 @@
       Object.keys(pc || {}).forEach(ep => { n += bubbleCount(pc[ep]); });
       return Math.min(100, Math.round(100 * n / 2423));
     }
+    if (kind === 'lames-de-mumbai') {
+      const n = lamesBubbleCount();
+      return Math.min(100, Math.round(100 * n / LAMES_BUBBLES));
+    }
     return 0;
   }
   function studyStats() {
     const healer = loadJSON(HEALER_KEY, {});
     const pc = loadJSON(PC_KEY, {});
     const blackjack = blackjackBubbleCount();
-    let bubbles = bubbleCount(healer) + blackjack;
+    const lames = lamesBubbleCount();
+    let bubbles = bubbleCount(healer) + blackjack + lames;
     Object.keys(pc || {}).forEach(ep => { bubbles += bubbleCount(pc[ep]); });
     const games = loadGames();
     const daily = loadDaily();
@@ -207,6 +230,7 @@
       streak: games.streak || 0,
       healer: bubbleCount(healer),
       blackjack,
+      lames,
       daily: daily.bubbles,
       goal: daily.goal
     };
@@ -279,10 +303,10 @@
   }
 
   global.Wordplay = {
-    VOCAB_KEY, GAMES_KEY, HEALER_KEY, BJ_KEY, BJ_LEGACY_KEY, PC_KEY, DAILY_KEY, LAST_KEY,
+    VOCAB_KEY, GAMES_KEY, HEALER_KEY, BJ_KEY, BJ_LEGACY_KEY, PC_KEY, LAMES_KEY, DAILY_KEY, LAST_KEY,
     loadJSON, saveJSON, escapeHTML, speak,
     loadVocab, saveVocab, hasWord, addWord,
-    loadGames, recordGameRound, studyStats, loadBlackjackProgress,
+    loadGames, recordGameRound, studyStats, loadBlackjackProgress, loadLamesProgress,
     loadDaily, noteBubbleStudy, saveLast, loadLast, resumeHref, seriesProgress,
     tokenizeFrench, lookupVocab, wordsFromFrench, wordCount, isSfx
   };

@@ -1,0 +1,1014 @@
+{
+  "c'est": {
+    "m": "it is / that is",
+    "n": "ce + est"
+  },
+  "qu'est-ce": {
+    "m": "what is",
+    "n": "question phrase"
+  },
+  "l'": {
+    "m": "the",
+    "n": "article (before vowel)"
+  },
+  "d'": {
+    "m": "of / from",
+    "n": "de (before vowel)"
+  },
+  "j'": {
+    "m": "I",
+    "n": "je (before vowel)"
+  },
+  "n'": {
+    "m": "not",
+    "n": "ne (before vowel)"
+  },
+  "s'": {
+    "m": "itself / oneself",
+    "n": "se (before vowel)"
+  },
+  "laisse-moi": {
+    "m": "let me",
+    "n": "imperative"
+  },
+  "laisse-le": {
+    "m": "let him",
+    "n": "imperative"
+  },
+  "le": {
+    "m": "the",
+    "n": "m. article"
+  },
+  "la": {
+    "m": "the",
+    "n": "f. article"
+  },
+  "les": {
+    "m": "the",
+    "n": "pl. article"
+  },
+  "un": {
+    "m": "a / one",
+    "n": "m. article"
+  },
+  "une": {
+    "m": "a / one",
+    "n": "f. article"
+  },
+  "des": {
+    "m": "some",
+    "n": "pl. article"
+  },
+  "du": {
+    "m": "of the / in the",
+    "n": "de + le"
+  },
+  "au": {
+    "m": "to the / at the",
+    "n": "à + le"
+  },
+  "à": {
+    "m": "in / at / to",
+    "n": "prep."
+  },
+  "de": {
+    "m": "of / from",
+    "n": "prep."
+  },
+  "dans": {
+    "m": "in / into",
+    "n": "prep."
+  },
+  "sur": {
+    "m": "on",
+    "n": "prep."
+  },
+  "pour": {
+    "m": "for",
+    "n": "prep."
+  },
+  "avec": {
+    "m": "with",
+    "n": "prep."
+  },
+  "avant": {
+    "m": "before",
+    "n": "prep."
+  },
+  "chez": {
+    "m": "at the home of",
+    "n": "prep."
+  },
+  "en": {
+    "m": "in / into",
+    "n": "prep."
+  },
+  "derrière": {
+    "m": "behind",
+    "n": "prep."
+  },
+  "depuis": {
+    "m": "since / for",
+    "n": "prep."
+  },
+  "et": {
+    "m": "and",
+    "n": "conj."
+  },
+  "mais": {
+    "m": "but",
+    "n": "conj."
+  },
+  "ou": {
+    "m": "or",
+    "n": "conj."
+  },
+  "si": {
+    "m": "if",
+    "n": "conj."
+  },
+  "alors": {
+    "m": "then / so",
+    "n": "adv."
+  },
+  "que": {
+    "m": "that / what",
+    "n": "conj./pron."
+  },
+  "qui": {
+    "m": "who",
+    "n": "pron."
+  },
+  "ça": {
+    "m": "that / it",
+    "n": "pron."
+  },
+  "ce": {
+    "m": "this / that",
+    "n": "m. det."
+  },
+  "cette": {
+    "m": "this / that",
+    "n": "f. det."
+  },
+  "mon": {
+    "m": "my",
+    "n": "m. poss."
+  },
+  "ma": {
+    "m": "my",
+    "n": "f. poss."
+  },
+  "mes": {
+    "m": "my",
+    "n": "pl. poss."
+  },
+  "ton": {
+    "m": "your",
+    "n": "m. poss."
+  },
+  "ta": {
+    "m": "your",
+    "n": "f. poss."
+  },
+  "tes": {
+    "m": "your",
+    "n": "pl. poss."
+  },
+  "son": {
+    "m": "his / her",
+    "n": "m. poss."
+  },
+  "sa": {
+    "m": "his / her",
+    "n": "f. poss."
+  },
+  "chaque": {
+    "m": "each / every",
+    "n": "det."
+  },
+  "je": {
+    "m": "I",
+    "n": "pron."
+  },
+  "tu": {
+    "m": "you",
+    "n": "pron."
+  },
+  "il": {
+    "m": "he / it",
+    "n": "pron."
+  },
+  "ils": {
+    "m": "they",
+    "n": "pron."
+  },
+  "vous": {
+    "m": "you (formal)",
+    "n": "pron."
+  },
+  "me": {
+    "m": "me",
+    "n": "obj. pron."
+  },
+  "te": {
+    "m": "you",
+    "n": "obj. pron."
+  },
+  "se": {
+    "m": "itself",
+    "n": "refl. pron."
+  },
+  "moi": {
+    "m": "me",
+    "n": "stressed pron."
+  },
+  "ne": {
+    "m": "not",
+    "n": "neg."
+  },
+  "pas": {
+    "m": "not",
+    "n": "neg."
+  },
+  "plus": {
+    "m": "no more / anymore",
+    "n": "adv."
+  },
+  "jamais": {
+    "m": "never",
+    "n": "adv."
+  },
+  "rien": {
+    "m": "nothing",
+    "n": "pron."
+  },
+  "non": {
+    "m": "no / right?",
+    "n": "adv."
+  },
+  "encore": {
+    "m": "again / still / more",
+    "n": "adv."
+  },
+  "presque": {
+    "m": "almost",
+    "n": "adv."
+  },
+  "demain": {
+    "m": "tomorrow",
+    "n": "adv."
+  },
+  "hier": {
+    "m": "yesterday",
+    "n": "adv."
+  },
+  "maintenant": {
+    "m": "now",
+    "n": "adv."
+  },
+  "enfin": {
+    "m": "finally",
+    "n": "adv."
+  },
+  "déjà": {
+    "m": "already",
+    "n": "adv."
+  },
+  "ici": {
+    "m": "here",
+    "n": "adv."
+  },
+  "là": {
+    "m": "there",
+    "n": "adv."
+  },
+  "dehors": {
+    "m": "outside",
+    "n": "adv."
+  },
+  "trop": {
+    "m": "too / too much",
+    "n": "adv."
+  },
+  "juste": {
+    "m": "just",
+    "n": "adv."
+  },
+  "tout": {
+    "m": "right / all",
+    "n": "adv./det."
+  },
+  "suite": {
+    "m": "immediately (tout de suite)",
+    "n": "f."
+  },
+  "comme": {
+    "m": "like / as",
+    "n": "conj."
+  },
+  "pourquoi": {
+    "m": "why",
+    "n": "adv."
+  },
+  "bon": {
+    "m": "alright / well",
+    "n": "interj."
+  },
+  "hé": {
+    "m": "hey",
+    "n": "interj."
+  },
+  "aïe": {
+    "m": "ouch / ugh",
+    "n": "interj."
+  },
+  "près": {
+    "m": "close / near (de près)",
+    "n": "adv."
+  },
+  "mumbai": {
+    "m": "Mumbai",
+    "n": "proper n."
+  },
+  "ananya": {
+    "m": "Ananya",
+    "n": "proper n."
+  },
+  "aarav": {
+    "m": "Aarav",
+    "n": "proper n."
+  },
+  "dadar": {
+    "m": "Dadar (Mumbai)",
+    "n": "proper n."
+  },
+  "marine": {
+    "m": "Marine (Marine Drive)",
+    "n": "proper n."
+  },
+  "drive": {
+    "m": "Drive (Marine Drive)",
+    "n": "proper n."
+  },
+  "kem": {
+    "m": "KEM (hospital)",
+    "n": "proper n."
+  },
+  "vikram": {
+    "m": "Vikram",
+    "n": "proper n."
+  },
+  "rao": {
+    "m": "Rao",
+    "n": "proper n."
+  },
+  "colaba": {
+    "m": "Colaba (Mumbai)",
+    "n": "proper n."
+  },
+  "astra": {
+    "m": "Astra (ancient weapon)",
+    "n": "m."
+  },
+  "syndicat": {
+    "m": "Syndicate",
+    "n": "m."
+  },
+  "asura": {
+    "m": "Asura",
+    "n": "proper n."
+  },
+  "minuit": {
+    "m": "midnight",
+    "n": "m."
+  },
+  "pluie": {
+    "m": "rain",
+    "n": "f."
+  },
+  "facture": {
+    "m": "bill",
+    "n": "f."
+  },
+  "hôpital": {
+    "m": "hospital",
+    "n": "m."
+  },
+  "train": {
+    "m": "train",
+    "n": "m."
+  },
+  "fatigue": {
+    "m": "exhaustion / fatigue",
+    "n": "f."
+  },
+  "arrêts": {
+    "m": "stops",
+    "n": "m. pl."
+  },
+  "brèche": {
+    "m": "breach / rift",
+    "n": "f."
+  },
+  "quai": {
+    "m": "platform",
+    "n": "m."
+  },
+  "sortie": {
+    "m": "exit",
+    "n": "f."
+  },
+  "jambes": {
+    "m": "legs",
+    "n": "f. pl."
+  },
+  "choc": {
+    "m": "impact / shock",
+    "n": "m."
+  },
+  "sol": {
+    "m": "floor / ground",
+    "n": "m."
+  },
+  "air": {
+    "m": "air / breath",
+    "n": "m."
+  },
+  "main": {
+    "m": "hand",
+    "n": "f."
+  },
+  "marque": {
+    "m": "mark",
+    "n": "f."
+  },
+  "or": {
+    "m": "gold",
+    "n": "m."
+  },
+  "peau": {
+    "m": "skin",
+    "n": "f."
+  },
+  "mal": {
+    "m": "pain / hurt",
+    "n": "m."
+  },
+  "bête": {
+    "m": "beast",
+    "n": "f."
+  },
+  "noir": {
+    "m": "darkness / black",
+    "n": "m./adj."
+  },
+  "sœur": {
+    "m": "sister",
+    "n": "f."
+  },
+  "lame": {
+    "m": "blade",
+    "n": "f."
+  },
+  "bras": {
+    "m": "arms",
+    "n": "m. pl."
+  },
+  "griffes": {
+    "m": "claws",
+    "n": "f. pl."
+  },
+  "seconde": {
+    "m": "second",
+    "n": "f."
+  },
+  "côté": {
+    "m": "side",
+    "n": "m."
+  },
+  "coup": {
+    "m": "strike / blow",
+    "n": "m."
+  },
+  "ombre": {
+    "m": "shadow",
+    "n": "f."
+  },
+  "monstre": {
+    "m": "monster",
+    "n": "m."
+  },
+  "fumée": {
+    "m": "smoke",
+    "n": "f."
+  },
+  "bottes": {
+    "m": "boots",
+    "n": "f. pl."
+  },
+  "eau": {
+    "m": "water",
+    "n": "f."
+  },
+  "bureau": {
+    "m": "Bureau / office",
+    "n": "m."
+  },
+  "chasseurs": {
+    "m": "Hunters",
+    "n": "m. pl."
+  },
+  "chasseur": {
+    "m": "hunter",
+    "n": "m."
+  },
+  "écran": {
+    "m": "screen",
+    "n": "m."
+  },
+  "rang": {
+    "m": "rank",
+    "n": "m."
+  },
+  "erreur": {
+    "m": "error",
+    "n": "f."
+  },
+  "heures": {
+    "m": "hours / o'clock",
+    "n": "f. pl."
+  },
+  "matin": {
+    "m": "morning",
+    "n": "m."
+  },
+  "tour": {
+    "m": "tower",
+    "n": "f."
+  },
+  "éveil": {
+    "m": "awakening",
+    "n": "m."
+  },
+  "crime": {
+    "m": "crime",
+    "n": "m."
+  },
+  "chiffres": {
+    "m": "numbers",
+    "n": "m. pl."
+  },
+  "aide": {
+    "m": "aid / help / helps",
+    "n": "f. / aider, pres."
+  },
+  "vitre": {
+    "m": "glass / pane",
+    "n": "f."
+  },
+  "anomalie": {
+    "m": "anomaly",
+    "n": "f."
+  },
+  "regard": {
+    "m": "look / gaze",
+    "n": "m."
+  },
+  "e": {
+    "m": "E (rank)",
+    "n": "letter"
+  },
+  "perte": {
+    "m": "waste / loss",
+    "n": "f."
+  },
+  "temps": {
+    "m": "time",
+    "n": "m."
+  },
+  "capteur": {
+    "m": "scanner / sensor",
+    "n": "m."
+  },
+  "force": {
+    "m": "power / strength",
+    "n": "f."
+  },
+  "papier": {
+    "m": "paper / note",
+    "n": "m."
+  },
+  "adresse": {
+    "m": "address",
+    "n": "f."
+  },
+  "soir": {
+    "m": "evening / tonight",
+    "n": "m."
+  },
+  "ruelle": {
+    "m": "alley",
+    "n": "f."
+  },
+  "librairie": {
+    "m": "bookshop",
+    "n": "f."
+  },
+  "blague": {
+    "m": "joke",
+    "n": "f."
+  },
+  "porte": {
+    "m": "door",
+    "n": "f."
+  },
+  "mot": {
+    "m": "note / word",
+    "n": "m."
+  },
+  "réflexes": {
+    "m": "reflexes",
+    "n": "m. pl."
+  },
+  "vieux": {
+    "m": "old man",
+    "n": "m."
+  },
+  "silence": {
+    "m": "silence",
+    "n": "m."
+  },
+  "fragment": {
+    "m": "fragment",
+    "n": "m."
+  },
+  "ans": {
+    "m": "years",
+    "n": "m. pl."
+  },
+  "porteur": {
+    "m": "bearer",
+    "n": "m."
+  },
+  "chasse": {
+    "m": "hunt / hunts",
+    "n": "f. / chasser, pres."
+  },
+  "deux": {
+    "m": "two",
+    "n": "num."
+  },
+  "six": {
+    "m": "six",
+    "n": "num."
+  },
+  "vingt": {
+    "m": "twenty",
+    "n": "num."
+  },
+  "dernier": {
+    "m": "last",
+    "n": "adj."
+  },
+  "vide": {
+    "m": "empty",
+    "n": "adj."
+  },
+  "mort": {
+    "m": "dead",
+    "n": "adj."
+  },
+  "violette": {
+    "m": "purple / violet",
+    "n": "f. adj."
+  },
+  "froid": {
+    "m": "cold",
+    "n": "adj."
+  },
+  "clair": {
+    "m": "clearly / clear",
+    "n": "adj./adv."
+  },
+  "lourd": {
+    "m": "heavy",
+    "n": "adj."
+  },
+  "ouvert": {
+    "m": "open",
+    "n": "adj."
+  },
+  "seul": {
+    "m": "single / alone",
+    "n": "adj."
+  },
+  "noire": {
+    "m": "black / dark",
+    "n": "f. adj."
+  },
+  "noires": {
+    "m": "black",
+    "n": "f. pl. adj."
+  },
+  "vivant": {
+    "m": "alive",
+    "n": "adj."
+  },
+  "droite": {
+    "m": "right",
+    "n": "f. adj."
+  },
+  "impossible": {
+    "m": "impossible",
+    "n": "adj."
+  },
+  "caché": {
+    "m": "hidden",
+    "n": "adj."
+  },
+  "grave": {
+    "m": "serious",
+    "n": "adj."
+  },
+  "médicale": {
+    "m": "medical",
+    "n": "f. adj."
+  },
+  "petit": {
+    "m": "little / small",
+    "n": "adj."
+  },
+  "petite": {
+    "m": "small",
+    "n": "f. adj."
+  },
+  "quelle": {
+    "m": "what a",
+    "n": "f. det."
+  },
+  "vraie": {
+    "m": "real / true",
+    "n": "f. adj."
+  },
+  "fine": {
+    "m": "fine / light",
+    "n": "f. adj."
+  },
+  "sombre": {
+    "m": "dark",
+    "n": "adj."
+  },
+  "vieille": {
+    "m": "old",
+    "n": "f. adj."
+  },
+  "fou": {
+    "m": "crazy",
+    "n": "adj."
+  },
+  "lent": {
+    "m": "slow",
+    "n": "adj."
+  },
+  "rapide": {
+    "m": "fast",
+    "n": "adj."
+  },
+  "interdit": {
+    "m": "banned / forbidden",
+    "n": "adj."
+  },
+  "augmente": {
+    "m": "is going up / increases",
+    "n": "augmenter, pres."
+  },
+  "dois": {
+    "m": "must / have to",
+    "n": "devoir, je form"
+  },
+  "payer": {
+    "m": "to pay",
+    "n": "inf."
+  },
+  "est": {
+    "m": "is",
+    "n": "être, pres."
+  },
+  "suis": {
+    "m": "am",
+    "n": "être, je form"
+  },
+  "es": {
+    "m": "are",
+    "n": "être, tu form"
+  },
+  "êtes": {
+    "m": "are",
+    "n": "être, vous form"
+  },
+  "ai": {
+    "m": "have",
+    "n": "avoir, je form"
+  },
+  "a": {
+    "m": "has",
+    "n": "avoir, pres."
+  },
+  "avez": {
+    "m": "have",
+    "n": "avoir, vous form"
+  },
+  "coupe": {
+    "m": "cuts",
+    "n": "couper, pres."
+  },
+  "courez": {
+    "m": "run!",
+    "n": "courir, imp."
+  },
+  "ferme": {
+    "m": "closes / close!",
+    "n": "fermer, pres./imp."
+  },
+  "bougent": {
+    "m": "move",
+    "n": "bouger, pres."
+  },
+  "bouge": {
+    "m": "move",
+    "n": "bouger, imp."
+  },
+  "brise": {
+    "m": "cracks / breaks",
+    "n": "briser, pres."
+  },
+  "brûle": {
+    "m": "burns",
+    "n": "brûler, pres."
+  },
+  "fait": {
+    "m": "makes / hurts (fait mal)",
+    "n": "faire, pres."
+  },
+  "fais": {
+    "m": "make / let",
+    "n": "faire, tu form"
+  },
+  "vois": {
+    "m": "see",
+    "n": "voir, je form"
+  },
+  "vu": {
+    "m": "seen",
+    "n": "voir, p.p."
+  },
+  "voir": {
+    "m": "to see",
+    "n": "inf."
+  },
+  "saute": {
+    "m": "leaps / is gone",
+    "n": "sauter, pres."
+  },
+  "tombe": {
+    "m": "fall / falls",
+    "n": "tomber, pres."
+  },
+  "allume": {
+    "m": "ignites / lights up",
+    "n": "allumer, pres."
+  },
+  "tremblent": {
+    "m": "are shaking",
+    "n": "trembler, pres."
+  },
+  "frappent": {
+    "m": "strike",
+    "n": "frapper, pres."
+  },
+  "tiens": {
+    "m": "hold (tiens bon = hold on)",
+    "n": "tenir, imp."
+  },
+  "vivre": {
+    "m": "to live",
+    "n": "inf."
+  },
+  "disparaît": {
+    "m": "vanishes",
+    "n": "disparaître, pres."
+  },
+  "fume": {
+    "m": "is smoking",
+    "n": "fumer, pres."
+  },
+  "arrive": {
+    "m": "is coming / arrives",
+    "n": "arriver, pres."
+  },
+  "arrivé": {
+    "m": "happened",
+    "n": "arriver, p.p."
+  },
+  "entrent": {
+    "m": "step / enter",
+    "n": "entrer, pres."
+  },
+  "entrer": {
+    "m": "to enter / come in",
+    "n": "inf."
+  },
+  "montre": {
+    "m": "show!",
+    "n": "montrer, imp."
+  },
+  "explique": {
+    "m": "explain!",
+    "n": "expliquer, imp."
+  },
+  "attends": {
+    "m": "wait",
+    "n": "attendre, imp."
+  },
+  "dit": {
+    "m": "says",
+    "n": "dire, pres."
+  },
+  "viens": {
+    "m": "come!",
+    "n": "venir, imp."
+  },
+  "vient": {
+    "m": "has just (vient de)",
+    "n": "venir, pres."
+  },
+  "veux": {
+    "m": "want",
+    "n": "vouloir, je form"
+  },
+  "rentrer": {
+    "m": "to go back home",
+    "n": "inf."
+  },
+  "mens": {
+    "m": "lie",
+    "n": "mentir, pres."
+  },
+  "mentent": {
+    "m": "lie",
+    "n": "mentir, pres."
+  },
+  "mêle": {
+    "m": "drag / mix",
+    "n": "mêler, imp."
+  },
+  "arrête": {
+    "m": "stops",
+    "n": "arrêter, pres."
+  },
+  "regarde": {
+    "m": "looks at",
+    "n": "regarder, pres."
+  },
+  "sortir": {
+    "m": "to go out",
+    "n": "inf."
+  },
+  "vaut": {
+    "m": "is worth",
+    "n": "valoir, pres."
+  },
+  "cache": {
+    "m": "hides / hide!",
+    "n": "cacher, pres./imp."
+  },
+  "mis": {
+    "m": "put",
+    "n": "mettre, p.p."
+  },
+  "perdre": {
+    "m": "to lose",
+    "n": "inf."
+  },
+  "écrit": {
+    "m": "wrote",
+    "n": "écrire, p.p."
+  },
+  "parles": {
+    "m": "talk",
+    "n": "parler, tu form"
+  },
+  "tue": {
+    "m": "kills",
+    "n": "tuer, pres."
+  },
+  "trouvent": {
+    "m": "find",
+    "n": "trouver, pres."
+  },
+  "commencer": {
+    "m": "to begin",
+    "n": "inf."
+  }
+}

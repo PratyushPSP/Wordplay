@@ -1,0 +1,1959 @@
+{
+  "seriesId": "lames-de-mumbai",
+  "titleFr": "Les Lames de Mumbai",
+  "titleEn": "The Blades of Mumbai",
+  "taglineFr": "Un livreur fauché de Mumbai éveille un Astra interdit pour sauver sa sœur.",
+  "taglineEn": "A broke Mumbai night-shift runner awakens a banned Astra to save his sister.",
+  "totalPlannedChapters": 50,
+  "releasedChapters": 4,
+  "cefrProgression": {
+    "ep01-ep10": "A1 (Beginner — natural spoken 3–9 word dialogue, everyday & thriller vocab)",
+    "ep11-ep30": "A2 (Elementary — richer verbs, mystery, guild politics & travel)",
+    "ep31-ep50": "B1 (Intermediate — emotional depth, strategy & high-stakes finale)"
+  },
+  "characters": {
+    "Aarav": "Aarav Kulkarni (21): exhausted Mumbai night-shift runner fighting to pay his sister Ananya's hospital bills. Lean build, messy swept dark hair, sharp jawline, subtle scar near left brow, worn dark navy rain jacket over grey hoodie.",
+    "Riya": "Riya Menon (26): sharp, cynical Mumbai Hunter Bureau analyst. Short dark bob, crisp dark blazer over black turtleneck, glowing blue scanner tablet.",
+    "Vikram": "Vikram Rao (29): cold, arrogant South Mumbai S-Rank Hunter. Tall, slicked-back dark hair, tailored charcoal Hunter coat with silver lapel pin.",
+    "Guru Dev": "Guru Dev (62): grumpy ex-Hunter hiding as a Colaba bookseller. Neat silver beard, thin round glasses, worn cream kurta under a dark shawl."
+  },
+  "arcs": [
+    {
+      "arc": 1,
+      "titleFr": "Les Ombres de Mumbai",
+      "titleEn": "Shadows of Mumbai",
+      "chapters": "ep01-ep10",
+      "cefr": "A1"
+    },
+    {
+      "arc": 2,
+      "titleFr": "Les Brèches des Ghats",
+      "titleEn": "Breaches of the Western Ghats",
+      "chapters": "ep11-ep20",
+      "cefr": "A2"
+    },
+    {
+      "arc": 3,
+      "titleFr": "Les Cendres de Varanasi",
+      "titleEn": "Ashes of Varanasi",
+      "chapters": "ep21-ep30",
+      "cefr": "A2"
+    },
+    {
+      "arc": 4,
+      "titleFr": "Le Sang de Jaipur",
+      "titleEn": "Blood of Jaipur",
+      "chapters": "ep31-ep40",
+      "cefr": "B1"
+    },
+    {
+      "arc": 5,
+      "titleFr": "L'Hiver de l'Himalaya & Delhi",
+      "titleEn": "Himalayan Winter & Delhi Finale",
+      "chapters": "ep41-ep50",
+      "cefr": "B1"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "id": "ep01",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "Un dernier train",
+      "titleEn": "The Last Train",
+      "cefr": "A1",
+      "location": "Mumbai — Dadar Local Train Station",
+      "plotBeat": "Exhausted after a night shift to pay his sister Ananya's KEM Hospital bill, Aarav catches the last Mumbai local—only for a purple Breach to seal the station and burn a golden Astra mark onto his palm.",
+      "targetVocab": [
+        {
+          "fr": "le train",
+          "en": "the train"
+        },
+        {
+          "fr": "la nuit",
+          "en": "the night"
+        },
+        {
+          "fr": "la pluie",
+          "en": "the rain"
+        },
+        {
+          "fr": "la main",
+          "en": "the hand"
+        },
+        {
+          "fr": "le monstre",
+          "en": "the monster"
+        },
+        {
+          "fr": "courir",
+          "en": "to run"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "ep02",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "La facture",
+      "titleEn": "The Bill",
+      "cefr": "A1",
+      "location": "Mumbai — Dadar Station Platform",
+      "plotBeat": "Terrified and bleeding, Aarav barely survives the station beast with one jagged golden cut, collapses on the wet tiles, and wakes to Hunter Bureau analyst Riya scanning his palm: 'Rank… error?'",
+      "targetVocab": [
+        {
+          "fr": "le sang",
+          "en": "the blood"
+        },
+        {
+          "fr": "la douleur",
+          "en": "the pain"
+        },
+        {
+          "fr": "tomber",
+          "en": "to fall"
+        },
+        {
+          "fr": "vivant",
+          "en": "alive"
+        },
+        {
+          "fr": "le rang",
+          "en": "the rank"
+        },
+        {
+          "fr": "la peur",
+          "en": "the fear"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "ep03",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "Bureau de Mumbai",
+      "titleEn": "Mumbai Bureau",
+      "cefr": "A1",
+      "location": "Mumbai — Hunter Bureau, Marine Drive",
+      "plotBeat": "In a sterile glass room over Marine Drive, Riya threatens Ananya's medical aid if Aarav lies, while arrogant S-Rank Hunter Vikram Rao glances at Aarav's 'E-Rank' readout with cold contempt.",
+      "targetVocab": [
+        {
+          "fr": "le bureau",
+          "en": "the office"
+        },
+        {
+          "fr": "mentir",
+          "en": "to lie"
+        },
+        {
+          "fr": "la sœur",
+          "en": "the sister"
+        },
+        {
+          "fr": "l'hôpital",
+          "en": "the hospital"
+        },
+        {
+          "fr": "payer",
+          "en": "to pay"
+        },
+        {
+          "fr": "faible",
+          "en": "weak"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "ep04",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "Le libraire de Colaba",
+      "titleEn": "The Bookseller of Colaba",
+      "cefr": "A1",
+      "location": "Mumbai — Colaba Backstreet Bookshop",
+      "plotBeat": "Following a cryptic note slipped into his pocket, Aarav meets grumpy ex-Hunter Guru Dev in a cramped Colaba bookshop, who tests his reflexes and reveals his mark is a banned Vajra-Astra fragment.",
+      "targetVocab": [
+        {
+          "fr": "le livre",
+          "en": "the book"
+        },
+        {
+          "fr": "le vieux",
+          "en": "the old man"
+        },
+        {
+          "fr": "le secret",
+          "en": "the secret"
+        },
+        {
+          "fr": "frapper",
+          "en": "to strike"
+        },
+        {
+          "fr": "cacher",
+          "en": "to hide"
+        },
+        {
+          "fr": "le danger",
+          "en": "the danger"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "ep05",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "Rang E",
+      "titleEn": "Rank E",
+      "cefr": "A1",
+      "location": "Mumbai — Bandra Underground Dungeon",
+      "plotBeat": "Desperate for Ananya's surgery deposit, Aarav joins a cheap cleanup raid under Bandra run by Vikram's guild—until the dungeon doors slam shut and a Red Gate boss wakes in the dark.",
+      "targetVocab": [
+        {
+          "fr": "l'argent",
+          "en": "the money"
+        },
+        {
+          "fr": "la porte",
+          "en": "the door"
+        },
+        {
+          "fr": "fermer",
+          "en": "to close"
+        },
+        {
+          "fr": "le noir",
+          "en": "the dark"
+        },
+        {
+          "fr": "l'équipe",
+          "en": "the team"
+        },
+        {
+          "fr": "seul",
+          "en": "alone"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "ep06",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "La Porte Rouge",
+      "titleEn": "The Red Gate",
+      "cefr": "A1",
+      "location": "Mumbai — Bandra Red Gate",
+      "plotBeat": "Vikram's panicked squad tries to use Aarav as bait for the Red Gate boss, forcing Aarav to choose between running or unleashing his forbidden golden blade in front of witnesses.",
+      "targetVocab": [
+        {
+          "fr": "le piège",
+          "en": "the trap"
+        },
+        {
+          "fr": "choisir",
+          "en": "to choose"
+        },
+        {
+          "fr": "la lame",
+          "en": "the blade"
+        },
+        {
+          "fr": "crier",
+          "en": "to shout"
+        },
+        {
+          "fr": "rester",
+          "en": "to stay"
+        },
+        {
+          "fr": "la vie",
+          "en": "the life"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "ep07",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "Chambre 402",
+      "titleEn": "Room 402",
+      "cefr": "A1",
+      "location": "Mumbai — KEM Hospital",
+      "plotBeat": "Bruised and silent, Aarav pays Ananya's surgery deposit in cash and sits by her bed, swearing he will never again be weak enough for guilds like Vikram's to discard.",
+      "targetVocab": [
+        {
+          "fr": "la chambre",
+          "en": "the room"
+        },
+        {
+          "fr": "le lit",
+          "en": "the bed"
+        },
+        {
+          "fr": "dormir",
+          "en": "to sleep"
+        },
+        {
+          "fr": "promettre",
+          "en": "to promise"
+        },
+        {
+          "fr": "fort",
+          "en": "strong"
+        },
+        {
+          "fr": "demain",
+          "en": "tomorrow"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "ep08",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "Le dossier effacé",
+      "titleEn": "The Erased File",
+      "cefr": "A1",
+      "location": "Mumbai — Hunter Bureau Archives",
+      "plotBeat": "Riya discovers that footage of Aarav's Bandra Red Gate survival was quietly deleted from Bureau servers—and someone high up is watching him.",
+      "targetVocab": [
+        {
+          "fr": "le dossier",
+          "en": "the file"
+        },
+        {
+          "fr": "effacer",
+          "en": "to erase"
+        },
+        {
+          "fr": "chercher",
+          "en": "to search"
+        },
+        {
+          "fr": "la caméra",
+          "en": "the camera"
+        },
+        {
+          "fr": "bizarre",
+          "en": "strange"
+        },
+        {
+          "fr": "vrai",
+          "en": "true"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "ep09",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "Les quais de nuit",
+      "titleEn": "The Docks at Night",
+      "cefr": "A1",
+      "location": "Mumbai — Sassoon Docks",
+      "plotBeat": "Guru Dev sends Aarav to intercept an Asura Syndicate relic shipment at Sassoon Docks, where Aarav fights his first human awakened hunter.",
+      "targetVocab": [
+        {
+          "fr": "le port",
+          "en": "the port"
+        },
+        {
+          "fr": "le bateau",
+          "en": "the boat"
+        },
+        {
+          "fr": "l'ennemi",
+          "en": "the enemy"
+        },
+        {
+          "fr": "vite",
+          "en": "fast"
+        },
+        {
+          "fr": "le coup",
+          "en": "the blow"
+        },
+        {
+          "fr": "gagner",
+          "en": "to win"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "ep10",
+      "arc": 1,
+      "arcTitleFr": "Les Ombres de Mumbai",
+      "arcTitleEn": "Shadows of Mumbai",
+      "titleFr": "Le prix du silence",
+      "titleEn": "The Price of Silence",
+      "cefr": "A1",
+      "location": "Mumbai — Marine Drive at Dawn",
+      "plotBeat": "After the docks clash, Riya corners Aarav on rain-slicked Marine Drive—not to arrest him, but to offer a fragile alliance against the Syndicate's rot inside the Bureau.",
+      "targetVocab": [
+        {
+          "fr": "le matin",
+          "en": "the morning"
+        },
+        {
+          "fr": "la mer",
+          "en": "the sea"
+        },
+        {
+          "fr": "parler",
+          "en": "to speak"
+        },
+        {
+          "fr": "le choix",
+          "en": "the choice"
+        },
+        {
+          "fr": "ensemble",
+          "en": "together"
+        },
+        {
+          "fr": "partir",
+          "en": "to leave"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "id": "ep11",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "La route des Ghats",
+      "titleEn": "The Ghats Road",
+      "cefr": "A2",
+      "location": "Maharashtra — Lonavala Express Highway",
+      "plotBeat": "Tracking a stolen Astra core out of Mumbai, Aarav and Riya take a night bus up the fog-choked Western Ghats while Syndicate trackers tail them.",
+      "targetVocab": [
+        {
+          "fr": "la route",
+          "en": "the road"
+        },
+        {
+          "fr": "le brouillard",
+          "en": "the fog"
+        },
+        {
+          "fr": "suivre",
+          "en": "to follow"
+        },
+        {
+          "fr": "la montagne",
+          "en": "the mountain"
+        },
+        {
+          "fr": "le bus",
+          "en": "the bus"
+        },
+        {
+          "fr": "calme",
+          "en": "calm"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "id": "ep12",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "Le tunnel fermé",
+      "titleEn": "The Sealed Tunnel",
+      "cefr": "A2",
+      "location": "Western Ghats — Khandala Rail Tunnel",
+      "plotBeat": "A sudden B-Rank Breach collapses the old rail tunnel, trapping commuters inside with chitin-armored shadow stalkers.",
+      "targetVocab": [
+        {
+          "fr": "le tunnel",
+          "en": "the tunnel"
+        },
+        {
+          "fr": "bloqué",
+          "en": "trapped"
+        },
+        {
+          "fr": "le bruit",
+          "en": "the noise"
+        },
+        {
+          "fr": "sauver",
+          "en": "to save"
+        },
+        {
+          "fr": "respirer",
+          "en": "to breathe"
+        },
+        {
+          "fr": "avancer",
+          "en": "to move forward"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "id": "ep13",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "Le chasseur de Pune",
+      "titleEn": "The Hunter from Pune",
+      "cefr": "A2",
+      "location": "Pune — Shivajinagar Guild Hall",
+      "plotBeat": "In Pune, Aarav clashes with a ruthless guild fixer who buys low-rank dungeon permits to harvest illegal shadow crystals.",
+      "targetVocab": [
+        {
+          "fr": "la guilde",
+          "en": "the guild"
+        },
+        {
+          "fr": "le cristal",
+          "en": "the crystal"
+        },
+        {
+          "fr": "vendre",
+          "en": "to sell"
+        },
+        {
+          "fr": "la colère",
+          "en": "the anger"
+        },
+        {
+          "fr": "refuser",
+          "en": "to refuse"
+        },
+        {
+          "fr": "le contrat",
+          "en": "the contract"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "id": "ep14",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "Fort Sinhagad",
+      "titleEn": "Sinhagad Fort",
+      "cefr": "A2",
+      "location": "Pune — Sinhagad Cliff Ruins",
+      "plotBeat": "Climbing monsoon-slick Sinhagad Fort at dusk, Aarav uncovers a subterranean Astra vault sealed since 1947.",
+      "targetVocab": [
+        {
+          "fr": "les ruines",
+          "en": "the ruins"
+        },
+        {
+          "fr": "grimper",
+          "en": "to climb"
+        },
+        {
+          "fr": "la pierre",
+          "en": "the stone"
+        },
+        {
+          "fr": "ouvrir",
+          "en": "to open"
+        },
+        {
+          "fr": "le vent",
+          "en": "the wind"
+        },
+        {
+          "fr": "ancien",
+          "en": "ancient"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "id": "ep15",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "L'épreuve du silence",
+      "titleEn": "The Trial of Silence",
+      "cefr": "A2",
+      "location": "Sinhagad Underground Vault",
+      "plotBeat": "Inside the vault, a headless stone sentinel forces Aarav to fight without relying on blind rage, sharpening his Vajra-Astra edge.",
+      "targetVocab": [
+        {
+          "fr": "le silence",
+          "en": "the silence"
+        },
+        {
+          "fr": "l'épreuve",
+          "en": "the trial"
+        },
+        {
+          "fr": "le gardien",
+          "en": "the guardian"
+        },
+        {
+          "fr": "éviter",
+          "en": "to dodge"
+        },
+        {
+          "fr": "précis",
+          "en": "precise"
+        },
+        {
+          "fr": "comprendre",
+          "en": "to understand"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "id": "ep16",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "Le piège de Vikram",
+      "titleEn": "Vikram's Trap",
+      "cefr": "A2",
+      "location": "Pune — Industrial Warehouse",
+      "plotBeat": "Vikram Rao arrives in Pune with an official Bureau warrant to seize Aarav's relic—and test whether the 'E-Rank nobody' is really hiding S-Rank power.",
+      "targetVocab": [
+        {
+          "fr": "le mandat",
+          "en": "the warrant"
+        },
+        {
+          "fr": "arrêter",
+          "en": "to arrest"
+        },
+        {
+          "fr": "prouver",
+          "en": "to prove"
+        },
+        {
+          "fr": "froid",
+          "en": "cold"
+        },
+        {
+          "fr": "le duel",
+          "en": "the duel"
+        },
+        {
+          "fr": "résister",
+          "en": "to resist"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "id": "ep17",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "Trois secondes",
+      "titleEn": "Three Seconds",
+      "cefr": "A2",
+      "location": "Pune — Rain-Flooded Courtyard",
+      "plotBeat": "Aarav survives three brutal seconds against S-Rank Vikram Rao, nicking Vikram's cheek with a golden spark before Riya's emergency flare cuts the duel short.",
+      "targetVocab": [
+        {
+          "fr": "la seconde",
+          "en": "the second"
+        },
+        {
+          "fr": "rapide",
+          "en": "fast"
+        },
+        {
+          "fr": "la cicatrice",
+          "en": "the scar"
+        },
+        {
+          "fr": "le choc",
+          "en": "the shock"
+        },
+        {
+          "fr": "fuir",
+          "en": "to flee"
+        },
+        {
+          "fr": "promesse",
+          "en": "promise"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "id": "ep18",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "La liste noire",
+      "titleEn": "The Blacklist",
+      "cefr": "A2",
+      "location": "Pune — Safe House",
+      "plotBeat": "Riya decrypts the Syndicate drive: five Indian cities hold dormant Astra shrines, and the next Breach is scheduled for Varanasi.",
+      "targetVocab": [
+        {
+          "fr": "la liste",
+          "en": "the list"
+        },
+        {
+          "fr": "la preuve",
+          "en": "the proof"
+        },
+        {
+          "fr": "la ville",
+          "en": "the city"
+        },
+        {
+          "fr": "le plan",
+          "en": "the plan"
+        },
+        {
+          "fr": "découvrir",
+          "en": "to discover"
+        },
+        {
+          "fr": "urgent",
+          "en": "urgent"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "id": "ep19",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "L'appel de Mumbai",
+      "titleEn": "The Call from Mumbai",
+      "cefr": "A2",
+      "location": "Pune Railway Station",
+      "plotBeat": "Ananya calls from KEM Hospital—her surgery succeeded, giving Aarav a quiet moment of relief before a Syndicate assassin strikes on the platform.",
+      "targetVocab": [
+        {
+          "fr": "l'appel",
+          "en": "the call"
+        },
+        {
+          "fr": "sourire",
+          "en": "to smile"
+        },
+        {
+          "fr": "soulagé",
+          "en": "relieved"
+        },
+        {
+          "fr": "l'attaque",
+          "en": "the attack"
+        },
+        {
+          "fr": "protéger",
+          "en": "to protect"
+        },
+        {
+          "fr": "monter",
+          "en": "to board"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "id": "ep20",
+      "arc": 2,
+      "arcTitleFr": "Les Brèches des Ghats",
+      "arcTitleEn": "Breaches of the Western Ghats",
+      "titleFr": "Train pour l'Est",
+      "titleEn": "Train Heading East",
+      "cefr": "A2",
+      "location": "Night Express to Varanasi",
+      "plotBeat": "Watching Maharashtra vanish behind the rain-streaked train window, Aarav grips his scarred palm as Guru Dev's final warning echoes in his mind.",
+      "targetVocab": [
+        {
+          "fr": "la fenêtre",
+          "en": "the window"
+        },
+        {
+          "fr": "le voyage",
+          "en": "the journey"
+        },
+        {
+          "fr": "loin",
+          "en": "far"
+        },
+        {
+          "fr": "penser",
+          "en": "to think"
+        },
+        {
+          "fr": "prêt",
+          "en": "ready"
+        },
+        {
+          "fr": "continuer",
+          "en": "to continue"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "id": "ep21",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "Les marches du Gange",
+      "titleEn": "The Steps of the Ganges",
+      "cefr": "A2",
+      "location": "Varanasi — Dashashwamedh Ghat",
+      "plotBeat": "As evening Aarti lamps glow along the ghats, Aarav's palm burns—the Second Astra lies beneath the drowned steps of the river.",
+      "targetVocab": [
+        {
+          "fr": "le fleuve",
+          "en": "the river"
+        },
+        {
+          "fr": "la flamme",
+          "en": "the flame"
+        },
+        {
+          "fr": "les marches",
+          "en": "the steps"
+        },
+        {
+          "fr": "brûler",
+          "en": "to burn"
+        },
+        {
+          "fr": "la foule",
+          "en": "the crowd"
+        },
+        {
+          "fr": "sentir",
+          "en": "to feel"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "id": "ep22",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "Les ruelles de Kashi",
+      "titleEn": "The Alleys of Kashi",
+      "cefr": "A2",
+      "location": "Varanasi — Old City Lanes",
+      "plotBeat": "Lost in Kashi's narrow maze, Aarav and Riya are cornered by local Syndicate lookouts until a quiet fire-wielding hunter named Tara intervenes.",
+      "targetVocab": [
+        {
+          "fr": "la ruelle",
+          "en": "the alley"
+        },
+        {
+          "fr": "se perdre",
+          "en": "to get lost"
+        },
+        {
+          "fr": "le feu",
+          "en": "the fire"
+        },
+        {
+          "fr": "aider",
+          "en": "to help"
+        },
+        {
+          "fr": "méfiant",
+          "en": "suspicious"
+        },
+        {
+          "fr": "suivre",
+          "en": "to follow"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "id": "ep23",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "Celle qui garde les cendres",
+      "titleEn": "Keeper of the Ashes",
+      "cefr": "A2",
+      "location": "Varanasi — Assi Ghat Courtyard",
+      "plotBeat": "Tara refuses to hand over the Agni-Astra key to a Mumbai Bureau outsider until Aarav proves he isn't working for the corrupt guilds.",
+      "targetVocab": [
+        {
+          "fr": "les cendres",
+          "en": "the ashes"
+        },
+        {
+          "fr": "la clé",
+          "en": "the key"
+        },
+        {
+          "fr": "la confiance",
+          "en": "trust"
+        },
+        {
+          "fr": "refuser",
+          "en": "to refuse"
+        },
+        {
+          "fr": "la vérité",
+          "en": "the truth"
+        },
+        {
+          "fr": "écouter",
+          "en": "to listen"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "id": "ep24",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "Brouillard sur l'eau",
+      "titleEn": "Fog on the Water",
+      "cefr": "A2",
+      "location": "Varanasi — Ganga Riverboats at Dawn",
+      "plotBeat": "Syndicate divers open a submerged Breach under the river mist, dragging wooden boats into a whirlpool of shadow hands.",
+      "targetVocab": [
+        {
+          "fr": "la barque",
+          "en": "the boat"
+        },
+        {
+          "fr": "l'eau",
+          "en": "the water"
+        },
+        {
+          "fr": "le piège",
+          "en": "the trap"
+        },
+        {
+          "fr": "plonger",
+          "en": "to dive"
+        },
+        {
+          "fr": "sombre",
+          "en": "dark"
+        },
+        {
+          "fr": "tenir",
+          "en": "to hold"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "id": "ep25",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "Sarnath",
+      "titleEn": "Sarnath",
+      "cefr": "A2",
+      "location": "Varanasi — Sarnath Stupa Ruins",
+      "plotBeat": "Beneath Sarnath's brick ruins, Riya uncovers the Syndicate's real goal: they aren't collecting Astras to rule India—they're trying to break a sealed Asura Sovereign free.",
+      "targetVocab": [
+        {
+          "fr": "le secret",
+          "en": "the secret"
+        },
+        {
+          "fr": "le roi",
+          "en": "the king"
+        },
+        {
+          "fr": "briser",
+          "en": "to break"
+        },
+        {
+          "fr": "comprendre",
+          "en": "to understand"
+        },
+        {
+          "fr": "terrible",
+          "en": "terrible"
+        },
+        {
+          "fr": "empêcher",
+          "en": "to prevent"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "id": "ep26",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "Le commandant",
+      "titleEn": "The Commander",
+      "cefr": "A2",
+      "location": "Varanasi — Manikarnika Ghat",
+      "plotBeat": "Syndicate Commander Rudra—an S-Rank defector—ambushes Tara and Aarav amid the smoke of Manikarnika, overwhelming them both.",
+      "targetVocab": [
+        {
+          "fr": "le chef",
+          "en": "the leader"
+        },
+        {
+          "fr": "la fumée",
+          "en": "the smoke"
+        },
+        {
+          "fr": "puissant",
+          "en": "powerful"
+        },
+        {
+          "fr": "blesser",
+          "en": "to injure"
+        },
+        {
+          "fr": "tomber",
+          "en": "to fall"
+        },
+        {
+          "fr": "impossible",
+          "en": "impossible"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "id": "ep27",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "Le feu dans la paume",
+      "titleEn": "Fire in the Palm",
+      "cefr": "A2",
+      "location": "Varanasi — Sunken River Chamber",
+      "plotBeat": "Pushed past his limit, Aarav fuses his Vajra spark with Tara's dying ember, awakening the jagged Agni-Edge slash.",
+      "targetVocab": [
+        {
+          "fr": "la paume",
+          "en": "the palm"
+        },
+        {
+          "fr": "l'étincelle",
+          "en": "the spark"
+        },
+        {
+          "fr": "allumer",
+          "en": "to ignite"
+        },
+        {
+          "fr": "la chaleur",
+          "en": "the heat"
+        },
+        {
+          "fr": "se lever",
+          "en": "to get up"
+        },
+        {
+          "fr": "frapper",
+          "en": "to strike"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "id": "ep28",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "La défaite du traître",
+      "titleEn": "Fall of the Traitor",
+      "cefr": "A2",
+      "location": "Varanasi — Burning Ghat Steps",
+      "plotBeat": "Using raw street instinct instead of textbook form, Aarav shatters Rudra's shadow spear and forces the Syndicate commander to retreat.",
+      "targetVocab": [
+        {
+          "fr": "la lance",
+          "en": "the spear"
+        },
+        {
+          "fr": "casser",
+          "en": "to break"
+        },
+        {
+          "fr": "l'instinct",
+          "en": "the instinct"
+        },
+        {
+          "fr": "reculer",
+          "en": "to retreat"
+        },
+        {
+          "fr": "la victoire",
+          "en": "the victory"
+        },
+        {
+          "fr": "épuisé",
+          "en": "exhausted"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "id": "ep29",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "Le message de Dev",
+      "titleEn": "Dev's Message",
+      "cefr": "A2",
+      "location": "Varanasi — Rooftop at Sunrise",
+      "plotBeat": "A coded SMS from Guru Dev arrives: his Colaba bookshop was raided, and the Syndicate already has a spy inside Jaipur's Royal Vault.",
+      "targetVocab": [
+        {
+          "fr": "le message",
+          "en": "the message"
+        },
+        {
+          "fr": "l'espion",
+          "en": "the spy"
+        },
+        {
+          "fr": "le toit",
+          "en": "the roof"
+        },
+        {
+          "fr": "inquiéter",
+          "en": "to worry"
+        },
+        {
+          "fr": "l'ouest",
+          "en": "the west"
+        },
+        {
+          "fr": "vite",
+          "en": "quickly"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "id": "ep30",
+      "arc": 3,
+      "arcTitleFr": "Les Cendres de Varanasi",
+      "arcTitleEn": "Ashes of Varanasi",
+      "titleFr": "La dette",
+      "titleEn": "The Debt",
+      "cefr": "A2",
+      "location": "Varanasi Junction",
+      "plotBeat": "Tara hands Aarav her burnt silver charm and stays behind to guard Kashi, while Aarav and Riya board the night train toward Rajasthan.",
+      "targetVocab": [
+        {
+          "fr": "la dette",
+          "en": "the debt"
+        },
+        {
+          "fr": "l'amie",
+          "en": "the friend"
+        },
+        {
+          "fr": "remercier",
+          "en": "to thank"
+        },
+        {
+          "fr": "le départ",
+          "en": "the departure"
+        },
+        {
+          "fr": "le chemin",
+          "en": "the path"
+        },
+        {
+          "fr": "bientôt",
+          "en": "soon"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "id": "ep31",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "La ville rose",
+      "titleEn": "The Pink City",
+      "cefr": "B1",
+      "location": "Jaipur — Hawa Mahal",
+      "plotBeat": "Under scorching Rajasthan sun and dust storms, Aarav and Riya infiltrate Jaipur's hunter black market beneath the pink facades of Hawa Mahal.",
+      "targetVocab": [
+        {
+          "fr": "le palais",
+          "en": "the palace"
+        },
+        {
+          "fr": "la poussière",
+          "en": "the dust"
+        },
+        {
+          "fr": "le désert",
+          "en": "the desert"
+        },
+        {
+          "fr": "observer",
+          "en": "to observe"
+        },
+        {
+          "fr": "le marché",
+          "en": "the market"
+        },
+        {
+          "fr": "discret",
+          "en": "discreet"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "id": "ep32",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "Les ombres de pierre",
+      "titleEn": "Shadows of Stone",
+      "cefr": "B1",
+      "location": "Jaipur — Jantar Mantar",
+      "plotBeat": "At the massive sundials of Jantar Mantar, Riya aligns the shadow angles at noon to expose a hidden Bureau-Syndicate handoff.",
+      "targetVocab": [
+        {
+          "fr": "le soleil",
+          "en": "the sun"
+        },
+        {
+          "fr": "mesurer",
+          "en": "to measure"
+        },
+        {
+          "fr": "l'angle",
+          "en": "the angle"
+        },
+        {
+          "fr": "exposer",
+          "en": "to expose"
+        },
+        {
+          "fr": "précis",
+          "en": "precise"
+        },
+        {
+          "fr": "la trahison",
+          "en": "the betrayal"
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "id": "ep33",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "Chand Baori",
+      "titleEn": "Chand Baori",
+      "cefr": "B1",
+      "location": "Rajasthan — Chand Baori Stepwell",
+      "plotBeat": "Descending 3,500 geometric stone steps into a pitch-black stepwell dungeon, Aarav battles relentless sandstone mimics alone.",
+      "targetVocab": [
+        {
+          "fr": "le puits",
+          "en": "the well"
+        },
+        {
+          "fr": "descendre",
+          "en": "to descend"
+        },
+        {
+          "fr": "profond",
+          "en": "deep"
+        },
+        {
+          "fr": "l'écho",
+          "en": "the echo"
+        },
+        {
+          "fr": "résister",
+          "en": "to resist"
+        },
+        {
+          "fr": "la sortie",
+          "en": "the exit"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "id": "ep34",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "Le forgeron prisonnier",
+      "titleEn": "The Captive Smith",
+      "cefr": "B1",
+      "location": "Jaipur — Amer Fort Dungeons",
+      "plotBeat": "Inside Amer Fort's lower vaults, Aarav frees Kabir, a legendary weapon-smith forced by the Syndicate to forge shadow-steel.",
+      "targetVocab": [
+        {
+          "fr": "la forteresse",
+          "en": "the fortress"
+        },
+        {
+          "fr": "le prisonnier",
+          "en": "the prisoner"
+        },
+        {
+          "fr": "le métal",
+          "en": "the metal"
+        },
+        {
+          "fr": "libérer",
+          "en": "to free"
+        },
+        {
+          "fr": "la chaîne",
+          "en": "the chain"
+        },
+        {
+          "fr": "forger",
+          "en": "to forge"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "id": "ep35",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "Les miroirs",
+      "titleEn": "The Mirrors",
+      "cefr": "B1",
+      "location": "Jaipur — Sheesh Mahal",
+      "plotBeat": "Trapped inside the glittering mirror hall of Sheesh Mahal, Aarav faces an illusionist who mimics Ananya's voice to break his focus.",
+      "targetVocab": [
+        {
+          "fr": "le miroir",
+          "en": "the mirror"
+        },
+        {
+          "fr": "le reflet",
+          "en": "the reflection"
+        },
+        {
+          "fr": "la voix",
+          "en": "the voice"
+        },
+        {
+          "fr": "douter",
+          "en": "to doubt"
+        },
+        {
+          "fr": "briser",
+          "en": "to shatter"
+        },
+        {
+          "fr": "lucide",
+          "en": "clear-headed"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "id": "ep36",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "L'arme sans nom",
+      "titleEn": "The Nameless Weapon",
+      "cefr": "B1",
+      "location": "Jaipur — Nahargarh Underground Forge",
+      "plotBeat": "Kabir tempers a matte-black dagger from shattered shadow-steel that can channel Aarav's golden Astra without burning his arm out.",
+      "targetVocab": [
+        {
+          "fr": "la dague",
+          "en": "the dagger"
+        },
+        {
+          "fr": "l'acier",
+          "en": "the steel"
+        },
+        {
+          "fr": "l'équilibre",
+          "en": "the balance"
+        },
+        {
+          "fr": "supporter",
+          "en": "to endure"
+        },
+        {
+          "fr": "solide",
+          "en": "solid"
+        },
+        {
+          "fr": "prêt",
+          "en": "ready"
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "id": "ep37",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "Alliance forcée",
+      "titleEn": "Forced Alliance",
+      "cefr": "B1",
+      "location": "Jaipur — Nahargarh Ridge at Night",
+      "plotBeat": "Vikram Rao reappears—bloodied after his own guild betrayed him—and reluctantly fights back-to-back with Aarav to escape a Syndicate ambush.",
+      "targetVocab": [
+        {
+          "fr": "l'alliance",
+          "en": "the alliance"
+        },
+        {
+          "fr": "trahir",
+          "en": "to betray"
+        },
+        {
+          "fr": "le dos",
+          "en": "the back"
+        },
+        {
+          "fr": "fierté",
+          "en": "pride"
+        },
+        {
+          "fr": "survivre",
+          "en": "to survive"
+        },
+        {
+          "fr": "égal",
+          "en": "equal"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "id": "ep38",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "Tempête de sable",
+      "titleEn": "Sandstorm",
+      "cefr": "B1",
+      "location": "Thar Desert Border",
+      "plotBeat": "In a blinding desert gale, Aarav unlocks the Third Seal—Vayu's Step—moving faster than the eye can track to sever the Syndicate's convoy.",
+      "targetVocab": [
+        {
+          "fr": "la tempête",
+          "en": "the storm"
+        },
+        {
+          "fr": "le sable",
+          "en": "the sand"
+        },
+        {
+          "fr": "la vitesse",
+          "en": "the speed"
+        },
+        {
+          "fr": "traverser",
+          "en": "to cut through"
+        },
+        {
+          "fr": "invisible",
+          "en": "invisible"
+        },
+        {
+          "fr": "le vent",
+          "en": "the wind"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "id": "ep39",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "Le sang du bureau",
+      "titleEn": "Blood in the Bureau",
+      "cefr": "B1",
+      "location": "Jaipur — Safe Room",
+      "plotBeat": "Vikram confesses that the Director of India's Hunter Bureau in New Delhi is secretly the architect behind the Asura Syndicate.",
+      "targetVocab": [
+        {
+          "fr": "avouer",
+          "en": "to confess"
+        },
+        {
+          "fr": "le directeur",
+          "en": "the director"
+        },
+        {
+          "fr": "corrompu",
+          "en": "corrupt"
+        },
+        {
+          "fr": "le pouvoir",
+          "en": "the power"
+        },
+        {
+          "fr": "la preuve",
+          "en": "the proof"
+        },
+        {
+          "fr": "décider",
+          "en": "to decide"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "id": "ep40",
+      "arc": 4,
+      "arcTitleFr": "Le Sang de Jaipur",
+      "arcTitleEn": "Blood of Jaipur",
+      "titleFr": "Cap au Nord",
+      "titleEn": "Heading North",
+      "cefr": "B1",
+      "location": "Jaipur — Cold Dawn",
+      "plotBeat": "With Guru Dev tracked to a frozen Himalayan prison shrine, Aarav, Riya, and Vikram head north before the Fourth Seal is broken.",
+      "targetVocab": [
+        {
+          "fr": "le nord",
+          "en": "the north"
+        },
+        {
+          "fr": "le froid",
+          "en": "the cold"
+        },
+        {
+          "fr": "sauver",
+          "en": "to save"
+        },
+        {
+          "fr": "le maître",
+          "en": "the master"
+        },
+        {
+          "fr": "le serment",
+          "en": "the oath"
+        },
+        {
+          "fr": "partir",
+          "en": "to depart"
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "id": "ep41",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "La neige noire",
+      "titleEn": "Black Snow",
+      "cefr": "B1",
+      "location": "Uttarakhand — Kedarnath Valley",
+      "plotBeat": "Ash-stained snow falls over the high Himalayan passes as dimensional cracks bleed freezing shadow mist across the valley.",
+      "targetVocab": [
+        {
+          "fr": "la neige",
+          "en": "the snow"
+        },
+        {
+          "fr": "le sommet",
+          "en": "the summit"
+        },
+        {
+          "fr": "geler",
+          "en": "to freeze"
+        },
+        {
+          "fr": "la fissure",
+          "en": "the crack"
+        },
+        {
+          "fr": "le souffle",
+          "en": "the breath"
+        },
+        {
+          "fr": "endurer",
+          "en": "to endure"
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "id": "ep42",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "Le monastère de glace",
+      "titleEn": "The Ice Monastery",
+      "cefr": "B1",
+      "location": "Ladakh — Cliffside Shrine",
+      "plotBeat": "In a silent cliffside monastery, Aarav learns the brutal truth: Guru Dev sealed half the Asura Sovereign inside his own body twenty years ago.",
+      "targetVocab": [
+        {
+          "fr": "la falaise",
+          "en": "the cliff"
+        },
+        {
+          "fr": "le passé",
+          "en": "the past"
+        },
+        {
+          "fr": "le sacrifice",
+          "en": "the sacrifice"
+        },
+        {
+          "fr": "sceller",
+          "en": "to seal"
+        },
+        {
+          "fr": "le poids",
+          "en": "the weight"
+        },
+        {
+          "fr": "accepter",
+          "en": "to accept"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "id": "ep43",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "Le lac gelé",
+      "titleEn": "The Frozen Lake",
+      "cefr": "B1",
+      "location": "Himalayas — Roopkund",
+      "plotBeat": "Across the cracking ice of Roopkund, Aarav duels the Syndicate's Frost General while Vikram holds the collapsing ridge.",
+      "targetVocab": [
+        {
+          "fr": "la glace",
+          "en": "the ice"
+        },
+        {
+          "fr": "fendre",
+          "en": "to split"
+        },
+        {
+          "fr": "le géant",
+          "en": "the giant"
+        },
+        {
+          "fr": "tenir bon",
+          "en": "to hold on"
+        },
+        {
+          "fr": "la foudre",
+          "en": "the lightning"
+        },
+        {
+          "fr": "surpasser",
+          "en": "to surpass"
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "id": "ep44",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "La fin d'un maître",
+      "titleEn": "End of a Master",
+      "cefr": "B1",
+      "location": "Himalayas — Mount Trishul Pass",
+      "plotBeat": "Guru Dev breaks his own seal to shield Aarav from a fatal strike, entrusting him with the final Vajra key before collapsing in the snow.",
+      "targetVocab": [
+        {
+          "fr": "l'héritage",
+          "en": "the legacy"
+        },
+        {
+          "fr": "protéger",
+          "en": "to protect"
+        },
+        {
+          "fr": "la blessure",
+          "en": "the wound"
+        },
+        {
+          "fr": "pleurer",
+          "en": "to weep"
+        },
+        {
+          "fr": "promettre",
+          "en": "to promise"
+        },
+        {
+          "fr": "continuer",
+          "en": "to carry on"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "id": "ep45",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "Ciel rouge sur Delhi",
+      "titleEn": "Red Sky over Delhi",
+      "cefr": "B1",
+      "location": "New Delhi — India Gate",
+      "plotBeat": "A colossal S-Rank Red Gate opens directly above India Gate in New Delhi as the corrupt Bureau Director initiates the Sovereign ritual.",
+      "targetVocab": [
+        {
+          "fr": "la capitale",
+          "en": "the capital"
+        },
+        {
+          "fr": "le ciel",
+          "en": "the sky"
+        },
+        {
+          "fr": "la panique",
+          "en": "the panic"
+        },
+        {
+          "fr": "défendre",
+          "en": "to defend"
+        },
+        {
+          "fr": "l'heure",
+          "en": "the hour"
+        },
+        {
+          "fr": "décisif",
+          "en": "decisive"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "id": "ep46",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "La diffusion",
+      "titleEn": "The Broadcast",
+      "cefr": "B1",
+      "location": "New Delhi — Bureau Command Tower",
+      "plotBeat": "Riya hijacks the national Bureau broadcast to expose the Director's crimes live, rallying honest hunters from Mumbai, Pune, Varanasi, and Jaipur.",
+      "targetVocab": [
+        {
+          "fr": "diffuser",
+          "en": "to broadcast"
+        },
+        {
+          "fr": "le réseau",
+          "en": "the network"
+        },
+        {
+          "fr": "révéler",
+          "en": "to reveal"
+        },
+        {
+          "fr": "l'allié",
+          "en": "the ally"
+        },
+        {
+          "fr": "rassembler",
+          "en": "to gather"
+        },
+        {
+          "fr": "le courage",
+          "en": "the courage"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "id": "ep47",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "Le Souverain",
+      "titleEn": "The Sovereign",
+      "cefr": "B1",
+      "location": "New Delhi — Astral Rift Core",
+      "plotBeat": "The half-awakened Asura Sovereign tears through the sky above Delhi, crushing S-Rank hunters with sheer gravity until Aarav steps forward alone.",
+      "targetVocab": [
+        {
+          "fr": "le silence",
+          "en": "the silence"
+        },
+        {
+          "fr": "trembler",
+          "en": "to tremble"
+        },
+        {
+          "fr": "l'obscurité",
+          "en": "the darkness"
+        },
+        {
+          "fr": "affronter",
+          "en": "to confront"
+        },
+        {
+          "fr": "seul",
+          "en": "alone"
+        },
+        {
+          "fr": "debout",
+          "en": "standing"
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "id": "ep48",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "Les Lames de Mumbai",
+      "titleEn": "The Blades of Mumbai",
+      "cefr": "B1",
+      "location": "Sky above New Delhi",
+      "plotBeat": "Not as a chosen god, but as a stubborn E-Rank kid who refused to stay down, Aarav ignites twin matte-black and gold Surya-Vajra blades and cleaves the Sovereign's crown.",
+      "targetVocab": [
+        {
+          "fr": "trancher",
+          "en": "to cleave"
+        },
+        {
+          "fr": "éclatant",
+          "en": "radiant"
+        },
+        {
+          "fr": "la volonté",
+          "en": "the willpower"
+        },
+        {
+          "fr": "détruire",
+          "en": "to destroy"
+        },
+        {
+          "fr": "accomplir",
+          "en": "to accomplish"
+        },
+        {
+          "fr": "libre",
+          "en": "free"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "id": "ep49",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "Après la pluie",
+      "titleEn": "After the Rain",
+      "cefr": "B1",
+      "location": "New Delhi — Dawn over Kartavya Path",
+      "plotBeat": "The Red Gate seals shut into quiet morning rain; Vikram offers Aarav a silent nod of respect, and Riya finally deletes his 'Rank: Error' file.",
+      "targetVocab": [
+        {
+          "fr": "l'aube",
+          "en": "the dawn"
+        },
+        {
+          "fr": "la paix",
+          "en": "the peace"
+        },
+        {
+          "fr": "le respect",
+          "en": "the respect"
+        },
+        {
+          "fr": "effacer",
+          "en": "to erase"
+        },
+        {
+          "fr": "respirer",
+          "en": "to breathe"
+        },
+        {
+          "fr": "enfin",
+          "en": "finally"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "id": "ep50",
+      "arc": 5,
+      "arcTitleFr": "L'Hiver de l'Himalaya & Delhi",
+      "arcTitleEn": "Himalayan Winter & Delhi Finale",
+      "titleFr": "Retour à Dadar",
+      "titleEn": "Back in Dadar",
+      "cefr": "B1",
+      "location": "Mumbai — Dadar Platform & KEM Hospital",
+      "plotBeat": "Back in Mumbai, Aarav walks out of KEM Hospital with a smiling, healthy Ananya—only for his phone to buzz with one new unregistered Breach ping across the sea.",
+      "targetVocab": [
+        {
+          "fr": "le retour",
+          "en": "the return"
+        },
+        {
+          "fr": "sourire",
+          "en": "to smile"
+        },
+        {
+          "fr": "la famille",
+          "en": "the family"
+        },
+        {
+          "fr": "l'avenir",
+          "en": "the future"
+        },
+        {
+          "fr": "l'alerte",
+          "en": "the alert"
+        },
+        {
+          "fr": "commencer",
+          "en": "to begin"
+        }
+      ]
+    }
+  ]
+}

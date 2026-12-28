@@ -157,6 +157,18 @@ body.read-page .pageBlock.show{display:grid}
 .epDrawer .epCard b,.epDrawer .epCard span{padding:0 8px}
 .epDrawer .epCard span{padding-bottom:8px;color:var(--mute);font-size:12px}
 .epDrawer .epCard.on{outline:2px solid var(--accent)}
+.sagaArc{margin:0 0 18px}
+.sagaArc h3{margin:0 0 4px;font:700 15px/1.25 var(--font-display)}
+.sagaArc > p{margin:0 0 10px;color:var(--mute);font-size:12px}
+.sagaArc .epGrid{margin-bottom:8px}
+.sagaSoon{
+  display:flex;flex-direction:column;gap:2px;
+  padding:8px 10px;margin:0 0 6px;
+  border:1px dashed var(--hairline);border-radius:10px;
+  color:var(--mute);background:var(--surface-2);
+}
+.sagaSoon b{font-size:13px;color:var(--ink);font-weight:600}
+.sagaSoon span{font-size:12px}
 
 #seriesKicker{position:absolute;left:-9999px}
 
