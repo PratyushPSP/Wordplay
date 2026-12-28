@@ -1,0 +1,808 @@
+{
+  "id": "ep02",
+  "seriesId": "lames-de-mumbai",
+  "number": 2,
+  "arc": 1,
+  "cefr": "A1",
+  "title": "Les Lames de Mumbai",
+  "titleEn": "The Blades of Mumbai",
+  "titleFr": "La facture",
+  "episodeTitleEn": "The Bill",
+  "chapterTitle": "Épisode 02 — La facture",
+  "chapterTitleEn": "Episode 02 — The Bill",
+  "location": "Mumbai — Quai de Dadar",
+  "original": true,
+  "license": "Original Indian mythic-action manhwa created for Wordplay French learning.",
+  "pageCount": 6,
+  "bubbleCount": 18,
+  "pages": [
+    {
+      "index": 1,
+      "image": "pages/ep02_p01.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Desperate close-quarters block against the Shadow Beast's claw on the wet platform.",
+      "bubbles": [
+        {
+          "id": "ep02-p01-b01",
+          "x": 8,
+          "y": 10,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "C'est trop lourd ! Mes bras tremblent !",
+          "en": "It's too heavy! My arms are shaking!",
+          "words": [
+            {
+              "t": "C'est",
+              "m": "it is / that is",
+              "n": "ce + est"
+            },
+            {
+              "t": "trop",
+              "m": "too / too much",
+              "n": "adv."
+            },
+            {
+              "t": "lourd",
+              "m": "heavy",
+              "n": "adj."
+            },
+            {
+              "t": "Mes",
+              "m": "my",
+              "n": "pl. poss."
+            },
+            {
+              "t": "bras",
+              "m": "arms",
+              "n": "m. pl."
+            },
+            {
+              "t": "tremblent",
+              "m": "are shaking",
+              "n": "trembler, pres."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p01-b02",
+          "x": 52,
+          "y": 26,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Les griffes frappent la lame d'or.",
+          "en": "The claws strike the golden blade.",
+          "words": [
+            {
+              "t": "Les",
+              "m": "the",
+              "n": "pl. article"
+            },
+            {
+              "t": "griffes",
+              "m": "claws",
+              "n": "f. pl."
+            },
+            {
+              "t": "frappent",
+              "m": "strike",
+              "n": "frapper, pres."
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "lame",
+              "m": "blade",
+              "n": "f."
+            },
+            {
+              "t": "d'",
+              "m": "of / from",
+              "n": "de (before vowel)"
+            },
+            {
+              "t": "or",
+              "m": "gold",
+              "n": "m."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p01-b03",
+          "x": 8,
+          "y": 74,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "Tiens bon... juste une seconde !",
+          "en": "Hold on... just one second!",
+          "words": [
+            {
+              "t": "Tiens",
+              "m": "hold (tiens bon = hold on)",
+              "n": "tenir, imp."
+            },
+            {
+              "t": "bon",
+              "m": "alright / well",
+              "n": "interj."
+            },
+            {
+              "t": "juste",
+              "m": "just",
+              "n": "adv."
+            },
+            {
+              "t": "une",
+              "m": "a / one",
+              "n": "f. article"
+            },
+            {
+              "t": "seconde",
+              "m": "second",
+              "n": "f."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "image": "pages/ep02_p02.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Aarav lunges through pitch-black space with one clean surgical golden slash through the beast.",
+      "bubbles": [
+        {
+          "id": "ep02-p02-b01",
+          "x": 8,
+          "y": 12,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Là ! Son côté est ouvert !",
+          "en": "There! Its side is open!",
+          "words": [
+            {
+              "t": "Là",
+              "m": "there",
+              "n": "adv."
+            },
+            {
+              "t": "Son",
+              "m": "his / her",
+              "n": "m. poss."
+            },
+            {
+              "t": "côté",
+              "m": "side",
+              "n": "m."
+            },
+            {
+              "t": "est",
+              "m": "is",
+              "n": "être, pres."
+            },
+            {
+              "t": "ouvert",
+              "m": "open",
+              "n": "adj."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p02-b02",
+          "x": 52,
+          "y": 66,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Un seul coup coupe l'ombre noire.",
+          "en": "One single strike cuts the dark shadow.",
+          "words": [
+            {
+              "t": "Un",
+              "m": "a / one",
+              "n": "m. article"
+            },
+            {
+              "t": "seul",
+              "m": "single / alone",
+              "n": "adj."
+            },
+            {
+              "t": "coup",
+              "m": "strike / blow",
+              "n": "m."
+            },
+            {
+              "t": "coupe",
+              "m": "cuts",
+              "n": "couper, pres."
+            },
+            {
+              "t": "l'",
+              "m": "the",
+              "n": "article (before vowel)"
+            },
+            {
+              "t": "ombre",
+              "m": "shadow",
+              "n": "f."
+            },
+            {
+              "t": "noire",
+              "m": "black / dark",
+              "n": "f. adj."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p02-b03",
+          "x": 8,
+          "y": 78,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "Laisse-moi vivre !",
+          "en": "Let me live!",
+          "words": [
+            {
+              "t": "Laisse-moi",
+              "m": "let me",
+              "n": "imperative"
+            },
+            {
+              "t": "vivre",
+              "m": "to live",
+              "n": "inf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "image": "pages/ep02_p03.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Aftermath: Aarav collapses on his knees on the wet station tiles, bleeding, smoking hand.",
+      "bubbles": [
+        {
+          "id": "ep02-p03-b01",
+          "x": 8,
+          "y": 10,
+          "w": 36,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Le monstre disparaît en fumée noire.",
+          "en": "The monster vanishes into black smoke.",
+          "words": [
+            {
+              "t": "Le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "monstre",
+              "m": "monster",
+              "n": "m."
+            },
+            {
+              "t": "disparaît",
+              "m": "vanishes",
+              "n": "disparaître, pres."
+            },
+            {
+              "t": "en",
+              "m": "in / into",
+              "n": "prep."
+            },
+            {
+              "t": "fumée",
+              "m": "smoke",
+              "n": "f."
+            },
+            {
+              "t": "noire",
+              "m": "black / dark",
+              "n": "f. adj."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p03-b02",
+          "x": 54,
+          "y": 26,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Je suis vivant... mais ma main fume.",
+          "en": "I'm alive... but my hand is smoking.",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "suis",
+              "m": "am",
+              "n": "être, je form"
+            },
+            {
+              "t": "vivant",
+              "m": "alive",
+              "n": "adj."
+            },
+            {
+              "t": "mais",
+              "m": "but",
+              "n": "conj."
+            },
+            {
+              "t": "ma",
+              "m": "my",
+              "n": "f. poss."
+            },
+            {
+              "t": "main",
+              "m": "hand",
+              "n": "f."
+            },
+            {
+              "t": "fume",
+              "m": "is smoking",
+              "n": "fumer, pres."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p03-b03",
+          "x": 54,
+          "y": 72,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Qui arrive maintenant ?",
+          "en": "Who's coming now?",
+          "words": [
+            {
+              "t": "Qui",
+              "m": "who",
+              "n": "pron."
+            },
+            {
+              "t": "arrive",
+              "m": "is coming / arrives",
+              "n": "arriver, pres."
+            },
+            {
+              "t": "maintenant",
+              "m": "now",
+              "n": "adv."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "image": "pages/ep02_p04.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Black boots splash in a puddle; Hunter Bureau analyst Riya towers above with a blue tablet.",
+      "bubbles": [
+        {
+          "id": "ep02-p04-b01",
+          "x": 8,
+          "y": 12,
+          "w": 36,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Des bottes noires entrent dans l'eau.",
+          "en": "Black boots step into the water.",
+          "words": [
+            {
+              "t": "Des",
+              "m": "some",
+              "n": "pl. article"
+            },
+            {
+              "t": "bottes",
+              "m": "boots",
+              "n": "f. pl."
+            },
+            {
+              "t": "noires",
+              "m": "black",
+              "n": "f. pl. adj."
+            },
+            {
+              "t": "entrent",
+              "m": "step / enter",
+              "n": "entrer, pres."
+            },
+            {
+              "t": "dans",
+              "m": "in / into",
+              "n": "prep."
+            },
+            {
+              "t": "l'",
+              "m": "the",
+              "n": "article (before vowel)"
+            },
+            {
+              "t": "eau",
+              "m": "water",
+              "n": "f."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p04-b02",
+          "x": 52,
+          "y": 22,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Ne bouge pas. Bureau des Chasseurs.",
+          "en": "Don't move. Hunter Bureau.",
+          "words": [
+            {
+              "t": "Ne",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "bouge",
+              "m": "move",
+              "n": "bouger, imp."
+            },
+            {
+              "t": "pas",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "Bureau",
+              "m": "Bureau / office",
+              "n": "m."
+            },
+            {
+              "t": "des",
+              "m": "some",
+              "n": "pl. article"
+            },
+            {
+              "t": "Chasseurs",
+              "m": "Hunters",
+              "n": "m. pl."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p04-b03",
+          "x": 52,
+          "y": 40,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Tu es seul sur ce quai ?",
+          "en": "Are you alone on this platform?",
+          "words": [
+            {
+              "t": "Tu",
+              "m": "you",
+              "n": "pron."
+            },
+            {
+              "t": "es",
+              "m": "are",
+              "n": "être, tu form"
+            },
+            {
+              "t": "seul",
+              "m": "single / alone",
+              "n": "adj."
+            },
+            {
+              "t": "sur",
+              "m": "on",
+              "n": "prep."
+            },
+            {
+              "t": "ce",
+              "m": "this / that",
+              "n": "m. det."
+            },
+            {
+              "t": "quai",
+              "m": "platform",
+              "n": "m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "image": "pages/ep02_p05.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Riya crouches and scans Aarav's scarred palm with a thin cyan beam.",
+      "bubbles": [
+        {
+          "id": "ep02-p05-b01",
+          "x": 8,
+          "y": 10,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Montre ta main droite. Tout de suite.",
+          "en": "Show your right hand. Right now.",
+          "words": [
+            {
+              "t": "Montre",
+              "m": "show!",
+              "n": "montrer, imp."
+            },
+            {
+              "t": "ta",
+              "m": "your",
+              "n": "f. poss."
+            },
+            {
+              "t": "main",
+              "m": "hand",
+              "n": "f."
+            },
+            {
+              "t": "droite",
+              "m": "right",
+              "n": "f. adj."
+            },
+            {
+              "t": "Tout",
+              "m": "right / all",
+              "n": "adv./det."
+            },
+            {
+              "t": "de",
+              "m": "of / from",
+              "n": "prep."
+            },
+            {
+              "t": "suite",
+              "m": "immediately (tout de suite)",
+              "n": "f."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p05-b02",
+          "x": 54,
+          "y": 22,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "Je ne suis pas un chasseur.",
+          "en": "I am not a hunter.",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "ne",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "suis",
+              "m": "am",
+              "n": "être, je form"
+            },
+            {
+              "t": "pas",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "un",
+              "m": "a / one",
+              "n": "m. article"
+            },
+            {
+              "t": "chasseur",
+              "m": "hunter",
+              "n": "m."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p05-b03",
+          "x": 8,
+          "y": 74,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Alors explique ce monstre mort.",
+          "en": "Then explain this dead monster.",
+          "words": [
+            {
+              "t": "Alors",
+              "m": "then / so",
+              "n": "adv."
+            },
+            {
+              "t": "explique",
+              "m": "explain!",
+              "n": "expliquer, imp."
+            },
+            {
+              "t": "ce",
+              "m": "this / that",
+              "n": "m. det."
+            },
+            {
+              "t": "monstre",
+              "m": "monster",
+              "n": "m."
+            },
+            {
+              "t": "mort",
+              "m": "dead",
+              "n": "adj."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "image": "pages/ep02_p06.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Cliffhanger close-up: Riya's eyes widen at the red-cyan error glare on her scanner tablet.",
+      "bubbles": [
+        {
+          "id": "ep02-p06-b01",
+          "x": 8,
+          "y": 12,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Riya",
+          "fr": "Attends... qu'est-ce que l'écran dit ?",
+          "en": "Wait... what does the screen say?",
+          "words": [
+            {
+              "t": "Attends",
+              "m": "wait",
+              "n": "attendre, imp."
+            },
+            {
+              "t": "qu'est-ce",
+              "m": "what is",
+              "n": "question phrase"
+            },
+            {
+              "t": "que",
+              "m": "that / what",
+              "n": "conj./pron."
+            },
+            {
+              "t": "l'",
+              "m": "the",
+              "n": "article (before vowel)"
+            },
+            {
+              "t": "écran",
+              "m": "screen",
+              "n": "m."
+            },
+            {
+              "t": "dit",
+              "m": "says",
+              "n": "dire, pres."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p06-b02",
+          "x": 52,
+          "y": 60,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Rang... erreur ? C'est impossible.",
+          "en": "Rank... error? That's impossible.",
+          "words": [
+            {
+              "t": "Rang",
+              "m": "rank",
+              "n": "m."
+            },
+            {
+              "t": "erreur",
+              "m": "error",
+              "n": "f."
+            },
+            {
+              "t": "C'est",
+              "m": "it is / that is",
+              "n": "ce + est"
+            },
+            {
+              "t": "impossible",
+              "m": "impossible",
+              "n": "adj."
+            }
+          ]
+        },
+        {
+          "id": "ep02-p06-b03",
+          "x": 52,
+          "y": 76,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Viens avec moi au Bureau.",
+          "en": "Come with me to the Bureau.",
+          "words": [
+            {
+              "t": "Viens",
+              "m": "come!",
+              "n": "venir, imp."
+            },
+            {
+              "t": "avec",
+              "m": "with",
+              "n": "prep."
+            },
+            {
+              "t": "moi",
+              "m": "me",
+              "n": "stressed pron."
+            },
+            {
+              "t": "au",
+              "m": "to the / at the",
+              "n": "à + le"
+            },
+            {
+              "t": "Bureau",
+              "m": "Bureau / office",
+              "n": "m."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

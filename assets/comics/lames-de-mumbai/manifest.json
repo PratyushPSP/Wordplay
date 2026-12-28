@@ -1,0 +1,64 @@
+{
+  "seriesId": "lames-de-mumbai",
+  "series": "The Blades of Mumbai",
+  "frenchTitle": "Les Lames de Mumbai",
+  "original": true,
+  "totalPlannedChapters": 50,
+  "chapterCount": 4,
+  "totalPages": 23,
+  "totalBubbles": 69,
+  "vocabCount": 253,
+  "coverImage": "pages/cover.webp",
+  "vocabFile": "vocab.json",
+  "outlineFile": "saga-outline-50.json",
+  "chapters": [
+    {
+      "id": "ep01",
+      "number": 1,
+      "cefr": "A1",
+      "titleFr": "Un dernier train",
+      "titleEn": "The Last Train",
+      "location": "Mumbai — Gare de Dadar",
+      "pageCount": 6,
+      "bubbleCount": 18,
+      "coverImage": "pages/ep01_p01.webp",
+      "dataFile": "chapters/ep01.json"
+    },
+    {
+      "id": "ep02",
+      "number": 2,
+      "cefr": "A1",
+      "titleFr": "La facture",
+      "titleEn": "The Bill",
+      "location": "Mumbai — Quai de Dadar",
+      "pageCount": 6,
+      "bubbleCount": 18,
+      "coverImage": "pages/ep02_p01.webp",
+      "dataFile": "chapters/ep02.json"
+    },
+    {
+      "id": "ep03",
+      "number": 3,
+      "cefr": "A1",
+      "titleFr": "Bureau de Mumbai",
+      "titleEn": "Mumbai Bureau",
+      "location": "Mumbai — Marine Drive",
+      "pageCount": 6,
+      "bubbleCount": 18,
+      "coverImage": "pages/ep03_p01.webp",
+      "dataFile": "chapters/ep03.json"
+    },
+    {
+      "id": "ep04",
+      "number": 4,
+      "cefr": "A1",
+      "titleFr": "Le libraire de Colaba",
+      "titleEn": "The Bookseller of Colaba",
+      "location": "Mumbai — Ruelle de Colaba",
+      "pageCount": 5,
+      "bubbleCount": 15,
+      "coverImage": "pages/ep04_p01.webp",
+      "dataFile": "chapters/ep04.json"
+    }
+  ]
+}

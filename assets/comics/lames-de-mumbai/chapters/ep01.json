@@ -1,0 +1,863 @@
+{
+  "id": "ep01",
+  "seriesId": "lames-de-mumbai",
+  "number": 1,
+  "arc": 1,
+  "cefr": "A1",
+  "title": "Les Lames de Mumbai",
+  "titleEn": "The Blades of Mumbai",
+  "titleFr": "Un dernier train",
+  "episodeTitleEn": "The Last Train",
+  "chapterTitle": "Épisode 01 — Un dernier train",
+  "chapterTitleEn": "Episode 01 — The Last Train",
+  "location": "Mumbai — Gare de Dadar",
+  "original": true,
+  "license": "Original Indian mythic-action manhwa created for Wordplay French learning.",
+  "pageCount": 6,
+  "bubbleCount": 18,
+  "pages": [
+    {
+      "index": 1,
+      "image": "pages/ep01_p01.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Rain-drenched Dadar station shelter. Aarav checks Ananya's hospital bill on his cracked phone.",
+      "bubbles": [
+        {
+          "id": "ep01-p01-b01",
+          "x": 6,
+          "y": 6,
+          "w": 34,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Minuit. Encore la pluie à Mumbai.",
+          "en": "Midnight. Rain again in Mumbai.",
+          "words": [
+            {
+              "t": "Minuit",
+              "m": "midnight",
+              "n": "m."
+            },
+            {
+              "t": "Encore",
+              "m": "again / still / more",
+              "n": "adv."
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "pluie",
+              "m": "rain",
+              "n": "f."
+            },
+            {
+              "t": "à",
+              "m": "in / at / to",
+              "n": "prep."
+            },
+            {
+              "t": "Mumbai",
+              "m": "Mumbai",
+              "n": "proper n."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p01-b02",
+          "x": 52,
+          "y": 42,
+          "w": 38,
+          "h": 10,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "La facture de l'hôpital augmente encore.",
+          "en": "The hospital bill is going up again.",
+          "words": [
+            {
+              "t": "La",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "facture",
+              "m": "bill",
+              "n": "f."
+            },
+            {
+              "t": "de",
+              "m": "of / from",
+              "n": "prep."
+            },
+            {
+              "t": "l'",
+              "m": "the",
+              "n": "article (before vowel)"
+            },
+            {
+              "t": "hôpital",
+              "m": "hospital",
+              "n": "m."
+            },
+            {
+              "t": "augmente",
+              "m": "is going up / increases",
+              "n": "augmenter, pres."
+            },
+            {
+              "t": "encore",
+              "m": "again / still / more",
+              "n": "adv."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p01-b03",
+          "x": 52,
+          "y": 60,
+          "w": 38,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Je dois payer pour Ananya demain.",
+          "en": "I have to pay for Ananya tomorrow.",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "dois",
+              "m": "must / have to",
+              "n": "devoir, je form"
+            },
+            {
+              "t": "payer",
+              "m": "to pay",
+              "n": "inf."
+            },
+            {
+              "t": "pour",
+              "m": "for",
+              "n": "prep."
+            },
+            {
+              "t": "Ananya",
+              "m": "Ananya",
+              "n": "proper n."
+            },
+            {
+              "t": "demain",
+              "m": "tomorrow",
+              "n": "adv."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "image": "pages/ep01_p02.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Inside the nearly empty last Mumbai local train under cold fluorescent lights.",
+      "bubbles": [
+        {
+          "id": "ep01-p02-b01",
+          "x": 8,
+          "y": 8,
+          "w": 36,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Le dernier train est presque vide.",
+          "en": "The last train is almost empty.",
+          "words": [
+            {
+              "t": "Le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "dernier",
+              "m": "last",
+              "n": "adj."
+            },
+            {
+              "t": "train",
+              "m": "train",
+              "n": "m."
+            },
+            {
+              "t": "est",
+              "m": "is",
+              "n": "être, pres."
+            },
+            {
+              "t": "presque",
+              "m": "almost",
+              "n": "adv."
+            },
+            {
+              "t": "vide",
+              "m": "empty",
+              "n": "adj."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p02-b02",
+          "x": 54,
+          "y": 24,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Je suis mort de fatigue.",
+          "en": "I am dead tired.",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "suis",
+              "m": "am",
+              "n": "être, je form"
+            },
+            {
+              "t": "mort",
+              "m": "dead",
+              "n": "adj."
+            },
+            {
+              "t": "de",
+              "m": "of / from",
+              "n": "prep."
+            },
+            {
+              "t": "fatigue",
+              "m": "exhaustion / fatigue",
+              "n": "f."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p02-b03",
+          "x": 54,
+          "y": 42,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Encore deux arrêts avant chez moi.",
+          "en": "Two more stops before home.",
+          "words": [
+            {
+              "t": "Encore",
+              "m": "again / still / more",
+              "n": "adv."
+            },
+            {
+              "t": "deux",
+              "m": "two",
+              "n": "num."
+            },
+            {
+              "t": "arrêts",
+              "m": "stops",
+              "n": "m. pl."
+            },
+            {
+              "t": "avant",
+              "m": "before",
+              "n": "prep."
+            },
+            {
+              "t": "chez",
+              "m": "at the home of",
+              "n": "prep."
+            },
+            {
+              "t": "moi",
+              "m": "me",
+              "n": "stressed pron."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "image": "pages/ep01_p03.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "A purple dimensional Breach cracks open over the wet station stairs as commuters flee.",
+      "bubbles": [
+        {
+          "id": "ep01-p03-b01",
+          "x": 50,
+          "y": 10,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Une brèche violette coupe le quai.",
+          "en": "A purple breach cuts across the platform.",
+          "words": [
+            {
+              "t": "Une",
+              "m": "a / one",
+              "n": "f. article"
+            },
+            {
+              "t": "brèche",
+              "m": "breach / rift",
+              "n": "f."
+            },
+            {
+              "t": "violette",
+              "m": "purple / violet",
+              "n": "f. adj."
+            },
+            {
+              "t": "coupe",
+              "m": "cuts",
+              "n": "couper, pres."
+            },
+            {
+              "t": "le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "quai",
+              "m": "platform",
+              "n": "m."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p03-b02",
+          "x": 52,
+          "y": 36,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Passant",
+          "fr": "Courez ! La sortie se ferme !",
+          "en": "Run! The exit is closing!",
+          "words": [
+            {
+              "t": "Courez",
+              "m": "run!",
+              "n": "courir, imp."
+            },
+            {
+              "t": "La",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "sortie",
+              "m": "exit",
+              "n": "f."
+            },
+            {
+              "t": "se",
+              "m": "itself",
+              "n": "refl. pron."
+            },
+            {
+              "t": "ferme",
+              "m": "closes / close!",
+              "n": "fermer, pres./imp."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p03-b03",
+          "x": 8,
+          "y": 58,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Mes jambes ne bougent plus...",
+          "en": "My legs won't move anymore...",
+          "words": [
+            {
+              "t": "Mes",
+              "m": "my",
+              "n": "pl. poss."
+            },
+            {
+              "t": "jambes",
+              "m": "legs",
+              "n": "f. pl."
+            },
+            {
+              "t": "ne",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "bougent",
+              "m": "move",
+              "n": "bouger, pres."
+            },
+            {
+              "t": "plus",
+              "m": "no more / anymore",
+              "n": "adv."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "image": "pages/ep01_p04.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Aarav is slammed onto the cracked tiles, bleeding, as a shadow beast looms over him.",
+      "bubbles": [
+        {
+          "id": "ep01-p04-b01",
+          "x": 52,
+          "y": 10,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Le choc brise le sol froid.",
+          "en": "The impact cracks the cold floor.",
+          "words": [
+            {
+              "t": "Le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "choc",
+              "m": "impact / shock",
+              "n": "m."
+            },
+            {
+              "t": "brise",
+              "m": "cracks / breaks",
+              "n": "briser, pres."
+            },
+            {
+              "t": "le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "sol",
+              "m": "floor / ground",
+              "n": "m."
+            },
+            {
+              "t": "froid",
+              "m": "cold",
+              "n": "adj."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p04-b02",
+          "x": 54,
+          "y": 38,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "Aïe... je n'ai plus d'air.",
+          "en": "Ugh... I can't breathe.",
+          "words": [
+            {
+              "t": "Aïe",
+              "m": "ouch / ugh",
+              "n": "interj."
+            },
+            {
+              "t": "je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "n'",
+              "m": "not",
+              "n": "ne (before vowel)"
+            },
+            {
+              "t": "ai",
+              "m": "have",
+              "n": "avoir, je form"
+            },
+            {
+              "t": "plus",
+              "m": "no more / anymore",
+              "n": "adv."
+            },
+            {
+              "t": "d'",
+              "m": "of / from",
+              "n": "de (before vowel)"
+            },
+            {
+              "t": "air",
+              "m": "air / breath",
+              "n": "m."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p04-b03",
+          "x": 10,
+          "y": 66,
+          "w": 38,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Non... pas ici. Pas comme ça.",
+          "en": "No... not here. Not like this.",
+          "words": [
+            {
+              "t": "Non",
+              "m": "no / right?",
+              "n": "adv."
+            },
+            {
+              "t": "pas",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "ici",
+              "m": "here",
+              "n": "adv."
+            },
+            {
+              "t": "Pas",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "comme",
+              "m": "like / as",
+              "n": "conj."
+            },
+            {
+              "t": "ça",
+              "m": "that / it",
+              "n": "pron."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "image": "pages/ep01_p05.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "A stark golden geometric Astra mark sears into Aarav's right palm with a wisp of steam.",
+      "bubbles": [
+        {
+          "id": "ep01-p05-b01",
+          "x": 8,
+          "y": 12,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Qu'est-ce que c'est sur ma main ?",
+          "en": "What is that on my hand?",
+          "words": [
+            {
+              "t": "Qu'est-ce",
+              "m": "what is",
+              "n": "question phrase"
+            },
+            {
+              "t": "que",
+              "m": "that / what",
+              "n": "conj./pron."
+            },
+            {
+              "t": "c'est",
+              "m": "it is / that is",
+              "n": "ce + est"
+            },
+            {
+              "t": "sur",
+              "m": "on",
+              "n": "prep."
+            },
+            {
+              "t": "ma",
+              "m": "my",
+              "n": "f. poss."
+            },
+            {
+              "t": "main",
+              "m": "hand",
+              "n": "f."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p05-b02",
+          "x": 52,
+          "y": 58,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Une marque d'or brûle sa peau.",
+          "en": "A golden mark burns his skin.",
+          "words": [
+            {
+              "t": "Une",
+              "m": "a / one",
+              "n": "f. article"
+            },
+            {
+              "t": "marque",
+              "m": "mark",
+              "n": "f."
+            },
+            {
+              "t": "d'",
+              "m": "of / from",
+              "n": "de (before vowel)"
+            },
+            {
+              "t": "or",
+              "m": "gold",
+              "n": "m."
+            },
+            {
+              "t": "brûle",
+              "m": "burns",
+              "n": "brûler, pres."
+            },
+            {
+              "t": "sa",
+              "m": "his / her",
+              "n": "f. poss."
+            },
+            {
+              "t": "peau",
+              "m": "skin",
+              "n": "f."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p05-b03",
+          "x": 8,
+          "y": 74,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Ça fait mal... mais je vois clair.",
+          "en": "It hurts... but I can see clearly.",
+          "words": [
+            {
+              "t": "Ça",
+              "m": "that / it",
+              "n": "pron."
+            },
+            {
+              "t": "fait",
+              "m": "makes / hurts (fait mal)",
+              "n": "faire, pres."
+            },
+            {
+              "t": "mal",
+              "m": "pain / hurt",
+              "n": "m."
+            },
+            {
+              "t": "mais",
+              "m": "but",
+              "n": "conj."
+            },
+            {
+              "t": "je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "vois",
+              "m": "see",
+              "n": "voir, je form"
+            },
+            {
+              "t": "clair",
+              "m": "clearly / clear",
+              "n": "adj./adv."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "image": "pages/ep01_p06.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Cliffhanger: the shadow beast lunges from darkness as Aarav's jagged golden blade ignites.",
+      "bubbles": [
+        {
+          "id": "ep01-p06-b01",
+          "x": 52,
+          "y": 12,
+          "w": 36,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "La bête saute dans le noir.",
+          "en": "The beast leaps out of the dark.",
+          "words": [
+            {
+              "t": "La",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "bête",
+              "m": "beast",
+              "n": "f."
+            },
+            {
+              "t": "saute",
+              "m": "leaps / is gone",
+              "n": "sauter, pres."
+            },
+            {
+              "t": "dans",
+              "m": "in / into",
+              "n": "prep."
+            },
+            {
+              "t": "le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "noir",
+              "m": "darkness / black",
+              "n": "m./adj."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p06-b02",
+          "x": 8,
+          "y": 46,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "Si je tombe, qui aide ma sœur ?",
+          "en": "If I fall, who helps my sister?",
+          "words": [
+            {
+              "t": "Si",
+              "m": "if",
+              "n": "conj."
+            },
+            {
+              "t": "je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "tombe",
+              "m": "fall / falls",
+              "n": "tomber, pres."
+            },
+            {
+              "t": "qui",
+              "m": "who",
+              "n": "pron."
+            },
+            {
+              "t": "aide",
+              "m": "aid / help / helps",
+              "n": "f. / aider, pres."
+            },
+            {
+              "t": "ma",
+              "m": "my",
+              "n": "f. poss."
+            },
+            {
+              "t": "sœur",
+              "m": "sister",
+              "n": "f."
+            }
+          ]
+        },
+        {
+          "id": "ep01-p06-b03",
+          "x": 50,
+          "y": 76,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Une lame d'or s'allume enfin.",
+          "en": "A golden blade finally ignites.",
+          "words": [
+            {
+              "t": "Une",
+              "m": "a / one",
+              "n": "f. article"
+            },
+            {
+              "t": "lame",
+              "m": "blade",
+              "n": "f."
+            },
+            {
+              "t": "d'",
+              "m": "of / from",
+              "n": "de (before vowel)"
+            },
+            {
+              "t": "or",
+              "m": "gold",
+              "n": "m."
+            },
+            {
+              "t": "s'",
+              "m": "itself / oneself",
+              "n": "se (before vowel)"
+            },
+            {
+              "t": "allume",
+              "m": "ignites / lights up",
+              "n": "allumer, pres."
+            },
+            {
+              "t": "enfin",
+              "m": "finally",
+              "n": "adv."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

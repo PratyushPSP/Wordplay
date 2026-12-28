@@ -1,0 +1,938 @@
+{
+  "id": "ep03",
+  "seriesId": "lames-de-mumbai",
+  "number": 3,
+  "arc": 1,
+  "cefr": "A1",
+  "title": "Les Lames de Mumbai",
+  "titleEn": "The Blades of Mumbai",
+  "titleFr": "Bureau de Mumbai",
+  "episodeTitleEn": "Mumbai Bureau",
+  "chapterTitle": "Épisode 03 — Bureau de Mumbai",
+  "chapterTitleEn": "Episode 03 — Mumbai Bureau",
+  "location": "Mumbai — Marine Drive",
+  "original": true,
+  "license": "Original Indian mythic-action manhwa created for Wordplay French learning.",
+  "pageCount": 6,
+  "bubbleCount": 18,
+  "pages": [
+    {
+      "index": 1,
+      "image": "pages/ep03_p01.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Rainy dawn over Marine Drive and the dark glass tower of the Mumbai Hunter Bureau.",
+      "bubbles": [
+        {
+          "id": "ep03-p01-b01",
+          "x": 8,
+          "y": 8,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Six heures du matin à Marine Drive.",
+          "en": "Six in the morning at Marine Drive.",
+          "words": [
+            {
+              "t": "Six",
+              "m": "six",
+              "n": "num."
+            },
+            {
+              "t": "heures",
+              "m": "hours / o'clock",
+              "n": "f. pl."
+            },
+            {
+              "t": "du",
+              "m": "of the / in the",
+              "n": "de + le"
+            },
+            {
+              "t": "matin",
+              "m": "morning",
+              "n": "m."
+            },
+            {
+              "t": "à",
+              "m": "in / at / to",
+              "n": "prep."
+            },
+            {
+              "t": "Marine",
+              "m": "Marine (Marine Drive)",
+              "n": "proper n."
+            },
+            {
+              "t": "Drive",
+              "m": "Drive (Marine Drive)",
+              "n": "proper n."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p01-b02",
+          "x": 52,
+          "y": 22,
+          "w": 38,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Je n'ai jamais vu cette tour de près.",
+          "en": "I've never seen this tower up close.",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "n'",
+              "m": "not",
+              "n": "ne (before vowel)"
+            },
+            {
+              "t": "ai",
+              "m": "have",
+              "n": "avoir, je form"
+            },
+            {
+              "t": "jamais",
+              "m": "never",
+              "n": "adv."
+            },
+            {
+              "t": "vu",
+              "m": "seen",
+              "n": "voir, p.p."
+            },
+            {
+              "t": "cette",
+              "m": "this / that",
+              "n": "f. det."
+            },
+            {
+              "t": "tour",
+              "m": "tower",
+              "n": "f."
+            },
+            {
+              "t": "de",
+              "m": "of / from",
+              "n": "prep."
+            },
+            {
+              "t": "près",
+              "m": "close / near (de près)",
+              "n": "adv."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p01-b03",
+          "x": 52,
+          "y": 74,
+          "w": 38,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Je veux juste rentrer voir Ananya.",
+          "en": "I just want to go back and see Ananya.",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "veux",
+              "m": "want",
+              "n": "vouloir, je form"
+            },
+            {
+              "t": "juste",
+              "m": "just",
+              "n": "adv."
+            },
+            {
+              "t": "rentrer",
+              "m": "to go back home",
+              "n": "inf."
+            },
+            {
+              "t": "voir",
+              "m": "to see",
+              "n": "inf."
+            },
+            {
+              "t": "Ananya",
+              "m": "Ananya",
+              "n": "proper n."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "image": "pages/ep03_p02.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Sterile glass interrogation room. Riya questions bandaged Aarav across a cold steel table.",
+      "bubbles": [
+        {
+          "id": "ep03-p02-b01",
+          "x": 52,
+          "y": 12,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Un éveil caché est un crime grave.",
+          "en": "A hidden awakening is a serious crime.",
+          "words": [
+            {
+              "t": "Un",
+              "m": "a / one",
+              "n": "m. article"
+            },
+            {
+              "t": "éveil",
+              "m": "awakening",
+              "n": "m."
+            },
+            {
+              "t": "caché",
+              "m": "hidden",
+              "n": "adj."
+            },
+            {
+              "t": "est",
+              "m": "is",
+              "n": "être, pres."
+            },
+            {
+              "t": "un",
+              "m": "a / one",
+              "n": "m. article"
+            },
+            {
+              "t": "crime",
+              "m": "crime",
+              "n": "m."
+            },
+            {
+              "t": "grave",
+              "m": "serious",
+              "n": "adj."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p02-b02",
+          "x": 8,
+          "y": 42,
+          "w": 36,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "Je ne mens pas ! C'est arrivé hier.",
+          "en": "I'm not lying! It happened yesterday.",
+          "words": [
+            {
+              "t": "Je",
+              "m": "I",
+              "n": "pron."
+            },
+            {
+              "t": "ne",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "mens",
+              "m": "lie",
+              "n": "mentir, pres."
+            },
+            {
+              "t": "pas",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "C'est",
+              "m": "it is / that is",
+              "n": "ce + est"
+            },
+            {
+              "t": "arrivé",
+              "m": "happened",
+              "n": "arriver, p.p."
+            },
+            {
+              "t": "hier",
+              "m": "yesterday",
+              "n": "adv."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p02-b03",
+          "x": 52,
+          "y": 58,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Les chiffres ne mentent jamais, Aarav.",
+          "en": "Numbers never lie, Aarav.",
+          "words": [
+            {
+              "t": "Les",
+              "m": "the",
+              "n": "pl. article"
+            },
+            {
+              "t": "chiffres",
+              "m": "numbers",
+              "n": "m. pl."
+            },
+            {
+              "t": "ne",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "mentent",
+              "m": "lie",
+              "n": "mentir, pres."
+            },
+            {
+              "t": "jamais",
+              "m": "never",
+              "n": "adv."
+            },
+            {
+              "t": "Aarav",
+              "m": "Aarav",
+              "n": "proper n."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "image": "pages/ep03_p03.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Close-up: Aarav's jaw tightens as Riya slides Ananya's hospital aid folder across the steel table.",
+      "bubbles": [
+        {
+          "id": "ep03-p03-b01",
+          "x": 52,
+          "y": 10,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Ta sœur est à l'hôpital KEM, non ?",
+          "en": "Your sister is at KEM Hospital, right?",
+          "words": [
+            {
+              "t": "Ta",
+              "m": "your",
+              "n": "f. poss."
+            },
+            {
+              "t": "sœur",
+              "m": "sister",
+              "n": "f."
+            },
+            {
+              "t": "est",
+              "m": "is",
+              "n": "être, pres."
+            },
+            {
+              "t": "à",
+              "m": "in / at / to",
+              "n": "prep."
+            },
+            {
+              "t": "l'",
+              "m": "the",
+              "n": "article (before vowel)"
+            },
+            {
+              "t": "hôpital",
+              "m": "hospital",
+              "n": "m."
+            },
+            {
+              "t": "KEM",
+              "m": "KEM (hospital)",
+              "n": "proper n."
+            },
+            {
+              "t": "non",
+              "m": "no / right?",
+              "n": "adv."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p03-b02",
+          "x": 52,
+          "y": 26,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Riya",
+          "fr": "Si tu mens, son aide médicale saute.",
+          "en": "If you lie, her medical aid is gone.",
+          "words": [
+            {
+              "t": "Si",
+              "m": "if",
+              "n": "conj."
+            },
+            {
+              "t": "tu",
+              "m": "you",
+              "n": "pron."
+            },
+            {
+              "t": "mens",
+              "m": "lie",
+              "n": "mentir, pres."
+            },
+            {
+              "t": "son",
+              "m": "his / her",
+              "n": "m. poss."
+            },
+            {
+              "t": "aide",
+              "m": "aid / help / helps",
+              "n": "f. / aider, pres."
+            },
+            {
+              "t": "médicale",
+              "m": "medical",
+              "n": "f. adj."
+            },
+            {
+              "t": "saute",
+              "m": "leaps / is gone",
+              "n": "sauter, pres."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p03-b03",
+          "x": 8,
+          "y": 66,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Aarav",
+          "fr": "Ne mêle pas ma sœur à ça.",
+          "en": "Don't drag my sister into this.",
+          "words": [
+            {
+              "t": "Ne",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "mêle",
+              "m": "drag / mix",
+              "n": "mêler, imp."
+            },
+            {
+              "t": "pas",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "ma",
+              "m": "my",
+              "n": "f. poss."
+            },
+            {
+              "t": "sœur",
+              "m": "sister",
+              "n": "f."
+            },
+            {
+              "t": "à",
+              "m": "in / at / to",
+              "n": "prep."
+            },
+            {
+              "t": "ça",
+              "m": "that / it",
+              "n": "pron."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "image": "pages/ep03_p04.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "S-Rank Hunter Vikram Rao pauses outside the glass wall, looking down at Aarav with cold contempt.",
+      "bubbles": [
+        {
+          "id": "ep03-p04-b01",
+          "x": 8,
+          "y": 10,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Derrière la vitre, Vikram Rao s'arrête.",
+          "en": "Behind the glass, Vikram Rao stops.",
+          "words": [
+            {
+              "t": "Derrière",
+              "m": "behind",
+              "n": "prep."
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "vitre",
+              "m": "glass / pane",
+              "n": "f."
+            },
+            {
+              "t": "Vikram",
+              "m": "Vikram",
+              "n": "proper n."
+            },
+            {
+              "t": "Rao",
+              "m": "Rao",
+              "n": "proper n."
+            },
+            {
+              "t": "s'",
+              "m": "itself / oneself",
+              "n": "se (before vowel)"
+            },
+            {
+              "t": "arrête",
+              "m": "stops",
+              "n": "arrêter, pres."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p04-b02",
+          "x": 52,
+          "y": 18,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Vikram",
+          "fr": "C'est ça, ton anomalie de Dadar ?",
+          "en": "That's your Dadar anomaly?",
+          "words": [
+            {
+              "t": "C'est",
+              "m": "it is / that is",
+              "n": "ce + est"
+            },
+            {
+              "t": "ça",
+              "m": "that / it",
+              "n": "pron."
+            },
+            {
+              "t": "ton",
+              "m": "your",
+              "n": "m. poss."
+            },
+            {
+              "t": "anomalie",
+              "m": "anomaly",
+              "n": "f."
+            },
+            {
+              "t": "de",
+              "m": "of / from",
+              "n": "prep."
+            },
+            {
+              "t": "Dadar",
+              "m": "Dadar (Mumbai)",
+              "n": "proper n."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p04-b03",
+          "x": 8,
+          "y": 68,
+          "w": 36,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Ce regard... il me regarde comme un rien.",
+          "en": "That look... he looks at me like nothing.",
+          "words": [
+            {
+              "t": "Ce",
+              "m": "this / that",
+              "n": "m. det."
+            },
+            {
+              "t": "regard",
+              "m": "look / gaze",
+              "n": "m."
+            },
+            {
+              "t": "il",
+              "m": "he / it",
+              "n": "pron."
+            },
+            {
+              "t": "me",
+              "m": "me",
+              "n": "obj. pron."
+            },
+            {
+              "t": "regarde",
+              "m": "looks at",
+              "n": "regarder, pres."
+            },
+            {
+              "t": "comme",
+              "m": "like / as",
+              "n": "conj."
+            },
+            {
+              "t": "un",
+              "m": "a / one",
+              "n": "m. article"
+            },
+            {
+              "t": "rien",
+              "m": "nothing",
+              "n": "pron."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "image": "pages/ep03_p05.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Vikram smirks coldly beside the dim low-tier blue rank gauge on the corridor wall.",
+      "bubbles": [
+        {
+          "id": "ep03-p05-b01",
+          "x": 8,
+          "y": 12,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Vikram",
+          "fr": "Un petit rang E. Quelle perte de temps.",
+          "en": "A little E-Rank. What a waste of time.",
+          "words": [
+            {
+              "t": "Un",
+              "m": "a / one",
+              "n": "m. article"
+            },
+            {
+              "t": "petit",
+              "m": "little / small",
+              "n": "adj."
+            },
+            {
+              "t": "rang",
+              "m": "rank",
+              "n": "m."
+            },
+            {
+              "t": "E",
+              "m": "E (rank)",
+              "n": "letter"
+            },
+            {
+              "t": "Quelle",
+              "m": "what a",
+              "n": "f. det."
+            },
+            {
+              "t": "perte",
+              "m": "waste / loss",
+              "n": "f."
+            },
+            {
+              "t": "de",
+              "m": "of / from",
+              "n": "prep."
+            },
+            {
+              "t": "temps",
+              "m": "time",
+              "n": "m."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p05-b02",
+          "x": 52,
+          "y": 42,
+          "w": 38,
+          "h": 9,
+          "type": "speech",
+          "speaker": "Vikram",
+          "fr": "Laisse-le sortir. Il ne vaut rien.",
+          "en": "Let him out. He's worth nothing.",
+          "words": [
+            {
+              "t": "Laisse-le",
+              "m": "let him",
+              "n": "imperative"
+            },
+            {
+              "t": "sortir",
+              "m": "to go out",
+              "n": "inf."
+            },
+            {
+              "t": "Il",
+              "m": "he / it",
+              "n": "pron."
+            },
+            {
+              "t": "ne",
+              "m": "not",
+              "n": "neg."
+            },
+            {
+              "t": "vaut",
+              "m": "is worth",
+              "n": "valoir, pres."
+            },
+            {
+              "t": "rien",
+              "m": "nothing",
+              "n": "pron."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p05-b03",
+          "x": 8,
+          "y": 74,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Le capteur cache la vraie force d'Aarav.",
+          "en": "The scanner hides Aarav's real power.",
+          "words": [
+            {
+              "t": "Le",
+              "m": "the",
+              "n": "m. article"
+            },
+            {
+              "t": "capteur",
+              "m": "scanner / sensor",
+              "n": "m."
+            },
+            {
+              "t": "cache",
+              "m": "hides / hide!",
+              "n": "cacher, pres./imp."
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "vraie",
+              "m": "real / true",
+              "n": "f. adj."
+            },
+            {
+              "t": "force",
+              "m": "power / strength",
+              "n": "f."
+            },
+            {
+              "t": "d'",
+              "m": "of / from",
+              "n": "de (before vowel)"
+            },
+            {
+              "t": "Aarav",
+              "m": "Aarav",
+              "n": "proper n."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "image": "pages/ep03_p06.webp",
+      "width": 880,
+      "height": 1173,
+      "scene": "Outside the Bureau in the drizzle, Aarav pulls a mysterious folded note from his pocket.",
+      "bubbles": [
+        {
+          "id": "ep03-p06-b01",
+          "x": 8,
+          "y": 14,
+          "w": 38,
+          "h": 9,
+          "type": "narration",
+          "speaker": "Narrateur",
+          "fr": "Dehors, la pluie fine tombe encore.",
+          "en": "Outside, the fine rain still falls.",
+          "words": [
+            {
+              "t": "Dehors",
+              "m": "outside",
+              "n": "adv."
+            },
+            {
+              "t": "la",
+              "m": "the",
+              "n": "f. article"
+            },
+            {
+              "t": "pluie",
+              "m": "rain",
+              "n": "f."
+            },
+            {
+              "t": "fine",
+              "m": "fine / light",
+              "n": "f. adj."
+            },
+            {
+              "t": "tombe",
+              "m": "fall / falls",
+              "n": "tomber, pres."
+            },
+            {
+              "t": "encore",
+              "m": "again / still / more",
+              "n": "adv."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p06-b02",
+          "x": 52,
+          "y": 54,
+          "w": 38,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Attends... qui a mis ce papier ici ?",
+          "en": "Wait... who put this paper here?",
+          "words": [
+            {
+              "t": "Attends",
+              "m": "wait",
+              "n": "attendre, imp."
+            },
+            {
+              "t": "qui",
+              "m": "who",
+              "n": "pron."
+            },
+            {
+              "t": "a",
+              "m": "has",
+              "n": "avoir, pres."
+            },
+            {
+              "t": "mis",
+              "m": "put",
+              "n": "mettre, p.p."
+            },
+            {
+              "t": "ce",
+              "m": "this / that",
+              "n": "m. det."
+            },
+            {
+              "t": "papier",
+              "m": "paper / note",
+              "n": "m."
+            },
+            {
+              "t": "ici",
+              "m": "here",
+              "n": "adv."
+            }
+          ]
+        },
+        {
+          "id": "ep03-p06-b03",
+          "x": 8,
+          "y": 74,
+          "w": 38,
+          "h": 9,
+          "type": "thought",
+          "speaker": "Aarav",
+          "fr": "Une adresse à Colaba. Ce soir.",
+          "en": "An address in Colaba. Tonight.",
+          "words": [
+            {
+              "t": "Une",
+              "m": "a / one",
+              "n": "f. article"
+            },
+            {
+              "t": "adresse",
+              "m": "address",
+              "n": "f."
+            },
+            {
+              "t": "à",
+              "m": "in / at / to",
+              "n": "prep."
+            },
+            {
+              "t": "Colaba",
+              "m": "Colaba (Mumbai)",
+              "n": "proper n."
+            },
+            {
+              "t": "Ce",
+              "m": "this / that",
+              "n": "m. det."
+            },
+            {
+              "t": "soir",
+              "m": "evening / tonight",
+              "n": "m."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
