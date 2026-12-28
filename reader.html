@@ -4,26 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reader · Wordplay</title>
-<meta name="description" content="Read beginner French manhwa, Pepper&amp;Carrot, and Bonjour Black Jack. Tap a bubble for English, word-by-word help, and audio.">
+<meta name="description" content="Read beginner French manhwa, Pepper&amp;Carrot, and Bonjour Black Jack. Tap a numbered pin, then study the French in the dialogue strip.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
 <script src="js/theme-boot.js"></script>
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/manga.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
-<body class="mode-french read-scroll page-reader">
+<body class="mode-pins lang-both read-scroll page-reader">
 <a class="skip" href="#reader">Skip to the story</a>
 <nav class="siteNav" aria-label="Wordplay">
 <a class="brand" href="index.html"><i aria-hidden="true"></i>Wordplay</a>
-<p class="pageTitle">Reader</p>
 <div class="navLinks">
 <a href="index.html">Home</a>
-<a href="reader.html" aria-current="page">Reader</a>
+<a href="reader.html" aria-current="page">Read</a>
 <a href="games.html">Games</a>
 <a href="word-player.html">Word Player</a>
-<a href="lessons.html">Book Lessons</a>
+<a href="lessons.html">Lessons</a>
 </div>
 <div class="navTools">
 <button class="vocabPill" id="vocabBtn" type="button">My Vocab · <span id="vocabCount">0</span></button>
@@ -31,8 +30,8 @@
 </div>
 </nav>
 
-<header class="hero hud" id="readerHud">
-<div class="heroWrap">
+<header class="readerBar" id="readerHud">
+<div class="row">
 <div class="switcher">
 <div class="seg" role="group" aria-label="Choose a story">
 <button type="button" data-series="healer">Healer</button>
@@ -41,35 +40,39 @@
 </div>
 <button class="epPick" type="button" id="epPick" hidden>Choose episode</button>
 </div>
+<div class="speedPills" role="group" aria-label="Speech speed">
+<button type="button" data-rate="0.75" aria-pressed="false">0.75×</button>
+<button type="button" data-rate="1" aria-pressed="true">1.0×</button>
+</div>
+</div>
 <p class="kicker" id="seriesKicker">Interactive French story</p>
 <h1 id="chapterTitle">Loading…</h1>
 <p class="sub" id="chapterSub"></p>
-<div class="stats">
-<div class="stat"><b id="stPages">0 / 0</b><span>Pages read</span></div>
-<div class="stat"><b id="stBubbles">0 / 0</b><span>Bubbles studied</span></div>
-<div class="stat"><b id="stVocab">0</b><span>Saved words</span></div>
+<div class="row">
+<div class="seg" role="group" aria-label="Reader mode" id="overlaySeg">
+<button type="button" data-overlay="pins" aria-pressed="true">Clean Pins</button>
+<button type="button" data-overlay="original" aria-pressed="false" id="origBtn">Original Art</button>
 </div>
-<div class="telemetry">
-<div class="prog" aria-hidden="true"><i id="progBar"></i></div>
-<span class="hudCount" id="hudCount">00/00</span>
-</div>
-<p class="hintLine" id="progLabel">0% of bubbles studied</p>
-<p class="hintLine">Tap a bubble to study the French. The first bubble pulses so you know where to start.</p>
-</div>
-</header>
-
-<div class="controlPill controls">
-<div class="seg" role="group" aria-label="Bubble overlay mode" id="overlaySeg">
-<button type="button" data-overlay="french" aria-pressed="true">FR</button>
-<button type="button" data-overlay="both" aria-pressed="false">FR+EN</button>
-<button type="button" data-overlay="original" aria-pressed="false" id="origBtn">ORIG</button>
+<div class="seg" role="group" aria-label="Dialogue language" id="langSeg">
+<button type="button" data-lang="fr" aria-pressed="false">FR</button>
+<button type="button" data-lang="both" aria-pressed="true">FR + EN</button>
 </div>
 <div class="seg" role="group" aria-label="Reading mode">
 <button type="button" data-read="scroll" aria-pressed="true">Scroll</button>
 <button type="button" data-read="page" aria-pressed="false">Pages</button>
 </div>
+</div>
+<div class="readerMeta">
+<span>Pages <b id="stPages">0 / 0</b></span>
+<span>Bubbles <b id="stBubbles">0 / 0</b></span>
+<span>Saved <b id="stVocab">0</b></span>
 <span class="vocabBadge">Vocab · <span id="readerVocab">0</span></span>
 </div>
+<div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+<p class="hintLine" id="progLabel">0% of bubbles studied</p>
+<p class="hintLine">Tap a numbered pin, then study the matching card. French words are tappable.</p>
+<span class="hudCount" id="hudCount" hidden>00/00</span>
+</header>
 
 <main class="readerWrap" id="reader">
 <section>
@@ -85,14 +88,13 @@
 <a id="nextEp" href="#">Next episode →</a>
 </div>
 </section>
-<aside class="study studyDesk" id="studyDesk" aria-live="polite"></aside>
+<aside class="study studyDesk" id="studyDesk" hidden></aside>
 </main>
 
 <div class="sheetMask" id="sheetMask"></div>
-<section class="sheet" id="studySheet" aria-hidden="true" aria-label="Bubble study sheet">
-<div class="grab" id="sheetGrab" aria-hidden="true"></div>
-<button class="chip" type="button" id="closeSheet">Close</button>
+<section class="sheet" id="studySheet" aria-hidden="true" hidden>
 <div id="studySheetBody"></div>
+<button type="button" id="closeSheet" hidden>Close</button>
 </section>
 
 <div class="drawerMask" id="epMask"></div>

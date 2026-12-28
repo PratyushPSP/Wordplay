@@ -1,43 +1,40 @@
-/* Kinetic Ink overrides for Book Lessons */
-:root, :root[data-theme="dark"]{
-  --bg:#06070B;--ink:#F1F5FF;--mute:#8E9BB8;--line:rgba(255,255,255,.10);
-  --card:#0D1018;--blue:#22D3EE;--m:#22D3EE;--red:#FF5C77;--soft:#151A28;
-  --ok:#B8FF3B;--rule:rgba(255,255,255,.10);
+/* Clean studio overrides for Book Lessons */
+:root, :root[data-theme="light"]{
+  --bg:#FAFAFA;--ink:#111827;--mute:#6B7280;--line:rgba(17,24,39,.10);
+  --card:#FFFFFF;--blue:#16A34A;--m:#16A34A;--red:#DC2626;--soft:#F3F4F6;
+  --ok:#16A34A;--rule:rgba(17,24,39,.12);
 }
-:root[data-theme="light"]{
-  --bg:#F3F5FA;--ink:#0B1020;--mute:#52607A;--line:rgba(15,23,42,.10);
-  --card:#FFFFFF;--blue:#0284C7;--m:#0284C7;--red:#DC2626;--soft:#E9EEF7;
-  --ok:#15803D;--rule:rgba(15,23,42,.12);
+:root[data-theme="dark"]{
+  --bg:#0F1115;--ink:#F3F4F6;--mute:#9CA3AF;--line:rgba(255,255,255,.10);
+  --card:#181B22;--blue:#00C853;--m:#00C853;--red:#F87171;--soft:#22262F;
+  --ok:#00C853;--rule:rgba(255,255,255,.12);
 }
 body.page-lessons{
-  background:
-    radial-gradient(900px 420px at 88% -8%, color-mix(in srgb,var(--violet) 16%, transparent), transparent 55%),
-    var(--bg) !important;
+  background:var(--bg) !important;
   color:var(--ink) !important;
   font-family:var(--font-body) !important;
 }
 body.page-lessons h1, body.page-lessons h2, body.page-lessons .tk, body.page-lessons .sheet h3, body.page-lessons .qz h3, body.page-lessons .do h3, body.page-lessons .say, body.page-lessons .cc{
   font-family:var(--font-display) !important;
-  letter-spacing:-.025em;
+  letter-spacing:-.03em;
 }
 body.page-lessons .hero{background:transparent !important;color:var(--ink) !important}
 body.page-lessons .today, body.page-lessons .sheet, body.page-lessons .list, body.page-lessons .qz, body.page-lessons .map{
-  background:var(--glass) !important;
+  background:var(--surface-1) !important;
   border:1px solid var(--hairline);
-  backdrop-filter:blur(16px) saturate(160%);
 }
-body.page-lessons .cta{background:var(--cyan) !important;color:var(--on-accent) !important}
+body.page-lessons .cta{background:var(--accent) !important;color:var(--on-accent) !important}
 body.page-lessons .cta.alt{background:var(--surface-2) !important;color:var(--ink) !important}
-body.page-lessons .prog i{background:var(--lime) !important}
-body.page-lessons .tabs button[aria-pressed=true]{background:var(--cyan) !important;border-color:var(--cyan) !important;color:var(--on-accent) !important}
+body.page-lessons .prog i{background:var(--accent) !important}
+body.page-lessons .tabs button[aria-pressed=true]{background:var(--accent) !important;border-color:var(--accent) !important;color:var(--on-accent) !important}
 body.page-lessons .spine.now{background:var(--coral) !important}
-body.page-lessons .spine.done{background:var(--lime) !important;color:#041016 !important}
+body.page-lessons .spine.done{background:var(--accent) !important;color:#fff !important}
 body.page-lessons .legend{color:var(--mute) !important}
 body.page-lessons .shelf{border-bottom-color:var(--hairline) !important}
 body.page-lessons .done{background:var(--ink) !important;color:var(--bg) !important}
-body.page-lessons .done[aria-pressed=true]{background:var(--lime) !important;color:#041016 !important}
-body.page-lessons .say{color:var(--cyan) !important}
-body.page-lessons :focus-visible{outline-color:var(--cyan) !important}
+body.page-lessons .done[aria-pressed=true]{background:var(--accent) !important;color:#fff !important}
+body.page-lessons .say{color:var(--accent) !important}
+body.page-lessons :focus-visible{outline-color:var(--accent) !important}
 @media (max-width:767px){
   body.page-lessons{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
 }

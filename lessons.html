@@ -7,7 +7,7 @@
 <meta name="claude:search" content="A study companion that teaches the French grammar book Complete French All-in-One chapter by chapter; you pick any chapter from a shelf of spines or a list. Each lesson has visual rule tables, verb charts, examples you tap to hear in French, quick self-check questions, and the exact pages and exercises to do in the book. It looks like a French school notebook under a blue band with a shelf of chapter spines. Also known as a grammar course, textbook companion or lesson planner.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
 <script src="js/theme-boot.js"></script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/site.css">
@@ -18,14 +18,14 @@
    COLOUR French blue band edge to edge, white paper, red for where you are, traps and verb endings
    TYPE Fraunces for French and titles, Inter for everything else
    LAYOUT title row; blue band with continue card + shelf; chapter list beside the lesson sheet on wide screens, stacked on a phone */
-:root{color-scheme:dark;--bg:#06070B;--ink:#F1F5FF;--mute:#8E9BB8;--line:rgba(255,255,255,.10);--card:#0D1018;--blue:#22D3EE;--m:#22D3EE;--red:#FF5C77;--soft:#151A28;--ok:#B8FF3B;--rule:rgba(255,255,255,.10)}
+:root{color-scheme:light;--bg:#FAFAFA;--ink:#111827;--mute:#6B7280;--line:rgba(17,24,39,.10);--card:#FFFFFF;--blue:#16A34A;--m:#16A34A;--red:#DC2626;--soft:#F3F4F6;--ok:#16A34A;--rule:rgba(17,24,39,.12)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Inter","Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(18px,3vw,40px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-h1,h2{font:600 clamp(30px,4.6vw,44px)/1.05 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1,h2{font:600 clamp(30px,4.6vw,44px)/1.05 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
 button,select,input{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
@@ -36,13 +36,12 @@ button{cursor:pointer}
 <a class="skip" href="#main">Skip to lessons</a>
 <nav class="siteNav" aria-label="Wordplay">
 <a class="brand" href="index.html"><i aria-hidden="true"></i>Wordplay</a>
-<p class="pageTitle">Book Lessons</p>
 <div class="navLinks">
 <a href="index.html">Home</a>
-<a href="reader.html">Reader</a>
+<a href="reader.html">Read</a>
 <a href="games.html">Games</a>
 <a href="word-player.html">Word Player</a>
-<a href="lessons.html" aria-current="page">Book Lessons</a>
+<a href="lessons.html" aria-current="page">Lessons</a>
 </div>
 <div class="navTools">
 <button class="vocabPill" id="vocabBtn" type="button">My Vocab · <span id="vocabCount">0</span></button>
@@ -68,7 +67,7 @@ button{cursor:pointer}
 .tdate{font-weight:600;color:var(--mute)}
 .nav{display:flex;gap:6px}
 .nav button{min-height:44px;min-width:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:600}
-.tk{font:600 clamp(26px,3.6vw,38px)/1.1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.01em;margin:0}
+.tk{font:600 clamp(26px,3.6vw,38px)/1.1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.01em;margin:0}
 .tk small{display:block;font:500 16px/1.4 "Plus Jakarta Sans",sans-serif;color:var(--mute);margin-top:6px;letter-spacing:0}
 .tline{margin:10px 0 0;max-width:72ch}
 .prog{height:8px;border-radius:9px;background:var(--soft);margin:14px 0 0;overflow:hidden;max-width:560px}.prog i{display:block;height:100%;width:0;background:var(--red)}
@@ -124,10 +123,10 @@ button{cursor:pointer}
 .sheet{position:relative;margin-top:16px;border:1px solid var(--line);border-radius:18px;background:var(--card);padding:30px clamp(16px,3vw,32px) 24px clamp(30px,5vw,64px);overflow:hidden}
 .sheet::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(to bottom,var(--rule) 0 1px,transparent 1px 4px)}
 .sheet::after{content:"";position:absolute;top:0;bottom:0;left:clamp(16px,3vw,44px);width:2px;background:color-mix(in srgb,var(--red) 55%,transparent)}
-.sheet h3{font:600 24px/1.2 "Space Grotesk",system-ui,sans-serif;margin:0 0 6px}
+.sheet h3{font:600 24px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 6px}
 .sheet h4{font:600 18px/1.3 "Plus Jakarta Sans",sans-serif;margin:26px 0 8px}
 .sheet p{margin:10px 0;max-width:70ch}
-.say{border:0;background:transparent;padding:0;font:600 1.06em/1.3 "Space Grotesk",system-ui,sans-serif;color:var(--m);text-decoration:underline dotted color-mix(in srgb,var(--m) 50%,transparent);text-underline-offset:3px;text-align:left}
+.say{border:0;background:transparent;padding:0;font:600 1.06em/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--m);text-decoration:underline dotted color-mix(in srgb,var(--m) 50%,transparent);text-underline-offset:3px;text-align:left}
 .say:hover{color:var(--red)}
 .say.in{font-size:1.04em}
 .say.talking{color:var(--red)}
@@ -156,7 +155,7 @@ td .say+.say::before{content:" · ";color:var(--mute);text-decoration:none;displ
 .ch .say{font-size:22px;text-decoration:none}
 .ch span{color:var(--mute)}
 .cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-.cc{padding:12px 14px;border:0;border-bottom:1px solid var(--line);background:transparent;text-align:left;font:500 19px/1.3 "Space Grotesk",system-ui,sans-serif;min-height:52px}
+.cc{padding:12px 14px;border:0;border-bottom:1px solid var(--line);background:transparent;text-align:left;font:500 19px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;min-height:52px}
 .cc:nth-child(odd){border-right:1px solid var(--line)}
 .cc.bt{background:color-mix(in srgb,var(--m) 11%,transparent)}
 .cc i{font:400 15px "Plus Jakarta Sans",sans-serif;font-style:normal;color:var(--mute);margin-right:8px}
@@ -175,7 +174,7 @@ td .say+.say::before{content:" · ";color:var(--mute);text-decoration:none;displ
 </style>
 <style>
 .qz{margin-top:18px;border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,28px)}
-.qz h3{font:600 22px/1.2 "Space Grotesk",system-ui,sans-serif;margin:0}
+.qz h3{font:600 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0}
 .qs{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:16px;counter-reset:q}
 .qs>li{counter-increment:q;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .qp{font-weight:600;margin:0 0 8px}
@@ -193,7 +192,7 @@ td .say+.say::before{content:" · ";color:var(--mute);text-decoration:none;displ
 .score{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:14px;font-weight:600}
 .score button{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .do{margin-top:18px;border-radius:18px;padding:clamp(16px,3vw,28px);background:var(--soft)}
-.do h3{font:600 22px/1.2 "Space Grotesk",system-ui,sans-serif;margin:0 0 8px}
+.do h3{font:600 22px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;margin:0 0 8px}
 .do ol{margin:0;padding-left:1.3em;display:grid;gap:6px;max-width:70ch}
 .done{margin-top:14px;min-height:52px;padding:0 22px;border:0;border-radius:14px;background:#000;color:#fff;font-weight:600}
 .done[aria-pressed=true]{background:var(--ok)}
