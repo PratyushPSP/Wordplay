@@ -1,29 +1,26 @@
-/* Kinetic Ink overrides for Word Player */
-:root, :root[data-theme="dark"]{
-  --bg:#06070B;--ink:#F1F5FF;--mute:#8E9BB8;--line:rgba(255,255,255,.10);
-  --card:#0D1018;--blue:#22D3EE;--m:#22D3EE;--f:#FF5C77;--red:#FF5C77;--soft:#151A28;
+/* Clean studio overrides for Word Player */
+:root, :root[data-theme="light"]{
+  --bg:#FAFAFA;--ink:#111827;--mute:#6B7280;--line:rgba(17,24,39,.10);
+  --card:#FFFFFF;--blue:#16A34A;--m:#16A34A;--f:#DC2626;--red:#DC2626;--soft:#F3F4F6;
 }
-:root[data-theme="light"]{
-  --bg:#F3F5FA;--ink:#0B1020;--mute:#52607A;--line:rgba(15,23,42,.10);
-  --card:#FFFFFF;--blue:#0284C7;--m:#0284C7;--f:#DC2626;--red:#DC2626;--soft:#E9EEF7;
+:root[data-theme="dark"]{
+  --bg:#0F1115;--ink:#F3F4F6;--mute:#9CA3AF;--line:rgba(255,255,255,.10);
+  --card:#181B22;--blue:#00C853;--m:#00C853;--f:#F87171;--red:#F87171;--soft:#22262F;
 }
 body.page-player{
-  background:
-    radial-gradient(900px 420px at 10% -8%, color-mix(in srgb,var(--cyan) 16%, transparent), transparent 55%),
-    var(--bg) !important;
+  background:var(--bg) !important;
   color:var(--ink) !important;
   font-family:var(--font-body) !important;
 }
 body.page-player h1, body.page-player .word, body.page-player .bwWord, body.page-player .wword, body.page-player .gs, body.page-player .hw b{
   font-family:var(--font-display) !important;
-  letter-spacing:-.025em;
+  letter-spacing:-.03em;
 }
 body.page-player .player{background:transparent !important;padding-top:8px}
 body.page-player .card, body.page-player .panel{
-  background:var(--glass) !important;
+  background:var(--surface-1) !important;
   border:1px solid var(--hairline);
-  backdrop-filter:blur(16px) saturate(160%);
-  box-shadow:var(--shadow);
+  box-shadow:none;
 }
 body.page-player .modes button{
   border-color:var(--hairline) !important;
@@ -31,18 +28,18 @@ body.page-player .modes button{
   background:var(--surface-1) !important;
 }
 body.page-player .modes button[aria-pressed=true]{
-  background:var(--cyan) !important;
+  background:var(--accent) !important;
   color:var(--on-accent) !important;
-  border-color:var(--cyan) !important;
+  border-color:var(--accent) !important;
 }
 body.page-player .modes button[aria-pressed=true] small{color:var(--on-accent) !important;opacity:.85}
-body.page-player .ctrl #play{background:var(--cyan) !important;color:var(--on-accent) !important}
-body.page-player .rail i{background:var(--lime) !important}
-body.page-player .toBook{background:var(--cyan) !important;color:var(--on-accent) !important}
-body.page-player .toBook:hover{background:var(--violet) !important}
-body.page-player .word.m{color:var(--cyan) !important}
+body.page-player .ctrl #play{background:var(--accent) !important;color:var(--on-accent) !important}
+body.page-player .rail i{background:var(--accent) !important}
+body.page-player .toBook{background:var(--accent) !important;color:var(--on-accent) !important}
+body.page-player .toBook:hover{background:var(--accent-2) !important}
+body.page-player .word.m{color:var(--accent) !important}
 body.page-player .word.f{color:var(--coral) !important}
-body.page-player :focus-visible{outline-color:var(--cyan) !important}
+body.page-player :focus-visible{outline-color:var(--accent) !important}
 body.page-player #pk{z-index:90}
 @media (max-width:767px){
   body.page-player{padding-bottom:calc(108px + env(safe-area-inset-bottom,0px))}

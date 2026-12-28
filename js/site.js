@@ -6,16 +6,8 @@
     home:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z"/></svg>',
     reader:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5A2.5 2.5 0 0 1 7.5 3H20v16H7.5A2.5 2.5 0 0 0 5 21.5z"/><path d="M5 5.5V21"/></svg>',
     games:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="3"/><path d="M8 13h4M10 11v4M16 12.5h.01M18 14.5h.01"/></svg>',
-    player:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M10 9.5v5l5-2.5z"/></svg>',
-    lessons:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 3H20v14H6.5A2.5 2.5 0 0 0 4 19.5V5.5A2.5 2.5 0 0 1 6.5 3z"/></svg>'
+    tools:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg>'
   };
-  const PAGES=[
-    {href:'index.html', id:'home', label:'Home'},
-    {href:'reader.html', id:'reader', label:'Reader'},
-    {href:'games.html', id:'games', label:'Games'},
-    {href:'word-player.html', id:'player', label:'Player'},
-    {href:'lessons.html', id:'lessons', label:'Lessons'}
-  ];
   function currentPage(){
     const file=(location.pathname.split('/').pop()||'index.html').toLowerCase();
     if(file.indexOf('reader')===0) return 'reader';
@@ -27,13 +19,13 @@
   function current(){
     const saved=localStorage.getItem(KEY);
     if(saved==='light'||saved==='dark') return saved;
-    return 'dark';
+    return 'light';
   }
   function apply(theme){
     root.setAttribute('data-theme', theme);
     const btn=document.getElementById('themeBtn');
     if(btn){
-      btn.setAttribute('aria-label', theme==='dark'?'Switch to Daylight Studio':'Switch to Dark HUD');
+      btn.setAttribute('aria-label', theme==='dark'?'Switch to light studio':'Switch to True Dark');
       btn.innerHTML=theme==='dark'
         ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5h0v3m0 14v3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M2 12h3m14 0h3M4.2 19.8l2.1-2.1m11.4-11.4 2.1-2.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="4"/></svg>'
         : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.1 3a9 9 0 1 0 8.9 10.4A7.2 7.2 0 0 1 12.1 3z"/></svg>';
@@ -51,32 +43,36 @@
   function ensureChrome(){
     const page=currentPage();
     document.body.classList.add('page-'+page);
-    if(!document.querySelector('.pageTitle')){
-      const nav=document.querySelector('.siteNav');
-      if(nav){
-        const title=document.createElement('p');
-        title.className='pageTitle';
-        title.textContent=({home:'Launchpad',reader:'Reader',games:'Games',player:'Word Player',lessons:'Book Lessons'})[page];
-        const brand=nav.querySelector('.brand');
-        if(brand) brand.after(title); else nav.prepend(title);
-      }
-    }
     if(!document.querySelector('.dock')){
       const dock=document.createElement('nav');
       dock.className='dock';
       dock.setAttribute('aria-label','Primary');
-      dock.innerHTML=PAGES.map(p=>'<a href="'+p.href+'"'+(p.id===page?' aria-current="page"':'')+'>'+ICONS[p.id]+'<span>'+p.label+'</span></a>').join('');
+      const toolsOn = page==='player' || page==='lessons';
+      dock.innerHTML=
+        '<a href="index.html"'+(page==='home'?' aria-current="page"':'')+'>'+ICONS.home+'<span>Home</span></a>'+
+        '<a href="reader.html"'+(page==='reader'?' aria-current="page"':'')+'>'+ICONS.reader+'<span>Read</span></a>'+
+        '<a href="games.html"'+(page==='games'?' aria-current="page"':'')+'>'+ICONS.games+'<span>Games</span></a>'+
+        '<button class="dockTab" type="button" id="toolsTab"'+(toolsOn?' aria-current="page"':'')+'>'+ICONS.tools+'<span>Tools</span></button>';
       document.body.appendChild(dock);
     }
-    if(!document.querySelector('.rail')){
-      const rail=document.createElement('aside');
-      rail.className='rail';
-      rail.setAttribute('aria-label','Primary');
-      rail.innerHTML='<a class="railBrand" href="index.html"><i aria-hidden="true"></i><span>Wordplay</span></a><nav>'+
-        PAGES.map(p=>'<a class="railLink" href="'+p.href+'" data-tip="'+p.label+'"'+(p.id===page?' aria-current="page"':'')+'>'+ICONS[p.id]+'<span>'+p.label+'</span></a>').join('')+
-        '</nav>';
-      document.body.appendChild(rail);
+    if(!document.querySelector('.toolsSheet')){
+      document.body.insertAdjacentHTML('beforeend',
+        '<div class="toolsMask" id="toolsMask"></div>'+
+        '<div class="toolsSheet" id="toolsSheet" role="dialog" aria-label="Tools">'+
+        '<a href="word-player.html"'+(page==='player'?' aria-current="page"':'')+'>Word Player</a>'+
+        '<a href="lessons.html"'+(page==='lessons'?' aria-current="page"':'')+'>Book Lessons</a>'+
+        '</div>');
     }
+  }
+  function openTools(){
+    document.getElementById('toolsMask').classList.add('open');
+    document.getElementById('toolsSheet').classList.add('open');
+  }
+  function closeTools(){
+    const mask=document.getElementById('toolsMask');
+    const sheet=document.getElementById('toolsSheet');
+    if(mask) mask.classList.remove('open');
+    if(sheet) sheet.classList.remove('open');
   }
 
   function vocabList(){ return WP ? WP.loadVocab() : []; }
@@ -103,7 +99,7 @@
     const q=vocabQuery.trim().toLowerCase();
     const filtered=vocab.map((v,i)=>({v,i})).filter(x=>!q || (x.v.t+' '+x.v.m+' '+(x.v.n||'')).toLowerCase().indexOf(q)!==-1);
     if(!vocab.length){
-      body.innerHTML='<p class="muted">No saved words yet. Open a story bubble or finish a game, then tap <b>+ Save</b>.</p>'+
+      body.innerHTML='<p class="muted">No saved words yet. Open a story pin or finish a game, then tap <b>+ Save</b>.</p>'+
         '<a class="vocabCta" href="games.html">Practice in Games →</a>';
       return;
     }
@@ -146,6 +142,8 @@
   window.addEventListener('wordplay-vocab', ()=>{ updateCount(); if(document.getElementById('vocabDrawer') && document.getElementById('vocabDrawer').classList.contains('open')) renderVocab(); });
 
   document.addEventListener('click', e=>{
+    if(e.target.closest('#toolsTab')){ openTools(); return; }
+    if(e.target.closest('#toolsMask')){ closeTools(); return; }
     if(e.target.closest('#vocabBtn')){ openVocab(); return; }
     if(e.target.closest('#closeVocab') || e.target.id==='drawerMask'){ closeVocab(); return; }
     const hear=e.target.closest('[data-hear]');
@@ -174,5 +172,5 @@
       if(v.dataset.v==='next'){ list.push(list.shift()); WP.saveVocab(list); renderVocab(); }
     }
   });
-  document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeVocab(); });
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ closeVocab(); closeTools(); } });
 })();
